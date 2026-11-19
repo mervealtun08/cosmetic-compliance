@@ -1,0 +1,41 @@
+{
+  "rule_id": "TR-III-328",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "328",
+  "rule_type": "labelling_requirement",
+  "substance": {
+    "name": "Pentil-2-hidroksi-benzoat",
+    "inci": ["Amyl Salicylate"],
+    "cas": ["2050-08-0"],
+    "ec": ["218-080-2"]
+  },
+  "scope": {
+    "product_types": ["all"]
+  },
+  "label_requirement": {
+    "where": "ingredient_list",
+    "legal_reference": "Madde 22(1)(g)",
+    "thresholds": [
+      { "product_class": "leave_on", "above_percent": 0.001 },
+      { "product_class": "rinse_off", "above_percent": 0.01 }
+    ]
+  },
+  "dates": {
+    "applies_from": "2024-03-05",
+    "placing_prohibited_from": "2026-07-31",
+    "availability_prohibited_from": "2028-07-31"
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 328, dipnot (40)",
+    "introduced_by": "RG 05.03.2024/32480 (Ek satır)",
+    "verbatim": "Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)'de bahsi geçen 'ÜRÜN BİLEŞENLERİ' listesinde belirtilmiş olmalıdır. (40) 31 Temmuz 2026 tarihinden itibaren ... piyasaya arz edilemez. 31 Temmuz 2028 tarihinden itibaren ... piyasada bulundurulamaz."
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "eu_counterpart": "EU-III-328",
+  "notes": "AB ile 1 günlük tarih farkı (AB: 2026-08-01, TR: 2026-07-31). Metin farkı mı, anlam farkı mı? Uzmana sorulacak. Madde no farkı: AB Art. 19(1)(g) = TR Madde 22(1)(g)."
+}

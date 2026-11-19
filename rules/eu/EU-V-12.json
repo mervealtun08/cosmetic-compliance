@@ -1,0 +1,56 @@
+{
+  "rule_id": "EU-V-12",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "12",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "4-Hydroxybenzoic acid and its Methyl- and Ethyl-esters, and their salts",
+    "inci": [
+      "4-Hydroxybenzoic acid", "methylparaben", "potassium ethylparaben",
+      "potassium paraben", "sodium methylparaben", "sodium ethylparaben",
+      "ethylparaben", "sodium paraben", "potassium methylparaben", "calcium paraben"
+    ],
+    "cas": [
+      "99-96-7", "99-76-3", "36457-19-9", "16782-08-4", "5026-62-0",
+      "35285-68-8", "120-47-8", "114-63-6", "26112-07-2", "69959-44-0"
+    ],
+    "ec": [
+      "202-804-9", "202-785-7", "253-048-1", "240-830-2", "225-714-1",
+      "252-487-6", "204-399-4", "204-051-1", "247-464-2", "274-235-4"
+    ]
+  },
+  "scope": {
+    "product_types": ["all"]
+  },
+  "limits": [
+    {
+      "applies_to": "single_ester",
+      "max_percent": 0.4,
+      "basis": "as_acid",
+      "concentration_in": "ready_for_use_preparation"
+    },
+    {
+      "applies_to": "mixture_of_esters",
+      "max_percent": 0.8,
+      "basis": "as_acid",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 12",
+    "introduced_by": "M8",
+    "verbatim": "0,4 % (as acid) for single ester; 0,8 % (as acid) for mixtures of esters"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "0,8 % karışım sınırı Ek V 12a (butil/propil paraben) ile ilişkili olabilir; iki satır arası toplam hesabı uzmana sorulacak. INCI ile CAS/EC listeleri aynı sırada."
+}

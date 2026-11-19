@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-III-328",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "328",
+  "rule_type": "labelling_requirement",
+  "substance": {
+    "name": "Pentyl-2-hydroxy-benzoate",
+    "inci": ["Amyl Salicylate"],
+    "cas": ["2050-08-0"],
+    "ec": ["218-080-2"]
+  },
+  "scope": {
+    "product_types": ["all"]
+  },
+  "label_requirement": {
+    "where": "ingredient_list",
+    "legal_reference": "Article 19(1)(g)",
+    "thresholds": [
+      { "product_class": "leave_on", "above_percent": 0.001 },
+      { "product_class": "rinse_off", "above_percent": 0.01 }
+    ]
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": "2026-08-01",
+    "availability_prohibited_from": "2028-08-01"
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 328, footnote (40)",
+    "introduced_by": "Commission Regulation (EU) 2023/1545 (M49)",
+    "verbatim": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: 0,001 % in leave-on products; 0,01 % in rinse-off products. (40) ... may be placed on the Union market until 31 July 2026 and made available on the Union market until 31 July 2028."
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Tarihler: metin 'until 31 July 2026' diyor; yasağın ilk günü 2026-08-01 olarak yorumlandı. Uzman teyidi gerekli."
+}
