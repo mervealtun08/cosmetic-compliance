@@ -1,0 +1,11 @@
+# Mevzuat dosyalari repoya girmez, ekip bulut klasorunden paylasilir
+sources/raw/
+
+# Gizli anahtarlar
+.env
+secrets/
+
+# Python'un urettigi gecici dosyalar
+__pycache__/
+*.pyc
+.venv/
