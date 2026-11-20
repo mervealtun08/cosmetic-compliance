@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-IV-49",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "49",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "2,2'-[Cyclohexylidenebis[(2-methyl-4,1-phenylene)azo]]bis[4-cyclohexylphenol]",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "colour_index": "21230",
+    "colour": "yellow"
+  },
+  "scope": {
+    "product_types": ["all"],
+    "excluded_product_types": ["mucous_membrane_products"]
+  },
+  "related_rules": [
+    { "rule_id": "EU-II-1352", "relation": "prohibited_when_used_in_hair_dye" }
+  ],
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 49",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "49 | 2,2'-[Cyclohexylidenebis[(2-methyl-4,1-phenylene)azo]]bis[4-cyclohexylphenol] | 21230 | Yellow | Not to be used in products applied on mucous membranes"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Ek IV'te kimlik CI numarası. Aynı madde Ek II 1352'de saç boyasında yasak."
+}
