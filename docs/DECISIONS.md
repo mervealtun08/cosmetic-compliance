@@ -9,3 +9,8 @@
 | 2026-11-19 | Kural kayıtları JSON, her kural ayrı dosya, ad: ÜLKE-EK-SATIRNO.json | Okunabilirlik ve satır bazında takip | MA |
 | 2026-11-19 | Tarihler 'yasağın başladığı ilk gün' olarak tutulur (YYYY-AA-GG) | AB 'until' ve TR 'itibaren' ifadelerini karşılaştırılabilir kılmak için | MA |
 | 2026-11-19 | Kaynakta olmayan bilgi null, açık soru notes alanına | Uydurma kural üretmeme ilkesi | MA |
+| 2026-11-19 | Ek II özel tipleri (çoklu CAS, CAS'sız grup, istisna, sınır değerli) elle pilotlanmadı; şablona ve parser'a doğrudan eklenecek | Tek kişilik ekipte zaman tasarrufu | MA |
+| 2026-11-20 | Ek IV için colour_index alanı; hariç tutulan ürünler excluded_product_types | Ek IV kimliği CI numarası | MA |
+| 2026-11-20 | Etiket uyarıları warnings alanında kelimesi kelimesine | Etiket kontrolünde birebir karşılaştırma | MA |
+| 2026-11-20 | Formülasyondan kontrol edilemeyen koşullar unrepresentable_conditions alanında; motor çekimser kalır | Formdaki çekimser mimari taahhüdü | MA |
+| 2026-11-20 | TR karşılığı bulunamayan AB kuralına tr_counterpart: null; "TR'de serbest" denmez, "TR konsolide eklerde bulunamadı" denir | Yokluk iddiasını abartmamak | MA |

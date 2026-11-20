@@ -1,0 +1,269 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "rule.schema.json",
+  "title": "Kozmetik mevzuat kural kaydi",
+  "description": "v0.1 - Pilot kurallardan cikarildi. Her kural dosyasi bu kaliba uymalidir.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "rule_id", "jurisdiction", "annex", "entry", "rule_type",
+    "substance", "scope", "dates", "source",
+    "status", "verified_by", "verified_date"
+  ],
+  "properties": {
+    "rule_id": {
+      "type": "string",
+      "pattern": "^(EU|TR)-(II|III|IV|V|VI)-[0-9]+[a-z]?$"
+    },
+    "jurisdiction": { "enum": ["EU", "TR"] },
+    "annex": { "enum": ["II", "III", "IV", "V", "VI"] },
+    "entry": { "type": "string", "pattern": "^[0-9]+[a-z]?$" },
+    "rule_type": {
+      "enum": ["prohibition", "restriction", "labelling_requirement", "permitted_with_conditions"]
+    },
+
+    "substance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "cas", "ec"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "inci": {
+          "oneOf": [
+            { "type": "null" },
+            { "type": "array", "items": { "type": "string", "minLength": 1 } }
+          ]
+        },
+        "cas": { "type": "array", "items": { "$ref": "#/$defs/cas" } },
+        "ec": { "type": "array", "items": { "$ref": "#/$defs/ec" } },
+        "colour_index": { "type": "string", "pattern": "^[0-9]{5}$" },
+        "colour": { "enum": ["yellow", "orange", "red", "green", "blue", "violet", "brown", "black", "white"] },
+        "form": { "enum": ["nano"] },
+        "is_group": { "type": "boolean" },
+        "matching": { "enum": ["auto", "manual_review"] }
+      }
+    },
+
+    "scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["product_types"],
+      "properties": {
+        "product_types": {
+          "type": "array", "minItems": 1,
+          "items": { "$ref": "#/$defs/product_type" }
+        },
+        "excluded_product_types": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/product_type" }
+        }
+      }
+    },
+
+    "limits": {
+      "type": "array", "minItems": 1,
+      "items": { "$ref": "#/$defs/limit" }
+    },
+
+    "conditions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["applies_to_substances"],
+        "properties": {
+          "applies_to_substances": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+          "excluded_user_groups": { "type": "array", "items": { "$ref": "#/$defs/user_group" } },
+          "excluded_product_types": { "type": "array", "items": { "$ref": "#/$defs/product_type" } },
+          "exception_product_types": { "type": "array", "items": { "$ref": "#/$defs/product_type" } }
+        }
+      }
+    },
+
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["text", "required_when"],
+        "properties": {
+          "text": { "type": "string", "minLength": 1 },
+          "required_when": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+
+    "label_requirement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["where", "thresholds"],
+      "properties": {
+        "where": { "enum": ["ingredient_list"] },
+        "legal_reference": { "type": "string" },
+        "thresholds": {
+          "type": "array", "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["product_class", "above_percent"],
+            "properties": {
+              "product_class": { "enum": ["leave_on", "rinse_off"] },
+              "above_percent": { "$ref": "#/$defs/percent" }
+            }
+          }
+        }
+      }
+    },
+
+    "exceptions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["description"],
+        "properties": {
+          "substance_name": { "type": "string" },
+          "cas": { "type": "array", "items": { "$ref": "#/$defs/cas" } },
+          "refers_to": { "$ref": "#/$defs/rule_ref" },
+          "condition": { "enum": ["natural_essence_content"] },
+          "description": { "type": "string", "minLength": 1 },
+          "limits": { "type": "array", "items": { "$ref": "#/$defs/limit" } }
+        }
+      }
+    },
+
+    "related_rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["rule_id", "relation"],
+        "properties": {
+          "rule_id": { "$ref": "#/$defs/rule_ref" },
+          "relation": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+
+    "unrepresentable_conditions": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+
+    "dates": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["applies_from", "placing_prohibited_from", "availability_prohibited_from"],
+      "properties": {
+        "applies_from": { "$ref": "#/$defs/date_or_null" },
+        "placing_prohibited_from": { "$ref": "#/$defs/date_or_null" },
+        "availability_prohibited_from": { "$ref": "#/$defs/date_or_null" }
+      }
+    },
+
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["file", "identifier", "location", "introduced_by", "verbatim"],
+      "properties": {
+        "file": { "type": "string", "minLength": 1 },
+        "identifier": { "type": "string", "minLength": 1 },
+        "location": { "type": "string", "minLength": 1 },
+        "introduced_by": { "type": "string", "minLength": 1 },
+        "verbatim": { "type": "string", "minLength": 1 }
+      }
+    },
+
+    "status": { "enum": ["draft", "auto_checked", "human_verified"] },
+    "verified_by": { "type": ["string", "null"] },
+    "verified_date": { "$ref": "#/$defs/date_or_null" },
+    "eu_counterpart": { "type": "string", "pattern": "^EU-(II|III|IV|V|VI)-[0-9]+[a-z]?$" },
+    "tr_counterpart": {
+      "oneOf": [
+        { "type": "null" },
+        { "type": "string", "pattern": "^TR-(II|III|IV|V|VI)-[0-9]+[a-z]?$" }
+      ]
+    },
+    "notes": { "type": "string" }
+  },
+
+  "allOf": [
+    {
+      "if": { "properties": { "rule_type": { "const": "restriction" } } },
+      "then": { "required": ["limits"] }
+    },
+    {
+      "if": { "properties": { "rule_type": { "const": "labelling_requirement" } } },
+      "then": { "required": ["label_requirement"] }
+    },
+    {
+      "if": { "properties": { "status": { "const": "human_verified" } } },
+      "then": {
+        "properties": {
+          "verified_by": { "type": "string", "minLength": 1 },
+          "verified_date": { "$ref": "#/$defs/date" }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "jurisdiction": { "const": "TR" } } },
+      "then": {
+        "properties": { "rule_id": { "pattern": "^TR-" } },
+        "not": { "required": ["tr_counterpart"] }
+      },
+      "else": {
+        "properties": { "rule_id": { "pattern": "^EU-" } },
+        "not": { "required": ["eu_counterpart"] }
+      }
+    }
+  ],
+
+  "$defs": {
+    "cas": { "type": "string", "pattern": "^[0-9]{2,7}-[0-9]{2}-[0-9]$" },
+    "ec": { "type": "string", "pattern": "^[0-9]{3}-[0-9]{3}-[0-9]$" },
+    "percent": { "type": "number", "minimum": 0, "maximum": 100 },
+    "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+    "date_or_null": {
+      "oneOf": [ { "type": "null" }, { "$ref": "#/$defs/date" } ]
+    },
+    "rule_ref": { "type": "string", "pattern": "^(EU|TR)-(II|III|IV|V|VI)-[0-9]+[a-z]?$" },
+
+    "product_type": {
+      "description": "Kapali sozluk. Yeni bir urun tipi gerekirse once buraya eklenir ve DECISIONS.md'ye yazilir.",
+      "enum": [
+        "all",
+        "general",
+        "body_lotion",
+        "other_leave_on_and_rinse_off",
+        "mucous_membrane_products",
+        "oral_products",
+        "oral_hygiene",
+        "toothpaste_children",
+        "shampoo",
+        "inhalation_exposure"
+      ]
+    },
+    "user_group": {
+      "enum": ["children_under_3"]
+    },
+    "limit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["applies_to", "max_percent", "concentration_in"],
+      "properties": {
+        "applies_to": {
+          "description": "Urun tipi ya da madde durumu (tek ester / karisim).",
+          "enum": [
+            "all", "single_ester", "mixture_of_esters",
+            "general", "body_lotion", "other_leave_on_and_rinse_off",
+            "oral_hygiene", "toothpaste_children"
+          ]
+        },
+        "max_percent": { "$ref": "#/$defs/percent" },
+        "basis": { "enum": ["as_is", "as_acid", "retinol_equivalent"] },
+        "concentration_in": { "enum": ["ready_for_use_preparation", "finished_product"] },
+        "original_value": { "type": "string" }
+      }
+    }
+  }
+}
