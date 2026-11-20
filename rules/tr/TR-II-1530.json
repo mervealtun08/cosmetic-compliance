@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-1530",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1530",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Potasyum 1-metil-3-morfolinokarbonil-4-[3-(1-metil-3- morfolinokarbonil-5-okso-2-pirazolin-4- iliden)-1-propenil]pirazol- 5-olat",
+    "inci": null,
+    "cas": [
+      "183196-57-8"
+    ],
+    "ec": [
+      "418-260-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1530",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1530 | Potasyum 1-metil-3-morfolinokarbonil-4-[3-(1-metil-3- morfolinokarbonil-5-okso-2-pirazolin-4- iliden)-1-propenil]pirazol- 5-olat | 183196-57-8 | 418-260-2"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

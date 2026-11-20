@@ -1,0 +1,57 @@
+{
+  "rule_id": "TR-II-1463",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1463",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Dialuminyum nikel tetraoksit [1] Nikel titanyum trioksit [2] Nikel titanyum oksit [3] Nikel divanadyum hekzaoksit [4] Kobalt dimolibden nikel oktaoksit [5] Nikel zirkonyum trioksit [6] Molibden nikel tetraoksit [7] Nikel tungsten tetraoksit [8] Olivin, nikel green [9] Lityum nikel dioksit [10] Molibden nikel oksit [11] Dialuminyum nikel tetraoksit [1] Nikel titanyum trioksit [2] Nikel titanyum oksit [3] Nikel divanadyum hekzaoksit [4] Kobalt dimolibden nikel oktaoksit [5] Nikel zirkonyum trioksit [6] Molibden nikel tetraoksit [7] Nikel tungsten tetraoksit [8] Olivin, nikel green [9] Lityum nikel dioksit [10] Molibden nikel oksit [11] Dialuminyum nikel tetraoksit [1] Nikel titanyum trioksit [2] Nikel titanyum oksit [3] Nikel divanadyum hekzaoksit [4] Kobalt dimolibden nikel oktaoksit [5] Nikel zirkonyum trioksit [6] Molibden nikel tetraoksit [7] Nikel tungsten tetraoksit [8] Olivin, nikel green [9] Lityum nikel dioksit [10] Molibden nikel oksit [11] Dialuminyum nikel tetraoksit [1] Nikel titanyum trioksit [2] Nikel titanyum oksit [3] Nikel divanadyum hekzaoksit [4] Kobalt dimolibden nikel oktaoksit [5] Nikel zirkonyum trioksit [6] Molibden nikel tetraoksit [7] Nikel tungsten tetraoksit [8] Olivin, nikel green [9] Lityum nikel dioksit [10] Molibden nikel oksit [11] Dialuminyum nikel tetraoksit [1] Nikel titanyum trioksit [2] Nikel titanyum oksit [3] Nikel divanadyum hekzaoksit [4] Kobalt dimolibden nikel oktaoksit [5] Nikel zirkonyum trioksit [6] Molibden nikel tetraoksit [7] Nikel tungsten tetraoksit [8] Olivin, nikel green [9] Lityum nikel dioksit [10] Molibden nikel oksit [11] Dialuminyum nikel tetraoksit [1] Nikel titanyum trioksit [2] Nikel titanyum oksit [3] Nikel divanadyum hekzaoksit [4] Kobalt dimolibden nikel oktaoksit [5] Nikel zirkonyum trioksit [6] Molibden nikel tetraoksit [7] Nikel tungsten tetraoksit [8] Olivin, nikel green [9] Lityum nikel dioksit [10] Molibden nikel oksit [11] Dialuminyum nikel tetraoksit [1] Nikel titanyum trioksit [2] Nikel titanyum oksit [3] Nikel divanadyum hekzaoksit [4] Kobalt dimolibden nikel oktaoksit [5] Nikel zirkonyum trioksit [6] Molibden nikel tetraoksit [7] Nikel tungsten tetraoksit [8] Olivin, nikel green [9] Lityum nikel dioksit [10] Molibden nikel oksit [11] Dialuminyum nikel tetraoksit [1] Nikel titanyum trioksit [2] Nikel titanyum oksit [3] Nikel divanadyum hekzaoksit [4] Kobalt dimolibden nikel oktaoksit [5] Nikel zirkonyum trioksit [6] Molibden nikel tetraoksit [7] Nikel tungsten tetraoksit [8] Olivin, nikel green [9] Lityum nikel dioksit [10] Molibden nikel oksit [11] Dialuminyum nikel tetraoksit [1] Nikel titanyum trioksit [2] Nikel titanyum oksit [3] Nikel divanadyum hekzaoksit [4] Kobalt dimolibden nikel oktaoksit [5] Nikel zirkonyum trioksit [6] Molibden nikel tetraoksit [7] Nikel tungsten tetraoksit [8] Olivin, nikel green [9] Lityum nikel dioksit [10] Molibden nikel oksit [11] Dialuminyum nikel tetraoksit [1] Nikel titanyum trioksit [2] Nikel titanyum oksit [3] Nikel divanadyum hekzaoksit [4] Kobalt dimolibden nikel oktaoksit [5] Nikel zirkonyum trioksit [6] Molibden nikel tetraoksit [7] Nikel tungsten tetraoksit [8] Olivin, nikel green [9] Lityum nikel dioksit [10] Molibden nikel oksit [11] Dialuminyum nikel tetraoksit [1] Nikel titanyum trioksit [2] Nikel titanyum oksit [3] Nikel divanadyum hekzaoksit [4] Kobalt dimolibden nikel oktaoksit [5] Nikel zirkonyum trioksit [6] Molibden nikel tetraoksit [7] Nikel tungsten tetraoksit [8] Olivin, nikel green [9] Lityum nikel dioksit [10] Molibden nikel oksit [11]",
+    "inci": null,
+    "cas": [
+      "12004-35-2",
+      "12035-39-1",
+      "12653-76-8",
+      "52502-12-2",
+      "68016-03-5",
+      "70692-93-2",
+      "14177-55-0",
+      "14177-51-6",
+      "68515-84-4",
+      "12031-65-1",
+      "12673-58-4"
+    ],
+    "ec": [
+      "234-454-8",
+      "234-825-4",
+      "235-752-0",
+      "257-970-5",
+      "268-169-5",
+      "274-755-1",
+      "238-034-5",
+      "238-032-4",
+      "271-112-7",
+      "620-400-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1463",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1463 | Dialuminyum nikel tetraoksit [1] Nikel titanyum trioksit [2] Nikel titanyum oksit [3] Nikel divanadyum hekzaoksit [4] Kobalt dimolibden nikel oktaoksit [5] Nikel zirkonyum trioksit [6] Molibden nikel tetraoksit [7] Nikel tungsten tetraoksit [8] Olivin, nikel green [9] Lityum nikel dioksit [10] Molibden nikel oksit [11] Dialuminyum nikel tetraoksit [1] Nikel titanyum trioksit [2] Nikel titanyum oksit [3] Nikel divanadyum hekzaoksit [4] Kobalt dimolibden nikel oktaoksit [5] Nikel zirkonyum trioksit [6] Molibden nikel tetraoksit [7] Nikel tungsten tetraoksit [8] Olivin, nikel green [9] Lityum nikel dioksit [10] Molibden nikel oksit [11] Dialuminyum nikel tetraoksit [1] Nikel titanyum trioksit [2] Nikel titanyum oksit [3] Nikel divanadyum hekzaoksit [4] Kobalt dimolibden nikel oktaoksit [5] Nikel zirkonyum trioksit [6] Molibden nikel tetraoksit [7] Nikel tungsten tetraoksit [8] Olivin, nikel green [9] Lityum nikel dioksit [10] Molibden nikel oksit [11] Dialuminyum nikel tetraoksit [1] Nikel titanyum trioksit [2] Nikel titanyum oksit [3] Nikel divanadyum hekzaoksit [4] Kobalt dimolibden nikel oktaoksit [5] Nikel zirkonyum trioksit [6] Molibden nikel tetraoksit [7] Nikel tungsten tetraoksit [8] Olivin, nikel green [9] Lityum nikel dioksit [10] Molibden nikel oksit [11] Dialuminyum nikel tetraoksit [1] Nikel titanyum trioksit [2] Nikel titanyum oksit [3] Nikel divanadyum hekzaoksit [4] Kobalt dimolibden nikel oktaoksit [5] Nikel zirkonyum trioksit [6] Molibden nikel tetraoksit [7] Nikel tungsten tetraoksit [8] Olivin, nikel green [9] Lityum nikel dioksit [10] Molibden nikel oksit [11] Dialuminyum nikel tetraoksit [1] Nikel titanyum trioksit [2] Nikel titanyum oksit [3] Nikel divanadyum hekzaoksit [4] Kobalt dimolibden nikel oktaoksit [5] Nikel zirkonyum trioksit [6] Molibden nikel tetraoksit [7] Nikel tungsten tetraoksit [8] Olivin, nikel green [9] Lityum nikel dioksit [10] Molibden nikel oksit [11] Dialuminyum nikel tetraoksit [1] Nikel titanyum trioksit [2] Nikel titanyum oksit [3] Nikel divanadyum hekzaoksit [4] Kobalt dimolibden nikel oktaoksit [5] Nikel zirkonyum trioksit [6] Molibden nikel tetraoksit [7] Nikel tungsten tetraoksit [8] Olivin, nikel green [9] Lityum nikel dioksit [10] Molibden nikel oksit [11] Dialuminyum nikel tetraoksit [1] Nikel titanyum trioksit [2] Nikel titanyum oksit [3] Nikel divanadyum hekzaoksit [4] Kobalt dimolibden nikel oktaoksit [5] Nikel zirkonyum trioksit [6] Molibden nikel tetraoksit [7] Nikel tungsten tetraoksit [8] Olivin, nikel green [9] Lityum nikel dioksit [10] Molibden nikel oksit [11] Dialuminyum nikel tetraoksit [1] Nikel titanyum trioksit [2] Nikel titanyum oksit [3] Nikel divanadyum hekzaoksit [4] Kobalt dimolibden nikel oktaoksit [5] Nikel zirkonyum trioksit [6] Molibden nikel tetraoksit [7] Nikel tungsten tetraoksit [8] Olivin, nikel green [9] Lityum nikel dioksit [10] Molibden nikel oksit [11] Dialuminyum nikel tetraoksit [1] Nikel titanyum trioksit [2] Nikel titanyum oksit [3] Nikel divanadyum hekzaoksit [4] Kobalt dimolibden nikel oktaoksit [5] Nikel zirkonyum trioksit [6] Molibden nikel tetraoksit [7] Nikel tungsten tetraoksit [8] Olivin, nikel green [9] Lityum nikel dioksit [10] Molibden nikel oksit [11] Dialuminyum nikel tetraoksit [1] Nikel titanyum trioksit [2] Nikel titanyum oksit [3] Nikel divanadyum hekzaoksit [4] Kobalt dimolibden nikel oktaoksit [5] Nikel zirkonyum trioksit [6] Molibden nikel tetraoksit [7] Nikel tungsten tetraoksit [8] Olivin, nikel green [9] Lityum nikel dioksit [10] Molibden nikel oksit [11] | 12004-35-2 [1] 12035-39-1 [2] 12653-76-8 [3] 52502-12-2 [4] 68016-03-5 [5] 70692-93-2 [6] 14177-55-0 [7] 14177-51-6 [8] 68515-84-4 [9] 12031-65-1 [10] 12673-58-4 [11] | 234-454-8 [1] 234-825-4 [2] 235-752-0 [3] 257-970-5 [4] 268-169-5 [5] 274-755-1 [6] 238-034-5 [7] 238-032-4 [8] 271-112-7 [9] 620-400-4 [10] — [11]"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

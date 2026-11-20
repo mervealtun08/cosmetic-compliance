@@ -1,0 +1,40 @@
+{
+  "rule_id": "TR-II-1031",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1031",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Bromoksinil (ISO) (3,5-Dibromo-4-hidroksibenzonitril) ve Bromoksinil heptanoat (ISO)",
+    "inci": null,
+    "cas": [
+      "1689-84-5",
+      "56634-95-8"
+    ],
+    "ec": [
+      "216-882-7",
+      "260-300-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1031",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1031 | Bromoksinil (ISO) (3,5-Dibromo-4-hidroksibenzonitril) ve Bromoksinil heptanoat (ISO) | 1689-84-5/ 56634-95-8 | 216-882-7/ 260-300-4"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

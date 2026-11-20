@@ -1,0 +1,52 @@
+{
+  "rule_id": "TR-II-1540",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1540",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Damıtma ve / veya diğer işleme yöntemleri kullanılarak üretilen petrol, kömür, katran ve doğal gaz ve bunların türevleri, a/a cinsinden % 0,005’e eşit ve fazla benzo[a]piren içerirse",
+    "inci": null,
+    "cas": [
+      "90640-85-0",
+      "92061-93-3",
+      "90640-84-9",
+      "61789-28-4",
+      "70321-79-8",
+      "122384-77-4",
+      "70321-80-1"
+    ],
+    "ec": [
+      "292-606-9",
+      "295-506-3",
+      "292-605-3",
+      "263-047-8",
+      "274-565-9",
+      "310-189-4",
+      "274-566-4"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1540",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1540 | Damıtma ve / veya diğer işleme yöntemleri kullanılarak üretilen petrol, kömür, katran ve doğal gaz ve bunların türevleri, a/a cinsinden % 0,005’e eşit ve fazla benzo[a]piren içerirse | 90640-85-0 92061-93-3 90640-84-9 61789-28-4 70321-79-8 122384-77-4 70321-80-1 | 292-606-9 295-506-3 292-605-3 263-047-8 274-565-9 310-189-4 274-566-4"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1). ELLE KONTROL: sinir degeri."
+}

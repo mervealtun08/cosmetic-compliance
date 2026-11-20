@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-1350",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1350",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Trisodyum 3-hidroksi-4-(4′-sülfonatonaftilazo)naftalen-2,7-disülfonat (Asit Red 27; CI 16185) saç boyalarında kullanıldığında",
+    "inci": null,
+    "cas": [
+      "915-67-3"
+    ],
+    "ec": [
+      "213-022-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1350",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1350 | Trisodyum 3-hidroksi-4-(4′-sülfonatonaftilazo)naftalen-2,7-disülfonat (Asit Red 27; CI 16185) saç boyalarında kullanıldığında | 915-67-3 | 213-022-2"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

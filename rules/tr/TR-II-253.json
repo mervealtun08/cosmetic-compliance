@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-253",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "253",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Nitrogliserin; Propan-1,2,3-triil trinitrat",
+    "inci": null,
+    "cas": [
+      "55-63-0"
+    ],
+    "ec": [
+      "200-240-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 253",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "253 | Nitrogliserin; Propan-1,2,3-triil trinitrat | 55-63-0 | 200-240-8"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

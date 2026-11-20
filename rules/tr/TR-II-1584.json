@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-1584",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1584",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Spirotetramat (ISO); (5s,8s)-3-(2,5-dimetilfenil)-8- metoksi-2-okso-1- azaspiro[4,5]dec-3-en-4-il etil karbonat",
+    "inci": null,
+    "cas": [
+      "203313-25-1"
+    ],
+    "ec": [
+      "606-523-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1584",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1584 | Spirotetramat (ISO); (5s,8s)-3-(2,5-dimetilfenil)-8- metoksi-2-okso-1- azaspiro[4,5]dec-3-en-4-il etil karbonat | 203313-25-1 | 606-523-6"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

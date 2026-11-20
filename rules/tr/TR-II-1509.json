@@ -1,0 +1,44 @@
+{
+  "rule_id": "TR-II-1509",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1509",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Hidroksilamonyum hidrojensülfat; hidroksilamin sülfat(1:1) [1] Hidroksilamin fosfat [2] Hidroksilamin dihidrojenfosfat [3] Hidroksilamin 4-metilbenzensülfonat [4]",
+    "inci": null,
+    "cas": [
+      "10046-00-1",
+      "20845-01-6",
+      "19098-16-9",
+      "53933-48-5"
+    ],
+    "ec": [
+      "233-154-4",
+      "244-077-0",
+      "242-818-2",
+      "258-872-5"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1509",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1509 | Hidroksilamonyum hidrojensülfat; hidroksilamin sülfat(1:1) [1] Hidroksilamin fosfat [2] Hidroksilamin dihidrojenfosfat [3] Hidroksilamin 4-metilbenzensülfonat [4] | 10046-00-1 [1] 20845-01-6 [2] 19098-16-9 [3] 53933-48-5 [4] | 233-154-4 [1] 244-077-0 [2] 242-818-2 [3] 258-872-5 [4]"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

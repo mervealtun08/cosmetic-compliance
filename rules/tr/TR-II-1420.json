@@ -1,0 +1,40 @@
+{
+  "rule_id": "TR-II-1420",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1420",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Nikel dinitrat [1] Nitrik asit, nikel tuzu[2]",
+    "inci": null,
+    "cas": [
+      "13138-45-9",
+      "14216-75-2"
+    ],
+    "ec": [
+      "236-068-5",
+      "238-076-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1420",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1420 | Nikel dinitrat [1] Nitrik asit, nikel tuzu[2] | 13138-45-9 [1] 14216-75-2 [2] | 236-068-5 [1] 238-076-4 [2]"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

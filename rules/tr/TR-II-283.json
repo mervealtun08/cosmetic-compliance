@@ -1,0 +1,40 @@
+{
+  "rule_id": "TR-II-283",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "283",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Pilokarpin ve tuzları",
+    "inci": null,
+    "cas": [
+      "92-13-7"
+    ],
+    "ec": [
+      "202-128-4"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 283",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "283 | Pilokarpin ve tuzları | 92-13-7 | 202-128-4"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

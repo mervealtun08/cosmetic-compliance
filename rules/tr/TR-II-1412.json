@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-1412",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1412",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Dimetil (2-(hidroksimetilkarbamoil)etil)fosfonat; dietil (2- (hidroksimetilkarbamoil)etil)fosfonat; metil etil (2- (hidroksimetilkarbamoil)etil)fosfonat’ın reaksiyon kütlesi",
+    "inci": null,
+    "cas": [],
+    "ec": [
+      "435-960-3"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1412",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1412 | Dimetil (2-(hidroksimetilkarbamoil)etil)fosfonat; dietil (2- (hidroksimetilkarbamoil)etil)fosfonat; metil etil (2- (hidroksimetilkarbamoil)etil)fosfonat’ın reaksiyon kütlesi | — | 435-960-3"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

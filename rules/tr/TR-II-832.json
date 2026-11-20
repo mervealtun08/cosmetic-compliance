@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-832",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "832",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Hidrokarbonlar, C20-50, kalıntı yağ hidrojenasyonu vakum distilat, a/a cinsinden % 3’ten fazla DMSO ekstresi içerirse",
+    "inci": null,
+    "cas": [
+      "93924-61-9"
+    ],
+    "ec": [
+      "300-257-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 832",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "832 | Hidrokarbonlar, C20-50, kalıntı yağ hidrojenasyonu vakum distilat, a/a cinsinden % 3’ten fazla DMSO ekstresi içerirse | 93924-61-9 | 300-257-1"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1). ELLE KONTROL: sinir degeri."
+}

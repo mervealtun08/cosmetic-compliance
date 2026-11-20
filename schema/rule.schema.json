@@ -240,7 +240,9 @@
         "oral_hygiene",
         "toothpaste_children",
         "shampoo",
-        "inhalation_exposure"
+        "inhalation_exposure",
+        "hair_dye_products",
+        "eyelash_dye_products"
       ]
     },
     "user_group": {

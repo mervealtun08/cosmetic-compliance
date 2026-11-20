@@ -1,0 +1,40 @@
+{
+  "rule_id": "TR-II-8",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "8",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Cinchofen (INN), tuzları, türevleri ve türevlerin tuzları",
+    "inci": null,
+    "cas": [
+      "132-60-5"
+    ],
+    "ec": [
+      "205-067-1"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 8",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "8 | Cinchofen (INN), tuzları, türevleri ve türevlerin tuzları | 132-60-5 | 205-067-1"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

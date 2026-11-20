@@ -1,0 +1,40 @@
+{
+  "rule_id": "TR-II-1722",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1722",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Asetamiprit (ISO); (1E)-N-[(6-kloropridin-3-il)metil]-N’-siyano-N-metilethanimidamid; (E)-N1-[(6-kloro-3-piridil)metil]-N2-siyano-N1-metilasetamidin",
+    "inci": null,
+    "cas": [
+      "135410-20-7",
+      "160430-64-8"
+    ],
+    "ec": [
+      "603-921-1",
+      "682-791-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2024-03-05",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1722",
+    "introduced_by": "RG 05.03.2024/32480 (Ek satır)",
+    "verbatim": "1722 (Ek satır:RG-5/3/2024-32480) | Asetamiprit (ISO); (1E)-N-[(6-kloropridin-3-il)metil]-N’-siyano-N-metilethanimidamid; (E)-N1-[(6-kloro-3-piridil)metil]-N2-siyano-N1-metilasetamidin | 135410-20-7/ 160430-64-8 | 603-921-1/ 682-791-8"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

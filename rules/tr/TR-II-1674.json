@@ -1,0 +1,36 @@
+{
+  "rule_id": "TR-II-1674",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1674",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "5-floro-1,3-dimetil-N-[2-(4-metilpentan-2-il)fenil]-1H-pirazol-4- karboksamid; 2'-[(RS)-1,3-dimetilbutil]-5-floro-1,3-dimetilpirazol-4- karboksanilid; penflufen",
+    "inci": null,
+    "cas": [
+      "494793-67-8"
+    ],
+    "ec": []
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1674",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1674 | 5-floro-1,3-dimetil-N-[2-(4-metilpentan-2-il)fenil]-1H-pirazol-4- karboksamid; 2'-[(RS)-1,3-dimetilbutil]-5-floro-1,3-dimetilpirazol-4- karboksanilid; penflufen | 494793-67-8 | -"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

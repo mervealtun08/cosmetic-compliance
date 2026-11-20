@@ -1,0 +1,40 @@
+{
+  "rule_id": "TR-II-1715",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1715",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "3-(diflorometil)-1-metil-N-[(1RS,4SR,9RS)-1,2,3,4-tetrahidro-9-izopropil-1,4-metanonaftalen-5-il]pirazol-'ün reaksiyon kütlesi- 4-karboksamit ve 3-(diflorometil)-1-metil-N-[(1RS,4SR,9SR)-1,2,3,4-tetrahidro-9-izopropil-1,4-metanonaftalen-5-il]pirazol -4-karboksamit [≥ %78 syn izomerleri ≤ %15 anti izomerler bağıl içeriği]; izopirazam",
+    "inci": null,
+    "cas": [
+      "881685-58-1"
+    ],
+    "ec": [
+      "632-619-2"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2024-03-05",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1715",
+    "introduced_by": "RG 05.03.2024/32480 (Ek satır)",
+    "verbatim": "1715 (Ek satır:RG-5/3/2024-32480) | 3-(diflorometil)-1-metil-N-[(1RS,4SR,9RS)-1,2,3,4-tetrahidro-9-izopropil-1,4-metanonaftalen-5-il]pirazol-'ün reaksiyon kütlesi- 4-karboksamit ve 3-(diflorometil)-1-metil-N-[(1RS,4SR,9SR)-1,2,3,4-tetrahidro-9-izopropil-1,4-metanonaftalen-5-il]pirazol -4-karboksamit [≥ %78 syn izomerleri ≤ %15 anti izomerler bağıl içeriği]; izopirazam | 881685-58-1 | 632-619-2"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1). ELLE KONTROL: sinir degeri."
+}

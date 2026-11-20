@@ -1,0 +1,43 @@
+{
+  "rule_id": "TR-II-365",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "365",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Aristoloşik asit ve tuzları; Aristolochia spp. ve preparatları",
+    "inci": null,
+    "cas": [
+      "475-80-9",
+      "313-67-7",
+      "15918-62-4"
+    ],
+    "ec": [
+      "202-499-6",
+      "206-238-3"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 365",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "365 | Aristoloşik asit ve tuzları; Aristolochia spp. ve preparatları | 475-80-9/ 313-67-7/ 15918-62-4 | 202-499-6/ 206-238-3/ -"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

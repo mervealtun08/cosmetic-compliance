@@ -1,0 +1,43 @@
+{
+  "rule_id": "TR-II-1435",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1435",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Nikel diflorür [1] Nikel dibromür [2] Nikel diiyodür [3] Nikel potasyum florür [4]",
+    "inci": null,
+    "cas": [
+      "10028-18-9",
+      "13462-88-9",
+      "13462-90-3",
+      "11132-10-8"
+    ],
+    "ec": [
+      "233-071-3",
+      "236-665-0",
+      "236-666-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1435",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1435 | Nikel diflorür [1] Nikel dibromür [2] Nikel diiyodür [3] Nikel potasyum florür [4] | 10028-18-9 [1] 13462-88-9 [2] 13462-90-3 [3] 11132-10-8 [4] | 233-071-3 [1] 236-665-0 [2] 236-666-6 [3] — [4]"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-759",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "759",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "N-[3-Hidroksi-2-(2-metilakriloilaminometoksi)propoksimetil]-2- metilakrilamid ve N- [2,3-bis-(2-Metilakriloilaminometoksi)propoksi metil]-2-metilakrilamid ve metakrilamid ve 2- metil-N-(2- metilakriloilaminometoksimetil)- akrilamid ve N-(2,3- dihidroksipropoksimetil)-2-metilakrilamid karışımı",
+    "inci": null,
+    "cas": [],
+    "ec": [
+      "412-790-8"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 759",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "759 | N-[3-Hidroksi-2-(2-metilakriloilaminometoksi)propoksimetil]-2- metilakrilamid ve N- [2,3-bis-(2-Metilakriloilaminometoksi)propoksi metil]-2-metilakrilamid ve metakrilamid ve 2- metil-N-(2- metilakriloilaminometoksimetil)- akrilamid ve N-(2,3- dihidroksipropoksimetil)-2-metilakrilamid karışımı |  | 412-790-8"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

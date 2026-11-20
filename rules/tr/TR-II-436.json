@@ -1,0 +1,36 @@
+{
+  "rule_id": "TR-II-436",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "436",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "İncir yaprağı absolü (Ficus carica L.), koku bileşeni olarak kullanıldığında",
+    "inci": null,
+    "cas": [
+      "68916-52-9"
+    ],
+    "ec": []
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 436",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "436 | İncir yaprağı absolü (Ficus carica L.), koku bileşeni olarak kullanıldığında | 68916-52-9 | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1). ELLE KONTROL: kullanim baglami."
+}

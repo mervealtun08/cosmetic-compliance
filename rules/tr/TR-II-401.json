@@ -1,0 +1,40 @@
+{
+  "rule_id": "TR-II-401",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "401",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Boyar madde CI 15585",
+    "inci": null,
+    "cas": [
+      "5160-02-1",
+      "2092-56-0"
+    ],
+    "ec": [
+      "225-935-3",
+      "218-248-5"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 401",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "401 | Boyar madde CI 15585 | 5160-02-1/ 2092-56-0 | 225-935-3/ 218-248-5"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

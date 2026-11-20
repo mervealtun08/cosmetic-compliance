@@ -1,0 +1,36 @@
+{
+  "rule_id": "TR-II-1127",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1127",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Mineral yün, bu EK’te spesifik olarak belirtilen yerler dışında; [alkalin oksit ve toprak alkali oksit içeren rastgele dizilimli el yapımı camsı (silikat) fiberleri (Na2O + K2O + CaO + MgO + BaO) ağırlıkça % 18’den fazla içeren]",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1127",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1127 | Mineral yün, bu EK’te spesifik olarak belirtilen yerler dışında; [alkalin oksit ve toprak alkali oksit içeren rastgele dizilimli el yapımı camsı (silikat) fiberleri (Na2O + K2O + CaO + MgO + BaO) ağırlıkça % 18’den fazla içeren] |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1). ELLE KONTROL: istisna/kosul; sinir degeri."
+}

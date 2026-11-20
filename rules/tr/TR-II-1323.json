@@ -1,0 +1,42 @@
+{
+  "rule_id": "TR-II-1323",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1323",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "3-Hidroksi-4-[(2-hidroksinaftil)azo]-7-nitronaftalen-1-sülfonik asit ve tuzları, saç boyalarında kullanıldığında",
+    "inci": null,
+    "cas": [
+      "16279-54-2",
+      "5610-64-0"
+    ],
+    "ec": [
+      "240-379-1",
+      "227-029-3"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1323",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1323 | 3-Hidroksi-4-[(2-hidroksinaftil)azo]-7-nitronaftalen-1-sülfonik asit ve tuzları, saç boyalarında kullanıldığında | 16279-54-2/ 5610-64-0 | 240-379-1/ 227-029-3"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

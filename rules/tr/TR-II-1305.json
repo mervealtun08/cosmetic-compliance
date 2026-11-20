@@ -1,0 +1,40 @@
+{
+  "rule_id": "TR-II-1305",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1305",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "[6-[[3-Kloro-4-(metilamino)fenil]imino]-4-metil-3-oksosiklohekza-1,4- dien-1-il]üre (HC Red No. 9) ve tuzları, saç boyalarında kullanıldığında",
+    "inci": null,
+    "cas": [
+      "56330-88-2"
+    ],
+    "ec": [
+      "260-116-4"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1305",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1305 | [6-[[3-Kloro-4-(metilamino)fenil]imino]-4-metil-3-oksosiklohekza-1,4- dien-1-il]üre (HC Red No. 9) ve tuzları, saç boyalarında kullanıldığında | 56330-88-2 | 260-116-4"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

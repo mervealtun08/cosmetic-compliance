@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-332",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "332",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Schoenocaulon officinale Lind (tohumları ve galenik preparatları)",
+    "inci": null,
+    "cas": [
+      "84604-18-2"
+    ],
+    "ec": [
+      "283-296-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 332",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "332 | Schoenocaulon officinale Lind (tohumları ve galenik preparatları) | 84604-18-2 | 283-296-6"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

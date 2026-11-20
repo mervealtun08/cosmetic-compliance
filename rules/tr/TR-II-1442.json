@@ -1,0 +1,46 @@
+{
+  "rule_id": "TR-II-1442",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1442",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Nikel (II) silikat [1] Dinikel ortosilikat [2] Nikel silikat (3:4) [3] Silisik asit, nikel tuzu[4] Trihidrojen hidroksibis[ortosilikat(4-)]trinikelat(3-) [5]",
+    "inci": null,
+    "cas": [
+      "21784-78-1",
+      "13775-54-7",
+      "31748-25-1",
+      "37321-15-6",
+      "12519-85-6"
+    ],
+    "ec": [
+      "244-578-4",
+      "237-411-1",
+      "250-788-7",
+      "253-461-7",
+      "235-688-3"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1442",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1442 | Nikel (II) silikat [1] Dinikel ortosilikat [2] Nikel silikat (3:4) [3] Silisik asit, nikel tuzu[4] Trihidrojen hidroksibis[ortosilikat(4-)]trinikelat(3-) [5] | 21784-78-1 [1] 13775-54-7 [2] 31748-25-1 [3] 37321-15-6 [4] 12519-85-6 [5] | 244-578-4 [1] 237-411-1 [2] 250-788-7 [3] 253-461-7 [4] 235-688-3 [5]"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

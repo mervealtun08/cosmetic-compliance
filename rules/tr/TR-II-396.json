@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-396",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "396",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Ditiyo-2,2-bispiridin-dioksit 1,1' (trihidratlı magnezyum sülfat içeren katkı maddesi) - (piritiyon disülfit + magnezyum sülfat)",
+    "inci": null,
+    "cas": [
+      "43143-11-9"
+    ],
+    "ec": [
+      "256-115-3"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 396",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "396 | Ditiyo-2,2-bispiridin-dioksit 1,1' (trihidratlı magnezyum sülfat içeren katkı maddesi) - (piritiyon disülfit + magnezyum sülfat) | 43143-11-9 | 256-115-3"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

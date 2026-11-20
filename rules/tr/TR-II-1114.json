@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-1114",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1114",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Miklolobutanil (ISO) ilmetil)hekzannitril) (2-(4-klorofenil)-2-(1H-1,2,4- triazol-1-",
+    "inci": null,
+    "cas": [
+      "88671-89-0"
+    ],
+    "ec": [
+      "410-400-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1114",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1114 | Miklolobutanil (ISO) ilmetil)hekzannitril) (2-(4-klorofenil)-2-(1H-1,2,4- triazol-1- | 88671-89-0 | 410-400-0"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1). ELLE KONTROL: Word tablosunda bozuk hucre duzeni (ad sirasi kontrol edilmeli)."
+}

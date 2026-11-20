@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-1704",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1704",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Kuinoklamin (ISO); 2-amino-3-kloro-1,4-naftokinon",
+    "inci": null,
+    "cas": [
+      "2797-51-5"
+    ],
+    "ec": [
+      "220-529-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2024-03-05",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1704",
+    "introduced_by": "RG 05.03.2024/32480 (Ek satır)",
+    "verbatim": "1704 (Ek satır:RG-5/3/2024-32480) | Kuinoklamin (ISO); 2-amino-3-kloro-1,4-naftokinon | 2797-51-5 | 220-529-2"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

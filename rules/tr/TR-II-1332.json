@@ -1,0 +1,40 @@
+{
+  "rule_id": "TR-II-1332",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1332",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "2-(6-Hidroksi-3-okso-(3H)ksanten-9-il)benzoik asit; Floresan ve disodyum tuzu (Asit Yellow 73 sodyum tuzu; CI 45350) saç boyalarında kullanıldığında",
+    "inci": null,
+    "cas": [
+      "2321-07-5",
+      "518-47-8"
+    ],
+    "ec": [
+      "219-031-8",
+      "208-253-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1332",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1332 | 2-(6-Hidroksi-3-okso-(3H)ksanten-9-il)benzoik asit; Floresan ve disodyum tuzu (Asit Yellow 73 sodyum tuzu; CI 45350) saç boyalarında kullanıldığında | 2321-07-5/ 518-47-8 (Na) | 219-031-8/ 208-253-0 (Na)"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

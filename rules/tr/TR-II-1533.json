@@ -1,0 +1,44 @@
+{
+  "rule_id": "TR-II-1533",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1533",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "4,4′-Metilendifenil diizosiyanat; difenilmetan- 4,4′-diizosiyanat [1] 2,2′-Metilendifenil diizosiyanat; difenilmetan- 2,2′-diizosiyanat [2] o-(p-İzosiyanatobenzil)fenil izosiyanat; difenilmetan-2,4′-diizosiyanat [3] Metilendifenil diizosiyanat [4]",
+    "inci": null,
+    "cas": [
+      "101-68-8",
+      "2536-05-2",
+      "5873-54-1",
+      "26447-40-5"
+    ],
+    "ec": [
+      "202-966-0",
+      "219-799-4",
+      "227-534-9",
+      "247-714-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1533",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1533 | 4,4′-Metilendifenil diizosiyanat; difenilmetan- 4,4′-diizosiyanat [1] 2,2′-Metilendifenil diizosiyanat; difenilmetan- 2,2′-diizosiyanat [2] o-(p-İzosiyanatobenzil)fenil izosiyanat; difenilmetan-2,4′-diizosiyanat [3] Metilendifenil diizosiyanat [4] | 101-68-8 [1] 2536-05-2 [2] 5873-54-1 [3] 26447-40-5 [4] | 202-966-0 [1] 219-799-4 [2] 227-534-9 [3] 247-714-0 [4]"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

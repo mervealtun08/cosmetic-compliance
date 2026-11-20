@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-1009",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1009",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "bis(Siklopentadienil)-bis(2,6-difloro-3-(pirol-1-il)- fenil)titanyum",
+    "inci": null,
+    "cas": [
+      "125051-32-3"
+    ],
+    "ec": [
+      "412-000-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1009",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1009 | bis(Siklopentadienil)-bis(2,6-difloro-3-(pirol-1-il)- fenil)titanyum | 125051-32-3 | 412-000-1"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

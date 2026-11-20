@@ -1,0 +1,40 @@
+{
+  "rule_id": "TR-II-1297",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1297",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Benzenaminyum, 3-[[4-[[diamino(fenilazo)fenil]azo]-2-metilfenil]azo]- N,N,N-trimetil-, ve tuzları, saç boyalarında kullanıldığında",
+    "inci": null,
+    "cas": [
+      "83803-99-0"
+    ],
+    "ec": [
+      "280-920-9"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1297",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1297 | Benzenaminyum, 3-[[4-[[diamino(fenilazo)fenil]azo]-2-metilfenil]azo]- N,N,N-trimetil-, ve tuzları, saç boyalarında kullanıldığında | 83803-99-0 | 280-920-9"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

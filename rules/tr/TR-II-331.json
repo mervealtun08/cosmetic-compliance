@@ -1,0 +1,36 @@
+{
+  "rule_id": "TR-II-331",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "331",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Veratrin, tuzları ve galenik preparatları",
+    "inci": null,
+    "cas": [
+      "8051-02-3"
+    ],
+    "ec": []
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 331",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "331 | Veratrin, tuzları ve galenik preparatları | 8051-02-3 | 613-062-00-4"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1). ELLE KONTROL: EC sutununda CLP indeks numarasi var (EC degil): 613-062-00-4."
+}

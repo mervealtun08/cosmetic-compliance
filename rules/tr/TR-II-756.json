@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-756",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "756",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "6-Hidroksi-1-(3-İzopropoksipropil)-4-metil-2-okso-5-[4- (fenilazo)fenilazo]-1,2-dihidro-3-piridinkarbonitril",
+    "inci": null,
+    "cas": [
+      "85136-74-9"
+    ],
+    "ec": [
+      "400-340-3"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 756",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "756 | 6-Hidroksi-1-(3-İzopropoksipropil)-4-metil-2-okso-5-[4- (fenilazo)fenilazo]-1,2-dihidro-3-piridinkarbonitril | 85136-74-9 | 400-340-3"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

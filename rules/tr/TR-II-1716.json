@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-1716",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1716",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Margosa, ekst. [Azadirachta indica'nın suyla ekstrakte edilen ve ayrıca organik solventlerle işlenen çekirdeklerinden]",
+    "inci": null,
+    "cas": [
+      "84696-25-3"
+    ],
+    "ec": [
+      "283-644-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2024-03-05",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1716",
+    "introduced_by": "RG 05.03.2024/32480 (Ek satır)",
+    "verbatim": "1716 (Ek satır:RG-5/3/2024-32480) | Margosa, ekst. [Azadirachta indica'nın suyla ekstrakte edilen ve ayrıca organik solventlerle işlenen çekirdeklerinden] | 84696-25-3 | 283-644-7"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

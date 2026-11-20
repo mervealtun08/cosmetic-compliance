@@ -1,0 +1,42 @@
+{
+  "rule_id": "TR-II-1266",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1266",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "3(veya5)-[[4-[(7-amino-1-hidroksi-3-sülfonato-2-naftil)azo]-1- naftil]azo]salisilik asit ve tuzları, saç boyalarında kullanıldığında",
+    "inci": null,
+    "cas": [
+      "3442-21-5",
+      "34977-63-4"
+    ],
+    "ec": [
+      "222-351-0",
+      "252-305-5"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1266",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1266 | 3(veya5)-[[4-[(7-amino-1-hidroksi-3-sülfonato-2-naftil)azo]-1- naftil]azo]salisilik asit ve tuzları, saç boyalarında kullanıldığında | 3442-21-5/ 34977-63-4 | 222-351-0/ 252-305-5"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

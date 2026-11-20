@@ -1,0 +1,40 @@
+{
+  "rule_id": "TR-II-1291",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1291",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "(8-[(4-Amino-2-nitrofenil)azo]-7-hidroksi-2-naftil)trimetilamonyum ve tuzları, Basic Brown 17’deki Basic Red 118 (CAS 71134-97-9) safsızlığı hariç olmak üzere, saç boyalarında kullanıldığında",
+    "inci": null,
+    "cas": [
+      "71134-97-9"
+    ],
+    "ec": [
+      "275-216-3"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1291",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1291 | (8-[(4-Amino-2-nitrofenil)azo]-7-hidroksi-2-naftil)trimetilamonyum ve tuzları, Basic Brown 17’deki Basic Red 118 (CAS 71134-97-9) safsızlığı hariç olmak üzere, saç boyalarında kullanıldığında | 71134-97-9 | 275-216-3"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1). ELLE KONTROL: istisna/kosul."
+}

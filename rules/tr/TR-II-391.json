@@ -1,0 +1,40 @@
+{
+  "rule_id": "TR-II-391",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "391",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Ek III, 50 no’lu maddede belirtilen maddeler ile Ek IV’te listelenen boyar maddelerin zirkonyum lakları, pigmentleri ve tuzları hariç zirkonyum ve bileşikleri",
+    "inci": null,
+    "cas": [
+      "7440-67-7"
+    ],
+    "ec": [
+      "231-176-9"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 391",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "391 | Ek III, 50 no’lu maddede belirtilen maddeler ile Ek IV’te listelenen boyar maddelerin zirkonyum lakları, pigmentleri ve tuzları hariç zirkonyum ve bileşikleri | 7440-67-7 | 231-176-9"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1). ELLE KONTROL: istisna/kosul."
+}

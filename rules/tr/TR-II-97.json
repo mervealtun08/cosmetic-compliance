@@ -1,0 +1,40 @@
+{
+  "rule_id": "TR-II-97",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "97",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Krom; kromik asit ve tuzları",
+    "inci": null,
+    "cas": [
+      "7440-47-3"
+    ],
+    "ec": [
+      "231-157-5"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 97",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "97 | Krom; kromik asit ve tuzları | 7440-47-3 | 231-157-5"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

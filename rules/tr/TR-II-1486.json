@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-1486",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1486",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "4,4′-metilenbis[2-(2- hidroksi-5-metilbenzil)-3,6-dimetilfenol] diesteri ve 6- diazo-5,6-dihidro-5-oksonaftalen-1-sülfonik asit (1:2); 4,4′- metilenbis[2-(2-hidroksi-5- metilbenzil)-3,6-dimetilfenol] triesteri ve 6-diazo-5,6- dihidro-5-oksonaftalen-1-sülfonik asit (1:3) reaksiyon kütlesi",
+    "inci": null,
+    "cas": [],
+    "ec": [
+      "427-140-9"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1486",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1486 | 4,4′-metilenbis[2-(2- hidroksi-5-metilbenzil)-3,6-dimetilfenol] diesteri ve 6- diazo-5,6-dihidro-5-oksonaftalen-1-sülfonik asit (1:2); 4,4′- metilenbis[2-(2-hidroksi-5- metilbenzil)-3,6-dimetilfenol] triesteri ve 6-diazo-5,6- dihidro-5-oksonaftalen-1-sülfonik asit (1:3) reaksiyon kütlesi | — | 427-140-9"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

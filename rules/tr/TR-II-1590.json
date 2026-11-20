@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-1590",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1590",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Lenacil (ISO); 3-siklohekzil-6,7-dihidro-1H-siklopenta[d]pirimidin- 2,4(3H,5H)-dion",
+    "inci": null,
+    "cas": [
+      "2164-08-1"
+    ],
+    "ec": [
+      "218-499-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1590",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1590 | Lenacil (ISO); 3-siklohekzil-6,7-dihidro-1H-siklopenta[d]pirimidin- 2,4(3H,5H)-dion | 2164-08-1 | 218-499-0"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

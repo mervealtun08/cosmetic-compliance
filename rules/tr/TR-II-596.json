@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-596",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "596",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Gazlar (petrol), sünger absorbe edici çalışmazken, akışkan katalitik ayrıştırıcı ve gaz yağı desülfürize edici üstleri fraksiyonlama, a/a cinsinden % 0,1’den fazla Butadien içerirse",
+    "inci": null,
+    "cas": [
+      "68955-33-9"
+    ],
+    "ec": [
+      "273-269-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 596",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "596 | Gazlar (petrol), sünger absorbe edici çalışmazken, akışkan katalitik ayrıştırıcı ve gaz yağı desülfürize edici üstleri fraksiyonlama, a/a cinsinden % 0,1’den fazla Butadien içerirse | 68955-33-9 | 273-269-7"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1). ELLE KONTROL: sinir degeri."
+}

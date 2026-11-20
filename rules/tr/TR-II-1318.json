@@ -1,0 +1,40 @@
+{
+  "rule_id": "TR-II-1318",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1318",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "2-Kloro-5-nitro-N-hidroksietil-p-fenilendiamin ve tuzları, saç boyalarında kullanıldığında",
+    "inci": null,
+    "cas": [
+      "50610-28-1"
+    ],
+    "ec": [
+      "256-652-3"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1318",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1318 | 2-Kloro-5-nitro-N-hidroksietil-p-fenilendiamin ve tuzları, saç boyalarında kullanıldığında | 50610-28-1 | 256-652-3"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

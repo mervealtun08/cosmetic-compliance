@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-1608",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1608",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Metilhidrazin",
+    "inci": null,
+    "cas": [
+      "60-34-4"
+    ],
+    "ec": [
+      "200-471-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1608",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1608 | Metilhidrazin | 60-34-4 | 200-471-4"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

@@ -1,0 +1,36 @@
+{
+  "rule_id": "TR-II-306",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "306",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Narkotikler, doğal ve sentetik: 30 Mart 1961'de New York'ta imzalanan Narkotik İlaçlara İlişkin Tek Sözleşmenin Tablo I ve II' de listelenen tüm maddeler",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 306",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "306 | Narkotikler, doğal ve sentetik: 30 Mart 1961'de New York'ta imzalanan Narkotik İlaçlara İlişkin Tek Sözleşmenin Tablo I ve II' de listelenen tüm maddeler |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-1621",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1621",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "1-[2-(2-aminobutoksi)etoksi]but-2-ilamin ve 1-({[2-(2- aminobutoksi)etoksi]metil}propoksi) but-2-ilamin’in reaksiyon kütlesi",
+    "inci": null,
+    "cas": [
+      "897393-42-9"
+    ],
+    "ec": [
+      "447-920-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1621",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1621 | 1-[2-(2-aminobutoksi)etoksi]but-2-ilamin ve 1-({[2-(2- aminobutoksi)etoksi]metil}propoksi) but-2-ilamin’in reaksiyon kütlesi | 897393-42-9 | 447-920-2"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

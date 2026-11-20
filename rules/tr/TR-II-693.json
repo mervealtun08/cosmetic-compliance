@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-693",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "693",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "3,4-Dinitrotoluen",
+    "inci": null,
+    "cas": [
+      "610-39-9"
+    ],
+    "ec": [
+      "210-222-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 693",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "693 | 3,4-Dinitrotoluen | 610-39-9 | 210-222-1"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

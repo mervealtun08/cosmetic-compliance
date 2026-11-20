@@ -14,3 +14,6 @@
 | 2026-11-20 | Etiket uyarıları warnings alanında kelimesi kelimesine | Etiket kontrolünde birebir karşılaştırma | MA |
 | 2026-11-20 | Formülasyondan kontrol edilemeyen koşullar unrepresentable_conditions alanında; motor çekimser kalır | Formdaki çekimser mimari taahhüdü | MA |
 | 2026-11-20 | TR karşılığı bulunamayan AB kuralına tr_counterpart: null; "TR'de serbest" denmez, "TR konsolide eklerde bulunamadı" denir | Yokluk iddiasını abartmamak | MA |
+| 2026-11-20 | Kural şablonu v0.1 (schema/rule.schema.json, JSON Schema Draft 2020-12) | Formdaki JSON Schema doğrulama taahhüdü; 13 pilot kuraldan çıkarıldı | MA |
+| 2026-11-20 | Ürün tipleri, kullanıcı grupları ve hesap bazları kapalı sözlük (enum); yeni değer önce şablona eklenir | Sistemin anlamadığı koşulun sessizce geçmemesi | MA |
+| 2026-11-20 | Her kural ekleme/değişikliğinden sonra validate_rules.py çalıştırılır; hata 0 olmadan commit yapılmaz | Kalite kontrolü | MA |

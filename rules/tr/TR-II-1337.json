@@ -1,0 +1,42 @@
+{
+  "rule_id": "TR-II-1337",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1337",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "2′,4′,5′,7′-Tetraiyodofloresan, disodyum tuzu(Asit Red 51; CI 45430) ve onun aluminyum tuzu(Pigment Red 172 Aluminyum lake) saç boyalarında kullanıldığında",
+    "inci": null,
+    "cas": [
+      "15905-32-5",
+      "16423-68-0",
+      "12227-78-0"
+    ],
+    "ec": [
+      "240-046-0",
+      "240-474-8",
+      "235-440-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1337",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1337 | 2′,4′,5′,7′-Tetraiyodofloresan, disodyum tuzu(Asit Red 51; CI 45430) ve onun aluminyum tuzu(Pigment Red 172 Aluminyum lake) saç boyalarında kullanıldığında | 15905-32-5/ 16423-68-0 (Na)/ 12227- 78-0 (Al) | 240-046-0/ 240-474-8 (Na)/ 235-440-4 (Al)"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

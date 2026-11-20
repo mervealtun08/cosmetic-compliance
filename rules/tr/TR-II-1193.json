@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-1193",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1193",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "5-[(4-[(7-amino-1-hidroksi-3-sülfo-2-naftil)azo]-2,5-dietoksifenil)azo]- 2-[(3-fosfonofenil)azo]benzoik asit ve 5-[(4-[(7-amino-1- hidroksi-3- sülfo-2-naftil)azo]-2,5-dietoksifenil)azo]-3-[(3- fosfonofenil)azo]benzoik asit karışımı",
+    "inci": null,
+    "cas": [
+      "163879-69-4"
+    ],
+    "ec": [
+      "418-230-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1193",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1193 | 5-[(4-[(7-amino-1-hidroksi-3-sülfo-2-naftil)azo]-2,5-dietoksifenil)azo]- 2-[(3-fosfonofenil)azo]benzoik asit ve 5-[(4-[(7-amino-1- hidroksi-3- sülfo-2-naftil)azo]-2,5-dietoksifenil)azo]-3-[(3- fosfonofenil)azo]benzoik asit karışımı | 163879-69-4 | 418-230-9"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

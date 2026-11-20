@@ -1,0 +1,40 @@
+{
+  "rule_id": "TR-II-335",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "335",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Ergokalsiferol (INN) ve kolekalsiferol (vitamin D2 ve D3)",
+    "inci": null,
+    "cas": [
+      "50-14-6",
+      "67-97-0"
+    ],
+    "ec": [
+      "200-014-9",
+      "200-673-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 335",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "335 | Ergokalsiferol (INN) ve kolekalsiferol (vitamin D2 ve D3) | 50-14-6/ 67-97-0 | 200-014-9/ 200-673-2"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

@@ -1,0 +1,40 @@
+{
+  "rule_id": "TR-II-1371",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1371",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Fitonadion [INCI] / fitomenadion [INN]",
+    "inci": null,
+    "cas": [
+      "84-80-0",
+      "81818-54-4"
+    ],
+    "ec": [
+      "201-564-2",
+      "279-833-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1371",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1371 | Fitonadion [INCI] / fitomenadion [INN] | 84-80-0/ 81818-54-4 | 201-564-2/ 279-833-9"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-455",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "455",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Nikel monoksit",
+    "inci": null,
+    "cas": [
+      "1313-99-1"
+    ],
+    "ec": [
+      "215-215-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 455",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "455 | Nikel monoksit | 1313-99-1 | 215-215-7"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

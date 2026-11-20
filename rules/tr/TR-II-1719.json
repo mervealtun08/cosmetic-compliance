@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-1719",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1719",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Pentapotasyum 2,2’,2’’,2’’’,2’’’’-(etan-1,2-diilnitrilo)pentaasetat",
+    "inci": null,
+    "cas": [
+      "7216-95-7"
+    ],
+    "ec": [
+      "404-290-3"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2024-03-05",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1719",
+    "introduced_by": "RG 05.03.2024/32480 (Ek satır)",
+    "verbatim": "1719 (Ek satır:RG-5/3/2024-32480) | Pentapotasyum 2,2’,2’’,2’’’,2’’’’-(etan-1,2-diilnitrilo)pentaasetat | 7216-95-7 | 404-290-3"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

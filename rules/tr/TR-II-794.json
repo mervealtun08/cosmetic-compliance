@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-794",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "794",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Ekstreler (petrol), çözücü-rafine edilmiş ağır parafinik distilat çözücü, a/a cinsinden % 3’ten fazla DMSO ekstresi içerirse",
+    "inci": null,
+    "cas": [
+      "68783-04-0"
+    ],
+    "ec": [
+      "272-180-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 794",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "794 | Ekstreler (petrol), çözücü-rafine edilmiş ağır parafinik distilat çözücü, a/a cinsinden % 3’ten fazla DMSO ekstresi içerirse | 68783-04-0 | 272-180-0"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1). ELLE KONTROL: sinir degeri."
+}

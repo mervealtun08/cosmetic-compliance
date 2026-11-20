@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-1355",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1355",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Etanaminyum, N-(4-((4-dietilamino)fenil)(2,4- disülfofenil)metilen)-2,5- siklohekzadien-1-iliden)- N-etil-, hidroksit, iç tuzu, sodyum tuzu(Asit Blue 1; CI 42045) saç boyalarında kullanıldığında",
+    "inci": null,
+    "cas": [
+      "129-17-9"
+    ],
+    "ec": [
+      "204-934-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1355",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1355 | Etanaminyum, N-(4-((4-dietilamino)fenil)(2,4- disülfofenil)metilen)-2,5- siklohekzadien-1-iliden)- N-etil-, hidroksit, iç tuzu, sodyum tuzu(Asit Blue 1; CI 42045) saç boyalarında kullanıldığında | 129-17-9 | 204-934-1"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

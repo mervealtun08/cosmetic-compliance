@@ -1,0 +1,42 @@
+{
+  "rule_id": "TR-II-1428",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1428",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Nikel diformat [1] Formik asit, nikel tuzu [2] Formik asit, bakır nikel tuzu [3]",
+    "inci": null,
+    "cas": [
+      "3349-06-2",
+      "15843-02-4",
+      "68134-59-8"
+    ],
+    "ec": [
+      "222-101-0",
+      "239-946-6",
+      "268-755-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1428",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1428 | Nikel diformat [1] Formik asit, nikel tuzu [2] Formik asit, bakır nikel tuzu [3] | 3349-06-2 [1] 15843-02-4 [2] 68134-59-8 [3] | 222-101-0 [1] 239-946-6 [2] 268-755-0 [3]"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-967",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "967",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Distilatlar (petrol), hidrodesülfürlenmiş orta tam aralık",
+    "inci": null,
+    "cas": [
+      "101316-57-8"
+    ],
+    "ec": [
+      "309-863-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 967",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "967 | Distilatlar (petrol), hidrodesülfürlenmiş orta tam aralık | 101316-57-8 | 309-863-0"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-1187",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1187",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "4,4′-metilenbis[2- (4-hidroksibenzil)-3,6-dimetilfenol] ve 6-diazo-5,6- dihidro-5-okso-naftalensülfonat (1:2) reaksiyon ürünü ile 4,4′- metilenbis[2-(4-hidroksibenzil)-3,6- dimetilfenol] ve 6-diazo-5,6-dihidro- 5-oksonaftalensülfonat (1:3) reaksiyon ürününün karışımı",
+    "inci": null,
+    "cas": [],
+    "ec": [
+      "417-980-4"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1187",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1187 | 4,4′-metilenbis[2- (4-hidroksibenzil)-3,6-dimetilfenol] ve 6-diazo-5,6- dihidro-5-okso-naftalensülfonat (1:2) reaksiyon ürünü ile 4,4′- metilenbis[2-(4-hidroksibenzil)-3,6- dimetilfenol] ve 6-diazo-5,6-dihidro- 5-oksonaftalensülfonat (1:3) reaksiyon ürününün karışımı |  | 417-980-4"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

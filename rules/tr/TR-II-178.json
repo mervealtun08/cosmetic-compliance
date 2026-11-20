@@ -1,0 +1,40 @@
+{
+  "rule_id": "TR-II-178",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "178",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "4-Benziloksifenol ve 4-etoksifenol",
+    "inci": null,
+    "cas": [
+      "103-16-2",
+      "622-62-8"
+    ],
+    "ec": [
+      "203-083-3",
+      "210-748-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 178",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "178 | 4-Benziloksifenol ve 4-etoksifenol | 103-16-2/ 622-62-8 | 203-083-3/ 210-748-1"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

@@ -1,0 +1,37 @@
+{
+  "rule_id": "TR-II-374",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "374",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Phytolacca spp. ve preparatları",
+    "inci": null,
+    "cas": [
+      "65497-07-6",
+      "60820-94-2"
+    ],
+    "ec": []
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 374",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "374 | Phytolacca spp. ve preparatları | 65497-07-6/ 60820-94-2 | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

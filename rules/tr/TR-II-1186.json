@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-1186",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1186",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "4-(7-hidroksi-2,4,4-trimetil-2-kromanil)rezorsinol-4-il-tris(6-diazo- 5,6-dihidro-5- oksonaftalen-1-sülfonat) ve 4-(7-hidroksi-2,4,4- trimetil-2-kromanil)rezorsinolbis(6-diazo-5,6- dihidro-5- oksonaftalen-1-sülfonat)’ın 2:1 oranında karışımı",
+    "inci": null,
+    "cas": [
+      "140698-96-0"
+    ],
+    "ec": [
+      "414-770-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1186",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1186 | 4-(7-hidroksi-2,4,4-trimetil-2-kromanil)rezorsinol-4-il-tris(6-diazo- 5,6-dihidro-5- oksonaftalen-1-sülfonat) ve 4-(7-hidroksi-2,4,4- trimetil-2-kromanil)rezorsinolbis(6-diazo-5,6- dihidro-5- oksonaftalen-1-sülfonat)’ın 2:1 oranında karışımı | 140698-96-0 | 414-770-4"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

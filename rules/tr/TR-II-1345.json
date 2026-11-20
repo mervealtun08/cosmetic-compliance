@@ -1,0 +1,40 @@
+{
+  "rule_id": "TR-II-1345",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1345",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "1-[(2-Kloro-4-nitrofenil)azo]-2-naftol (Pigment Red 4; CI 12085) ve tuzları saç boyalarında kullanıldığında",
+    "inci": null,
+    "cas": [
+      "2814-77-9"
+    ],
+    "ec": [
+      "220-562-2"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1345",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1345 | 1-[(2-Kloro-4-nitrofenil)azo]-2-naftol (Pigment Red 4; CI 12085) ve tuzları saç boyalarında kullanıldığında | 2814-77-9 | 220-562-2"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

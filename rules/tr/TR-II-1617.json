@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-1617",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1617",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Pinoksaden (ISO); 8-(2,6-dietil-4-metilfenil)-7-okso- 1,2,4,5-tetrahidro- 7H-pirazolo[1,2-d][1,4,5]oksadiazepin-9-il 2,2-dimetilpropanoat",
+    "inci": null,
+    "cas": [
+      "243973-20-8"
+    ],
+    "ec": [
+      "635-361-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1617",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1617 | Pinoksaden (ISO); 8-(2,6-dietil-4-metilfenil)-7-okso- 1,2,4,5-tetrahidro- 7H-pirazolo[1,2-d][1,4,5]oksadiazepin-9-il 2,2-dimetilpropanoat | 243973-20-8 | 635-361-9"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

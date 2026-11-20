@@ -1,0 +1,36 @@
+{
+  "rule_id": "TR-II-1712",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1712",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Fluopikolit (ISO); 2,6-dikloro-N-[3-kloro-5-(triflorometil)-2-pridilmetil]benzamit",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2024-03-05",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1712",
+    "introduced_by": "RG 05.03.2024/32480 (Ek satır)",
+    "verbatim": "1712 (Ek satır:RG-5/3/2024-32480) | Fluopikolit (ISO); 2,6-dikloro-N-[3-kloro-5-(triflorometil)-2-pridilmetil]benzamit | 607-285-6 | 239110-15-7"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1). ELLE KONTROL: CAS ve EC sutunlari yer degistirmis olabilir: CAS='607-285-6', EC='239110-15-7'."
+}

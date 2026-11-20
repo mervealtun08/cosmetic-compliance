@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-234",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "234",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "3,4-Dihidro-2-metoksi-2-metil-4-fenil-2H,5H-pirano [3,2-c]-[1] benzopiran-5-on (siklokumarol)",
+    "inci": null,
+    "cas": [
+      "518-20-7"
+    ],
+    "ec": [
+      "208-248-3"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 234",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "234 | 3,4-Dihidro-2-metoksi-2-metil-4-fenil-2H,5H-pirano [3,2-c]-[1] benzopiran-5-on (siklokumarol) | 518-20-7 | 208-248-3"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

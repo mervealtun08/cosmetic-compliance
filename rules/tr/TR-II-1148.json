@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-1148",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1148",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Tetrahidrotiyopiran-3-karboksaldehit",
+    "inci": null,
+    "cas": [
+      "61571-06-0"
+    ],
+    "ec": [
+      "407-330-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1148",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1148 | Tetrahidrotiyopiran-3-karboksaldehit | 61571-06-0 | 407-330-8"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

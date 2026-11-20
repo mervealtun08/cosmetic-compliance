@@ -1,0 +1,42 @@
+{
+  "rule_id": "TR-II-1512",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1512",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Piperazin hidroklorür [1] Piperazin dihidroklorür [2] Piperazin fosfat [3]",
+    "inci": null,
+    "cas": [
+      "6094-40-2",
+      "142-64-3",
+      "1951-97-9"
+    ],
+    "ec": [
+      "228-042-7",
+      "205-551-2",
+      "217-775-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1512",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1512 | Piperazin hidroklorür [1] Piperazin dihidroklorür [2] Piperazin fosfat [3] | 6094-40-2 [1] 142-64-3 [2] 1951-97-9 [3] | 228-042-7 [1] 205-551-2 [2] 217-775-8 [3]"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

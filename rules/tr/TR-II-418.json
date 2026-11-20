@@ -1,0 +1,40 @@
+{
+  "rule_id": "TR-II-418",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "418",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "3-İmidazol-4-il akrilik asit(Ürokanik asit) ve etil esteri",
+    "inci": null,
+    "cas": [
+      "104-98-3",
+      "27538-35-8"
+    ],
+    "ec": [
+      "203-258-4",
+      "248-515-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 418",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "418 | 3-İmidazol-4-il akrilik asit(Ürokanik asit) ve etil esteri | 104-98-3/ 27538-35-8 | 203-258-4/ 248-515-1"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

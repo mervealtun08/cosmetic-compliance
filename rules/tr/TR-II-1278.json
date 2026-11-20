@@ -1,0 +1,42 @@
+{
+  "rule_id": "TR-II-1278",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1278",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "1-Amino-4-[[4-[(dimetilamino)metil]fenil]amino]antrakinon ve tuzları, saç boyalarında kullanıldığında",
+    "inci": null,
+    "cas": [
+      "67905-56-0",
+      "12217-43-5"
+    ],
+    "ec": [
+      "267-677-4",
+      "235-398-7"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1278",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1278 | 1-Amino-4-[[4-[(dimetilamino)metil]fenil]amino]antrakinon ve tuzları, saç boyalarında kullanıldığında | 67905-56-0/ 12217-43-5 | 267-677-4/ 235-398-7"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

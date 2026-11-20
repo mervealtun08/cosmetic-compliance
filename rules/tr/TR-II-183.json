@@ -1,0 +1,40 @@
+{
+  "rule_id": "TR-II-183",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "183",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Bemegrid (INN) ve tuzları",
+    "inci": null,
+    "cas": [
+      "64-65-3"
+    ],
+    "ec": [
+      "200-588-0"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 183",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "183 | Bemegrid (INN) ve tuzları | 64-65-3 | 200-588-0"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

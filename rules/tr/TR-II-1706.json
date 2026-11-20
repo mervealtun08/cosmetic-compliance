@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-1706",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1706",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "metil N-(isopropoksikarbonil)-L-valil-(3RS)-3-(4-klorofenil)-β-alaninat; valifenalat",
+    "inci": null,
+    "cas": [
+      "283159-90-0"
+    ],
+    "ec": [
+      "608-192-3"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2024-03-05",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1706",
+    "introduced_by": "RG 05.03.2024/32480 (Ek satır)",
+    "verbatim": "1706 (Ek satır:RG-5/3/2024-32480) | metil N-(isopropoksikarbonil)-L-valil-(3RS)-3-(4-klorofenil)-β-alaninat; valifenalat | 283159-90-0 | 608-192-3"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

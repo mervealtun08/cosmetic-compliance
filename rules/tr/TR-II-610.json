@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-610",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "610",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Hidrokarbonlar, C4, 1,3-bütadien ve izobüten içermeyen, a/a cinsinden % 0,1’den fazla Butadien içerirse",
+    "inci": null,
+    "cas": [
+      "95465-89-7"
+    ],
+    "ec": [
+      "306-004-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 610",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "610 | Hidrokarbonlar, C4, 1,3-bütadien ve izobüten içermeyen, a/a cinsinden % 0,1’den fazla Butadien içerirse | 95465-89-7 | 306-004-1"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1). ELLE KONTROL: sinir degeri."
+}

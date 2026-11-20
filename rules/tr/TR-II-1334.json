@@ -1,0 +1,42 @@
+{
+  "rule_id": "TR-II-1334",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1334",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "2-(3,6-Dihidroksi-2,4,5,7-tetrabromoksanthen-9-il)benzoik asit; Floresan, 2′,4′,5′,7′-tetrabromo-; (Solvent Red 43), disodyum tuzu (Asit Red 87; CI 45380) ve aluminyum tuzu (Pigment Red 90:1 Aluminyum lake) saç boyalarında kullanıldığında",
+    "inci": null,
+    "cas": [
+      "15086-94-9",
+      "17372-87-1",
+      "15876-39-8"
+    ],
+    "ec": [
+      "239-138-3",
+      "241-409-6",
+      "240-005-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1334",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1334 | 2-(3,6-Dihidroksi-2,4,5,7-tetrabromoksanthen-9-il)benzoik asit; Floresan, 2′,4′,5′,7′-tetrabromo-; (Solvent Red 43), disodyum tuzu (Asit Red 87; CI 45380) ve aluminyum tuzu (Pigment Red 90:1 Aluminyum lake) saç boyalarında kullanıldığında | 15086-94-9/ 17372- 87-1 (Na)/ 15876- 39-8 (Al) | 239-138-3/ 241-409-6 (Na)/ 240-005-7 (Al)"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

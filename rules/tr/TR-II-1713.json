@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-1713",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1713",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "N-(2-nitrofenil)fosforik triamit",
+    "inci": null,
+    "cas": [
+      "874819-71-3"
+    ],
+    "ec": [
+      "477-690-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2024-03-05",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1713",
+    "introduced_by": "RG 05.03.2024/32480 (Ek satır)",
+    "verbatim": "1713 (Ek satır:RG-5/3/2024-32480) | N-(2-nitrofenil)fosforik triamit | 874819-71-3 | 477-690-9"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}

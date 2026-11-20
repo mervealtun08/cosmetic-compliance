@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-II-1717",
+  "jurisdiction": "TR",
+  "annex": "II",
+  "entry": "1717",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Kumen",
+    "inci": null,
+    "cas": [
+      "98-82-8"
+    ],
+    "ec": [
+      "202-704-5"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2024-03-05",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek II, referans numarası 1717",
+    "introduced_by": "RG 05.03.2024/32480 (Ek satır)",
+    "verbatim": "1717 (Ek satır:RG-5/3/2024-32480) | Kumen | 98-82-8 | 202-704-5"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1)."
+}
