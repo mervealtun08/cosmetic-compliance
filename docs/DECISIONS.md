@@ -21,3 +21,10 @@
 | 2026-11-20 | Şablona hair_dye_products ve eyelash_dye_products ürün tipleri eklendi | Ek II'de ~150 satır yalnızca saç/kirpik boyasında yasak | MA |
 | 2026-11-20 | Otomatik aktarılan kurallar status: draft; şüpheliler notes alanında "ELLE KONTROL" ve raporda listeli | Otomatik aktarım ≠ doğrulanmış | MA |
 | 2026-11-20 | Otomatik aktarım doğruluğu rastgele örneklemle (seed 2026, n=20) ölçülür | Hakem için tekrarlanabilir doğrulama | MA |
+| 2026-11-21 | AB Ek II, import_eu_annex_ii.py ile PDF'ten aktarıldı (pdfplumber, kelime konumuna göre sütun ayırma); HTML'e gerek kalmadı | PDF'te metin katmanı var, sütun konumları sabit | MA |
+| 2026-11-21 | AB'de "Moved or deleted" olan 25 giriş için kural dosyası üretilmez, raporda listelenir | Kaldırılmış giriş kural değildir | MA |
+| 2026-11-21 | AB–TR Ek II eşleştirmesi numara + CAS örtüşmesiyle yapılır; CAS örtüşmezse bağlantı kurulmaz | Emin olunmayan yerde bağlantı kurmamak | MA |
+| 2026-11-21 | Kaynaktaki hatalı CAS kural dosyasında aynen tutulur, notes alanında belirtilir; validate_rules bunu bilgi olarak gösterir | Kaynağa sadakat; düzeltme kaynağı değiştirmek olur | MA |
+| 2026-11-24 | Şablon v0.2: raw_columns alanı eklendi; restriction kurallarında limits yalnızca auto_checked/human_verified için zorunlu | Yapılandırılmamış kural taslak kalır, doğrulanmış sayılamaz | MA |
+| 2026-11-24 | TR Ek V/VI aktarımında yalnızca basit sınırlar sayıya çevrilir; diğerleri raw_columns'ta kalır | Yanlış yapılandırma riskini önlemek | MA |
+| 2026-11-24 | TR-V-3 ve TR-VI-27a düzeltildi; 2B'deki iki AB–TR farkı geri çekildi | Word'de çok satırlı hücrelerin yalnızca ilk satırı okunmuştu | MA |

@@ -1,0 +1,69 @@
+{
+  "rule_id": "TR-V-44",
+  "jurisdiction": "TR",
+  "annex": "V",
+  "entry": "44",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Alkil (C12-22) trimetil amonyum bromür ve klorür",
+    "inci": [
+      "Behentrimonium chloride (15)",
+      "Cetrimonium bromide",
+      "Cetrimonium chloride ( 16)",
+      "Laurtrimonium bromide",
+      "Laurtrimonium chloride",
+      "Steartrimonium bromide",
+      "Steartrimonium chloride (16)"
+    ],
+    "cas": [
+      "17301-53-0",
+      "57-09-0",
+      "112-02-7",
+      "1119-94-4",
+      "112-00-5",
+      "1120-02-1",
+      "112-03-8"
+    ],
+    "ec": [
+      "241-327-0",
+      "200-311-3",
+      "203-928-6",
+      "214-290-3",
+      "203-927-0",
+      "214-294-5",
+      "203-929-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "% 0,1"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek V, referans numarası 44",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "44 | Alkil (C12-22) trimetil amonyum bromür ve klorür | Behentrimonium chloride (15), Cetrimonium bromide, Cetrimonium chloride ( 16) , Laurtrimonium bromide, Laurtrimonium chloride, Steartrimonium bromide, Steartrimonium chloride (16) | 17301-53-0, 57-09-0, 112-02-7, 1119-94-4, 112-00-5, 1120-02-1, 112-03-8 | 241-327-0, 200-311-3, 203-928-6, 214-290-3, 203-927-0, 214-294-5, 203-929-1 |  | % 0,1 |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı."
+}

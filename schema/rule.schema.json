@@ -145,6 +145,18 @@
       }
     },
 
+    "raw_columns": {
+      "description": "Otomatik aktarimda kaynagin kosul sutunlari aynen (f: urun tipi, g: maks. konsantrasyon, h: diger, i: etiket uyarisi). Yapilandirilana kadar burada durur.",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "product_type_body_parts": { "type": "string" },
+        "max_concentration": { "type": "string" },
+        "other": { "type": "string" },
+        "label_warnings": { "type": "string" }
+      }
+    },
+
     "unrepresentable_conditions": {
       "type": "array",
       "items": { "type": "string", "minLength": 1 }
@@ -189,7 +201,12 @@
 
   "allOf": [
     {
-      "if": { "properties": { "rule_type": { "const": "restriction" } } },
+      "if": {
+        "properties": {
+          "rule_type": { "const": "restriction" },
+          "status": { "enum": ["auto_checked", "human_verified"] }
+        }
+      },
       "then": { "required": ["limits"] }
     },
     {

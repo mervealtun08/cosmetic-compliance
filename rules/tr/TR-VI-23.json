@@ -1,0 +1,51 @@
+{
+  "rule_id": "TR-VI-23",
+  "jurisdiction": "TR",
+  "annex": "VI",
+  "entry": "23",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2,2′-Metilen- bis(6-(2H-benzotriazol-2-il)-4-(1,1,3,3- tetrametilbutil)fenol)/Bizoktrizol",
+    "inci": [
+      "Methylene Bis-Benzotriazolyl Tetramethylbutyl-Phenol"
+    ],
+    "cas": [
+      "103597-45-1"
+    ],
+    "ec": [
+      "403-800-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 10.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "%10 (5)"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek VI, referans numarası 23",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "23 | 2,2′-Metilen- bis(6-(2H-benzotriazol-2-il)-4-(1,1,3,3- tetrametilbutil)fenol)/Bizoktrizol | Methylene Bis- Benzotriazolyl Tetramethylbutyl- Phenol | 103597-45-1 | 403-800-1 |  | %10 (5) |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı."
+}

@@ -1,0 +1,51 @@
+{
+  "rule_id": "TR-VI-21",
+  "jurisdiction": "TR",
+  "annex": "VI",
+  "entry": "21",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2-Etilhekzil 4-(dimetilamino)benzoat/Padima t O (USAN:BAN)",
+    "inci": [
+      "Ethylhexyl Dimethyl PABA"
+    ],
+    "cas": [
+      "21245-02-3"
+    ],
+    "ec": [
+      "244-289-3"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 8.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "%8"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek VI, referans numarası 21",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "21 | 2-Etilhekzil 4-(dimetilamino)benzoat/Padima t O (USAN:BAN) | Ethylhexyl Dimethyl PABA | 21245-02- 3 | 244-289-3 |  | %8 |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı."
+}

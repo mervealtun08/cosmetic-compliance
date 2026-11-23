@@ -1,0 +1,56 @@
+{
+  "rule_id": "TR-VI-27",
+  "jurisdiction": "TR",
+  "annex": "VI",
+  "entry": "27",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Titanyum dioksit (2)",
+    "inci": [
+      "Titanium Dioxide"
+    ],
+    "cas": [
+      "13463-67-7",
+      "1317-70-0",
+      "1317-80-2"
+    ],
+    "ec": [
+      "236-675-5",
+      "215-280-1",
+      "215-282-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 25.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "% 25 (4)",
+    "other": "Ek III, No 321'e uygun olarak kullanılacak, aerodinamik çapı ≤ 10 µm olan, %1 veya daha fazla partikül içeren toz halinde titanyum dioksit. Ek III, No 321'deki (f) sütununun (c) harfi altındaki ürün türleri için, bu girdinin (g) sütununda verilen kullanıma hazır müstahzardaki maksimum konsantrasyon geçerlidir."
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek VI, referans numarası 27",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "27 | Titanyum dioksit (2) | Titanium Dioxide | 13463-67-7/ 1317-70-0/ 1317-80-2 | 236-675-5/ 215-280-1/ 215-282-2 |  | % 25 (4) | Ek III, No 321'e uygun olarak kullanılacak, aerodinamik çapı ≤ 10 µm olan, %1 veya daha fazla partikül içeren toz halinde titanyum dioksit. Ek III, No 321'deki (f) sütununun (c) harfi altındaki ürün türleri için, bu girdinin (g) sütununda verilen kullanıma hazır müstahzardaki maksimum konsantrasyon geçerlidir. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: diger kosul var (h)."
+}

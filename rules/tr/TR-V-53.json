@@ -1,0 +1,44 @@
+{
+  "rule_id": "TR-V-53",
+  "jurisdiction": "TR",
+  "annex": "V",
+  "entry": "53",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Benzenmetanaminyum, N,N- dimetil-N-[2-[2-[4-(1,1,3,3,-tetrametil butil)fenoksi]etoksi]etil]-, klorür",
+    "inci": [
+      "Benzethonium Chloride"
+    ],
+    "cas": [
+      "121-54-0"
+    ],
+    "ec": [
+      "204-479-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "a) Durulanan ürünler b) Ağız bakım ürünleri dışındaki durulanmayan ürünler",
+    "max_concentration": "% 0,1"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek V, referans numarası 53",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "53 | Benzenmetanaminyum, N,N- dimetil-N-[2-[2-[4-(1,1,3,3,-tetrametil butil)fenoksi]etoksi]etil]-, klorür | Benzethonium Chloride | 121-54-0 | 204-479-9 | a) Durulanan ürünler b) Ağız bakım ürünleri dışındaki durulanmayan ürünler | % 0,1 |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f)."
+}

@@ -1,0 +1,45 @@
+{
+  "rule_id": "TR-V-7",
+  "jurisdiction": "TR",
+  "annex": "V",
+  "entry": "7",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Bifenil-2-ol",
+    "inci": [
+      "o-Phenylphenol"
+    ],
+    "cas": [
+      "90-43-7"
+    ],
+    "ec": [
+      "201-993-5"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a)Durulanan ürünler (b)Durulanma- yan ürünler",
+    "max_concentration": "(a) % 0,2 (fenol olarak) (b) % 0,15 (fenol olarak)",
+    "label_warnings": "Göz ile temasından kaçınınız."
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek V, referans numarası 7",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "7 | Bifenil-2-ol | o-Phenylphenol | 90-43-7 | 201-993-5 | (a)Durulanan ürünler (b)Durulanma- yan ürünler | (a) % 0,2 (fenol olarak) (b) % 0,15 (fenol olarak) |  | Göz ile temasından kaçınınız."
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f); etiket uyarisi var (i)."
+}

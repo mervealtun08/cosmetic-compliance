@@ -1,0 +1,48 @@
+{
+  "rule_id": "TR-V-35",
+  "jurisdiction": "TR",
+  "annex": "V",
+  "entry": "35",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1-Hidroksi-4-metil-6-(2,4,4- trimetil pentil) 2-piridon ve onun monoetanolamin tuzu",
+    "inci": [
+      "1-Hydroxy-4-methyl-6-(2",
+      "4",
+      "4-trimethylpentyl) 2-pyridon",
+      "Piroctone Olamine"
+    ],
+    "cas": [
+      "50650-76-5",
+      "68890-66-4"
+    ],
+    "ec": [
+      "272-574-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Durulanan ürünler Diğer ürünler",
+    "max_concentration": "% 1,0 % 0,5"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek V, referans numarası 35",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "35 | 1-Hidroksi-4-metil-6-(2,4,4- trimetil pentil) 2-piridon ve onun monoetanolamin tuzu | 1-Hydroxy-4-methyl- 6- (2,4,4- trimethylpentyl) 2- pyridon, Piroctone Olamine | 50650-76-5, 68890-66-4 | 272-574-2 | Durulanan ürünler Diğer ürünler | % 1,0 % 0,5 |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f)."
+}

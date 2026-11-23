@@ -1,0 +1,84 @@
+{
+  "rule_id": "TR-V-1a",
+  "jurisdiction": "TR",
+  "annex": "V",
+  "entry": "1a",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1 referans numarası altında listelenenler dışındaki benzoik asit tuzları ve benzoik asit esterleri",
+    "inci": [
+      "Ammonium benzoate",
+      "calcium benzoate",
+      "potassium benzoate",
+      "magnesium benzoate",
+      "MEA-benzoate",
+      "methyl benzoate",
+      "ethyl benzoate",
+      "propyl benzoate",
+      "butyl benzoate",
+      "isobutyl benzoate",
+      "isopropyl benzoate",
+      "phenyl benzoate"
+    ],
+    "cas": [
+      "1863-63-4",
+      "2090-05-3",
+      "582-25-2",
+      "553-70-8",
+      "4337-66-0",
+      "93-58-3",
+      "93-89-0",
+      "2315-68-6",
+      "136-60-7",
+      "120-50-3",
+      "939-48-0",
+      "93-99-2"
+    ],
+    "ec": [
+      "217-468-9",
+      "218-235-4",
+      "209-481-3",
+      "209-045-2",
+      "224-387-2",
+      "202-259-7",
+      "202-284-3",
+      "219-020-8",
+      "205-252-7",
+      "204-401-3",
+      "213-361-6",
+      "202-293-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.5,
+      "basis": "as_acid",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "% 0,5 (asit)"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek V, referans numarası 1a",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1a | 1 referans numarası altında listelenenler dışındaki benzoik asit tuzları ve benzoik asit esterleri | Ammonium benzoate, calcium benzoate, potassium benzoate, magnesium benzoate, MEA-benzoate, methyl benzoate, ethyl benzoate, propyl benzoate, butyl benzoate, isobutyl benzoate, isopropyl benzoate, phenyl benzoate | 1863-63-4, 2090-05-3, 582-25-2, 553-70-8, 4337-66-0, 93-58-3, 93-89-0, 2315-68-6, 136-60-7, 120-50-3, 939-48-0, 93-99-2 | 217-468-9, 218-235-4, 209-481-3, 209-045-2, 224-387-2, 202-259-7, 202-284-3, 219-020-8, 205-252-7, 204-401-3, 213-361-6, 202-293-2 |  | % 0,5 (asit) |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı."
+}

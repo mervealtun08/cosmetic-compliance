@@ -1,0 +1,56 @@
+{
+  "rule_id": "TR-V-13",
+  "jurisdiction": "TR",
+  "annex": "V",
+  "entry": "13",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "3-Asetil-6-metil piran-2,4 (3H)-dion ve tuzları",
+    "inci": [
+      "Dehydroacetic acid",
+      "Sodium dehydroacetate"
+    ],
+    "cas": [
+      "520-45-6",
+      "4418-26-2",
+      "16807-48-0"
+    ],
+    "ec": [
+      "208-293-9",
+      "224-580-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.6,
+      "basis": "as_acid",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "%0,6 (asit olarak)",
+    "other": "Aerosol dağıtıcılarda (spreylerde) kullanılmamalıdır."
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek V, referans numarası 13",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "13 | 3-Asetil-6-metil piran-2,4 (3H)-dion ve tuzları | Dehydroacetic acid, Sodium dehydroacetate | 520-45-6, 4418-26-2, 16807-48-0 | 208-293-9, 224-580-1 |  | %0,6 (asit olarak) | Aerosol dağıtıcılarda (spreylerde) kullanılmamalıdır. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: diger kosul var (h)."
+}

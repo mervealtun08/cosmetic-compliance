@@ -1,0 +1,44 @@
+{
+  "rule_id": "TR-VI-3",
+  "jurisdiction": "TR",
+  "annex": "VI",
+  "entry": "3",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Benzoik asit, 2-hidroksi-, 3,3,5- trimetilsiklohekzil ester/Homosalat (8)",
+    "inci": [
+      "Homosalate"
+    ],
+    "cas": [
+      "118-56-9"
+    ],
+    "ec": [
+      "204-260-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "İtici sprey ürünleri hariç yüz ürünleri",
+    "max_concentration": "% 7,34"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek VI, referans numarası 3",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "3 | Benzoik asit, 2-hidroksi-, 3,3,5- trimetilsiklohekzil ester/Homosalat (8) | Homosalate | 118-56-9 | 204-260-8 | İtici sprey ürünleri hariç yüz ürünleri | % 7,34 |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f)."
+}

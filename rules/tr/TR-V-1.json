@@ -1,0 +1,46 @@
+{
+  "rule_id": "TR-V-1",
+  "jurisdiction": "TR",
+  "annex": "V",
+  "entry": "1",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Benzoik asit ve onun sodyum tuzu",
+    "inci": [
+      "Benzoic acid Sodium Benzoate"
+    ],
+    "cas": [
+      "65-85-0",
+      "532-32-1"
+    ],
+    "ec": [
+      "200-618-2",
+      "208-534-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Ağız bakım ürünleri hariç durulanan ürünler Ağız bakım ürünleri Durulanmayan ürünler",
+    "max_concentration": "% 2,5 (asit) % 1,7 (asit) % 0,5 (asit)"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek V, referans numarası 1",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1 | Benzoik asit ve onun sodyum tuzu | Benzoic acid Sodium Benzoate | 65-85-0 532-32-1 | 200-618-2 208-534-8 | Ağız bakım ürünleri hariç durulanan ürünler Ağız bakım ürünleri Durulanmayan ürünler | % 2,5 (asit) % 1,7 (asit) % 0,5 (asit) |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f)."
+}

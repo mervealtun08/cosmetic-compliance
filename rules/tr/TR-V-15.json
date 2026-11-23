@@ -1,0 +1,51 @@
+{
+  "rule_id": "TR-V-15",
+  "jurisdiction": "TR",
+  "annex": "V",
+  "entry": "15",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "3,3'-Dibromo-4,4'- hekzametilen dioksidi- benzamidine ve tuzları (including isetiyonat)",
+    "inci": [
+      "Dibromohexamidine Isethionate"
+    ],
+    "cas": [
+      "93856-83-8"
+    ],
+    "ec": [
+      "299-116-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "%0,1"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek V, referans numarası 15",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "15 | 3,3'-Dibromo-4,4'- hekzametilen dioksidi- benzamidine ve tuzları (including isetiyonat) | Dibromohexamidine Isethionate | 93856-83-8 | 299-116-4 |  | %0,1 |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı."
+}

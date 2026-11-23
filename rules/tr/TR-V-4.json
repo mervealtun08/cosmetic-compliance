@@ -1,0 +1,60 @@
+{
+  "rule_id": "TR-V-4",
+  "jurisdiction": "TR",
+  "annex": "V",
+  "entry": "4",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Hekza-2,4-dienoik asit ve tuzları",
+    "inci": [
+      "Sorbic acid",
+      "calcium sorbate",
+      "sodium sorbate",
+      "potassium sorbate"
+    ],
+    "cas": [
+      "110-44-1",
+      "7492-55-9",
+      "7757-81-5",
+      "24634-61-5"
+    ],
+    "ec": [
+      "203-768-7",
+      "231-321-6",
+      "231-819-3",
+      "246-376-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.6,
+      "basis": "as_acid",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "% 0,6 (asit)"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek V, referans numarası 4",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "4 | Hekza-2,4-dienoik asit ve tuzları | Sorbic acid, calcium sorbate, sodium sorbate, potassium sorbate | 110-44-1, 7492-55-9, 7757-81-5, 24634-61-5 | 203-768-7, 231-321-6, 231-819-3, 246-376-1 |  | % 0,6 (asit) |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı."
+}

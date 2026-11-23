@@ -1,0 +1,51 @@
+{
+  "rule_id": "TR-VI-28",
+  "jurisdiction": "TR",
+  "annex": "VI",
+  "entry": "28",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Benzoik asit, 2-[-4-(dietilamino)-2- hidroksibenzoil]-. Hekzilester",
+    "inci": [
+      "Diethylamino Hydroxy benzoyl Hexyl Benzoate"
+    ],
+    "cas": [
+      "302776-68-7"
+    ],
+    "ec": [
+      "443-860-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 10.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "%10"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek VI, referans numarası 28",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "28 | Benzoik asit, 2-[-4-(dietilamino)-2- hidroksibenzoil]-. Hekzilester | Diethylamino Hydroxy benzoyl Hexyl Benzoate | 302776- 68-7 | 443-860-6 |  | %10 |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı."
+}

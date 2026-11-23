@@ -1,0 +1,46 @@
+{
+  "rule_id": "TR-VI-4",
+  "jurisdiction": "TR",
+  "annex": "VI",
+  "entry": "4",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2-Hidroksi-4- metoksibenzofenon/ Oksibenzon (6)",
+    "inci": [
+      "Benzophenone-3"
+    ],
+    "cas": [
+      "131-57-7"
+    ],
+    "ec": [
+      "205-031-5"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a)İtici ve pompalı sprey ürünler hariç yüz, el ve dudak ürünleri (b) İtici ve pompalı spreyler dahil vücut ürünleri (c) Diğer ürünler",
+    "max_concentration": "(a)% 6 (b) % 2,2 (c) % 0,5",
+    "other": "(a) ve (b) için; Ürün formülasyonunu korumak amacıyla kullanıldığında %0,5’ten fazla olmamalıdır. (a) Eğer ürün formülasyonunu korumak için % 0,5 oranında kullanılırsa UV filtresi seviyesi %5,5’i geçmemelidir. b) Eğer ürün formülasyonunu korumak için % 0,5 oranında kullanılırsa, UV filtresi seviyesi %1,7’ yi geçmemelidir.",
+    "label_warnings": "(a) ve (b) için Benzofenon-3 içerir.(1)"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek VI, referans numarası 4",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "4 | 2-Hidroksi-4- metoksibenzofenon/ Oksibenzon (6) | Benzophenone-3 | 131-57-7 | 205-031-5 | (a)İtici ve pompalı sprey ürünler hariç yüz, el ve dudak ürünleri (b) İtici ve pompalı spreyler dahil vücut ürünleri (c) Diğer ürünler | (a)% 6 (b) % 2,2 (c) % 0,5 | (a) ve (b) için; Ürün formülasyonunu korumak amacıyla kullanıldığında %0,5’ten fazla olmamalıdır. (a) Eğer ürün formülasyonunu korumak için % 0,5 oranında kullanılırsa UV filtresi seviyesi %5,5’i geçmemelidir. b) Eğer ürün formülasyonunu korumak için % 0,5 oranında kullanılırsa, UV filtresi seviyesi %1,7’ yi geçmemelidir. | (a) ve (b) için Benzofenon-3 içerir.(1)"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+}

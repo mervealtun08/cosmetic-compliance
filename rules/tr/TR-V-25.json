@@ -1,0 +1,44 @@
+{
+  "rule_id": "TR-V-25",
+  "jurisdiction": "TR",
+  "annex": "V",
+  "entry": "25",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "5-Kloro-2-(2,4- diklorofenoksi) fenol",
+    "inci": [
+      "Triclosan"
+    ],
+    "cas": [
+      "3380-34-5"
+    ],
+    "ec": [
+      "222-182-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Diş macunları El sabunları Vücut sabunları/Duş jelleri Deodorantlar (sprey olmayan) Yüz pudraları ve leke kapatıcılar Yapay tırnak sistemleri uygulamasından önce el ve ayak tırnaklarını temizlemek için kullanılan tırnak ürünleri (b) Ağız çalkalama suları",
+    "max_concentration": "(a) % 0,3 (b) %0,2"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek V, referans numarası 25",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "25 | 5-Kloro-2-(2,4- diklorofenoksi) fenol | Triclosan | 3380-34-5 | 222-182-2 | (a) Diş macunları El sabunları Vücut sabunları/Duş jelleri Deodorantlar (sprey olmayan) Yüz pudraları ve leke kapatıcılar Yapay tırnak sistemleri uygulamasından önce el ve ayak tırnaklarını temizlemek için kullanılan tırnak ürünleri (b) Ağız çalkalama suları | (a) % 0,3 (b) %0,2 |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f)."
+}

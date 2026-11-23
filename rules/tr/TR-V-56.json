@@ -1,0 +1,46 @@
+{
+  "rule_id": "TR-V-56",
+  "jurisdiction": "TR",
+  "annex": "V",
+  "entry": "56",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "3-İyodo-2- propinilbutilkarbamat",
+    "inci": [
+      "Iodopropynyl butylcarbamate"
+    ],
+    "cas": [
+      "55406-53-6"
+    ],
+    "ec": [
+      "259-627-5"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a)Durulanan ürünler (b) Durulanmayan ürünler (c)Deodorantlar/ ter önleyici etkili ürünler",
+    "max_concentration": "(a) % 0,02 (b) % 0,01 (c) % 0,0075",
+    "other": "Ağız bakım ürünleri ve dudak ürünlerinde kullanılmamalıdır. Banyo ürünleri, duş jelleri ve şampuan hariç olmak üzere, 3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır. Vücut losyonu ve vücut kreminde kullanılmamalıdır.( 13) (b) ve (c) 3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır.",
+    "label_warnings": "3 yaş altı çocuklarda kullanılmamalıdır. ( 11) ve (c) 3 yaş altı çocuklarda kullanılmamalıdır. ( 12)"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek V, referans numarası 56",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "56 | 3-İyodo-2- propinilbutilkarbamat | Iodopropynyl butylcarbamate | 55406-53-6 | 259-627-5 | (a)Durulanan ürünler (b) Durulanmayan ürünler (c)Deodorantlar/ ter önleyici etkili ürünler | (a) % 0,02 (b) % 0,01 (c) % 0,0075 | Ağız bakım ürünleri ve dudak ürünlerinde kullanılmamalıdır. Banyo ürünleri, duş jelleri ve şampuan hariç olmak üzere, 3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır. Vücut losyonu ve vücut kreminde kullanılmamalıdır.( 13) (b) ve (c) 3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır. | 3 yaş altı çocuklarda kullanılmamalıdır. ( 11) ve (c) 3 yaş altı çocuklarda kullanılmamalıdır. ( 12)"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+}

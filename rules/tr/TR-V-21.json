@@ -1,0 +1,52 @@
+{
+  "rule_id": "TR-V-21",
+  "jurisdiction": "TR",
+  "annex": "V",
+  "entry": "21",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Bronopol",
+    "inci": [
+      "2-Bromo-2-nitro propane-1,3-diol"
+    ],
+    "cas": [
+      "52-51-7"
+    ],
+    "ec": [
+      "200-143-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "% 0,1",
+    "other": "Nitrözamin oluşumundan kaçınılmalıdır."
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek V, referans numarası 21",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "21 | Bronopol | 2-Bromo-2-nitro propane-1,3-diol | 52-51-7 | 200-143-0 |  | % 0,1 | Nitrözamin oluşumundan kaçınılmalıdır. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: diger kosul var (h)."
+}

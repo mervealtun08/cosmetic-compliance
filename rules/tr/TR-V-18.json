@@ -1,0 +1,65 @@
+{
+  "rule_id": "TR-V-18",
+  "jurisdiction": "TR",
+  "annex": "V",
+  "entry": "18",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Undek-10-enoik asit ve tuzları",
+    "inci": [
+      "Undecylenic acid",
+      "potassium undecyl enate",
+      "sodium undecyl enate",
+      "calcium undecyl enate",
+      "TEA-undecyl enate",
+      "MEA-unde cylenate"
+    ],
+    "cas": [
+      "112-38-9",
+      "6159-41-7",
+      "3398-33-2",
+      "1322-14-1",
+      "84471-25-0",
+      "56532-40-2"
+    ],
+    "ec": [
+      "203-965-8",
+      "222-264-8",
+      "215-331-8",
+      "282-908-9",
+      "260-247-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.2,
+      "basis": "as_acid",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "% 0,2 (asit olarak)"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek V, referans numarası 18",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "18 | Undek-10-enoik asit ve tuzları | Undecylenic acid, potassium undecyl enate, sodium undecyl enate, calcium undecyl enate, TEA-undecyl enate, MEA-unde cylenate | 112-38-9, 6159-41-7, 3398-33-2, 1322-14-1, 84471-25-0, 56532-40-2 | 203-965-8, 222-264-8, 215-331-8, 282-908-9, 260-247-7 |  | % 0,2 (asit olarak) |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı."
+}

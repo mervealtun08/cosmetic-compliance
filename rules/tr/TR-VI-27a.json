@@ -18,7 +18,12 @@
   "limits": [
     { "applies_to": "all", "max_percent": 25, "basis": "as_is", "concentration_in": "ready_for_use_preparation" }
   ],
-  "warnings": [],
+    "warnings": [
+    {
+      "text": "Dudaklarda kullanılmamalıdır.",
+      "required_when": "face_product_with_alumina_and_manganese_dioxide_coating"
+    }
+  ],
   "unrepresentable_conditions": [
     "Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: saflık >= % 99; rutil form veya küresel, iğne veya mızrak şeklinde kümeler halinde kristal yapıya ve fiziksel görünüme sahip, % 5'e kadar anataz içeren rutil form; sayı boyutu dağılımına dayalı medyan partikül boyutu >= 30 nm; en boy oranı 1'den 4,5'e ve hacim spesifik yüzey alanı <= 460 m2/cm3; listelenen maddelerle veya kombinasyonlardan biriyle kaplanmış (alümina + manganez dioksit kombinasyonu: dudak ürünlerinde kullanılmamalıdır); fotokatalitik aktivitesi <= % 10; nanopartiküller nihai formülasyonda fotostabil olmalı."
   ],
@@ -38,5 +43,5 @@
   "verified_by": null,
   "verified_date": null,
   "eu_counterpart": "EU-VI-27a",
-  "notes": "AB–TR NÜANSI: 'Dudakta kullanılmamalı' AB'de etiket uyarısı (i sütunu), TR'de kullanım koşulu (h sütunu), TR i sütunu boş. Hukuki nitelik farkı uzmana sorulacak. Nano koşulları otomatik kontrol edilemez."
+  "notes": "2026-11-24 düzeltildi: TR i sütunu boş değil, AB ile aynı dudak uyarısını içeriyor. Nano koşulları otomatik kontrol edilemez."
 }

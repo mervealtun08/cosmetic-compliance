@@ -1,0 +1,61 @@
+{
+  "rule_id": "TR-V-54",
+  "jurisdiction": "TR",
+  "annex": "V",
+  "entry": "54",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Benzalkonyum klorür, bromür ve sakkarinat ( 10)",
+    "inci": [
+      "Benzalkonium chloride",
+      "benzalkonium",
+      "bromide",
+      "benzalkonium",
+      "saccharinate"
+    ],
+    "cas": [
+      "8001-54-5",
+      "63449-41-2",
+      "91080-29-4",
+      "68989-01-5",
+      "68424-85-1",
+      "68391-01-5",
+      "61789-71-7",
+      "85409-22-9"
+    ],
+    "ec": [
+      "264-151-6",
+      "293-522-5",
+      "273-545-7",
+      "270-325-2",
+      "269-919-4",
+      "263-080-8",
+      "287-089-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "max_concentration": "% 0,1 (Benzalkonyum klorür olarak)",
+    "label_warnings": "Göz ile temasından kaçınınız."
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek V, referans numarası 54",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "54 | Benzalkonyum klorür, bromür ve sakkarinat ( 10) | Benzalkonium chloride, benzalkonium bromide, benzalkonium saccharinate | 8001-54-5, 63449-41-2, 91080-29-4, 68989-01-5, 68424-85-1, 68391-01-5, 61789-71-7, 85409-22-9 | 264-151-6, 293-522-5, 273-545-7, 270-325-2, 269-919-4, 263-080-8, 287-089-1 |  | % 0,1 (Benzalkonyum klorür olarak) |  | Göz ile temasından kaçınınız."
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); etiket uyarisi var (i)."
+}
