@@ -1,0 +1,51 @@
+{
+  "rule_id": "EU-VI-8",
+  "jurisdiction": "EU",
+  "annex": "VI",
+  "entry": "8",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1-(4-tert-Butylphenyl)-3-(4-methoxyphenyl)propane-1,3-dione/Avobenzone",
+    "inci": [
+      "Butyl Methoxydibenzoylmethane"
+    ],
+    "cas": [
+      "70356-09-1"
+    ],
+    "ec": [
+      "274-581-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 5.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "5 %"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex VI, reference number 8",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "8 | 1-(4-tert-Butylphenyl)-3-(4-methoxyphenyl)propane-1,3-dione/Avobenzone | Butyl Methoxydibenzoylmethane | 70356-09-1 | 274-581-6 |  | 5 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı."
+}

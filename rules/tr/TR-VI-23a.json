@@ -49,5 +49,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: diger kosul var (h).",
+  "eu_counterpart": "EU-VI-23a"
 }

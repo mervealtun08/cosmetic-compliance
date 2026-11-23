@@ -1,0 +1,44 @@
+{
+  "rule_id": "EU-V-57",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "57",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2-Methyl-2H-isothiazol-3-one",
+    "inci": [
+      "Methylisothiazolinone ( 18 )"
+    ],
+    "cas": [
+      "2682-20-4"
+    ],
+    "ec": [
+      "220-239-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Rinse-off products",
+    "max_concentration": "0,0015 %"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 57",
+    "introduced_by": "Commission Regulation (EU) 2017/1224 (M22)",
+    "verbatim": "57 | 2-Methyl-2H-isothiazol-3-one | Methylisothiazolinone ( 18 ) | 2682-20-4 | 220-239-6 | Rinse-off products | 0,0015 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f)."
+}

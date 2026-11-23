@@ -1,0 +1,53 @@
+{
+  "rule_id": "EU-VI-22",
+  "jurisdiction": "EU",
+  "annex": "VI",
+  "entry": "22",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2-Hydroxy-4-methoxybenzophenone-5-sulfonic acid and its sodium salt/Sulisobenzone",
+    "inci": [
+      "Benzophenone-4",
+      "Benzophenone-5"
+    ],
+    "cas": [
+      "4065-45-6",
+      "6628-37-1"
+    ],
+    "ec": [
+      "223-772-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 5.0,
+      "basis": "as_acid",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "5 % (as acid)"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex VI, reference number 22",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "22 | 2-Hydroxy-4-methoxybenzophenone-5-sulfonic acid and its sodium salt/Sulisobenzone | Benzophenone-4, Benzophenone-5 | 4065-45-6/6628-37-1 | 223-772-2 / - |  | 5 % (as acid) |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı."
+}

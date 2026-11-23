@@ -1,0 +1,46 @@
+{
+  "rule_id": "EU-V-25",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "25",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "5-Chloro-2- (2,4- dichlorophenoxy) phenol ( 22 )",
+    "inci": [
+      "Triclosan"
+    ],
+    "cas": [
+      "3380-34-5"
+    ],
+    "ec": [
+      "222-182-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Toothpastes; Hand soaps; Body soaps/Shower gels; Deodorants (non-spray); Face powders and blemish concealers; Nail products for cleaning the fingernails and toenails before the application of artificial nail systems;",
+    "max_concentration": "0,3 %",
+    "other": "Not to be used in toothpaste intended for children under 3 years of age.",
+    "label_warnings": "For toothpaste containing Triclosan the following labelling is obligatory: ‘ Not to be used for children under 3 years of age’."
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 25",
+    "introduced_by": "Commission Regulation (EU) 2024/996 (M51)",
+    "verbatim": "25 | 5-Chloro-2- (2,4- dichlorophenoxy) phenol ( 22 ) | Triclosan | 3380-34-5 | 222-182-2 | Toothpastes; Hand soaps; Body soaps/Shower gels; Deodorants (non-spray); Face powders and blemish concealers; Nail products for cleaning the fingernails and toenails before the application of artificial nail systems; | 0,3 % | Not to be used in toothpaste intended for children under 3 years of age. | For toothpaste containing Triclosan the following labelling is obligatory: ‘ Not to be used for children under 3 years of age’."
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+}

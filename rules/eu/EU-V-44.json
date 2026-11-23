@@ -1,0 +1,69 @@
+{
+  "rule_id": "EU-V-44",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "44",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Alkyl (C 12-22 ) trimethyl ammonium bromide and chloride",
+    "inci": [
+      "Behentrimonium chloride ( 15 )",
+      "cetrimonium bromide",
+      "cetrimonium chloride ( 16 )",
+      "laurtrimonium bromide",
+      "laurtrimonium chloride",
+      "steartrimonium bromide",
+      "steartrimonium chloride ( 16 ) ▼B"
+    ],
+    "cas": [
+      "17301-53-0",
+      "57-09-0",
+      "112-02-7",
+      "1119-94-4",
+      "112-00-5",
+      "1120-02-1",
+      "112-03-8"
+    ],
+    "ec": [
+      "241-327-0",
+      "200-311-3",
+      "203-928-6",
+      "214-290-3",
+      "203-927-0",
+      "214-294-5",
+      "203-929-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "0,1 %"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 44",
+    "introduced_by": "Commission Regulation (EU) No 866/2014 (M6)",
+    "verbatim": "44 | Alkyl (C 12-22 ) trimethyl ammonium bromide and chloride | Behentrimonium chloride ( 15 ) , cetrimonium bromide, cetrimonium chloride ( 16 ) , laurtrimonium bromide, laurtrimonium chloride, steartrimonium bromide, steartrimonium chloride ( 16 ) ▼B | 17301-53-0, 57-09-0, 112-02-7, 1119-94-4, 112-00-5, 1120-02-1, 112-03-8 | 241-327-0, 200-311-3, 203-928-6, 214-290-3, 203-927-0, 214-294-5, 203-929-1 |  | 0,1 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+}

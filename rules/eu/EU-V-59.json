@@ -1,0 +1,44 @@
+{
+  "rule_id": "EU-V-59",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "59",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1,2,3-Propanetricarboxylic acid, 2-hydroxy-, monohydrate and 1,2,3-Propanetricarboxylic acid, 2-hydroxy-, silver(1+) salt, monohydrate",
+    "inci": [
+      "Citric acid (and) Silver citrate"
+    ],
+    "cas": [],
+    "ec": [
+      "460-890-5"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "max_concentration": "0,2 %, corresponding to 0,0024 % of silver",
+    "other": "Not to be used in oral products and eye products"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 59",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "59 | 1,2,3-Propanetricarboxylic acid, 2-hydroxy-, monohydrate and 1,2,3-Propanetricarboxylic acid, 2-hydroxy-, silver(1+) salt, monohydrate | Citric acid (and) Silver citrate | — | 460-890-5 |  | 0,2 %, corresponding to 0,0024 % of silver | Not to be used in oral products and eye products | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); diger kosul var (h)."
+}

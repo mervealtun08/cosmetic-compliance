@@ -1,0 +1,46 @@
+{
+  "rule_id": "EU-VI-4",
+  "jurisdiction": "EU",
+  "annex": "VI",
+  "entry": "4",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2-Hydroxy-4-methoxy-benzophenone/Oxybenzone ( 6 )",
+    "inci": [
+      "Benzophenone-3"
+    ],
+    "cas": [
+      "131-57-7"
+    ],
+    "ec": [
+      "205-031-5"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "a) Face products, hand products, and lip products, excluding propellant and pump spray products b) Body products, including propellant and pump spray products c) Other products",
+    "max_concentration": "a) 6 % b) 2,2 % c) 0,5 %",
+    "other": "For a) and b) Not more than 0,5 % to protect product formulation a) If used at 0,5 % to protect product formulation, the levels used as UV filter must not exceed 5,5 %. b) If used at 0,5 % to protect product formulation, the levels used as UV filter must not exceed 1,7 %.",
+    "label_warnings": "For a) and b): Contains Benzophenone-3 ( 1 )"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex VI, reference number 4",
+    "introduced_by": "Commission Regulation (EU) 2022/1176 (M44)",
+    "verbatim": "4 | 2-Hydroxy-4-methoxy-benzophenone/Oxybenzone ( 6 ) | Benzophenone-3 | 131-57-7 | 205-031-5 | a) Face products, hand products, and lip products, excluding propellant and pump spray products b) Body products, including propellant and pump spray products c) Other products | a) 6 % b) 2,2 % c) 0,5 % | For a) and b) Not more than 0,5 % to protect product formulation a) If used at 0,5 % to protect product formulation, the levels used as UV filter must not exceed 5,5 %. b) If used at 0,5 % to protect product formulation, the levels used as UV filter must not exceed 1,7 %. | For a) and b): Contains Benzophenone-3 ( 1 )"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+}

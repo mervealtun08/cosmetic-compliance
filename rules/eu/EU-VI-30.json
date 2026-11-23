@@ -1,0 +1,52 @@
+{
+  "rule_id": "EU-VI-30",
+  "jurisdiction": "EU",
+  "annex": "VI",
+  "entry": "30",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Zinc oxide",
+    "inci": [
+      "Zinc Oxide"
+    ],
+    "cas": [
+      "1314-13-2"
+    ],
+    "ec": [
+      "215-222-5"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 25.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "25 % ( 3 )",
+    "other": "Not to be used in applications that may lead to exposure of the end-user's lungs by inhalation."
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex VI, reference number 30",
+    "introduced_by": "Commission Regulation (EU) 2016/621 (M12)",
+    "verbatim": "30 | Zinc oxide | Zinc Oxide | 1314-13-2 | 215-222-5 |  | 25 % ( 3 ) | Not to be used in applications that may lead to exposure of the end-user's lungs by inhalation. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+}

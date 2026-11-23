@@ -1,0 +1,52 @@
+{
+  "rule_id": "EU-V-51",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "51",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Sodium N-(hydroxymethyl) glycinate",
+    "inci": [
+      "Sodium Hydroxymethylglycinate"
+    ],
+    "cas": [
+      "70161-44-3"
+    ],
+    "ec": [
+      "274-357-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "0,5 %",
+    "other": "Not to be used unless it can be shown that the maximum theoretical concentration of releasable formaldehyde, irrespective of the source, in the mixture as placed on the market is < 0,1 % w/w"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 51",
+    "introduced_by": "Commission Regulation (EU) 2022/1531 (M46)",
+    "verbatim": "51 | Sodium N-(hydroxymethyl) glycinate | Sodium Hydroxymethylglycinate | 70161-44-3 | 274-357-8 |  | 0,5 % | Not to be used unless it can be shown that the maximum theoretical concentration of releasable formaldehyde, irrespective of the source, in the mixture as placed on the market is < 0,1 % w/w | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+}

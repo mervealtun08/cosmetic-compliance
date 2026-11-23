@@ -1,0 +1,51 @@
+{
+  "rule_id": "EU-VI-33",
+  "jurisdiction": "EU",
+  "annex": "VI",
+  "entry": "33",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1,1'-(1,4-piperazinediyl)bis[1-[2-[4-(diethylamino)-2-hydroxybenzoyl]phenyl]-methanone",
+    "inci": [
+      "Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine"
+    ],
+    "cas": [
+      "919803-06-8"
+    ],
+    "ec": [
+      "485-100-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 10.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "10 % ( 9 )"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex VI, reference number 33",
+    "introduced_by": "Commission Regulation (EU) 2022/2195 (M47)",
+    "verbatim": "33 | 1,1'-(1,4-piperazinediyl)bis[1-[2-[4-(diethylamino)-2-hydroxybenzoyl]phenyl]-methanone | Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine | 919803-06-8 | 485-100-6 |  | 10 % ( 9 ) |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+}

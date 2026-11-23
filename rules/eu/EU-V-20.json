@@ -1,0 +1,45 @@
+{
+  "rule_id": "EU-V-20",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "20",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "5-Bromo-5-nitro-1,3-dioxane",
+    "inci": [
+      "5-Bromo-5-nitro-1,3-dioxane"
+    ],
+    "cas": [
+      "30007-47-7"
+    ],
+    "ec": [
+      "250-001-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Rinse-off products",
+    "max_concentration": "0,1 %",
+    "other": "Avoid formation of nitrosamines"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 20",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "20 | 5-Bromo-5-nitro-1,3-dioxane | 5-Bromo-5-nitro-1,3-dioxane | 30007-47-7 | 250-001-7 | Rinse-off products | 0,1 % | Avoid formation of nitrosamines | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h)."
+}

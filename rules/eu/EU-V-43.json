@@ -1,0 +1,44 @@
+{
+  "rule_id": "EU-V-43",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "43",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1-Phenoxypropan-2-ol ( 8 )",
+    "inci": [
+      "Phenoxyisopropanol"
+    ],
+    "cas": [
+      "770-35-4"
+    ],
+    "ec": [
+      "212-222-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Only for rinse-off products",
+    "max_concentration": "1,0 %"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 43",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "43 | 1-Phenoxypropan-2-ol ( 8 ) | Phenoxyisopropanol | 770-35-4 | 212-222-7 | Only for rinse-off products | 1,0 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f)."
+}

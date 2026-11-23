@@ -1,0 +1,52 @@
+{
+  "rule_id": "EU-V-42",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "42",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "N,N″-bis(4-chlorophenyl)-3,12-diimino-2,4,11,13-tetraazatetradecanediamidine and its digluconate, diacetate and dihydrochloride",
+    "inci": [
+      "Chlorhexidine",
+      "Chlorhexidine Diacetate",
+      "Chlorhexidine Digluconate",
+      "Chlorhexidine Dihydrochloride"
+    ],
+    "cas": [
+      "55-56-1",
+      "56-95-1",
+      "18472-51-0",
+      "3697-42-5"
+    ],
+    "ec": [
+      "200-238-7",
+      "200-302-4",
+      "242-354-0",
+      "223-026-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "max_concentration": "0,3 % (as chlorhexidine)"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 42",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "42 | N,N″-bis(4-chlorophenyl)-3,12-diimino-2,4,11,13-tetraazatetradecanediamidine and its digluconate, diacetate and dihydrochloride | Chlorhexidine, Chlorhexidine Diacetate, Chlorhexidine Digluconate, Chlorhexidine Dihydrochloride | 55-56-1, 56-95-1, 18472-51-0, 3697-42-5 | 200-238-7, 200-302-4, 242-354-0, 223-026-6 |  | 0,3 % (as chlorhexidine) |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik)."
+}

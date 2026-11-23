@@ -1,0 +1,46 @@
+{
+  "rule_id": "EU-V-1",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "1",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Benzoic acid and its sodium salt",
+    "inci": [
+      "Benzoic acid Sodium Benzoate"
+    ],
+    "cas": [
+      "65-85-0",
+      "532-32-1"
+    ],
+    "ec": [
+      "200-618-2",
+      "208-534-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Rinse-off products, except oral products: 2,5 % (acid) | Oral products: 1,7 % (acid) | Leave-on products: 0,5 % (acid)",
+    "max_concentration": "2,5 % (acid) | 1,7 % (acid) | 0,5 % (acid)"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 1",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1 | Benzoic acid and its sodium salt | Benzoic acid Sodium Benzoate | 65-85-0 532-32-1 | 200-618-2 208-534-8 | Rinse-off products, except oral products: 2,5 % (acid) | Oral products: 1,7 % (acid) | Leave-on products: 0,5 % (acid) | 2,5 % (acid) | 1,7 % (acid) | 0,5 % (acid) |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f)."
+}

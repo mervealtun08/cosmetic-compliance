@@ -13,6 +13,16 @@ RAW = Path("sources/raw")
 OUT = Path("sources/manifest.json")
 
 META = {
+        "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html": {
+        "jurisdiction": "EU",
+        "title": "Regulation (EC) No 1223/2009 - konsolide metin (HTML)",
+        "identifier": "CELEX 02009R1223-20260518",
+        "version_date": "2026-05-18",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20260518",
+        "role": "primary",
+        "text_layer": True,
+        "note": "PDF ile aynı sürüm. Ek III-VI tabloları bu dosyadan ayrıştırılır.",
+    },
     "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf": {
         "jurisdiction": "EU",
         "title": "Regulation (EC) No 1223/2009 - konsolide metin",

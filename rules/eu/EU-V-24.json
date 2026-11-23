@@ -1,0 +1,44 @@
+{
+  "rule_id": "EU-V-24",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "24",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Chlorocresol",
+    "inci": [
+      "p-Chloro-m-Cresol"
+    ],
+    "cas": [
+      "59-50-7"
+    ],
+    "ec": [
+      "200-431-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Not to be used in products applied on mucuous membranes",
+    "max_concentration": "0,2 %"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 24",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "24 | Chlorocresol | p-Chloro-m-Cresol | 59-50-7 | 200-431-6 | Not to be used in products applied on mucuous membranes | 0,2 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f)."
+}

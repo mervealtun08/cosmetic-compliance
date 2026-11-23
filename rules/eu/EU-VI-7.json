@@ -1,0 +1,52 @@
+{
+  "rule_id": "EU-VI-7",
+  "jurisdiction": "EU",
+  "annex": "VI",
+  "entry": "7",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "3,3'-(1,4-Phenylenedimethylene) bis(7, 7-dimethyl-2-oxobicyclo-[2.2.1]hept-1-yl-methanesulfonic acid) and its salts/Ecamsule",
+    "inci": [
+      "Terephthalylidene Dicamphor Sulfonic Acid"
+    ],
+    "cas": [
+      "92761-26-7",
+      "90457-82-2"
+    ],
+    "ec": [
+      "410-960-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 10.0,
+      "basis": "as_acid",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "10 %(as acid)"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex VI, reference number 7",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "7 | 3,3'-(1,4-Phenylenedimethylene) bis(7, 7-dimethyl-2-oxobicyclo-[2.2.1]hept-1-yl-methanesulfonic acid) and its salts/Ecamsule | Terephthalylidene Dicamphor Sulfonic Acid | 92761-26-7, 90457-82-2 | 410-960-6 |  | 10 %(as acid) |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı."
+}

@@ -27,3 +27,9 @@
 |---|---|---|---|
 | V-3 Salisilik asit | TR'de ağız/solunum yasağı ve tuzlarda şampuan istisnası yok | Word satırının yalnızca ilk alt satırı okunmuştu; tam satırda hepsi var | 2026-11-24 |
 | VI-27a TiO2 nano | TR i sütunu (etiket uyarısı) boş | Aynı neden; TR i sütununda dudak uyarısı var | 2026-11-24 |
+| VI-18 4-Metilbenziliden kafur | AB'de yasak, TR'de izinli | Ek VI'dan çıkarıldı, Ek II 1730'da yasak (2024/996, M51) | Ek VI'da %4'e kadar izinli UV filtresi | En önemli bulgu |
+| V-25 Triklosan | Koşul farklı | Yalnız (a) listesi %0,3; ağız gargarası satırı kaldırıldı; 3 yaş altı diş macununda yasak + etiket uyarısı (2024/996, M51) | (b) %0,2 satırı duruyor; çocuk koşulu ve uyarı yok | Uzmana sorulacak |
+| V-23 Triklokarban | Koşul farklı | Ağız gargarası hariç; 6 yaş altı diş macununda yasak + etiket uyarısı (2024/996, M51) | Bu koşullar yok | Uzmana sorulacak |
+| V-7 o-Fenilfenol | Kapsam ve koşul farklı | Sodyum tuzu eklendi (132-27-4), birlikte kullanımda toplam sınır, solunum yasağı (2026/78, M53) | Yalnız asit hali, bu koşullar yok | Uzmana sorulacak |
+| VI-28 DHHB | Koşul farklı | DnHexP safsızlığı ≤ 10 ppm (2026/909, M54) | Safsızlık sınırı yok | Uzmana sorulacak |
+| V-61 Gümüş çinko zeolit | AB'de izinli, TR'de yok | Yeni izinli koruyucu (2026/909, M54) | Ek V'te yok | Teyit edilecek |

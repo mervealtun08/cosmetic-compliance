@@ -1,0 +1,48 @@
+{
+  "rule_id": "EU-V-17",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "17",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Phenylmercuric salts (including borate)",
+    "inci": [
+      "Phenyl Mercuric Acetate",
+      "Phenyl Mercuric Benzoate"
+    ],
+    "cas": [
+      "62-38-4",
+      "94-43-9"
+    ],
+    "ec": [
+      "200-532-5",
+      "202-331-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Eye products",
+    "max_concentration": "0,007 % (of Hg) If mixed with other mercurial compounds authorised by this Regulation, the maximum concentration of Hg remains fixed at 0,007 %",
+    "label_warnings": "Contains Phenylmercuric compounds"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 17",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "17 | Phenylmercuric salts (including borate) | Phenyl Mercuric Acetate, Phenyl Mercuric Benzoate | 62-38-4, 94-43-9 | 200-532-5, 202-331-8 | Eye products | 0,007 % (of Hg) If mixed with other mercurial compounds authorised by this Regulation, the maximum concentration of Hg remains fixed at 0,007 % |  | Contains Phenylmercuric compounds"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f); etiket uyarisi var (i)."
+}

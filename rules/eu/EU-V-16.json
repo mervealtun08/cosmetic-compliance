@@ -1,0 +1,45 @@
+{
+  "rule_id": "EU-V-16",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "16",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Thiomersal",
+    "inci": [
+      "Thimerosal"
+    ],
+    "cas": [
+      "54-64-8"
+    ],
+    "ec": [
+      "200-210-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Eye products",
+    "max_concentration": "0,007 % (of Hg) If mixed with other mercurial compounds authorised by this Regulation, the maximum concentration of Hg remains fixed at 0,007 %",
+    "label_warnings": "Contains Thiomersal"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 16",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "16 | Thiomersal | Thimerosal | 54-64-8 | 200-210-4 | Eye products | 0,007 % (of Hg) If mixed with other mercurial compounds authorised by this Regulation, the maximum concentration of Hg remains fixed at 0,007 % |  | Contains Thiomersal"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f); etiket uyarisi var (i)."
+}

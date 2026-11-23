@@ -1,0 +1,64 @@
+{
+  "rule_id": "EU-V-9",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "9",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Inorganic sulphites and hydrogen- sulphites ( 5 )",
+    "inci": [
+      "Sodium sulfite",
+      "ammonium bisulfite",
+      "ammonium sulfite",
+      "potassium sulfite",
+      "potassium hydrogen sulfite",
+      "sodium bisulfite",
+      "sodium metabisulfite",
+      "potassium metabisulfite"
+    ],
+    "cas": [
+      "7757-83-7",
+      "10192-30-0",
+      "10196-04-0",
+      "10117-38-1",
+      "7773-03-7",
+      "7631-90-5",
+      "7681-57-4",
+      "16731-55-8"
+    ],
+    "ec": [
+      "231-821-4",
+      "233-469-7",
+      "233-484-9",
+      "233-321-1",
+      "231-870-1",
+      "231-548-0",
+      "231-673-0",
+      "240-795-3"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "max_concentration": "0,2 % (as free SO 2 )"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 9",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "9 | Inorganic sulphites and hydrogen- sulphites ( 5 ) | Sodium sulfite, ammonium bisulfite, ammonium sulfite, potassium sulfite, potassium hydrogen sulfite, sodium bisulfite, sodium metabisulfite, potassium metabisulfite | 7757-83-7, 10192-30-0, 10196-04-0, 10117-38-1, 7773-03-7, 7631-90-5, 7681-57-4, 16731-55-8 | 231-821-4, 233-469-7, 233-484-9, 233-321-1, 231-870-1, 231-548-0, 231-673-0, 240-795-3 |  | 0,2 % (as free SO 2 ) |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik)."
+}

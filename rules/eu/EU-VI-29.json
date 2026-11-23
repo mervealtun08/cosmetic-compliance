@@ -1,0 +1,51 @@
+{
+  "rule_id": "EU-VI-29",
+  "jurisdiction": "EU",
+  "annex": "VI",
+  "entry": "29",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1,3,5-Triazine, 2,4,6-tris[1,1'-biphenyl]-4-yl-, including as nanomaterial",
+    "inci": [
+      "Tris-biphenyl triazine Tris-biphenyl triazine (nano)"
+    ],
+    "cas": [
+      "31274-51-8"
+    ],
+    "ec": [],
+    "form": "nano"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 10.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "10 %",
+    "other": "Not to be used in sprays. Only nanomaterials having the following characteristics are allowed: — median primary particle size > 80 nm; — Purity ≥ 98 %; — Uncoated"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex VI, reference number 29",
+    "introduced_by": "Commission Regulation (EU) No 866/2014 (M6)",
+    "verbatim": "29 | 1,3,5-Triazine, 2,4,6-tris[1,1'-biphenyl]-4-yl-, including as nanomaterial | Tris-biphenyl triazine Tris-biphenyl triazine (nano) | 31274-51-8 | — |  | 10 % | Not to be used in sprays. Only nanomaterials having the following characteristics are allowed: — median primary particle size > 80 nm; — Purity ≥ 98 %; — Uncoated | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+}

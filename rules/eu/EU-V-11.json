@@ -1,0 +1,53 @@
+{
+  "rule_id": "EU-V-11",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "11",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Chlorobutanol",
+    "inci": [
+      "Chlorobutanol"
+    ],
+    "cas": [
+      "57-15-8"
+    ],
+    "ec": [
+      "200-317-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "0,5 %",
+    "other": "Not to be used in aerosol dispensers (sprays)",
+    "label_warnings": "Contains Chlorobutanol"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 11",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "11 | Chlorobutanol | Chlorobutanol | 57-15-8 | 200-317-6 |  | 0,5 % | Not to be used in aerosol dispensers (sprays) | Contains Chlorobutanol"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: diger kosul var (h); etiket uyarisi var (i)."
+}

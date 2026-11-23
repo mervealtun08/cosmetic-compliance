@@ -1,0 +1,46 @@
+{
+  "rule_id": "EU-V-56",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "56",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "3-Iodo-2-propynylbutylcarbamate",
+    "inci": [
+      "Iodopropynyl butylcarbamate"
+    ],
+    "cas": [
+      "55406-53-6"
+    ],
+    "ec": [
+      "259-627-5"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Rinse-off products (b) Leave-on products (c) Deo-dorants/anti-perspirants",
+    "max_concentration": "(a) 0,02 % (b) 0,01 %, (c) 0,0075 %",
+    "other": "Not to be used in oral and lip products (a) Not to be used in products for children under 3 years of age, except in bath products/shower gels and shampoo (b) Not to be used in body lotion and body cream ( 13 ) (b) and (c) Not to be used in products for children under 3 years of age",
+    "label_warnings": "(a) Not to be used for children under 3 years of age ( 11 ) (b) and (c) Not to be used for children under 3 years of age ( 12 )"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 56",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "56 | 3-Iodo-2-propynylbutylcarbamate | Iodopropynyl butylcarbamate | 55406-53-6 | 259-627-5 | (a) Rinse-off products (b) Leave-on products (c) Deo-dorants/anti-perspirants | (a) 0,02 % (b) 0,01 %, (c) 0,0075 % | Not to be used in oral and lip products (a) Not to be used in products for children under 3 years of age, except in bath products/shower gels and shampoo (b) Not to be used in body lotion and body cream ( 13 ) (b) and (c) Not to be used in products for children under 3 years of age | (a) Not to be used for children under 3 years of age ( 11 ) (b) and (c) Not to be used for children under 3 years of age ( 12 )"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+}

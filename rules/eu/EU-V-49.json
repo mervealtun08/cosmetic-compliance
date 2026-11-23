@@ -1,0 +1,52 @@
+{
+  "rule_id": "EU-V-49",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "49",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "5-Ethyl-3,7-dioxa-1-azabicyclo [3.3.0] octane",
+    "inci": [
+      "7-Ethylbicyclooxazolidine"
+    ],
+    "cas": [
+      "7747-35-5"
+    ],
+    "ec": [
+      "231-810-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.3,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "0,3 %",
+    "other": "Not to be used in oral products and in products applied on mucous membranes"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 49",
+    "introduced_by": "Commission Regulation (EU) No 866/2014 (M6)",
+    "verbatim": "49 | 5-Ethyl-3,7-dioxa-1-azabicyclo [3.3.0] octane | 7-Ethylbicyclooxazolidine | 7747-35-5 | 231-810-4 |  | 0,3 % | Not to be used in oral products and in products applied on mucous membranes | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+}

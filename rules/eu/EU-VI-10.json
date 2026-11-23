@@ -1,0 +1,44 @@
+{
+  "rule_id": "EU-VI-10",
+  "jurisdiction": "EU",
+  "annex": "VI",
+  "entry": "10",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2-Cyano-3,3-diphenyl acrylic acid, 2- ethylhexyl ester/Octocrylene ( 6 ) ( 7 )",
+    "inci": [
+      "Octocrylene"
+    ],
+    "cas": [
+      "6197-30-4"
+    ],
+    "ec": [
+      "228-250-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "a) Propellant spray products b) Other products",
+    "max_concentration": "a) 9 % b) 10 %"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex VI, reference number 10",
+    "introduced_by": "Commission Regulation (EU) 2022/1176 (M44)",
+    "verbatim": "10 | 2-Cyano-3,3-diphenyl acrylic acid, 2- ethylhexyl ester/Octocrylene ( 6 ) ( 7 ) | Octocrylene | 6197-30-4 | 228-250-8 | a) Propellant spray products b) Other products | a) 9 % b) 10 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f)."
+}

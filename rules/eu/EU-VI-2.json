@@ -1,0 +1,51 @@
+{
+  "rule_id": "EU-VI-2",
+  "jurisdiction": "EU",
+  "annex": "VI",
+  "entry": "2",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "N , N , N -Trimethyl-4-(2-oxoborn-3-ylidenemethyl) anilinium methyl sulfate",
+    "inci": [
+      "Camphor Benzalkonium Methosulfate"
+    ],
+    "cas": [
+      "52793-97-2"
+    ],
+    "ec": [
+      "258-190-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 6.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "6 %"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex VI, reference number 2",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "2 | N , N , N -Trimethyl-4-(2-oxoborn-3-ylidenemethyl) anilinium methyl sulfate | Camphor Benzalkonium Methosulfate | 52793-97-2 | 258-190-8 |  | 6 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı."
+}

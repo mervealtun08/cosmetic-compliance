@@ -1,0 +1,48 @@
+{
+  "rule_id": "EU-V-7",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "7",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Biphenyl-2-ol; 2-phenylphenol; 2-hydroxybiphenyl Sodium 2-biphenylate",
+    "inci": [
+      "o-Phenylphenol Sodium o-Phenylphenate"
+    ],
+    "cas": [
+      "90-43-7",
+      "132-27-4"
+    ],
+    "ec": [
+      "201-993-5",
+      "205-055-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Rinse-off products (b) Leave-on products",
+    "max_concentration": "(a) 0,2 % (as phenol (b) 0,15 % (as phenol)",
+    "other": "When o-Phenylphenol and Sodium o-Phenylphenate are used together, the combined concentration (as phenol) shall not exceed 0,2 % in rinse-off and 0,15 % in leave-on products. Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation. Not to be used in oral products.",
+    "label_warnings": "Avoid contact with eyes"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 7",
+    "introduced_by": "Commission Regulation (EU) 2026/78 (M53)",
+    "verbatim": "7 | Biphenyl-2-ol; 2-phenylphenol; 2-hydroxybiphenyl Sodium 2-biphenylate | o-Phenylphenol Sodium o-Phenylphenate | 90-43-7 132-27-4 | 201-993-5 205-055-6 | (a) Rinse-off products (b) Leave-on products | (a) 0,2 % (as phenol (b) 0,15 % (as phenol) | When o-Phenylphenol and Sodium o-Phenylphenate are used together, the combined concentration (as phenol) shall not exceed 0,2 % in rinse-off and 0,15 % in leave-on products. Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation. Not to be used in oral products. | Avoid contact with eyes"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+}

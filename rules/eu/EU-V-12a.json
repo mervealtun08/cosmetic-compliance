@@ -1,0 +1,55 @@
+{
+  "rule_id": "EU-V-12a",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "12a",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Butyl 4-hydroxybenzoate and its salts Propyl 4-hydroxybenzoate and its salts",
+    "inci": [
+      "Butylparaben propylparaben sodium propylparaben sodium butylparaben potassium butylparaben potassium propylparaben"
+    ],
+    "cas": [
+      "94-26-8",
+      "94-13-3",
+      "35285-69-9",
+      "36457-20-2",
+      "38566-94-8",
+      "84930-16-5"
+    ],
+    "ec": [
+      "202-318-7",
+      "202-307-7",
+      "252-488-1",
+      "253-049-7",
+      "254-009-1",
+      "284-597-5"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "max_concentration": "0,14 % (as acid) for the sum of the individual concentrations 0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0,14 %",
+    "other": "Not to be used in leave-on products designed for application on the nappy area of children under three years of age.",
+    "label_warnings": "For leave-on products designed for children under three years of age: ‘Do not use on the nappy area’"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 12a",
+    "introduced_by": "Commission Regulation (EU) No 1004/2014 (M8)",
+    "verbatim": "12a | Butyl 4-hydroxybenzoate and its salts Propyl 4-hydroxybenzoate and its salts | Butylparaben propylparaben sodium propylparaben sodium butylparaben potassium butylparaben potassium propylparaben | 94-26-8 94-13-3 35285-69-9 36457-20-2 38566-94-8 84930-16-5 | 202-318-7 202-307-7 252-488-1 253-049-7 254-009-1 284-597-5 |  | 0,14 % (as acid) for the sum of the individual concentrations 0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0,14 % | Not to be used in leave-on products designed for application on the nappy area of children under three years of age. | For leave-on products designed for children under three years of age: ‘Do not use on the nappy area’"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); diger kosul var (h); etiket uyarisi var (i)."
+}

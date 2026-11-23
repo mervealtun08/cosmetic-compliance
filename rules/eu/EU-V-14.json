@@ -1,0 +1,54 @@
+{
+  "rule_id": "EU-V-14",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "14",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Formic acid and its sodium salt",
+    "inci": [
+      "Formic acid",
+      "sodium formate"
+    ],
+    "cas": [
+      "64-18-6",
+      "141-53-7"
+    ],
+    "ec": [
+      "200-579-1",
+      "205-488-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.5,
+      "basis": "as_acid",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "0,5 % (as acid)"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 14",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "14 | Formic acid and its sodium salt | Formic acid, sodium formate | 64-18-6, 141-53-7 | 200-579-1, 205-488-0 |  | 0,5 % (as acid) |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı."
+}

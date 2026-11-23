@@ -1,0 +1,46 @@
+{
+  "rule_id": "EU-V-23",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "23",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1-(4-Chlorophenyl)-3-(3,4-dichlorophenyl)urea ( 22 ) ( 6 )",
+    "inci": [
+      "Triclocarban"
+    ],
+    "cas": [
+      "101-20-2"
+    ],
+    "ec": [
+      "202-924-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "All cosmetic products, with the exception of mouthwash.",
+    "max_concentration": "0,2 %",
+    "other": "Purity criteria: 3,3',4,4'-Tetrachloroazobenzene ≤ 1 ppm 3,3',4,4'-Tetrachloroazoxybenzene ≤ 1 ppm Not to be used in toothpaste intended for children under 6 years of age.",
+    "label_warnings": "For toothpaste containing Triclocarban the following labelling is obligatory: ‘ Not to be used for children under 6 years of age’."
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 23",
+    "introduced_by": "Commission Regulation (EU) 2024/996 (M51)",
+    "verbatim": "23 | 1-(4-Chlorophenyl)-3-(3,4-dichlorophenyl)urea ( 22 ) ( 6 ) | Triclocarban | 101-20-2 | 202-924-1 | All cosmetic products, with the exception of mouthwash. | 0,2 % | Purity criteria: 3,3',4,4'-Tetrachloroazobenzene ≤ 1 ppm 3,3',4,4'-Tetrachloroazoxybenzene ≤ 1 ppm Not to be used in toothpaste intended for children under 6 years of age. | For toothpaste containing Triclocarban the following labelling is obligatory: ‘ Not to be used for children under 6 years of age’."
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+}

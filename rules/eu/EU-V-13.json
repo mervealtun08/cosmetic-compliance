@@ -1,0 +1,56 @@
+{
+  "rule_id": "EU-V-13",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "13",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "3-Acetyl-6-methylpyran-2,4 (3H)-dione and its salts",
+    "inci": [
+      "Dehydroacetic acid",
+      "sodium dehydroacetate"
+    ],
+    "cas": [
+      "520-45-6",
+      "4418-26-2",
+      "16807-48-0"
+    ],
+    "ec": [
+      "208-293-9",
+      "224-580-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.6,
+      "basis": "as_acid",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "0,6 % (as acid)",
+    "other": "Not to be used in aerosol dispensers (sprays)"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 13",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "13 | 3-Acetyl-6-methylpyran-2,4 (3H)-dione and its salts | Dehydroacetic acid, sodium dehydroacetate | 520-45-6, 4418-26-2, 16807-48-0 | 208-293-9, 224-580-1 |  | 0,6 % (as acid) | Not to be used in aerosol dispensers (sprays) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: diger kosul var (h)."
+}

@@ -1,0 +1,84 @@
+{
+  "rule_id": "EU-V-1a",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "1a",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Salts of benzoic acid other than that listed under reference number 1 and esters of benzoic acid",
+    "inci": [
+      "Ammonium benzoate",
+      "calcium benzoate",
+      "potassium benzoate",
+      "magnesium benzoate",
+      "MEA-benzoate",
+      "methyl benzoate",
+      "ethyl benzoate",
+      "propyl benzoate",
+      "butyl benzoate",
+      "isobutyl benzoate",
+      "isopropyl benzoate",
+      "phenyl benzoate"
+    ],
+    "cas": [
+      "1863-63-4",
+      "2090-05-3",
+      "582-25-2",
+      "553-70-8",
+      "4337-66-0",
+      "93-58-3",
+      "93-89-0",
+      "2315-68-6",
+      "136-60-7",
+      "120-50-3",
+      "939-48-0",
+      "93-99-2"
+    ],
+    "ec": [
+      "217-468-9",
+      "218-235-4",
+      "209-481-3",
+      "209-045-2",
+      "224-387-2",
+      "202-259-7",
+      "202-284-3",
+      "219-020-8",
+      "205-252-7",
+      "204-401-3",
+      "213-361-6",
+      "202-293-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.5,
+      "basis": "as_acid",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "0,5 % (acid)"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 1a",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1a | Salts of benzoic acid other than that listed under reference number 1 and esters of benzoic acid | Ammonium benzoate, calcium benzoate, potassium benzoate, magnesium benzoate, MEA-benzoate, methyl benzoate, ethyl benzoate, propyl benzoate, butyl benzoate, isobutyl benzoate, isopropyl benzoate, phenyl benzoate | 1863-63-4, 2090-05-3, 582-25-2, 553-70-8, 4337-66-0, 93-58-3, 93-89-0, 2315-68-6, 136-60-7, 120-50-3, 939-48-0, 93-99-2 | 217-468-9, 218-235-4, 209-481-3, 209-045-2, 224-387-2, 202-259-7, 202-284-3, 219-020-8, 205-252-7, 204-401-3, 213-361-6, 202-293-2 |  | 0,5 % (acid) |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı."
+}

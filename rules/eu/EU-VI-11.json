@@ -1,0 +1,49 @@
+{
+  "rule_id": "EU-VI-11",
+  "jurisdiction": "EU",
+  "annex": "VI",
+  "entry": "11",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Polymer of N-{(2 and 4)-[(2-oxoborn-3-ylidene)methyl]benzyl} acrylamide",
+    "inci": [
+      "Polyacrylamidomethyl Benzylidene Camphor"
+    ],
+    "cas": [
+      "113783-61-2"
+    ],
+    "ec": []
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 6.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "6 %"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex VI, reference number 11",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "11 | Polymer of N-{(2 and 4)-[(2-oxoborn-3-ylidene)methyl]benzyl} acrylamide | Polyacrylamidomethyl Benzylidene Camphor | 113783-61-2 |  |  | 6 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı."
+}

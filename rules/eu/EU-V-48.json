@@ -1,0 +1,53 @@
+{
+  "rule_id": "EU-V-48",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "48",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Glutaraldehyde (Pentane-1,5-dial)",
+    "inci": [
+      "Glutaral"
+    ],
+    "cas": [
+      "111-30-8"
+    ],
+    "ec": [
+      "203-856-5"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "0,1 %",
+    "other": "Not to be used in aerosols (sprays)",
+    "label_warnings": "Contains glutaral ( 9 )"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 48",
+    "introduced_by": "Commission Regulation (EU) No 866/2014 (M6)",
+    "verbatim": "48 | Glutaraldehyde (Pentane-1,5-dial) | Glutaral | 111-30-8 | 203-856-5 |  | 0,1 % | Not to be used in aerosols (sprays) | Contains glutaral ( 9 )"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h); etiket uyarisi var (i)."
+}

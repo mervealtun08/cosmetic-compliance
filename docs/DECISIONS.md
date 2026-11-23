@@ -28,3 +28,5 @@
 | 2026-11-24 | Şablon v0.2: raw_columns alanı eklendi; restriction kurallarında limits yalnızca auto_checked/human_verified için zorunlu | Yapılandırılmamış kural taslak kalır, doğrulanmış sayılamaz | MA |
 | 2026-11-24 | TR Ek V/VI aktarımında yalnızca basit sınırlar sayıya çevrilir; diğerleri raw_columns'ta kalır | Yanlış yapılandırma riskini önlemek | MA |
 | 2026-11-24 | TR-V-3 ve TR-VI-27a düzeltildi; 2B'deki iki AB–TR farkı geri çekildi | Word'de çok satırlı hücrelerin yalnızca ilk satırı okunmuştu | MA |
+| 2026-11-24 | AB Ek V-VI, EUR-Lex HTML'inden aktarıldı (aynı 20260518 sürümü, manifestte kayıtlı) | HTML'de tablo hücreleri etiketli; 9 sütunlu tablolarda PDF'ten güvenilir | MA |
+| 2026-11-24 | AB-TR Ek V-VI karşılaştırmasında koşul metinleri değil, koşul sütunlarının dolu/boş olması karşılaştırıldı | Metinler farklı dilde; içerik karşılaştırması ayrı adımda | MA |

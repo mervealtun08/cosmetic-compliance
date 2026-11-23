@@ -1,0 +1,51 @@
+{
+  "rule_id": "EU-V-37",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "37",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2,2'-methylenebis(6-bromo-4-chlorophenol)",
+    "inci": [
+      "Bromochlorophene"
+    ],
+    "cas": [
+      "15435-29-7"
+    ],
+    "ec": [
+      "239-446-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "0,1 %"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 37",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "37 | 2,2'-methylenebis(6-bromo-4-chlorophenol) | Bromochlorophene | 15435-29-7 | 239-446-8 |  | 0,1 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı."
+}

@@ -1,0 +1,44 @@
+{
+  "rule_id": "EU-V-53",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "53",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Benzenemethanaminium, N,N-dimethyl-N-[2-[2-[4-(1,1,3,3,-tetramethylbutyl)phenoxy]ethoxy] ethyl]-, chloride",
+    "inci": [
+      "Benzethonium Chloride"
+    ],
+    "cas": [
+      "121-54-0"
+    ],
+    "ec": [
+      "204-479-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Rinse-off products (b) Leave-on products other than oral products",
+    "max_concentration": "0,1 %"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 53",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "53 | Benzenemethanaminium, N,N-dimethyl-N-[2-[2-[4-(1,1,3,3,-tetramethylbutyl)phenoxy]ethoxy] ethyl]-, chloride | Benzethonium Chloride | 121-54-0 | 204-479-9 | (a) Rinse-off products (b) Leave-on products other than oral products | 0,1 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f)."
+}

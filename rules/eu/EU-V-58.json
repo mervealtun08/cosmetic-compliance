@@ -1,0 +1,46 @@
+{
+  "rule_id": "EU-V-58",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "58",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Ethyl-N-alpha-dodecanoyl-L-arginate hydrochloride ( 14 )",
+    "inci": [
+      "Ethyl Lauroyl Arginate HCl"
+    ],
+    "cas": [
+      "60372-77-2"
+    ],
+    "ec": [
+      "434-630-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Mouthwashes: (a) 0,15 % | (b) Other products: (b) 0,4 % | ▼M6: ",
+    "max_concentration": "(a) 0,15 % | (b) 0,4 %",
+    "other": "(a) Not to be used in preparations for children under 10 years of age (b) Not to be used in lip products, oral products (other than mouthwashes), and spray products",
+    "label_warnings": "(a) Not to be used for children under 10 years of age"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 58",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "58 | Ethyl-N-alpha-dodecanoyl-L-arginate hydrochloride ( 14 ) | Ethyl Lauroyl Arginate HCl | 60372-77-2 | 434-630-6 | (a) Mouthwashes: (a) 0,15 % | (b) Other products: (b) 0,4 % | ▼M6:  | (a) 0,15 % | (b) 0,4 % | (a) Not to be used in preparations for children under 10 years of age (b) Not to be used in lip products, oral products (other than mouthwashes), and spray products | (a) Not to be used for children under 10 years of age"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+}

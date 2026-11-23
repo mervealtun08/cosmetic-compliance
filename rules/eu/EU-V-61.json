@@ -1,0 +1,45 @@
+{
+  "rule_id": "EU-V-61",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "61",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Silver zinc zeolite",
+    "inci": [
+      "Ammonium Silver Zinc Aluminium Silicate"
+    ],
+    "cas": [
+      "130328-20-0"
+    ],
+    "ec": [
+      "603-404-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Deodorant spray (b) Powder foundation",
+    "max_concentration": "(a) and (b) 1 %",
+    "other": "For (a) and (b) the silver content in Ammonium Silver Zinc Aluminium Silicate must not exceed 2,5 %."
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 61",
+    "introduced_by": "Commission Regulation (EU) 2026/909 (M54)",
+    "verbatim": "61 | Silver zinc zeolite | Ammonium Silver Zinc Aluminium Silicate | 130328-20-0 | 603-404-0 | (a) Deodorant spray (b) Powder foundation | (a) and (b) 1 % | For (a) and (b) the silver content in Ammonium Silver Zinc Aluminium Silicate must not exceed 2,5 %. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h)."
+}

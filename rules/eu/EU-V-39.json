@@ -1,0 +1,47 @@
+{
+  "rule_id": "EU-V-39",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "39",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Mixture of 5-Chloro-2-methyl-isothiazol-3(2H)-one and 2-methylisothiazol-3(2H)-one",
+    "inci": [
+      "Methylchloroisothiazolinone (and) Methylisothiazolinone ( 17 )"
+    ],
+    "cas": [
+      "26172-55-4",
+      "2682-20-4",
+      "55965-84-9"
+    ],
+    "ec": [
+      "247-500-7",
+      "220-239-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Rinse-off products",
+    "max_concentration": "0,0015 % (of a mixture in the ratio 3:1 of 5-chloro-2-methylisothiazol 3(2H)-one and 2-methylisothiazol-3 (2H)-one)"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 39",
+    "introduced_by": "Commission Regulation (EU) No 1003/2014 (M7)",
+    "verbatim": "39 | Mixture of 5-Chloro-2-methyl-isothiazol-3(2H)-one and 2-methylisothiazol-3(2H)-one | Methylchloroisothiazolinone (and) Methylisothiazolinone ( 17 ) | 26172-55-4, 2682-20-4, 55965-84-9 | 247-500-7, 220-239-6 | Rinse-off products | 0,0015 % (of a mixture in the ratio 3:1 of 5-chloro-2-methylisothiazol 3(2H)-one and 2-methylisothiazol-3 (2H)-one) |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f)."
+}

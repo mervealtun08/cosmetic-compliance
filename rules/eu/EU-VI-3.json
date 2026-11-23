@@ -1,0 +1,44 @@
+{
+  "rule_id": "EU-VI-3",
+  "jurisdiction": "EU",
+  "annex": "VI",
+  "entry": "3",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Benzoic acid, 2- hydroxy-, 3,3,5- trimethylcyclohexyl ester/Homosalate ( 8 )",
+    "inci": [
+      "Homosalate"
+    ],
+    "cas": [
+      "118-56-9"
+    ],
+    "ec": [
+      "204-260-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Face products with the exception of propellent spray products",
+    "max_concentration": "7,34 %"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex VI, reference number 3",
+    "introduced_by": "Commission Regulation (EU) 2022/2195 (M47)",
+    "verbatim": "3 | Benzoic acid, 2- hydroxy-, 3,3,5- trimethylcyclohexyl ester/Homosalate ( 8 ) | Homosalate | 118-56-9 | 204-260-8 | Face products with the exception of propellent spray products | 7,34 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f)."
+}

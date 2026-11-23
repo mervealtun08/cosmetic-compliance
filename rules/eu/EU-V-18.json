@@ -1,0 +1,65 @@
+{
+  "rule_id": "EU-V-18",
+  "jurisdiction": "EU",
+  "annex": "V",
+  "entry": "18",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Undec-10-enoic acid and its salts",
+    "inci": [
+      "Undecylenic acid",
+      "potassium undecylenate",
+      "sodium undecylenate",
+      "calcium undecylenate",
+      "TEA-undecylenate",
+      "MEA-undecylenate"
+    ],
+    "cas": [
+      "112-38-9",
+      "6159-41-7",
+      "3398-33-2",
+      "1322-14-1",
+      "84471-25-0",
+      "56532-40-2"
+    ],
+    "ec": [
+      "203-965-8",
+      "222-264-8",
+      "215-331-8",
+      "282-908-9",
+      "260-247-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.2,
+      "basis": "as_acid",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "0,2 % (as acid)"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex V, reference number 18",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "18 | Undec-10-enoic acid and its salts | Undecylenic acid, potassium undecylenate, sodium undecylenate, calcium undecylenate, TEA-undecylenate, MEA-undecylenate | 112-38-9, 6159-41-7, 3398-33-2, 1322-14-1, 84471-25-0, 56532-40-2 | 203-965-8, 222-264-8, 215-331-8, 282-908-9, 260-247-7 |  | 0,2 % (as acid) |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı."
+}
