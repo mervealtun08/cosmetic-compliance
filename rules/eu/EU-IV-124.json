@@ -1,0 +1,42 @@
+{
+  "rule_id": "EU-IV-124",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "124",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Calcium carbonate",
+    "inci": null,
+    "cas": [],
+    "ec": [
+      "207-439-9",
+      "215-279-6"
+    ],
+    "colour_index": "77220",
+    "colour": "white"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Purity criteria as set out in Commission Directive 95/45/EC (E 170)"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 124",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "124 | Calcium carbonate | 77220 |  | 207-439-9/215-279-6 | White |  |  | Purity criteria as set out in Commission Directive 95/45/EC (E 170) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: diger kosul var (i)."
+}

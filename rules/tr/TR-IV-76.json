@@ -1,0 +1,40 @@
+{
+  "rule_id": "TR-IV-76",
+  "jurisdiction": "TR",
+  "annex": "IV",
+  "entry": "76",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Disodyum 2-(2,4,5,7-tetra bromo-6-oksido-3-oksoksanthen- 9-il)benzoat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "colour_index": "45380",
+    "colour": "red"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "%1’den fazla 2- (6- hidroksi-3- okso-3H-ksanten- 9-y1) benzoik asit ve %2 2-(bromo- 6-hidroksi-3- okso- 3H- ksanten-9-il) benzoik asit olmamalıdır."
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek IV, referans numarası 76",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "76 | Disodyum 2-(2,4,5,7-tetra bromo-6-oksido-3-oksoksanthen- 9-il)benzoat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri | 45380 |  |  | Kırmızı |  |  | %1’den fazla 2- (6- hidroksi-3- okso-3H-ksanten- 9-y1) benzoik asit ve %2 2-(bromo- 6-hidroksi-3- okso- 3H- ksanten-9-il) benzoik asit olmamalıdır. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: diger kosul var (i).",
+  "eu_counterpart": "EU-IV-76"
+}

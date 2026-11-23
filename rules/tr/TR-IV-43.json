@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-IV-43",
+  "jurisdiction": "TR",
+  "annex": "IV",
+  "entry": "43",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Disodyum 2,5-dikloro-4-(5- hidroksi-3-metil-4- ((sülfofenil)azo)pirazol-1- il)benzensülfonat",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "colour_index": "18965",
+    "colour": "yellow"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {},
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek IV, referans numarası 43",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "43 | Disodyum 2,5-dikloro-4-(5- hidroksi-3-metil-4- ((sülfofenil)azo)pirazol-1- il)benzensülfonat | 18965 |  |  | Sarı |  |  |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1).",
+  "eu_counterpart": "EU-IV-43"
+}

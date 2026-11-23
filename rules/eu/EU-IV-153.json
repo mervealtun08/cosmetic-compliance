@@ -1,0 +1,45 @@
+{
+  "rule_id": "EU-IV-153",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "153",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Sodium 4-[(4,5-dihydro-3-methyl-5-oxo-1-phenyl-1H-pyrazol-4-yl)azo]-3-hydroxynaphthalene-1-sulphonate",
+    "inci": [
+      "Acid red 195"
+    ],
+    "cas": [
+      "12220-24-5"
+    ],
+    "ec": [],
+    "colour": "red"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ],
+    "excluded_product_types": [
+      "mucous_membrane_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Not to be used in products applied on mucous membranes"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 153",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "153 | Sodium 4-[(4,5-dihydro-3-methyl-5-oxo-1-phenyl-1H-pyrazol-4-yl)azo]-3-hydroxynaphthalene-1-sulphonate | Acid red 195 | 12220-24-5 | — | Red | Not to be used in products applied on mucous membranes |  |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: CI numarasi yok (c sutununda ad var)."
+}

@@ -1,0 +1,41 @@
+{
+  "rule_id": "EU-IV-55",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "55",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "beta Carotene",
+    "inci": null,
+    "cas": [],
+    "ec": [
+      "230-636-6"
+    ],
+    "colour_index": "40800",
+    "colour": "orange"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Purity criteria as set out in Commission Directive 95/45/EC (E160a)"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 55",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "55 | beta Carotene | 40800 |  | 230-636-6 | Orange |  |  | Purity criteria as set out in Commission Directive 95/45/EC (E160a) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: diger kosul var (i)."
+}

@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-IV-45",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "45",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "N,N'-(3,3'-Dimethyl[1,1'-biphenyl]-4,4'-diyl)bis[2-[(2,4-dichlorophenyl)azo]-3-oxobutyramide]",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "colour_index": "20040",
+    "colour": "yellow"
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Rinse-off products",
+    "other": "Maximum 3,3'-dimethylbenzidine concentration in the colouring agent: 5 ppm"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 45",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "45 | N,N'-(3,3'-Dimethyl[1,1'-biphenyl]-4,4'-diyl)bis[2-[(2,4-dichlorophenyl)azo]-3-oxobutyramide] | 20040 |  |  | Yellow | Rinse-off products |  | Maximum 3,3'-dimethylbenzidine concentration in the colouring agent: 5 ppm | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: diger kosul var (i)."
+}

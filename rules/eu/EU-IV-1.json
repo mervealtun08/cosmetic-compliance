@@ -1,0 +1,39 @@
+{
+  "rule_id": "EU-IV-1",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "1",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Sodium tris(1,2-naphthoquinone 1-oximato-O,O')ferrate(1-)",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "colour_index": "10006",
+    "colour": "green"
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Rinse-off products"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 1",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1 | Sodium tris(1,2-naphthoquinone 1-oximato-O,O')ferrate(1-) | 10006 |  |  | Green | Rinse-off products |  |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1)."
+}

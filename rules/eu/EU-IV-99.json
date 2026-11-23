@@ -1,0 +1,41 @@
+{
+  "rule_id": "EU-IV-99",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "99",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Disodium 5,5'-(2-(1,3-dihydro-3-oxo-2H-indazol-2-ylidene)-1,2-dihydro-3H-indol-3-one)disulphonate",
+    "inci": null,
+    "cas": [],
+    "ec": [
+      "212-728-8"
+    ],
+    "colour_index": "73015",
+    "colour": "blue"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Purity criteria as set out in Commission Directive 95/45/EC (E 132)"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 99",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "99 | Disodium 5,5'-(2-(1,3-dihydro-3-oxo-2H-indazol-2-ylidene)-1,2-dihydro-3H-indol-3-one)disulphonate | 73015 |  | 212-728-8 | Blue |  |  | Purity criteria as set out in Commission Directive 95/45/EC (E 132) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: diger kosul var (i)."
+}

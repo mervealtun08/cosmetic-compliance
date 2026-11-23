@@ -1,0 +1,41 @@
+{
+  "rule_id": "EU-IV-133",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "133",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Gold",
+    "inci": null,
+    "cas": [],
+    "ec": [
+      "231-165-9"
+    ],
+    "colour_index": "77480",
+    "colour": "brown"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Purity criteria as set out in Commission Directive 95/45/EC (E 175)"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 133",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "133 | Gold | 77480 |  | 231-165-9 | Brown |  |  | Purity criteria as set out in Commission Directive 95/45/EC (E 175) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: diger kosul var (i)."
+}

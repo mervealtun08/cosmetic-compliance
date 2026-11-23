@@ -54,7 +54,7 @@ def short(text, n=60):
 
 def compare_annex(annex):
     eu, tr = load(EU_DIR, "EU", annex), load(TR_DIR, "TR", annex)
-    only_eu, only_tr, cas_diff, lim_diff, col_diff = [], [], [], [], []
+    only_eu, only_tr, cas_diff, lim_diff, col_diff, scope_diff = [], [], [], [], [], []
     same, linked = 0, 0
     for entry in sorted(set(eu) | set(tr), key=sort_key):
         if entry not in tr:
@@ -72,6 +72,9 @@ def compare_annex(annex):
         if e_lim and t_lim and e_lim != t_lim:
             lim_diff.append((entry, e_lim, t_lim, e["substance"]["name"]))
             problem = True
+        if e["scope"] != t["scope"]:
+            scope_diff.append((entry, e["scope"], t["scope"], e["substance"]["name"]))
+            problem = True
         for key, label in COLS.items():
             if has_col(e, key) != has_col(t, key):
                 col_diff.append((entry, label, "dolu" if has_col(e, key) else "boş",
@@ -88,7 +91,7 @@ def compare_annex(annex):
          f"- AB: **{len(eu)}** kural  |  TR: **{len(tr)}** kural",
          f"- İki tarafta da olan ve karşılaştırılan alanlarda fark bulunmayan: **{same}**",
          f"- Yalnızca AB'de: **{len(only_eu)}**  |  Yalnızca TR'de: **{len(only_tr)}**",
-         f"- CAS farkı: **{len(cas_diff)}**  |  Sınır farkı: **{len(lim_diff)}**  |  Koşul sütunu farkı: **{len(col_diff)}**",
+         f"- CAS farkı: **{len(cas_diff)}**  |  Sınır farkı: **{len(lim_diff)}**  |  Kapsam farkı: **{len(scope_diff)}**  |  Koşul sütunu farkı: **{len(col_diff)}**",
          f"- Eklenen eu_counterpart bağlantısı: **{linked}**", "",
          "Not: Koşul metinleri farklı dilde olduğu için içerik değil, sütunun dolu/boş olması karşılaştırıldı. "
          "\"Fark yok\" sonucu, koşul metinlerinin aynı olduğu anlamına gelmez.", "",
@@ -100,6 +103,8 @@ def compare_annex(annex):
     L += [f"| {n} | {', '.join(a) or '-'} | {', '.join(b) or '-'} | {short(m)} |" for n, a, b, m in cas_diff]
     L += ["", "## Sınır farkları (iki tarafta da sayıya çevrilmiş olanlar)", "", "| No | AB % | TR % | Madde |", "|---|---|---|---|"]
     L += [f"| {n} | {a} | {b} | {short(m)} |" for n, a, b, m in lim_diff]
+    L += ["", "## Kapsam (ürün tipi) farkları", "", "| No | AB | TR | Madde |", "|---|---|---|---|"]
+    L += [f"| {n} | {a} | {b} | {short(m)} |" for n, a, b, m in scope_diff]
     L += ["", "## Koşul sütunu farkları", "", "| No | Sütun | AB | TR | Madde |", "|---|---|---|---|---|"]
     L += [f"| {n} | {c} | {a} | {b} | {short(m)} |" for n, c, a, b, m in col_diff]
     report = Path(f"docs/import-reports/eu-tr-annex-{annex.lower()}-comparison.md")
@@ -111,6 +116,7 @@ def compare_annex(annex):
     print(f"Yalnizca TR'de        : {len(only_tr)}")
     print(f"CAS farki             : {len(cas_diff)}")
     print(f"Sinir farki           : {len(lim_diff)}")
+    print(f"Kapsam farki          : {len(scope_diff)}")
     print(f"Kosul sutunu farki    : {len(col_diff)}")
     print(f"Eklenen baglanti      : {linked}")
     print(f"Rapor: {report}")

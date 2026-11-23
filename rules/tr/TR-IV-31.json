@@ -1,0 +1,42 @@
+{
+  "rule_id": "TR-IV-31",
+  "jurisdiction": "TR",
+  "annex": "IV",
+  "entry": "31",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Disodyum 6-hidroksi-5-[(4- sülfonatofenil)azo]naftalen-2- sülfonat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+    "inci": null,
+    "cas": [],
+    "ec": [
+      "220-491-7"
+    ],
+    "colour_index": "15985",
+    "colour": "yellow"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "E 110(*)"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek IV, referans numarası 31",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "31 | Disodyum 6-hidroksi-5-[(4- sülfonatofenil)azo]naftalen-2- sülfonat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri | 15985 |  | 220-491-7 | Sarı |  |  | E 110(*) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: diger kosul var (i).",
+  "eu_counterpart": "EU-IV-31"
+}

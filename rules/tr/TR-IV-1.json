@@ -1,0 +1,40 @@
+{
+  "rule_id": "TR-IV-1",
+  "jurisdiction": "TR",
+  "annex": "IV",
+  "entry": "1",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Sodyum tris(1,2-naftokinon 1- oksimato-O,O')ferrat(1-)",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "colour_index": "10006",
+    "colour": "green"
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Durulanan ürünler"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek IV, referans numarası 1",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1 | Sodyum tris(1,2-naftokinon 1- oksimato-O,O')ferrat(1-) | 10006 |  |  | Yeşil | Durulanan ürünler |  |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1).",
+  "eu_counterpart": "EU-IV-1"
+}

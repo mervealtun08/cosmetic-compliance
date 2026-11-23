@@ -1,0 +1,47 @@
+{
+  "rule_id": "EU-IV-150",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "150",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Aluminium, zinc, magnesium and calcium stearates",
+    "inci": [
+      "Aluminum stearate Zinc stearate Magnesium stearate Calcium stearate"
+    ],
+    "cas": [
+      "7047-84-9",
+      "557-05-1",
+      "557-04-0"
+    ],
+    "ec": [
+      "230-325-5",
+      "209-151-9",
+      "209-150-3",
+      "216-472-8"
+    ],
+    "colour": "white"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {},
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 150",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "150 | Aluminium, zinc, magnesium and calcium stearates | Aluminum stearate Zinc stearate Magnesium stearate Calcium stearate | 7047-84-9 557-05-1 557-04-0 216-472-8 | 230-325-5 209-151-9 209-150-3 216-472-8 | White |  |  |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: CI numarasi yok (c sutununda ad var)."
+}

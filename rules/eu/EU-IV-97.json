@@ -1,0 +1,42 @@
+{
+  "rule_id": "EU-IV-97",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "97",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Bisbenzimidazo[2,1-b:2',1'-i]benzo[lmn][3,8]phenanthroline-8,17-dione",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "colour_index": "71105",
+    "colour": "orange"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ],
+    "excluded_product_types": [
+      "mucous_membrane_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Not to be used in products applied on mucous membranes"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 97",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "97 | Bisbenzimidazo[2,1-b:2',1'-i]benzo[lmn][3,8]phenanthroline-8,17-dione | 71105 |  |  | Orange | Not to be used in products applied on mucous membranes |  |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1)."
+}

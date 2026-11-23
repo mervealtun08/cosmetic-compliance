@@ -1,0 +1,42 @@
+{
+  "rule_id": "EU-IV-34",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "34",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Disodium 7-hydroxy-8-(phenylazo)naphthalene-1,3-disulphonate",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "colour_index": "16230",
+    "colour": "orange"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ],
+    "excluded_product_types": [
+      "mucous_membrane_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Not to be used in products applied on mucous membranes"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 34",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "34 | Disodium 7-hydroxy-8-(phenylazo)naphthalene-1,3-disulphonate | 16230 |  |  | Orange | Not to be used in products applied on mucous membranes |  |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1)."
+}

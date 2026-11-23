@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-IV-67",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "67",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "4-[(4-Amino-m-tolyl)(4-imino-3-methylcyclohexa-2,5-dien-1-ylidene)methyl]-o-toluidine monohydrochloride",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "colour_index": "42520",
+    "colour": "violet"
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Rinse-off products",
+    "max_concentration": "5ppm"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 67",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "67 | 4-[(4-Amino-m-tolyl)(4-imino-3-methylcyclohexa-2,5-dien-1-ylidene)methyl]-o-toluidine monohydrochloride | 42520 |  |  | Violet | Rinse-off products | 5ppm |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: sinir degeri yapilandirilmadi (h)."
+}

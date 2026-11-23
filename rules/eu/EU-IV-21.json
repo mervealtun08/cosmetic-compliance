@@ -1,0 +1,42 @@
+{
+  "rule_id": "EU-IV-21",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "21",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Sodium 4-[(2-hydroxy-1-naphthyl)azo]benzenesulphonate and its insoluble barium, strontium and zirconium lakes, salts and pigments",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "colour_index": "15510",
+    "colour": "orange"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ],
+    "excluded_product_types": [
+      "eye_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Not to be used in eye products"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 21",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "21 | Sodium 4-[(2-hydroxy-1-naphthyl)azo]benzenesulphonate and its insoluble barium, strontium and zirconium lakes, salts and pigments | 15510 |  |  | Orange | Not to be used in eye products |  |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1)."
+}

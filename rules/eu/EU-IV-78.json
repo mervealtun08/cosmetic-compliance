@@ -1,0 +1,43 @@
+{
+  "rule_id": "EU-IV-78",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "78",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Dipotassium 3,6-dichloro-2-(2,4,5,7-tetrabromo-6-oxido-3-oxoxanthen-9-yl)benzoate",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "colour_index": "45405",
+    "colour": "red"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ],
+    "excluded_product_types": [
+      "eye_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Not to be used in eye products",
+    "other": "Not more than 1 % 2-(6-hydroxy-3-oxo-3Η xanthen-9-yl) benzoic acid and 2 % 2-(bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl) benzoic acid"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 78",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "78 | Dipotassium 3,6-dichloro-2-(2,4,5,7-tetrabromo-6-oxido-3-oxoxanthen-9-yl)benzoate | 45405 |  |  | Red | Not to be used in eye products |  | Not more than 1 % 2-(6-hydroxy-3-oxo-3Η xanthen-9-yl) benzoic acid and 2 % 2-(bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl) benzoic acid | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: diger kosul var (i)."
+}

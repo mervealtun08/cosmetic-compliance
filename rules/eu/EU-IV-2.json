@@ -1,0 +1,42 @@
+{
+  "rule_id": "EU-IV-2",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "2",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Trisodium tris[5,6-dihydro-5-(hydroxyimino)-6-oxonaphthalene-2-sulphonato(2-)-N5,O6]ferrate(3-)",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "colour_index": "10020",
+    "colour": "green"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ],
+    "excluded_product_types": [
+      "mucous_membrane_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Not to be used in products applied on mucous membranes"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 2",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "2 | Trisodium tris[5,6-dihydro-5-(hydroxyimino)-6-oxonaphthalene-2-sulphonato(2-)-N5,O6]ferrate(3-) | 10020 |  |  | Green | Not to be used in products applied on mucous membranes |  |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1)."
+}

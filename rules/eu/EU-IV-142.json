@@ -1,0 +1,44 @@
+{
+  "rule_id": "EU-IV-142",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "142",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Silver (powder) [100 nm < particle diameter < 1 mm]",
+    "inci": null,
+    "cas": [
+      "7440-22-4"
+    ],
+    "ec": [
+      "231-131-3"
+    ],
+    "colour_index": "77820",
+    "colour": "white"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Lip products (b) Eye shadow",
+    "max_concentration": "For (a) and (b): 0,2 %"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 142",
+    "introduced_by": "Commission Regulation (EU) 2026/78 (M53)",
+    "verbatim": "142 | Silver (powder) [100 nm < particle diameter < 1 mm] | 77820 | 7440-22-4 | 231-131-3 | White | (a) Lip products (b) Eye shadow | For (a) and (b): 0,2 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: urun tipi ifadesi taninmadi: '(a) Lip products (b) Eye shadow'; sinir degeri yapilandirilmadi (h)."
+}

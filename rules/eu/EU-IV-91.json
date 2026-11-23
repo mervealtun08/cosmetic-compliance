@@ -1,0 +1,37 @@
+{
+  "rule_id": "EU-IV-91",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "91",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "1,4-bis(p-Tolylamino)anthraquinone",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "colour_index": "61565",
+    "colour": "green"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {},
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 91",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "91 | 1,4-bis(p-Tolylamino)anthraquinone | 61565 |  |  | Green |  |  |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1)."
+}

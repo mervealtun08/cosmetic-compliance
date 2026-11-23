@@ -1,0 +1,41 @@
+{
+  "rule_id": "EU-IV-35",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "35",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Trisodium 1-(1-naphthylazo)-2-hydroxynaphthalene-4',6,8-trisulphonate and its insoluble barium, strontium and zirconium lakes, salts and pigments",
+    "inci": null,
+    "cas": [],
+    "ec": [
+      "220-036-2"
+    ],
+    "colour_index": "16255",
+    "colour": "red"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Purity criteria as set out in Commission Directive 95/45/EC (E 124)"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 35",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "35 | Trisodium 1-(1-naphthylazo)-2-hydroxynaphthalene-4',6,8-trisulphonate and its insoluble barium, strontium and zirconium lakes, salts and pigments | 16255 |  | 220-036-2 | Red |  |  | Purity criteria as set out in Commission Directive 95/45/EC (E 124) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: diger kosul var (i)."
+}

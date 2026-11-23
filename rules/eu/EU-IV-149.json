@@ -1,0 +1,52 @@
+{
+  "rule_id": "EU-IV-149",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "149",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Anthocyanins (Cyanidin, Peonidin Malvidin Delphinidin Petunidin Pelargonidin)",
+    "inci": [
+      "Anthocyanins"
+    ],
+    "cas": [
+      "528-58-5",
+      "134-01-0",
+      "528-53-0",
+      "643-84-5",
+      "134-04-3"
+    ],
+    "ec": [
+      "208-438-6",
+      "205-125-6",
+      "211-403-8",
+      "208-437-0",
+      "205-127-7"
+    ],
+    "colour": "red"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Purity criteria as set out in Commission Directive 95/45/EC (E 163)"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 149",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "149 | Anthocyanins (Cyanidin, Peonidin Malvidin Delphinidin Petunidin Pelargonidin) | Anthocyanins | 528-58-5 134-01-0 528-53-0 643-84-5 134-04-3 | 208-438-6 205-125-6 211-403-8 208-437-0 — 205-127-7 | Red |  |  | Purity criteria as set out in Commission Directive 95/45/EC (E 163) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: CI numarasi yok (c sutununda ad var); diger kosul var (i)."
+}

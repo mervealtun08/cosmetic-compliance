@@ -30,3 +30,5 @@
 | 2026-11-24 | TR-V-3 ve TR-VI-27a düzeltildi; 2B'deki iki AB–TR farkı geri çekildi | Word'de çok satırlı hücrelerin yalnızca ilk satırı okunmuştu | MA |
 | 2026-11-24 | AB Ek V-VI, EUR-Lex HTML'inden aktarıldı (aynı 20260518 sürümü, manifestte kayıtlı) | HTML'de tablo hücreleri etiketli; 9 sütunlu tablolarda PDF'ten güvenilir | MA |
 | 2026-11-24 | AB-TR Ek V-VI karşılaştırmasında koşul metinleri değil, koşul sütunlarının dolu/boş olması karşılaştırıldı | Metinler farklı dilde; içerik karşılaştırması ayrı adımda | MA |
+| 2026-11-24 | Ek IV (AB HTML + TR .docx) tek programla aktarıldı; standart ürün tipi ifadeleri kapalı sözlüğe çevrildi | Ek IV'te ürün tipi sütunu birkaç sabit ifadeden oluşuyor | MA |
+| 2026-11-24 | Şablona rinse_off_products ve eye_products ürün tipleri eklendi | Ek IV koşulları | MA |

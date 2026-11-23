@@ -1,0 +1,42 @@
+{
+  "rule_id": "EU-IV-3",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "3",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Disodium 5,7-dinitro-8-oxidonaphthalene-2-sulphonate and its insoluble barium, strontium and zirconium lakes, salts and pigments",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "colour_index": "10316",
+    "colour": "yellow"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ],
+    "excluded_product_types": [
+      "eye_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Not to be used in eye products"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 3",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "3 | Disodium 5,7-dinitro-8-oxidonaphthalene-2-sulphonate and its insoluble barium, strontium and zirconium lakes, salts and pigments | 10316 |  |  | Yellow | Not to be used in eye products |  |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1)."
+}

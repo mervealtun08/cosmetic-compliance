@@ -259,7 +259,9 @@
         "shampoo",
         "inhalation_exposure",
         "hair_dye_products",
-        "eyelash_dye_products"
+        "eyelash_dye_products",
+        "rinse_off_products",
+        "eye_products"
       ]
     },
     "user_group": {

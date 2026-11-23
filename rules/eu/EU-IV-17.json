@@ -1,0 +1,37 @@
+{
+  "rule_id": "EU-IV-17",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "17",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Sodium 4-(2,4-dihydroxyphenylazo)benzenesulphonate",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "colour_index": "14270",
+    "colour": "orange"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {},
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 17",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "17 | Sodium 4-(2,4-dihydroxyphenylazo)benzenesulphonate | 14270 |  |  | Orange |  |  |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1)."
+}

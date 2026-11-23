@@ -1,0 +1,39 @@
+{
+  "rule_id": "EU-IV-138",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "138",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Ferric Ammonium Ferrocyanide",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "colour_index": "77510",
+    "colour": "blue"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "free from cyanide ions"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 138",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "138 | Ferric Ammonium Ferrocyanide | 77510 |  |  | Blue |  |  | free from cyanide ions | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: diger kosul var (i)."
+}

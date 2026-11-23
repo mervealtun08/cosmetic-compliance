@@ -1,0 +1,44 @@
+{
+  "rule_id": "EU-IV-148",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "148",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Beetroot red",
+    "inci": [
+      "Beetroot Red"
+    ],
+    "cas": [
+      "7659-95-2"
+    ],
+    "ec": [
+      "231-628-5"
+    ],
+    "colour": "red"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Purity criteria as set out in Commission Directive 95/45/EC (E 162)"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 148",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "148 | Beetroot red | Beetroot Red | 7659-95-2 | 231-628-5 | Red |  |  | Purity criteria as set out in Commission Directive 95/45/EC (E 162) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: CI numarasi yok (c sutununda ad var); diger kosul var (i)."
+}

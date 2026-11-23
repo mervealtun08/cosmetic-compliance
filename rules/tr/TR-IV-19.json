@@ -1,0 +1,42 @@
+{
+  "rule_id": "TR-IV-19",
+  "jurisdiction": "TR",
+  "annex": "IV",
+  "entry": "19",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Disodyum 4-hidroksi-3-[(4- sülfonatonaftil)azo]naftalen sülfonat",
+    "inci": null,
+    "cas": [],
+    "ec": [
+      "222-657-4"
+    ],
+    "colour_index": "14720",
+    "colour": "red"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "E 122(*)"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek IV, referans numarası 19",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "19 | Disodyum 4-hidroksi-3-[(4- sülfonatonaftil)azo]naftalen sülfonat | 14720 |  | 222-657-4 | Kırmızı |  |  | E 122(*) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: diger kosul var (i).",
+  "eu_counterpart": "EU-IV-19"
+}

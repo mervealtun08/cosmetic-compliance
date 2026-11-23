@@ -1,0 +1,43 @@
+{
+  "rule_id": "EU-IV-51",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "51",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "1-(4-(Phenylazo)phenylazo)-2-naphthol",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "colour_index": "26100",
+    "colour": "red"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ],
+    "excluded_product_types": [
+      "mucous_membrane_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Not to be used in products applied on mucous membranes",
+    "other": "Purity criteria: aniline ≤ 0,2 % 2-naphtol ≤ 0,2 % 4-aminoazobenzene ≤ 0,1 % 1-(phenylazo)-2-naphtol ≤ 3 % 1-[2-(phenylazo)phenylazo]-2-napthalenol ≤ 2 %"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 51",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "51 | 1-(4-(Phenylazo)phenylazo)-2-naphthol | 26100 |  |  | Red | Not to be used in products applied on mucous membranes |  | Purity criteria: aniline ≤ 0,2 % 2-naphtol ≤ 0,2 % 4-aminoazobenzene ≤ 0,1 % 1-(phenylazo)-2-naphtol ≤ 3 % 1-[2-(phenylazo)phenylazo]-2-napthalenol ≤ 2 % | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: diger kosul var (i)."
+}

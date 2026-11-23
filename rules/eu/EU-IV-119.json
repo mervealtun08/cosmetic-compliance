@@ -1,0 +1,37 @@
+{
+  "rule_id": "EU-IV-119",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "119",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Natural hydrated aluminium silicate, Al 2 O 3 .2SiO 2 .2H 2 O, containing calcium, magnesium or iron carbonates, ferric hydroxide, quartz-sand, mica, etc. as impurities",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "colour_index": "77004",
+    "colour": "white"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {},
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 119",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "119 | Natural hydrated aluminium silicate, Al 2 O 3 .2SiO 2 .2H 2 O, containing calcium, magnesium or iron carbonates, ferric hydroxide, quartz-sand, mica, etc. as impurities | 77004 |  |  | White |  |  |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1)."
+}

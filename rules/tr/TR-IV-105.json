@@ -1,0 +1,38 @@
+{
+  "rule_id": "TR-IV-105",
+  "jurisdiction": "TR",
+  "annex": "IV",
+  "entry": "105",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "29H,31H-Fitalosiyaninato (2-)-N29,N30,N31,N32 bakır",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "colour_index": "74160",
+    "colour": "blue"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {},
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek IV, referans numarası 105",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "105 | 29H,31H-Fitalosiyaninato (2-)-N29,N30,N31,N32 bakır | 74160 |  |  | Mavi |  |  |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1).",
+  "eu_counterpart": "EU-IV-105"
+}

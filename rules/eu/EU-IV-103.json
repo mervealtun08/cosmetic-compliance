@@ -1,0 +1,39 @@
+{
+  "rule_id": "EU-IV-103",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "103",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "5,12-Dihydro-2,9-dimethylquino[2,3-b]acridine-7,14-dione",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "colour_index": "73915",
+    "colour": "red"
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Rinse-off products"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 103",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "103 | 5,12-Dihydro-2,9-dimethylquino[2,3-b]acridine-7,14-dione | 73915 |  |  | Red | Rinse-off products |  |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1)."
+}

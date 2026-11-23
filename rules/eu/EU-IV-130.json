@@ -1,0 +1,39 @@
+{
+  "rule_id": "EU-IV-130",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "130",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Chromium (III) hydroxide",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "colour_index": "77289",
+    "colour": "green"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "free from chromate ion"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 130",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "130 | Chromium (III) hydroxide | 77289 |  |  | Green |  |  | free from chromate ion | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: diger kosul var (i)."
+}

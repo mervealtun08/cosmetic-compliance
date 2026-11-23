@@ -1,0 +1,47 @@
+{
+  "rule_id": "EU-IV-126",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "126",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Carbon black",
+    "inci": null,
+    "cas": [
+      "1333-86-4",
+      "7440-44-0"
+    ],
+    "ec": [
+      "215-609-9",
+      "231-153-3",
+      "931-328-0",
+      "931-334-3"
+    ],
+    "colour_index": "77266",
+    "colour": "black"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Purity > 97 %, with the following impurity profile: Ash content ≤ 0,15 %, total sulphur ≤ 0,65 %, total PAH ≤ 500 ppb and benzo(a)pyrene ≤ 5 ppb, dibenz(a,h)anthracene ≤ 5 ppb, total As ≤ 3 ppm, total Pb ≤ 10 ppm, total Hg ≤ 1 ppm."
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 126",
+    "introduced_by": "Commission Regulation (EU) 2016/1120 (M14)",
+    "verbatim": "126 | Carbon black | 77266 | 1333-86-4, 7440-44-0 | 215-609-9, 231-153-3, 931-328-0, 931-334-3 | Black |  |  | Purity > 97 %, with the following impurity profile: Ash content ≤ 0,15 %, total sulphur ≤ 0,65 %, total PAH ≤ 500 ppb and benzo(a)pyrene ≤ 5 ppb, dibenz(a,h)anthracene ≤ 5 ppb, total As ≤ 3 ppm, total Pb ≤ 10 ppm, total Hg ≤ 1 ppm. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (i)."
+}

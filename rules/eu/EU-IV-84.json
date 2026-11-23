@@ -1,0 +1,42 @@
+{
+  "rule_id": "EU-IV-84",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "84",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Sulfonated nigrosine color",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "colour_index": "50420",
+    "colour": "black"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ],
+    "excluded_product_types": [
+      "mucous_membrane_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Not to be used in products applied on mucous membranes"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 84",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "84 | Sulfonated nigrosine color | 50420 |  |  | Black | Not to be used in products applied on mucous membranes |  |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1)."
+}

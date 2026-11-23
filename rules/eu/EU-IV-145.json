@@ -1,0 +1,43 @@
+{
+  "rule_id": "EU-IV-145",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "145",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Riboflavin",
+    "inci": [
+      "Lactoflavin"
+    ],
+    "cas": [],
+    "ec": [
+      "201-507-1",
+      "204-988-6"
+    ],
+    "colour": "yellow"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Purity criteria as set out in Commission Directive 95/45/EC (E 101)"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 145",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "145 | Riboflavin | Lactoflavin |  | 201-507-1/204-988-6 | Yellow |  |  | Purity criteria as set out in Commission Directive 95/45/EC (E 101) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: CI numarasi yok (c sutununda ad var); diger kosul var (i)."
+}

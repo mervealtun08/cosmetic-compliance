@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-IV-77",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "77",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "3',6'-Dihydroxy-4',5'-dinitrospiro[isobenzofuran-1(3H),9'-[9H]xanthene]-3-one",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "colour_index": "45396",
+    "colour": "orange"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "max_concentration": "1 %, when used in lip products",
+    "other": "Only in free acid form, when used in lip products"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 77",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "77 | 3',6'-Dihydroxy-4',5'-dinitrospiro[isobenzofuran-1(3H),9'-[9H]xanthene]-3-one | 45396 |  |  | Orange |  | 1 %, when used in lip products | Only in free acid form, when used in lip products | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: sinir degeri yapilandirilmadi (h); diger kosul var (i)."
+}

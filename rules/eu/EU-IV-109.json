@@ -1,0 +1,43 @@
+{
+  "rule_id": "EU-IV-109",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "109",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Annatto",
+    "inci": null,
+    "cas": [],
+    "ec": [
+      "215-735-4",
+      "289-561-2",
+      "230-248-7"
+    ],
+    "colour_index": "75120",
+    "colour": "orange"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Purity criteria as set out in Commission Directive 95/45/EC (E 160b)"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 109",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "109 | Annatto | 75120 |  | 215-735-4/289-561-2/230-248-7 | Orange |  |  | Purity criteria as set out in Commission Directive 95/45/EC (E 160b) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: diger kosul var (i)."
+}

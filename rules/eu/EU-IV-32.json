@@ -1,0 +1,41 @@
+{
+  "rule_id": "EU-IV-32",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "32",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Disodium 6-hydroxy-5-[(2-methoxy-4-sulphonato-m-tolyl)azo]naphthalene-2-sulphonate",
+    "inci": null,
+    "cas": [],
+    "ec": [
+      "247-368-0"
+    ],
+    "colour_index": "16035",
+    "colour": "red"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Purity criteria as set out in Commission Directive 95/45/EC (E 129)"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 32",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "32 | Disodium 6-hydroxy-5-[(2-methoxy-4-sulphonato-m-tolyl)azo]naphthalene-2-sulphonate | 16035 |  | 247-368-0 | Red |  |  | Purity criteria as set out in Commission Directive 95/45/EC (E 129) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: diger kosul var (i)."
+}

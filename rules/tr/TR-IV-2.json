@@ -1,0 +1,43 @@
+{
+  "rule_id": "TR-IV-2",
+  "jurisdiction": "TR",
+  "annex": "IV",
+  "entry": "2",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Trisodyum tris[5,6-dihidro-5- (hidroksiimino)-6- oksonaftalen-2-sülfonato(2-)- N5,O6]ferrat(3-)",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "colour_index": "10020",
+    "colour": "green"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ],
+    "excluded_product_types": [
+      "mucous_membrane_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Mukoz membrana uygulanan ürünlerde kullanılmamalıdır."
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek IV, referans numarası 2",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "2 | Trisodyum tris[5,6-dihidro-5- (hidroksiimino)-6- oksonaftalen-2-sülfonato(2-)- N5,O6]ferrat(3-) | 10020 |  |  | Yeşil | Mukoz membrana uygulanan ürünlerde kullanılmamalıdır. |  |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1).",
+  "eu_counterpart": "EU-IV-2"
+}

@@ -1,0 +1,44 @@
+{
+  "rule_id": "EU-IV-151",
+  "jurisdiction": "EU",
+  "annex": "IV",
+  "entry": "151",
+  "rule_type": "permitted_with_conditions",
+  "substance": {
+    "name": "Phenol, 4,4'-(3H-2,1-benzoxathiol-3-ylidene)bis[2-bromo-3-methyl-6-(1-methylethyl)-, S,S-dioxide",
+    "inci": [
+      "Bromothymol blue"
+    ],
+    "cas": [
+      "76-59-5"
+    ],
+    "ec": [
+      "200-971-2"
+    ],
+    "colour": "blue"
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Rinse-off products"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex IV, reference number 151",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "151 | Phenol, 4,4'-(3H-2,1-benzoxathiol-3-ylidene)bis[2-bromo-3-methyl-6-(1-methylethyl)-, S,S-dioxide | Bromothymol blue | 76-59-5 | 200-971-2 | Blue | Rinse-off products |  |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: CI numarasi yok (c sutununda ad var)."
+}
