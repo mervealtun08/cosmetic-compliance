@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-215",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "215",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Ipecacuanha (Cephaelis ipecacuanha Brot. and related species) (roots, powder and galenical preparations)",
+    "inci": null,
+    "cas": [
+      "8012-96-2"
+    ],
+    "ec": [
+      "232-385-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 215 (PDF s. 43)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "215 | Ipecacuanha (Cephaelis ipecacuanha Brot. and related species) (roots, powder and galenical preparations) | 8012-96-2 | 232-385-8"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

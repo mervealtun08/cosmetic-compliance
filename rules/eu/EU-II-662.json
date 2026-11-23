@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-662",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "662",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "2,2′-Bioxirane (1,2:3,4-Diepoxybutane)",
+    "inci": null,
+    "cas": [
+      "1464-53-5"
+    ],
+    "ec": [
+      "215-979-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 662 (PDF s. 66)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "662 | 2,2′-Bioxirane (1,2:3,4-Diepoxybutane) | 1464-53-5 | 215-979-1"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

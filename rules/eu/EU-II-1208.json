@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-1208",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1208",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Creosote, if it contains > 0,005 % w/w benzo[a] pyrene",
+    "inci": null,
+    "cas": [
+      "8001-58-9"
+    ],
+    "ec": [
+      "232-287-5"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1208 (PDF s. 96)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1208 | Creosote, if it contains > 0,005 % w/w benzo[a] pyrene | 8001-58-9 | 232-287-5"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: sinir degeri."
+}

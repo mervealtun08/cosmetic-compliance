@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-143",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "143",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "1,1-Bis(dimethylaminomethyl)propyl benzoate (amydricaine, alypine) and its salts",
+    "inci": null,
+    "cas": [
+      "963-07-5"
+    ],
+    "ec": [
+      "213-512-6"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 143 (PDF s. 40)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "143 | 1,1-Bis(dimethylaminomethyl)propyl benzoate (amydricaine, alypine) and its salts | 963-07-5 | 213-512-6"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

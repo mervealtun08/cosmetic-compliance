@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-1267",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1267",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "2-Naphthalenesulfonic acid, 7-(benzoylamino)-4- hydroxy-3-[[4-[(4-sulfophenyl)azo]phenyl]azo]-, and its salts, when used as a substance in hair dye products",
+    "inci": null,
+    "cas": [
+      "2610-11-9"
+    ],
+    "ec": [
+      "220-028-9"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1267 (PDF s. 100)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1267 | 2-Naphthalenesulfonic acid, 7-(benzoylamino)-4- hydroxy-3-[[4-[(4-sulfophenyl)azo]phenyl]azo]-, and its salts, when used as a substance in hair dye products | 2610-11-9 | 220-028-9"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

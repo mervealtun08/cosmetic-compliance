@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-27",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "27",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Tuaminoheptane (INN), its isomers and salts",
+    "inci": null,
+    "cas": [
+      "123-82-0"
+    ],
+    "ec": [
+      "204-655-5"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 27 (PDF s. 36)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "27 | Tuaminoheptane (INN), its isomers and salts | 123-82-0 | 204-655-5"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

@@ -1,0 +1,37 @@
+{
+  "rule_id": "EU-II-1217",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1217",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "4,5-Diamino-1-Methylpyrazole and its HCl salt, when used as a substance in hair dye products",
+    "inci": null,
+    "cas": [
+      "20055-01-0",
+      "21616-59-1"
+    ],
+    "ec": []
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1217 (PDF s. 96)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1217 | 4,5-Diamino-1-Methylpyrazole and its HCl salt, when used as a substance in hair dye products | 20055-01-0/ 21616-59-1 | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

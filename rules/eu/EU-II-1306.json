@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-1306",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1306",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Phenothiazin-5-ium, 3,7-bis(dimethylamino)-, and its salts, when used as a substance in hair dye products",
+    "inci": null,
+    "cas": [
+      "61-73-4"
+    ],
+    "ec": [
+      "200-515-2"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1306 (PDF s. 103)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1306 | Phenothiazin-5-ium, 3,7-bis(dimethylamino)-, and its salts, when used as a substance in hair dye products | 61-73-4 | 200-515-2"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

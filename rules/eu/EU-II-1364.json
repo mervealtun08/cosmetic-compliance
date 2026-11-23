@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-1364",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1364",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "1,4-bis(p-Tolylamino)anthraquinone (Solvent Green 3; CI 61565) when used as a substance in hair dye products",
+    "inci": null,
+    "cas": [
+      "128-80-3"
+    ],
+    "ec": [
+      "204-909-5"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1364 (PDF s. 107)",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "1364 | 1,4-bis(p-Tolylamino)anthraquinone (Solvent Green 3; CI 61565) when used as a substance in hair dye products | 128-80-3 | 204-909-5"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+}

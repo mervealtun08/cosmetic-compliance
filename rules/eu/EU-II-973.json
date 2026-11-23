@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-973",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "973",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Distillates (petroleum), acid-treated light naphthenic",
+    "inci": null,
+    "cas": [
+      "64742-19-4"
+    ],
+    "ec": [
+      "265-118-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 973 (PDF s. 85)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "973 | Distillates (petroleum), acid-treated light naphthenic | 64742-19-4 | 265-118-9"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

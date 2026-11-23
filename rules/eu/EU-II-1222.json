@@ -1,0 +1,36 @@
+{
+  "rule_id": "EU-II-1222",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1222",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "5-Amino-4-Fluoro-2-Methylphenol Sulfate, when used as a substance in hair dye products",
+    "inci": null,
+    "cas": [
+      "163183-01-5"
+    ],
+    "ec": []
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1222 (PDF s. 97)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1222 | 5-Amino-4-Fluoro-2-Methylphenol Sulfate, when used as a substance in hair dye products | 163183-01-5 | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

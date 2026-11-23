@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-312",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "312",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Tellurium and its compounds",
+    "inci": null,
+    "cas": [
+      "13494-80-9"
+    ],
+    "ec": [
+      "236-813-4"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 312 (PDF s. 47)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "312 | Tellurium and its compounds | 13494-80-9 | 236-813-4"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

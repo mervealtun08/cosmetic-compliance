@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-666",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "666",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "2-Ethoxyethanol and its acetate (2-Ethoxyethyl acetate)",
+    "inci": null,
+    "cas": [
+      "110-80-5",
+      "111-15-9"
+    ],
+    "ec": [
+      "203-804-1",
+      "203-839-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 666 (PDF s. 66)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "666 | 2-Ethoxyethanol and its acetate (2-Ethoxyethyl acetate) | 110-80-5/ 111-15-9 | 203-804-1/ 203-839-2"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

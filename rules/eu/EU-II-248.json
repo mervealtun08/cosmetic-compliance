@@ -1,0 +1,36 @@
+{
+  "rule_id": "EU-II-248",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "248",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Inorganic nitrites, with the exception of sodium nitrite",
+    "inci": null,
+    "cas": [
+      "14797-65-0"
+    ],
+    "ec": []
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 248 (PDF s. 44)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "248 | Inorganic nitrites, with the exception of sodium nitrite | 14797-65-0 | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: istisna/kosul."
+}

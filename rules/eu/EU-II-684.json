@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-684",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "684",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Dinoseb, its salts and esters with the exception of those specified elsewhere in this list",
+    "inci": null,
+    "cas": [
+      "88-85-7"
+    ],
+    "ec": [
+      "201-861-7"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 684 (PDF s. 67)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "684 | Dinoseb, its salts and esters with the exception of those specified elsewhere in this list | 88-85-7 | 201-861-7"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: istisna/kosul."
+}

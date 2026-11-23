@@ -34,5 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1). ELLE KONTROL: istisna/kosul."
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1). ELLE KONTROL: istisna/kosul.",
+  "eu_counterpart": "EU-II-892"
 }

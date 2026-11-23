@@ -1,0 +1,36 @@
+{
+  "rule_id": "EU-II-1236",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1236",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "HC Yellow No 11",
+    "inci": null,
+    "cas": [
+      "73388-54-2"
+    ],
+    "ec": []
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1236 (PDF s. 97)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1236 | HC Yellow No 11 | 73388-54-2 | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

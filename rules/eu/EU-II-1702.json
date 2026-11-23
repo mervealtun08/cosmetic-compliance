@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-1702",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1702",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "4,4’-sulphonyldiphenol; bisphenol S",
+    "inci": null,
+    "cas": [
+      "80-09-1"
+    ],
+    "ec": [
+      "201-250-5"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1702 (PDF s. 135)",
+    "introduced_by": "Commission Regulation (EU) 2023/1490 (M48)",
+    "verbatim": "1702 | 4,4’-sulphonyldiphenol; bisphenol S | 80-09-1 | 201-250-5"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+}

@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-1161",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1161",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "N,N,N′,N′-Tetramethyl-4,4′-methylenedianiline",
+    "inci": null,
+    "cas": [
+      "101-61-1"
+    ],
+    "ec": [
+      "202-959-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1161 (PDF s. 93)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1161 | N,N,N′,N′-Tetramethyl-4,4′-methylenedianiline | 101-61-1 | 202-959-2"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

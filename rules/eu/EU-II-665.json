@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-665",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "665",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "2-Methoxyethanol and its acetate (2-Methoxyethyl acetate)",
+    "inci": null,
+    "cas": [
+      "109-86-4",
+      "110-49-6"
+    ],
+    "ec": [
+      "203-713-7",
+      "203-772-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 665 (PDF s. 66)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "665 | 2-Methoxyethanol and its acetate (2-Methoxyethyl acetate) | 109-86-4/ 110-49-6 | 203-713-7/ 203-772-9"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

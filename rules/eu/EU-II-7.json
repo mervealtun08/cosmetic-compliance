@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-7",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "7",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Aminocaproic acid (INN) and its salts",
+    "inci": null,
+    "cas": [
+      "60-32-2"
+    ],
+    "ec": [
+      "200-469-3"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 7 (PDF s. 35)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "7 | Aminocaproic acid (INN) and its salts | 60-32-2 | 200-469-3"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

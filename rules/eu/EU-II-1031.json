@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-1031",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1031",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Bromoxynil (ISO) (3,5-Dibromo-4-hydroxybenzonitrile) and Bromoxynil heptanoate (ISO)",
+    "inci": null,
+    "cas": [
+      "1689-84-5",
+      "56634-95-8"
+    ],
+    "ec": [
+      "216-882-7",
+      "260-300-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1031 (PDF s. 87)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1031 | Bromoxynil (ISO) (3,5-Dibromo-4-hydroxybenzonitrile) and Bromoxynil heptanoate (ISO) | 1689-84-5/ 56634-95-8 | 216-882-7/ 260-300-4"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

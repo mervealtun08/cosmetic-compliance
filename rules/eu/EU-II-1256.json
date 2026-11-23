@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-1256",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1256",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "N-Methyl-1,4-diaminoanthraquinone, reaction products with epichlorohydrin and monoethanolamine (HC Blue No. 4) and its salts, when used as a substance in hair dye products",
+    "inci": null,
+    "cas": [
+      "158571-57-4"
+    ],
+    "ec": [],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1256 (PDF s. 99)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1256 | N-Methyl-1,4-diaminoanthraquinone, reaction products with epichlorohydrin and monoethanolamine (HC Blue No. 4) and its salts, when used as a substance in hair dye products | 158571-57-4 | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

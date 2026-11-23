@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-192",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "192",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Furfuryltrimethylammonium salts, e. g. furtrethonium iodide (INN)",
+    "inci": null,
+    "cas": [
+      "541-64-0"
+    ],
+    "ec": [
+      "208-789-5"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 192 (PDF s. 42)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "192 | Furfuryltrimethylammonium salts, e. g. furtrethonium iodide (INN) | 541-64-0 | 208-789-5"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-850",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "850",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Hydrocarbons, C , dearomatised, if they 27-42 contain > 3 % w/w DMSO extract",
+    "inci": null,
+    "cas": [
+      "97862-81-2"
+    ],
+    "ec": [
+      "308-131-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 850 (PDF s. 77)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "850 | Hydrocarbons, C , dearomatised, if they 27-42 contain > 3 % w/w DMSO extract | 97862-81-2 | 308-131-8"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: sinir degeri."
+}

@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-1339",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1339",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "1,4-Dihydroxybenzene (Hydroquinone), with the exception of entry 14 in Annex III",
+    "inci": null,
+    "cas": [
+      "123-31-9"
+    ],
+    "ec": [
+      "204-617-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1339 (PDF s. 105)",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "1339 | 1,4-Dihydroxybenzene (Hydroquinone), with the exception of entry 14 in Annex III | 123-31-9 | 204-617-8"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: istisna/kosul."
+}

@@ -1,0 +1,41 @@
+{
+  "rule_id": "EU-II-1275",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1275",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Phenoxazin-5-ium, 3,7-bis(diethylamino)-, and its salts, when used as a substance in hair dye products",
+    "inci": null,
+    "cas": [
+      "47367-75-9",
+      "33203-82-6"
+    ],
+    "ec": [
+      "251-403-5"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1275 (PDF s. 100)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1275 | Phenoxazin-5-ium, 3,7-bis(diethylamino)-, and its salts, when used as a substance in hair dye products | 47367-75-9/ 33203-82-6 | 251-403-5"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

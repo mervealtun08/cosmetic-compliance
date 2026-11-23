@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-1262",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1262",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "2-[(4-Chloro-2-nitrophenyl)azo]-N-(2-methoxyphenyl)-3-oxobutanamide (Pigment Yellow 73) and its salts, when used as a substance in hair dye products",
+    "inci": null,
+    "cas": [
+      "13515-40-7"
+    ],
+    "ec": [
+      "236-852-7"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1262 (PDF s. 99)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1262 | 2-[(4-Chloro-2-nitrophenyl)azo]-N-(2-methoxyphenyl)-3-oxobutanamide (Pigment Yellow 73) and its salts, when used as a substance in hair dye products | 13515-40-7 | 236-852-7"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

@@ -1,0 +1,36 @@
+{
+  "rule_id": "EU-II-725",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "725",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "o-Tolidine based dyes",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 725 (PDF s. 69)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "725 | o-Tolidine based dyes |  | 611-030-00-4"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: EC sutununda taninmayan ifade: '611-030-00-4'."
+}

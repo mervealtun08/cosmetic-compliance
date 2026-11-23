@@ -1,0 +1,42 @@
+{
+  "rule_id": "EU-II-1278",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1278",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "1-Amino-4-[[4-[(dimethylamino)methyl]phenyl] amino]anthraquinone and its salts, when used as a substance in hair dye products",
+    "inci": null,
+    "cas": [
+      "67905-56-0",
+      "12217-43-5"
+    ],
+    "ec": [
+      "267-677-4",
+      "235-398-7"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1278 (PDF s. 101)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1278 | 1-Amino-4-[[4-[(dimethylamino)methyl]phenyl] amino]anthraquinone and its salts, when used as a substance in hair dye products | 67905-56-0/ 12217-43-5 | 267-677-4/ 235-398-7"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

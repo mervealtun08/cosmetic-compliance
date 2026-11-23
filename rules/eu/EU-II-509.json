@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-509",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "509",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Gases (petroleum), C catalytic reformer 6-8 recycle, if they contain > 0,1 % w/w Butadiene",
+    "inci": null,
+    "cas": [
+      "68477-80-5"
+    ],
+    "ec": [
+      "270-761-3"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 509 (PDF s. 57)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "509 | Gases (petroleum), C catalytic reformer 6-8 recycle, if they contain > 0,1 % w/w Butadiene | 68477-80-5 | 270-761-3"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: sinir degeri."
+}

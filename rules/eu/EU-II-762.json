@@ -1,0 +1,36 @@
+{
+  "rule_id": "EU-II-762",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "762",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Asbestos",
+    "inci": null,
+    "cas": [
+      "12001-28-4"
+    ],
+    "ec": []
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 762 (PDF s. 70)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "762 | Asbestos | 12001-28-4 | 650-013-00-6"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: EC sutununda taninmayan ifade: '650-013-00-6'."
+}

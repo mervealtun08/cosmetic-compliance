@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-1332",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1332",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "2-(6-Hydroxy-3-oxo-(3H)xanthen-9-yl)benzoic acid; Fluorescein and its disodium salt (Acid Yellow 73 sodium salt; CI 45350) when used as a substance in hair dye products",
+    "inci": null,
+    "cas": [
+      "2321-07-5",
+      "518-47-8"
+    ],
+    "ec": [
+      "219-031-8",
+      "208-253-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1332 (PDF s. 105)",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "1332 | 2-(6-Hydroxy-3-oxo-(3H)xanthen-9-yl)benzoic acid; Fluorescein and its disodium salt (Acid Yellow 73 sodium salt; CI 45350) when used as a substance in hair dye products | 2321-07-5 / 518-47-8 (Na) | 219-031-8 / 208-253-0 (Na)"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+}

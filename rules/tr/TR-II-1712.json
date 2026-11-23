@@ -32,5 +32,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1). ELLE KONTROL: CAS ve EC sutunlari yer degistirmis olabilir: CAS='607-285-6', EC='239110-15-7'."
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1). ELLE KONTROL: CAS ve EC sutunlari yer degistirmis olabilir: CAS='607-285-6', EC='239110-15-7'.",
+  "eu_counterpart": "EU-II-1712"
 }

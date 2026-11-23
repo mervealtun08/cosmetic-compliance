@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-869",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "869",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Gas oils (petroleum), acid-treated, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
+    "inci": null,
+    "cas": [
+      "64742-12-7"
+    ],
+    "ec": [
+      "265-112-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 869 (PDF s. 78)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "869 | Gas oils (petroleum), acid-treated, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen | 64742-12-7 | 265-112-6"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: istisna/kosul."
+}

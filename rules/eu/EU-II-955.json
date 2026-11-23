@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-955",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "955",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Residues (petroleum), steam-cracked, resinous",
+    "inci": null,
+    "cas": [
+      "68955-36-2"
+    ],
+    "ec": [
+      "273-272-3"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 955 (PDF s. 84)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "955 | Residues (petroleum), steam-cracked, resinous | 68955-36-2 | 273-272-3"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

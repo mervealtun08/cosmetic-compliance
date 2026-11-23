@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-75",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "75",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Cephaeline and its salts",
+    "inci": null,
+    "cas": [
+      "483-17-0"
+    ],
+    "ec": [
+      "207-591-6"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 75 (PDF s. 37)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "75 | Cephaeline and its salts | 483-17-0 | 207-591-6"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

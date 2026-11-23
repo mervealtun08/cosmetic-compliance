@@ -1,0 +1,37 @@
+{
+  "rule_id": "EU-II-374",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "374",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Phytolacca spp. and their preparations",
+    "inci": null,
+    "cas": [
+      "65497-07-6",
+      "60820-94-2"
+    ],
+    "ec": []
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 374 (PDF s. 49)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "374 | Phytolacca spp. and their preparations | 65497-07-6/ 60820-94-2 | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

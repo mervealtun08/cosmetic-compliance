@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-543",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "543",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Tail gas (petroleum), saturate gas recovery plant, C -rich, if it contains > 0,1 % w/w Butadiene 1-2",
+    "inci": null,
+    "cas": [
+      "68478-33-1"
+    ],
+    "ec": [
+      "270-814-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 543 (PDF s. 59)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "543 | Tail gas (petroleum), saturate gas recovery plant, C -rich, if it contains > 0,1 % w/w Butadiene 1-2 | 68478-33-1 | 270-814-0"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: sinir degeri."
+}

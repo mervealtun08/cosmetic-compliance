@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-318",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "318",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Thevetia neriifolia Juss., glycoside extract",
+    "inci": null,
+    "cas": [
+      "90147-54-9"
+    ],
+    "ec": [
+      "290-446-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 318 (PDF s. 47)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "318 | Thevetia neriifolia Juss., glycoside extract | 90147-54-9 | 290-446-4"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

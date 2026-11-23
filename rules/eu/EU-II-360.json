@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-360",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "360",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Safrole except for normal content in the natural essences used and provided the concentration does not exceed: 100 ppm in the finished product, 50 ppm in products for dental and oral hygiene, and provided that Safrole is not present in toothpastes intended specifically for children",
+    "inci": null,
+    "cas": [
+      "94-59-7"
+    ],
+    "ec": [
+      "202-345-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 360 (PDF s. 49)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "360 | Safrole except for normal content in the natural essences used and provided the concentration does not exceed: 100 ppm in the finished product, 50 ppm in products for dental and oral hygiene, and provided that Safrole is not present in toothpastes intended specifically for children | 94-59-7 | 202-345-4"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: istisna/kosul; sinir degeri."
+}

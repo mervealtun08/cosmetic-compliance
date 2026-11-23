@@ -1,0 +1,43 @@
+{
+  "rule_id": "EU-II-1435",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1435",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Nickel difluoride [1] Nickel dibromide [2] Nickel diiodide [3] Nickel potassium fluoride [4]",
+    "inci": null,
+    "cas": [
+      "10028-18-9",
+      "13462-88-9",
+      "13462-90-3",
+      "11132-10-8"
+    ],
+    "ec": [
+      "233-071-3",
+      "236-665-0",
+      "236-666-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1435 (PDF s. 113)",
+    "introduced_by": "Commission Regulation (EU) 2019/831 (M32)",
+    "verbatim": "1435 | Nickel difluoride [1] Nickel dibromide [2] Nickel diiodide [3] Nickel potassium fluoride [4] | 10028-18-9 [1] 13462-88-9 [2] 13462-90-3 [3] 11132-10-8 [4] | 233-071-3 [1] 236-665-0 [2] 236-666-6 [3] — [4]"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+}

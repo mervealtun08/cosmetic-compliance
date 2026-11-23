@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-962",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "962",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Fuel oil, heavy, high-sulfur",
+    "inci": null,
+    "cas": [
+      "92045-14-2"
+    ],
+    "ec": [
+      "295-396-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 962 (PDF s. 84)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "962 | Fuel oil, heavy, high-sulfur | 92045-14-2 | 295-396-7"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

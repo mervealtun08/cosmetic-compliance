@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-1538",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1538",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Reaction mass of: 2,2′-[(3,3′-dichloro[1,1′- biphenyl]-4,4′-diyl)bis(azo)]bis[ N-(2,4-dimethylphenyl)]-3-oxo-butanamide; 2-[[3,3′-dichloro-4′- [[1[[(2,4-dimethylphenyl)amino]carbonyl]-2- oxopropyl]azo][1,1 ′-biphenyl]-4-yl]azo]- N-(2- methylphenyl)-3-oxo-butanamide; 2-[[3,3′- dichloro-4′-[[1[[(2,4-dimethylphenyl)amino] carbonyl]-2-oxopropyl]azo][1,1 ′- biphenyl]-4-yl] azo]-N-(2-carboxylphenyl)-3- oxo-butanamide",
+    "inci": null,
+    "cas": [],
+    "ec": [
+      "434-330-5"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1538 (PDF s. 120)",
+    "introduced_by": "Commission Regulation (EU) 2019/831 (M32)",
+    "verbatim": "1538 | Reaction mass of: 2,2′-[(3,3′-dichloro[1,1′- biphenyl]-4,4′-diyl)bis(azo)]bis[ N-(2,4-dimethylphenyl)]-3-oxo-butanamide; 2-[[3,3′-dichloro-4′- [[1[[(2,4-dimethylphenyl)amino]carbonyl]-2- oxopropyl]azo][1,1 ′-biphenyl]-4-yl]azo]- N-(2- methylphenyl)-3-oxo-butanamide; 2-[[3,3′- dichloro-4′-[[1[[(2,4-dimethylphenyl)amino] carbonyl]-2-oxopropyl]azo][1,1 ′- biphenyl]-4-yl] azo]-N-(2-carboxylphenyl)-3- oxo-butanamide |  | 434-330-5"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+}

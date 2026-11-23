@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-1150",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1150",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Oxiranemethanol, 4-methylbenzene-sulfonate, (S)-",
+    "inci": null,
+    "cas": [
+      "70987-78-9"
+    ],
+    "ec": [
+      "417-210-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1150 (PDF s. 93)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1150 | Oxiranemethanol, 4-methylbenzene-sulfonate, (S)- | 70987-78-9 | 417-210-7"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-1656",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1656",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Dibutylbis(pentane-2,4- dionato-O,O')tin",
+    "inci": null,
+    "cas": [
+      "22673-19-4"
+    ],
+    "ec": [
+      "245-152-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1656 (PDF s. 133)",
+    "introduced_by": "Commission Regulation (EU) 2021/850 (M40)",
+    "verbatim": "1656 | Dibutylbis(pentane-2,4- dionato-O,O')tin | 22673-19-4 | 245-152-0"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+}

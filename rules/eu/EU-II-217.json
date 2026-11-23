@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-217",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "217",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "α-Santonin [(3S,5aR,9bS)-3,3a,4,5,5a,9b- hexahydro-3,5a,9-trimethylnaphto [1,2-b] furan- 2,8-dione]",
+    "inci": null,
+    "cas": [
+      "481-06-1"
+    ],
+    "ec": [
+      "207-560-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 217 (PDF s. 43)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "217 | α-Santonin [(3S,5aR,9bS)-3,3a,4,5,5a,9b- hexahydro-3,5a,9-trimethylnaphto [1,2-b] furan- 2,8-dione] | 481-06-1 | 207-560-7"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-742",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "742",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Thioacetamide",
+    "inci": null,
+    "cas": [
+      "62-55-5"
+    ],
+    "ec": [
+      "200-541-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 742 (PDF s. 69)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "742 | Thioacetamide | 62-55-5 | 200-541-4"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

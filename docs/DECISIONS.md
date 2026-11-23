@@ -17,3 +17,7 @@
 | 2026-11-20 | Kural şablonu v0.1 (schema/rule.schema.json, JSON Schema Draft 2020-12) | Formdaki JSON Schema doğrulama taahhüdü; 13 pilot kuraldan çıkarıldı | MA |
 | 2026-11-20 | Ürün tipleri, kullanıcı grupları ve hesap bazları kapalı sözlük (enum); yeni değer önce şablona eklenir | Sistemin anlamadığı koşulun sessizce geçmemesi | MA |
 | 2026-11-20 | Her kural ekleme/değişikliğinden sonra validate_rules.py çalıştırılır; hata 0 olmadan commit yapılmaz | Kalite kontrolü | MA |
+| 2026-11-20 | TR Ek II, import_tr_annex_ii.py ile .docx'ten otomatik aktarıldı (1690 giriş) | Elle aktarım yerine tekrarlanabilir program | MA |
+| 2026-11-20 | Şablona hair_dye_products ve eyelash_dye_products ürün tipleri eklendi | Ek II'de ~150 satır yalnızca saç/kirpik boyasında yasak | MA |
+| 2026-11-20 | Otomatik aktarılan kurallar status: draft; şüpheliler notes alanında "ELLE KONTROL" ve raporda listeli | Otomatik aktarım ≠ doğrulanmış | MA |
+| 2026-11-20 | Otomatik aktarım doğruluğu rastgele örneklemle (seed 2026, n=20) ölçülür | Hakem için tekrarlanabilir doğrulama | MA |

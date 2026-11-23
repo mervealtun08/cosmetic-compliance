@@ -1,0 +1,46 @@
+{
+  "rule_id": "EU-II-151",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "151",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Dinitrophenol isomers",
+    "inci": null,
+    "cas": [
+      "51-28-5",
+      "329-71-5",
+      "573-56-8",
+      "25550-58-7"
+    ],
+    "ec": [
+      "200-087-7",
+      "206-348-1",
+      "209-357-9",
+      "247-096-2"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 151 (PDF s. 40)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "151 | Dinitrophenol isomers | 51-28-5/329- 71-5/573-56- 8/25550-58-7 | 200-087-7/ 206-348-1/ 209-357-9/ 247-096-2"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

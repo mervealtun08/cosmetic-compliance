@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-211",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "211",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Hyoscyamus niger L. (leaves, seeds, powder and galenical preparations)",
+    "inci": null,
+    "cas": [
+      "84603-65-6"
+    ],
+    "ec": [
+      "283-265-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 211 (PDF s. 43)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "211 | Hyoscyamus niger L. (leaves, seeds, powder and galenical preparations) | 84603-65-6 | 283-265-7"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

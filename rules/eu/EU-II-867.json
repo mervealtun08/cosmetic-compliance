@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-867",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "867",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Gas oils (petroleum), solvent-refined, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
+    "inci": null,
+    "cas": [
+      "64741-90-8"
+    ],
+    "ec": [
+      "265-092-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 867 (PDF s. 78)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "867 | Gas oils (petroleum), solvent-refined, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen | 64741-90-8 | 265-092-9"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: istisna/kosul."
+}

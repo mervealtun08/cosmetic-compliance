@@ -1,0 +1,36 @@
+{
+  "rule_id": "EU-II-117",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "117",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "O,O'-Diacetyl-N-allyl-N-normorphine",
+    "inci": null,
+    "cas": [
+      "2748-74-5"
+    ],
+    "ec": []
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 117 (PDF s. 39)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "117 | O,O'-Diacetyl-N-allyl-N-normorphine | 2748-74-5 | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

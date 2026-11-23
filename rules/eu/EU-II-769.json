@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-769",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "769",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Distillates (petroleum), solvent-refined light naphthenic, if they contain > 3 % w/w DMSO extract",
+    "inci": null,
+    "cas": [
+      "64741-97-5"
+    ],
+    "ec": [
+      "265-098-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 769 (PDF s. 71)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "769 | Distillates (petroleum), solvent-refined light naphthenic, if they contain > 3 % w/w DMSO extract | 64741-97-5 | 265-098-1"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: sinir degeri."
+}

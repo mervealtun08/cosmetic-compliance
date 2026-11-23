@@ -1,0 +1,36 @@
+{
+  "rule_id": "EU-II-1693",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1693",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Triticonazole (ISO); (RS)-(E)-5-(4-chlorobenzylidene)-2,2-dimethyl-1-(1H-1,2,4-triazol-1- methyl)cyclopentanol",
+    "inci": null,
+    "cas": [
+      "138182-18-0"
+    ],
+    "ec": []
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1693 (PDF s. 135)",
+    "introduced_by": "Commission Regulation (EU) 2022/1531 (M46)",
+    "verbatim": "1693 | Triticonazole (ISO); (RS)-(E)-5-(4-chlorobenzylidene)-2,2-dimethyl-1-(1H-1,2,4-triazol-1- methyl)cyclopentanol | 138182-18-0 | -"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+}

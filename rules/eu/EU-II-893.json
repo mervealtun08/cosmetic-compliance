@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-893",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "893",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Lubricating greases, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
+    "inci": null,
+    "cas": [
+      "74869-21-9"
+    ],
+    "ec": [
+      "278-011-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 893 (PDF s. 80)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "893 | Lubricating greases, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen | 74869-21-9 | 278-011-7"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: istisna/kosul."
+}

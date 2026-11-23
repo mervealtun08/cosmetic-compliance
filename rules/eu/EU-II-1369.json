@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-1369",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1369",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Polychloro copper phthalocyanine (Pigment Green 7; CI 74260) when used as a substance in hair dye products",
+    "inci": null,
+    "cas": [
+      "1328-53-6"
+    ],
+    "ec": [
+      "215-524-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1369 (PDF s. 108)",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "1369 | Polychloro copper phthalocyanine (Pigment Green 7; CI 74260) when used as a substance in hair dye products | 1328-53-6 | 215-524-7"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+}

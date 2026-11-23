@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-1178",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1178",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Propargite (ISO)",
+    "inci": null,
+    "cas": [
+      "2312-35-8"
+    ],
+    "ec": [
+      "219-006-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1178 (PDF s. 94)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1178 | Propargite (ISO) | 2312-35-8 | 219-006-1"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

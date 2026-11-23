@@ -1,0 +1,42 @@
+{
+  "rule_id": "EU-II-1459",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1459",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Nickel dichlorate [1] Nickel dibromate [2] Ethyl hydrogen sulfate, nickel(II) salt [3]",
+    "inci": null,
+    "cas": [
+      "67952-43-6",
+      "14550-87-9",
+      "71720-48-4"
+    ],
+    "ec": [
+      "267-897-0",
+      "238-596-1",
+      "275-897-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1459 (PDF s. 114)",
+    "introduced_by": "Commission Regulation (EU) 2019/831 (M32)",
+    "verbatim": "1459 | Nickel dichlorate [1] Nickel dibromate [2] Ethyl hydrogen sulfate, nickel(II) salt [3] | 67952-43-6 [1] 14550-87-9 [2] 71720-48-4 [3] | 267-897-0 [1] 238-596-1 [2] 275-897-7 [3]"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+}

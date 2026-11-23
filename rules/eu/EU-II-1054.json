@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-1054",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1054",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "5-Ethoxy-3-trichloromethyl-1,2,4-thiadiazole (Etridiazole - ISO)",
+    "inci": null,
+    "cas": [
+      "2593-15-9"
+    ],
+    "ec": [
+      "219-991-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1054 (PDF s. 88)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1054 | 5-Ethoxy-3-trichloromethyl-1,2,4-thiadiazole (Etridiazole - ISO) | 2593-15-9 | 219-991-8"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-1240",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1240",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Tetrahydro-6-nitroquinoxaline and its salts",
+    "inci": null,
+    "cas": [
+      "158006-54-3",
+      "41959-35-7",
+      "73855-45-5"
+    ],
+    "ec": [],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1240 (PDF s. 98)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1240 | Tetrahydro-6-nitroquinoxaline and its salts | 158006-54-3/ 41959-35-7/ 73855-45-5 | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

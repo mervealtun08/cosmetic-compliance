@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-1593",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1593",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "2,3-Epoxypropyl methacrylate; glycidyl methacrylate",
+    "inci": null,
+    "cas": [
+      "106-91-2"
+    ],
+    "ec": [
+      "203-441-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1593 (PDF s. 129)",
+    "introduced_by": "Commission Regulation (EU) 2019/831 (M32)",
+    "verbatim": "1593 | 2,3-Epoxypropyl methacrylate; glycidyl methacrylate | 106-91-2 | 203-441-9"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+}

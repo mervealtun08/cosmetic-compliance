@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-200",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "200",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Hydrazides and their salts e.g. Isoniazid (INN)",
+    "inci": null,
+    "cas": [
+      "54-85-3"
+    ],
+    "ec": [
+      "200-214-6"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 200 (PDF s. 42)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "200 | Hydrazides and their salts e.g. Isoniazid (INN) | 54-85-3 | 200-214-6"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

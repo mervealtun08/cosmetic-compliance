@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-1661",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1661",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Dibenzo[def,p]chrysene; dibenzo[a,l]pyrene",
+    "inci": null,
+    "cas": [
+      "191-30-0"
+    ],
+    "ec": [
+      "205-886-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1661 (PDF s. 133)",
+    "introduced_by": "Commission Regulation (EU) 2021/1902 (M42)",
+    "verbatim": "1661 | Dibenzo[def,p]chrysene; dibenzo[a,l]pyrene | 191-30-0 | 205-886-4"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+}

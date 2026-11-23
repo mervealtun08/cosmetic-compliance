@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-656",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "656",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "(Epoxyethyl)benzene (Styrene oxide)",
+    "inci": null,
+    "cas": [
+      "96-09-3"
+    ],
+    "ec": [
+      "202-476-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 656 (PDF s. 66)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "656 | (Epoxyethyl)benzene (Styrene oxide) | 96-09-3 | 202-476-7"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

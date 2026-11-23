@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-634",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "634",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Aromatic hydrocarbons, C , polycyclic, 20-28 mixed coal-tar pitch-polyethylene pyrolysis- derived, if they contain > 0,005 % w/w benzo[a] pyrene",
+    "inci": null,
+    "cas": [
+      "101794-75-6"
+    ],
+    "ec": [
+      "309-957-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 634 (PDF s. 65)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "634 | Aromatic hydrocarbons, C , polycyclic, 20-28 mixed coal-tar pitch-polyethylene pyrolysis- derived, if they contain > 0,005 % w/w benzo[a] pyrene | 101794-75-6 | 309-957-1"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: sinir degeri."
+}

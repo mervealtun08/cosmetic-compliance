@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-140",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "140",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Captodiame (INN)",
+    "inci": null,
+    "cas": [
+      "486-17-9"
+    ],
+    "ec": [
+      "207-629-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 140 (PDF s. 40)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "140 | Captodiame (INN) | 486-17-9 | 207-629-1"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

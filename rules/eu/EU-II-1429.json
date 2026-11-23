@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-1429",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1429",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Nickel di(acetate) [1] Nickel acetate [2]",
+    "inci": null,
+    "cas": [
+      "373-02-4",
+      "14998-37-9"
+    ],
+    "ec": [
+      "206-761-7",
+      "239-086-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1429 (PDF s. 112)",
+    "introduced_by": "Commission Regulation (EU) 2019/831 (M32)",
+    "verbatim": "1429 | Nickel di(acetate) [1] Nickel acetate [2] | 373-02-4 [1] 14998-37-9 [2] | 206-761-7 [1] 239-086-1 [2]"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+}

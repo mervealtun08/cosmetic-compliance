@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-396",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "396",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Dithio-2,2-bispyridine-dioxide 1,1' (additive with trihydrated magnesium sulphate) - (pyrithione disulphide + magnesium sulphate)",
+    "inci": null,
+    "cas": [
+      "43143-11-9"
+    ],
+    "ec": [
+      "256-115-3"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 396 (PDF s. 50)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "396 | Dithio-2,2-bispyridine-dioxide 1,1' (additive with trihydrated magnesium sulphate) - (pyrithione disulphide + magnesium sulphate) | 43143-11-9 | 256-115-3"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

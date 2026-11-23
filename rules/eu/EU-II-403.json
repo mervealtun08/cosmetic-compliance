@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-403",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "403",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Strontium nitrate",
+    "inci": null,
+    "cas": [
+      "10042-76-9"
+    ],
+    "ec": [
+      "233-131-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 403 (PDF s. 51)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "403 | Strontium nitrate | 10042-76-9 | 233-131-9"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

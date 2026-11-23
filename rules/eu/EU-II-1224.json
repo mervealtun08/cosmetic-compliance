@@ -1,0 +1,36 @@
+{
+  "rule_id": "EU-II-1224",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1224",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "N,N-Dimethyl-2,6-Pyridinediamine and its HCl salt, when used as a substance in hair dye products",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1224 (PDF s. 97)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1224 | N,N-Dimethyl-2,6-Pyridinediamine and its HCl salt, when used as a substance in hair dye products | — | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

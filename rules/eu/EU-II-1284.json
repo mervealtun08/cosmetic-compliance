@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-1284",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1284",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "N-Methyl-3-nitro-p-phenylenediamine and its salts, when used as a substance in hair dye products",
+    "inci": null,
+    "cas": [
+      "2973-21-9"
+    ],
+    "ec": [
+      "221-014-5"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1284 (PDF s. 101)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1284 | N-Methyl-3-nitro-p-phenylenediamine and its salts, when used as a substance in hair dye products | 2973-21-9 | 221-014-5"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

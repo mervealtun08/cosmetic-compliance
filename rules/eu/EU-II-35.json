@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-35",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "35",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Ammi majus L. and its galenical preparations",
+    "inci": null,
+    "cas": [
+      "90320-46-0"
+    ],
+    "ec": [
+      "291-072-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 35 (PDF s. 36)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "35 | Ammi majus L. and its galenical preparations | 90320-46-0 | 291-072-4"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

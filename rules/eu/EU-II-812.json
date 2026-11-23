@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-812",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "812",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Distillates (petroleum), dewaxed light paraffinic, hydrotreated, if they contain > 3 % w/w DMSO extract",
+    "inci": null,
+    "cas": [
+      "91995-40-3"
+    ],
+    "ec": [
+      "295-301-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 812 (PDF s. 74)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "812 | Distillates (petroleum), dewaxed light paraffinic, hydrotreated, if they contain > 3 % w/w DMSO extract | 91995-40-3 | 295-301-9"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: sinir degeri."
+}

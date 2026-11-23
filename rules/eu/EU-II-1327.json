@@ -1,0 +1,39 @@
+{
+  "rule_id": "EU-II-1327",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1327",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "3-[[4-[Ethyl(2-Hydroxyethyl)Amino]-2-Nitrophenyl]Amino]-1,2-Propanediol and its salts, when used as a substance in hair dye products",
+    "inci": null,
+    "cas": [
+      "114087-41-1",
+      "114087-42-2"
+    ],
+    "ec": [],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1327 (PDF s. 104)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1327 | 3-[[4-[Ethyl(2-Hydroxyethyl)Amino]-2-Nitrophenyl]Amino]-1,2-Propanediol and its salts, when used as a substance in hair dye products | 114087-41-1/ 114087-42-2 | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

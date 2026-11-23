@@ -1,0 +1,36 @@
+{
+  "rule_id": "EU-II-755",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "755",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "(+/–)-Tetrahydrofurfuryl –(R)-2-[4-(6-chloroquinoxalin-2-yloxy)phenyloxy]propionate",
+    "inci": null,
+    "cas": [
+      "119738-06-6"
+    ],
+    "ec": []
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 755 (PDF s. 70)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "755 | (+/–)-Tetrahydrofurfuryl –(R)-2-[4-(6-chloroquinoxalin-2-yloxy)phenyloxy]propionate | 119738-06-6 | 607-373-00-4"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: EC sutununda taninmayan ifade: '607-373-00-4'."
+}

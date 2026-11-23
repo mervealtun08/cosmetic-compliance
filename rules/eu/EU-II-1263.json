@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-1263",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1263",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "2,2'-[(3,3'-Dichloro[1,1'-biphenyl]-4,4'-diyl)bis (azo)]bis[3-oxo-N-phenylbutanamide] (Pigment Yellow 12) and its salts, when used as a substance in hair dye products",
+    "inci": null,
+    "cas": [
+      "6358-85-6"
+    ],
+    "ec": [
+      "228-787-8"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1263 (PDF s. 99)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1263 | 2,2'-[(3,3'-Dichloro[1,1'-biphenyl]-4,4'-diyl)bis (azo)]bis[3-oxo-N-phenylbutanamide] (Pigment Yellow 12) and its salts, when used as a substance in hair dye products | 6358-85-6 | 228-787-8"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

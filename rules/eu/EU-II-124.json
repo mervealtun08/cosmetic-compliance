@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-124",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "124",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "N,N'-Hexamethylenebis(trimethylammonium) salts, e. g. hexamethonium bromide (INN)",
+    "inci": null,
+    "cas": [
+      "55-97-0"
+    ],
+    "ec": [
+      "200-249-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 124 (PDF s. 39)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "124 | N,N'-Hexamethylenebis(trimethylammonium) salts, e. g. hexamethonium bromide (INN) | 55-97-0 | 200-249-7"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

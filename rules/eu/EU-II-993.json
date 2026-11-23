@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-993",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "993",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "1,3-Diphenylguanidine",
+    "inci": null,
+    "cas": [
+      "102-06-7"
+    ],
+    "ec": [
+      "203-002-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 993 (PDF s. 86)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "993 | 1,3-Diphenylguanidine | 102-06-7 | 203-002-1"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

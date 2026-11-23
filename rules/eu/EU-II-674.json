@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-674",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "674",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Methoxyacetic acid",
+    "inci": null,
+    "cas": [
+      "625-45-6"
+    ],
+    "ec": [
+      "210-894-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 674 (PDF s. 67)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "674 | Methoxyacetic acid | 625-45-6 | 210-894-6"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

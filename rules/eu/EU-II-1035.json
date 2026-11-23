@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-1035",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1035",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Benomyl",
+    "inci": null,
+    "cas": [
+      "17804-35-2"
+    ],
+    "ec": [
+      "241-775-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1035 (PDF s. 88)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1035 | Benomyl | 17804-35-2 | 241-775-7"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

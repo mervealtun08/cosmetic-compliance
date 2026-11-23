@@ -1,0 +1,36 @@
+{
+  "rule_id": "EU-II-1084",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1084",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "1-Ethyl-1-methylmorpholinium bromide",
+    "inci": null,
+    "cas": [
+      "65756-41-4"
+    ],
+    "ec": []
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1084 (PDF s. 90)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1084 | 1-Ethyl-1-methylmorpholinium bromide | 65756-41-4 | 612-182-00-4"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: EC sutununda taninmayan ifade: '612-182-00-4'."
+}

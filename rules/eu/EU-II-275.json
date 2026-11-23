@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-275",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "275",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Triamterene (INN) and its salts",
+    "inci": null,
+    "cas": [
+      "396-01-0"
+    ],
+    "ec": [
+      "206-904-3"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 275 (PDF s. 45)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "275 | Triamterene (INN) and its salts | 396-01-0 | 206-904-3"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

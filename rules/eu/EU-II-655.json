@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-655",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "655",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Methyloxirane (Propylene oxide)",
+    "inci": null,
+    "cas": [
+      "75-56-9"
+    ],
+    "ec": [
+      "200-879-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 655 (PDF s. 66)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "655 | Methyloxirane (Propylene oxide) | 75-56-9 | 200-879-2"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

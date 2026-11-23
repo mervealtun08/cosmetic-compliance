@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-321",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "321",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Thiourea and its derivatives, with the exception of the one listed in Annex III",
+    "inci": null,
+    "cas": [
+      "62-56-6"
+    ],
+    "ec": [
+      "200-543-5"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 321 (PDF s. 47)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "321 | Thiourea and its derivatives, with the exception of the one listed in Annex III | 62-56-6 | 200-543-5"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: istisna/kosul."
+}

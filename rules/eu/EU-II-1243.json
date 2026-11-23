@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-1243",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1243",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "N,N′-dihexadecyl-N,N ′-bis(2-hydroxyethyl) propanediamide Bishydroxyethyl Biscetyl Malonamide",
+    "inci": null,
+    "cas": [
+      "149591-38-8"
+    ],
+    "ec": [
+      "422-560-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1243 (PDF s. 98)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1243 | N,N′-dihexadecyl-N,N ′-bis(2-hydroxyethyl) propanediamide Bishydroxyethyl Biscetyl Malonamide | 149591-38-8 | 422-560-9"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

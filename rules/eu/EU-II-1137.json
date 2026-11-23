@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-1137",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1137",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Isobutyl nitrite",
+    "inci": null,
+    "cas": [
+      "542-56-2"
+    ],
+    "ec": [
+      "208-819-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1137 (PDF s. 92)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1137 | Isobutyl nitrite | 542-56-2 | 208-819-7"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: CAS kontrol hanesi hatali: 542-56-2."
+}

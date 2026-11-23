@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-1260",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1260",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "2,2'-((3-Chloro-4-((2,6-dichloro-4-nitrophenyl) azo)phenyl)imino)bisethanol (Disperse Brown 1) and its salts, when used as a substance in hair dye products",
+    "inci": null,
+    "cas": [
+      "23355-64-8"
+    ],
+    "ec": [
+      "245-604-7"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1260 (PDF s. 99)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1260 | 2,2'-((3-Chloro-4-((2,6-dichloro-4-nitrophenyl) azo)phenyl)imino)bisethanol (Disperse Brown 1) and its salts, when used as a substance in hair dye products | 23355-64-8 | 245-604-7"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

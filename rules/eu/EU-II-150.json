@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-150",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "150",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Succinonitrile",
+    "inci": null,
+    "cas": [
+      "110-61-2"
+    ],
+    "ec": [
+      "203-783-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 150 (PDF s. 40)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "150 | Succinonitrile | 110-61-2 | 203-783-9"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

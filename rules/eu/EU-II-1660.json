@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-1660",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1660",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Dioctyltin dilaurate; [1] stannane, dioctyl-, bis (coco acyloxy) derivs. [2]",
+    "inci": null,
+    "cas": [
+      "3648-18-8",
+      "91648-39-4"
+    ],
+    "ec": [
+      "222-883-3",
+      "293-901-5"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1660 (PDF s. 133)",
+    "introduced_by": "Commission Regulation (EU) 2021/1902 (M42)",
+    "verbatim": "1660 | Dioctyltin dilaurate; [1] stannane, dioctyl-, bis (coco acyloxy) derivs. [2] | 3648-18-8 [1] 91648- 39-4 [2] | 222-883-3 [1] 293-901-5 [2]"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+}

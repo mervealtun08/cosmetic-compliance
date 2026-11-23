@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-1223",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1223",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "N,N-Diethyl-m-Aminophenol, when used as a substance in hair dye products",
+    "inci": null,
+    "cas": [
+      "91-68-9",
+      "68239-84-9"
+    ],
+    "ec": [
+      "202-090-9",
+      "269-478-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1223 (PDF s. 97)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1223 | N,N-Diethyl-m-Aminophenol, when used as a substance in hair dye products | 91-68-9/ 68239-84-9 | 202-090-9/ 269-478-8"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

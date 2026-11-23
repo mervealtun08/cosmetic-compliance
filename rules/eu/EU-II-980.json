@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-980",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "980",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Extracts (petroleum), light naphthenic distillate solvent",
+    "inci": null,
+    "cas": [
+      "64742-03-6"
+    ],
+    "ec": [
+      "265-102-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 980 (PDF s. 85)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "980 | Extracts (petroleum), light naphthenic distillate solvent | 64742-03-6 | 265-102-1"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

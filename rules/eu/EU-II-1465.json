@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-1465",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1465",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Molybdenum trioxide",
+    "inci": null,
+    "cas": [
+      "1313-27-5"
+    ],
+    "ec": [
+      "215-204-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1465 (PDF s. 116)",
+    "introduced_by": "Commission Regulation (EU) 2019/831 (M32)",
+    "verbatim": "1465 | Molybdenum trioxide | 1313-27-5 | 215-204-7"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+}

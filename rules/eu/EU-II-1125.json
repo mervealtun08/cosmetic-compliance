@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-1125",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1125",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Hydrocarbons, C , solvent-dewaxed hydro16-20 cracked paraffinic distn. Residue",
+    "inci": null,
+    "cas": [
+      "97675-88-2"
+    ],
+    "ec": [
+      "307-662-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1125 (PDF s. 91)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1125 | Hydrocarbons, C , solvent-dewaxed hydro16-20 cracked paraffinic distn. Residue | 97675-88-2 | 307-662-2"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

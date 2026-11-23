@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-1201",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1201",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "N-[2-(3-Acetyl-5-nitrothiophen-2-ylazo)-5- diethylaminophenyl]acetamide",
+    "inci": null,
+    "cas": [],
+    "ec": [
+      "416-860-9"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1201 (PDF s. 96)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1201 | N-[2-(3-Acetyl-5-nitrothiophen-2-ylazo)-5- diethylaminophenyl]acetamide |  | 416-860-9"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-191",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "191",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Hydrofluoric acid, its normal salts, its complexes and hydrofluorides with the exception of those given in Annex III",
+    "inci": null,
+    "cas": [
+      "7664-39-3"
+    ],
+    "ec": [
+      "231-634-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 191 (PDF s. 42)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "191 | Hydrofluoric acid, its normal salts, its complexes and hydrofluorides with the exception of those given in Annex III | 7664-39-3 | 231-634-8"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: istisna/kosul."
+}

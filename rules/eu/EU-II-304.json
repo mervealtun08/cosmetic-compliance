@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-304",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "304",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Strychnine and its salts",
+    "inci": null,
+    "cas": [
+      "57-24-9"
+    ],
+    "ec": [
+      "200-319-7"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 304 (PDF s. 46)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "304 | Strychnine and its salts | 57-24-9 | 200-319-7"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

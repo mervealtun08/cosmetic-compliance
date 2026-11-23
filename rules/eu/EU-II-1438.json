@@ -1,0 +1,50 @@
+{
+  "rule_id": "EU-II-1438",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1438",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Nickel hydrogen phosphate [1] Nickel bis(dihydrogen phosphate) [2] Trinickel bis(orthophosphate) [3] Dinickel diphosphate [4] Nickel bis(phosphinate) [5] Nickel phosphinate [6] Phosphoric acid, calcium nickel salt [7] Diphosphoric acid, nickel(II) salt [8]",
+    "inci": null,
+    "cas": [
+      "14332-34-4",
+      "18718-11-1",
+      "10381-36-9",
+      "14448-18-1",
+      "14507-36-9",
+      "36026-88-7",
+      "17169-61-8",
+      "19372-20-4"
+    ],
+    "ec": [
+      "238-278-2",
+      "242-522-3",
+      "233-844-5",
+      "238-426-6",
+      "238-511-8",
+      "252-840-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1438 (PDF s. 113)",
+    "introduced_by": "Commission Regulation (EU) 2019/831 (M32)",
+    "verbatim": "1438 | Nickel hydrogen phosphate [1] Nickel bis(dihydrogen phosphate) [2] Trinickel bis(orthophosphate) [3] Dinickel diphosphate [4] Nickel bis(phosphinate) [5] Nickel phosphinate [6] Phosphoric acid, calcium nickel salt [7] Diphosphoric acid, nickel(II) salt [8] | 14332-34-4 [1] 18718-11-1 [2] 10381-36-9 [3] 14448-18-1 [4] 14507-36-9 [5] 36026-88-7 [6] 17169-61-8 [7] 19372-20-4 [8] | 238-278-2 [1] 242-522-3 [2] 233-844-5 [3] 238-426-6 [4] 238-511-8 [5] 252-840-4 [6] — [7] — [8]"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+}

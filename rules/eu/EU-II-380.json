@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-380",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "380",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Colouring agent CI 42555 (Basic Violet 3) Colouring agent CI 42555:1 Colouring agent CI 42555:2",
+    "inci": null,
+    "cas": [
+      "548-62-9",
+      "467-63-0"
+    ],
+    "ec": [
+      "208-953-6",
+      "207-396-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 380 (PDF s. 50)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "380 | Colouring agent CI 42555 (Basic Violet 3) Colouring agent CI 42555:1 Colouring agent CI 42555:2 | 548-62-9 467-63-0 | 208-953-6 207-396-6"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

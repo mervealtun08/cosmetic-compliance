@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-118",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "118",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Pipazetate (INN) and its salts",
+    "inci": null,
+    "cas": [
+      "2167-85-3"
+    ],
+    "ec": [
+      "218-508-8"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 118 (PDF s. 39)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "118 | Pipazetate (INN) and its salts | 2167-85-3 | 218-508-8"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

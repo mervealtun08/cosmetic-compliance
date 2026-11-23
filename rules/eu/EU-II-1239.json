@@ -1,0 +1,41 @@
+{
+  "rule_id": "EU-II-1239",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1239",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "HC Red No 8 and its salts",
+    "inci": null,
+    "cas": [
+      "13556-29-1",
+      "97404-14-3"
+    ],
+    "ec": [
+      "306-778-0"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1239 (PDF s. 98)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1239 | HC Red No 8 and its salts | 13556-29-1/ 97404-14-3 | - / 306-778-0"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

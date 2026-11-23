@@ -1,0 +1,57 @@
+{
+  "rule_id": "EU-II-1463",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1463",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Dialuminium nickel tetraoxide [1] Nickel titanium trioxide [2] Nickel titanium oxide [3] Nickel divanadium hexaoxide [4] Cobalt dimolybdenum nickel octaoxide [5] Nickel zirkonium trioxide [6] Molybdenum nickel tetraoxide [7] Nickel tungsten tetraoxide [8] Olivine, nickel green [9] Lithium nickel dioxide [10] Molybdenum nickel oxide [11]",
+    "inci": null,
+    "cas": [
+      "12004-35-2",
+      "12035-39-1",
+      "12653-76-8",
+      "52502-12-2",
+      "68016-03-5",
+      "70692-93-2",
+      "14177-55-0",
+      "14177-51-6",
+      "68515-84-4",
+      "12031-65-1",
+      "12673-58-4"
+    ],
+    "ec": [
+      "234-454-8",
+      "234-825-4",
+      "235-752-0",
+      "257-970-5",
+      "268-169-5",
+      "274-755-1",
+      "238-034-5",
+      "238-032-4",
+      "271-112-7",
+      "620-400-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1463 (PDF s. 116)",
+    "introduced_by": "Commission Regulation (EU) 2019/831 (M32)",
+    "verbatim": "1463 | Dialuminium nickel tetraoxide [1] Nickel titanium trioxide [2] Nickel titanium oxide [3] Nickel divanadium hexaoxide [4] Cobalt dimolybdenum nickel octaoxide [5] Nickel zirkonium trioxide [6] Molybdenum nickel tetraoxide [7] Nickel tungsten tetraoxide [8] Olivine, nickel green [9] Lithium nickel dioxide [10] Molybdenum nickel oxide [11] | 12004-35-2 [1] 12035-39-1 [2] 12653-76-8 [3] 52502-12-2 [4] 68016-03-5 [5] 70692-93-2 [6] 14177-55-0 [7] 14177-51-6 [8] 68515-84-4 [9] 12031-65-1 [10] 12673-58-4 [11] | 234-454-8 [1] 234-825-4 [2] 235-752-0 [3] 257-970-5 [4] 268-169-5 [5] 274-755-1 [6] 238-034-5 [7] 238-032-4 [8] 271-112-7 [9] 620-400-4 [10] — [11]"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+}

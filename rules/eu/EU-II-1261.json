@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-1261",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1261",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Benzothiazolium, 2-[[4-[ethyl(2-hydroxyethyl) amino]phenyl]azo]-6-methoxy-3-methyl-, and its salts, when used as a substance in hair dye products",
+    "inci": null,
+    "cas": [
+      "12270-13-2"
+    ],
+    "ec": [
+      "235-546-0"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1261 (PDF s. 99)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1261 | Benzothiazolium, 2-[[4-[ethyl(2-hydroxyethyl) amino]phenyl]azo]-6-methoxy-3-methyl-, and its salts, when used as a substance in hair dye products | 12270-13-2 | 235-546-0"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

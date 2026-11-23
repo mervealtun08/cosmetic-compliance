@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-1611",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1611",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Carbetamide (ISO); (R)-1-(ethylcarbamoyl) ethyl-carbanilate; (2R)-1-(ethylamino) -1-oxopro- pan-2-yl-phenylcarbamate",
+    "inci": null,
+    "cas": [
+      "16118-49-3"
+    ],
+    "ec": [
+      "240-286-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1611 (PDF s. 130)",
+    "introduced_by": "Commission Regulation (EU) 2019/831 (M32)",
+    "verbatim": "1611 | Carbetamide (ISO); (R)-1-(ethylcarbamoyl) ethyl-carbanilate; (2R)-1-(ethylamino) -1-oxopro- pan-2-yl-phenylcarbamate | 16118-49-3 | 240-286-6"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+}

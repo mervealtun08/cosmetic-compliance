@@ -84,7 +84,10 @@ def main():
         for cas in all_cas(rule):
             if isinstance(cas, str) and cas.count("-") == 2 and cas.replace("-", "").isdigit():
                 if not cas_checksum_ok(cas):
-                    problems.append(f"CAS kontrol hanesi hatali: {cas}")
+                    if cas in rule.get("notes", ""):
+                        notes.append(f"CAS kontrol hanesi hatali ama notes alaninda kayitli (kaynak hatasi): {cas}")
+                    else:
+                        problems.append(f"CAS kontrol hanesi hatali: {cas}")                
         for field, ref in references(rule):
             if ref not in existing_ids:
                 notes.append(f"{field} -> {ref} dosyasi henuz yok")

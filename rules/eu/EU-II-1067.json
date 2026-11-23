@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-1067",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1067",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "4,4′-Carbonimidoylbis[N,N-dimethylaniline] and its salts",
+    "inci": null,
+    "cas": [
+      "492-80-8"
+    ],
+    "ec": [
+      "207-762-5"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1067 (PDF s. 89)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1067 | 4,4′-Carbonimidoylbis[N,N-dimethylaniline] and its salts | 492-80-8 | 207-762-5"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

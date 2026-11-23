@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-63",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "63",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Tetracaine (INN) and its salts",
+    "inci": null,
+    "cas": [
+      "94-24-6"
+    ],
+    "ec": [
+      "202-316-6"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 63 (PDF s. 37)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "63 | Tetracaine (INN) and its salts | 94-24-6 | 202-316-6"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

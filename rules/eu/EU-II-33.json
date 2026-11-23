@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-33",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "33",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Xylidines, their isomers, salts and halogenated and sulphonated derivatives",
+    "inci": null,
+    "cas": [
+      "1300-73-8"
+    ],
+    "ec": [
+      "215-091-4"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 33 (PDF s. 36)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "33 | Xylidines, their isomers, salts and halogenated and sulphonated derivatives | 1300-73-8 | 215-091-4"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

@@ -1,0 +1,36 @@
+{
+  "rule_id": "EU-II-1019",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1019",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "3-(4-Chlorophenyl)-1,1-dimethyluronium trichloroacetate; monuron-TCA",
+    "inci": null,
+    "cas": [
+      "140-41-0"
+    ],
+    "ec": []
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1019 (PDF s. 87)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1019 | 3-(4-Chlorophenyl)-1,1-dimethyluronium trichloroacetate; monuron-TCA | 140-41-0 | 006-043-00-1"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: EC sutununda taninmayan ifade: '006-043-00-1'."
+}

@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-1477",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1477",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "2-Chloro-6-fluoro-phenol",
+    "inci": null,
+    "cas": [
+      "2040-90-6"
+    ],
+    "ec": [
+      "433-890-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1477 (PDF s. 117)",
+    "introduced_by": "Commission Regulation (EU) 2019/831 (M32)",
+    "verbatim": "1477 | 2-Chloro-6-fluoro-phenol | 2040-90-6 | 433-890-8"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+}

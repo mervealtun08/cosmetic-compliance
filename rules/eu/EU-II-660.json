@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-660",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "660",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "2,3-Epoxypropan-1-ol (Glycidol)",
+    "inci": null,
+    "cas": [
+      "556-52-5"
+    ],
+    "ec": [
+      "209-128-3"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 660 (PDF s. 66)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "660 | 2,3-Epoxypropan-1-ol (Glycidol) | 556-52-5 | 209-128-3"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-943",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "943",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Fuel oil, residues-straight-run gas oils, high- sulfur",
+    "inci": null,
+    "cas": [
+      "68476-32-4"
+    ],
+    "ec": [
+      "270-674-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 943 (PDF s. 84)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "943 | Fuel oil, residues-straight-run gas oils, high- sulfur | 68476-32-4 | 270-674-0"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

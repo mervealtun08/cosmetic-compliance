@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-125",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "125",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Dichloroethanes (ethylene chlorides) e.g. 1,2- Dichloroethane",
+    "inci": null,
+    "cas": [
+      "107-06-2"
+    ],
+    "ec": [
+      "203-458-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 125 (PDF s. 39)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "125 | Dichloroethanes (ethylene chlorides) e.g. 1,2- Dichloroethane | 107-06-2 | 203-458-1"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

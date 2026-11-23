@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-1210",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1210",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Extract residues (coal), creosote oil acid, wash oil extract residue, if it contains > 0,005 % w/w benzo[a]pyrene",
+    "inci": null,
+    "cas": [
+      "122384-77-4"
+    ],
+    "ec": [
+      "310-189-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1210 (PDF s. 96)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1210 | Extract residues (coal), creosote oil acid, wash oil extract residue, if it contains > 0,005 % w/w benzo[a]pyrene | 122384-77-4 | 310-189-4"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: sinir degeri."
+}

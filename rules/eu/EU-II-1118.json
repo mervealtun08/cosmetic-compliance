@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-1118",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1118",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "2-Methyl-m-phenylene diisocyanate (Toluene 2,6-diisocyanate)",
+    "inci": null,
+    "cas": [
+      "91-08-7"
+    ],
+    "ec": [
+      "202-039-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1118 (PDF s. 91)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1118 | 2-Methyl-m-phenylene diisocyanate (Toluene 2,6-diisocyanate) | 91-08-7 | 202-039-0"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-281",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "281",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Physostigma venenosum Balf.",
+    "inci": null,
+    "cas": [
+      "89958-15-6"
+    ],
+    "ec": [
+      "289-638-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 281 (PDF s. 45)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "281 | Physostigma venenosum Balf. | 89958-15-6 | 289-638-0"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

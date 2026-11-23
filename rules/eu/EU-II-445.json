@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-445",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "445",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Methyl trans-2-butenoate, when used as a fragrance ingredient",
+    "inci": null,
+    "cas": [
+      "623-43-8"
+    ],
+    "ec": [
+      "210-793-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 445 (PDF s. 53)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "445 | Methyl trans-2-butenoate, when used as a fragrance ingredient | 623-43-8 | 210-793-7"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: kullanim baglami."
+}

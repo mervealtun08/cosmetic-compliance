@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-137",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "137",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Piprocurarium iodide (INN)",
+    "inci": null,
+    "cas": [
+      "3562-55-8"
+    ],
+    "ec": [
+      "222-627-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 137 (PDF s. 40)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "137 | Piprocurarium iodide (INN) | 3562-55-8 | 222-627-0"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

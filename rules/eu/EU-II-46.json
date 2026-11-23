@@ -1,0 +1,36 @@
+{
+  "rule_id": "EU-II-46",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "46",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Barium salts, with the exception of barium sulphide under the conditions laid down in Annex III, and of barium sulfate, lakes, salts and pigments prepared from colouring agents when listed in Annex IV",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 46 (PDF s. 36)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "46 | Barium salts, with the exception of barium sulphide under the conditions laid down in Annex III, and of barium sulfate, lakes, salts and pigments prepared from colouring agents when listed in Annex IV |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: istisna/kosul."
+}

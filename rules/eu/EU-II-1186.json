@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-1186",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1186",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "A 2:1 mixture of: 4-(7-hydroxy-2,4,4-trimethyl- 2-chromanyl)resorcinol-4-yl-tris(6-diazo-5,6- dihydro-5-oxonaphthalen-1-sulfonate) and 4-(7- hydroxy-2,4,4-trimethyl-2-chromanyl)resorcinolbis(6-diazo-5,6-dihydro-5-oxonaphthalen-1- sulfonate)",
+    "inci": null,
+    "cas": [
+      "140698-96-0"
+    ],
+    "ec": [
+      "414-770-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1186 (PDF s. 95)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "1186 | A 2:1 mixture of: 4-(7-hydroxy-2,4,4-trimethyl- 2-chromanyl)resorcinol-4-yl-tris(6-diazo-5,6- dihydro-5-oxonaphthalen-1-sulfonate) and 4-(7- hydroxy-2,4,4-trimethyl-2-chromanyl)resorcinolbis(6-diazo-5,6-dihydro-5-oxonaphthalen-1- sulfonate) | 140698-96-0 | 414-770-4"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

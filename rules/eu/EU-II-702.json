@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-702",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "702",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "1-Methyl-3-nitro-1-nitrosoguanidine",
+    "inci": null,
+    "cas": [
+      "70-25-7"
+    ],
+    "ec": [
+      "200-730-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 702 (PDF s. 68)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "702 | 1-Methyl-3-nitro-1-nitrosoguanidine | 70-25-7 | 200-730-1"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

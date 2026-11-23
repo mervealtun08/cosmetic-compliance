@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-127",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "127",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Lysergide (INN) (LSD) and its salts",
+    "inci": null,
+    "cas": [
+      "50-37-3"
+    ],
+    "ec": [
+      "200-033-2"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 127 (PDF s. 39)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "127 | Lysergide (INN) (LSD) and its salts | 50-37-3 | 200-033-2"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

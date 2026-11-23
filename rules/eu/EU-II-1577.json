@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-1577",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1577",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Formaldehyde",
+    "inci": null,
+    "cas": [
+      "50-00-0"
+    ],
+    "ec": [
+      "200-001-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1577 (PDF s. 128)",
+    "introduced_by": "Commission Regulation (EU) 2019/831 (M32)",
+    "verbatim": "1577 | Formaldehyde | 50-00-0 | 200-001-8"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+}

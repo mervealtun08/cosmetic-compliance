@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-322",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "322",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Mephenesin (INN) and its esters",
+    "inci": null,
+    "cas": [
+      "59-47-2"
+    ],
+    "ec": [
+      "200-427-4"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 322 (PDF s. 47)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "322 | Mephenesin (INN) and its esters | 59-47-2 | 200-427-4"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

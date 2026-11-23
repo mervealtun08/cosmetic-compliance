@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-297",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "297",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Selenium and its compounds with the exception of selenium disulphide under the conditions set out under reference No 49 in Annex III",
+    "inci": null,
+    "cas": [
+      "7782-49-2"
+    ],
+    "ec": [
+      "231-957-4"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 297 (PDF s. 46)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "297 | Selenium and its compounds with the exception of selenium disulphide under the conditions set out under reference No 49 in Annex III | 7782-49-2 | 231-957-4"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: istisna/kosul."
+}

@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-1701",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "1701",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "2,4,6-tri-tert-butylphenol",
+    "inci": null,
+    "cas": [
+      "732-26-3"
+    ],
+    "ec": [
+      "211-989-5"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 1701 (PDF s. 135)",
+    "introduced_by": "Commission Regulation (EU) 2023/1490 (M48)",
+    "verbatim": "1701 | 2,4,6-tri-tert-butylphenol | 732-26-3 | 211-989-5"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+}

@@ -1,0 +1,38 @@
+{
+  "rule_id": "EU-II-253",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "253",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "Nitroglycerin; Propane-1,2,3-triyl trinitrate",
+    "inci": null,
+    "cas": [
+      "55-63-0"
+    ],
+    "ec": [
+      "200-240-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 253 (PDF s. 44)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "253 | Nitroglycerin; Propane-1,2,3-triyl trinitrate | 55-63-0 | 200-240-8"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}

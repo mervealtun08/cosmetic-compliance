@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-II-376",
+  "jurisdiction": "EU",
+  "annex": "II",
+  "entry": "376",
+  "rule_type": "prohibition",
+  "substance": {
+    "name": "1-Methoxy-2,4-diaminobenzene (2,4-diaminoanisole - CI 76050) and its salts",
+    "inci": null,
+    "cas": [
+      "615-05-4"
+    ],
+    "ec": [
+      "210-406-1"
+    ],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex II, reference number 376 (PDF s. 50)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "376 | 1-Methoxy-2,4-diaminobenzene (2,4-diaminoanisole - CI 76050) and its salts | 615-05-4 | 210-406-1"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+}
