@@ -14,7 +14,7 @@
   },
   "scope": {
     "product_types": [
-      "all"
+      "unmapped_scope"
     ]
   },
   "raw_columns": {
@@ -35,6 +35,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: urun tipi ifadesi taninmadi: 'uygulanan ürünlerde kullanılmamalıdır.'.",
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'uygulanan ürünlerde kullanılmamalıdır.'.",
   "eu_counterpart": "EU-IV-59"
 }

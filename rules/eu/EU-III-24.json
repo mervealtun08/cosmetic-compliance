@@ -1,0 +1,56 @@
+{
+  "rule_id": "EU-III-24",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "24",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Water-soluble zinc salts with the exception of zinc 4- hydroxy-benzene sulphonate (entry 25 of Annex III)",
+    "inci": [
+      "Zinc Acetate Zinc Chloride Zinc Gluconate Zinc Glutamate Zinc Citrate Zinc Sulphate ▼B"
+    ],
+    "cas": [
+      "557-34-6",
+      "5970-45-6",
+      "7646-85-7",
+      "4468-02-4",
+      "1949-15-1",
+      "546-46-3",
+      "7733-02-0",
+      "7446-19-7",
+      "7446-20-0"
+    ],
+    "ec": [
+      "209-170-2",
+      "231-592-0",
+      "224-736-9",
+      "208-901-2",
+      "231-793-3"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "oral_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Toothpaste intended for users above 1 year of age (b) Toothpaste intended for children between 6 months and 1 year of age (c) Mouthwash intended for users above 6 years of age (d) Other products",
+    "max_concentration": "(a) 1 % (as zinc) (b) 0,72 % (as zinc) (c) 0,1 % (as zinc) (d) 1 % (as zinc)"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 24",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "24 | Water-soluble zinc salts with the exception of zinc 4- hydroxy-benzene sulphonate (entry 25 of Annex III) ( 46 ) | Zinc Acetate Zinc Chloride Zinc Gluconate Zinc Glutamate Zinc Citrate Zinc Sulphate ▼B | 557-34-6/ 5970-45-6 7646-85-7 4468-02-4 1949-15-1 546-46-3 7733-02-0/ 7446-19-7/ 7446-20-0 | 209-170-2/ - 231-592-0 224-736-9 - 208-901-2 231-793-3 | (a) Toothpaste intended for users above 1 year of age (b) Toothpaste intended for children between 6 months and 1 year of age (c) Mouthwash intended for users above 6 years of age (d) Other products | (a) 1 % (as zinc) (b) 0,72 % (as zinc) (c) 0,1 % (as zinc) (d) 1 % (as zinc) |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
+}

@@ -1,0 +1,60 @@
+{
+  "rule_id": "EU-III-157",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "157",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1-(2,6,6-trimethyl-2- cyclohexen-1-yl)-2-buten-1-one   1-(2,6,6-Trimethyl cyclohexa-1,3-dien-1-yl)-2-buten-1-one   1-(2,6,6-Trimethyl-3-cyclohexen-1-yl)-2-buten-1- one   (Z)-1-(2,6,6- trimethyl-1-cyclo hexen-1-yl)-2-buten-1-one   (E)-1-(2,6,6- Trimethyl-1-cyclo hexen-1-yl)-2-buten-1-one   ▼M49 ————— ▼M1",
+    "inci": [
+      "Alpha-Damascone; cis-Rose ketone 1 trans-Rose ketone 1 Rose ketone 4 (Damascenone) Rose ketone 3 (delta-Damascone) trans-Rose ketone 3 cis-Rose ketone 2 (cis-beta-Damascone) trans-Rose ketone 2 (trans-beta-Damascone)"
+    ],
+    "cas": [
+      "43052-87-5",
+      "23726-94-5",
+      "24720-09-0",
+      "23696-85-7",
+      "57378-68-4",
+      "71048-82-3",
+      "23726-92-3",
+      "23726-91-2"
+    ],
+    "ec": [
+      "245-845-8",
+      "246-430-4",
+      "245-833-2",
+      "260-709-8",
+      "275-156-8",
+      "245-843-7",
+      "245-842-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "oral_products",
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Oral products (b) Other products",
+    "max_concentration": "(b) 0,02 %",
+    "other": "(a) (b) The presence of the substance or substances shall be indicated as ‘Rose Ketones’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 157",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "157 | 1-(2,6,6-trimethyl-2- cyclohexen-1-yl)-2-buten-1-one ( 16 ) ( 38 ) 1-(2,6,6-Trimethyl cyclohexa-1,3-dien-1-yl)-2-buten-1-one ( 16 ) ( 38 ) 1-(2,6,6-Trimethyl- 3-cyclohexen-1-yl)-2-buten-1- one ( 16 ) ( 38 ) (Z)-1-(2,6,6- trimethyl-1-cyclo hexen-1-yl)-2-buten-1-one ( 16 ) ( 38 ) (E)-1-(2,6,6- Trimethyl-1-cyclo hexen-1-yl)-2-buten-1-one ( 16 ) ( 38 ) ▼M49 ————— ▼M1 | Alpha-Damascone; cis-Rose ketone 1 trans-Rose ketone 1 Rose ketone 4 (Damascenone) Rose ketone 3 (delta-Damascone) trans-Rose ketone 3 cis-Rose ketone 2 (cis-beta-Damascone) trans-Rose ketone 2 (trans-beta-Damascone) | 43052-87-5/ 23726-94-5 24720-09-0 23696-85-7 57378-68-4 71048-82-3 23726-92-3 23726-91-2 | -/ 245-845-8 246-430-4 245-833-2 260-709-8 275-156-8 245-843-7 245-842-1 | (a) Oral products (b) Other products | (b) 0,02 % | (a) (b) The presence of the substance or substances shall be indicated as ‘Rose Ketones’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+}

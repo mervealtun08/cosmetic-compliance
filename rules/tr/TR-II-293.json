@@ -5,7 +5,7 @@
   "entry": "293",
   "rule_type": "prohibition",
   "substance": {
-    "name": "İyonize radyasyondan kaynaklanan tehlikelere karşı halkın ve çalışanların sağlığının korunması ile ilgili temel güvenlik standartlarını içeren 24/03/2000 tarihli 23999 sayılı resmi gazete’de yayımlanan Radyasyon Güvenliği Yönetmeliğinde (1) belirlenmiş radyoaktif maddeler",
+    "name": "İyonize radyasyondan kaynaklanan tehlikelere karşı halkın ve çalışanların sağlığının korunması ile ilgili temel güvenlik standartlarını içeren 24/03/2000 tarihli 23999 sayılı resmi gazete’de yayımlanan Radyasyon Güvenliği Yönetmeliğinde belirlenmiş radyoaktif maddeler",
     "inci": null,
     "cas": [],
     "ec": [],
@@ -32,6 +32,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-293"
 }

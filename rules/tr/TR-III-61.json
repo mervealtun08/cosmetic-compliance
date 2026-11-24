@@ -1,0 +1,41 @@
+{
+  "rule_id": "TR-III-61",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "61",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Monoalkilaminler, monoalkanolaminler ve onların tuzları",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "max_concentration": "Maksimum sekonder amin içeriği: % 0,5",
+    "other": "— Nitroza edici sistemlerle kullanmayınız. – Minimum saflık: % 99 — Maksimum sekonder amin içeriği:% 0,5 (ham madde için geçerlidir) — Maksimum nitrozamin içeriği 50 μg/kg — Nitrit içermeyen kaplarda saklayınız."
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 61",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "61 | Monoalkilaminler, monoalkanolaminler ve onların tuzları |  |  |  |  | Maksimum sekonder amin içeriği: % 0,5 | — Nitroza edici sistemlerle kullanmayınız. – Minimum saflık: % 99 — Maksimum sekonder amin içeriği:% 0,5 (ham madde için geçerlidir) — Maksimum nitrozamin içeriği 50 μg/kg — Nitrit içermeyen kaplarda saklayınız. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); diger kosul var (h).",
+  "eu_counterpart": "EU-III-61"
+}

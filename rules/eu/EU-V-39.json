@@ -7,7 +7,7 @@
   "substance": {
     "name": "Mixture of 5-Chloro-2-methyl-isothiazol-3(2H)-one and 2-methylisothiazol-3(2H)-one",
     "inci": [
-      "Methylchloroisothiazolinone (and) Methylisothiazolinone ( 17 )"
+      "Methylchloroisothiazolinone (and) Methylisothiazolinone"
     ],
     "cas": [
       "26172-55-4",
@@ -21,7 +21,7 @@
   },
   "scope": {
     "product_types": [
-      "all"
+      "rinse_off_products"
     ]
   },
   "raw_columns": {
@@ -43,5 +43,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f)."
 }

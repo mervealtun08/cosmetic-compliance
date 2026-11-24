@@ -31,6 +31,15 @@
       "all"
     ]
   },
+  "warnings": [
+    {
+      "text": "Do not use on the nappy area",
+      "required_when": "For leave-on products designed for children under three years of age"
+    }
+  ],
+  "unrepresentable_conditions": [
+    "Not to be used in leave-on products designed for application on the nappy area of children under three years of age."
+  ],
   "raw_columns": {
     "max_concentration": "0,14 % (as acid) for the sum of the individual concentrations 0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0,14 %",
     "other": "Not to be used in leave-on products designed for application on the nappy area of children under three years of age.",
@@ -51,5 +60,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h); etiket uyarisi var (i)."
 }

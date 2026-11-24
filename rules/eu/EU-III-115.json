@@ -1,0 +1,43 @@
+{
+  "rule_id": "EU-III-115",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "115",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Pinus species oil and extract",
+    "inci": [
+      "Pinus Strobus Bark Extract; Pinus Strobus Cone Extract; Pinus Strobus Twig Oil Pinus Species Twig Leaf Extract Pinus Species Twig Leaf Oil"
+    ],
+    "cas": [
+      "94266-48-5"
+    ],
+    "ec": [
+      "304-455-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Peroxide value less than 10 mmoles/L ( 15 )"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 115",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "115 | Pinus species oil and extract | Pinus Strobus Bark Extract; Pinus Strobus Cone Extract; Pinus Strobus Twig Oil Pinus Species Twig Leaf Extract Pinus Species Twig Leaf Oil | 94266-48-5 | 304-455-9 |  |  | Peroxide value less than 10 mmoles/L ( 15 ) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+}

@@ -13,7 +13,7 @@ RAW = Path("sources/raw")
 OUT = Path("sources/manifest.json")
 
 META = {
-        "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html": {
+    "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html": {
         "jurisdiction": "EU",
         "title": "Regulation (EC) No 1223/2009 - konsolide metin (HTML)",
         "identifier": "CELEX 02009R1223-20260518",
@@ -140,7 +140,8 @@ def main():
         if name not in found:
             print(f"UYARI: '{name}' klasorde yok (adi farkli olabilir).")
 
-    OUT.write_text(json.dumps(entries, indent=2, ensure_ascii=False), encoding="utf-8")
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text(json.dumps(entries, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"{len(entries)} dosya kaydedildi -> {OUT}")
 
 

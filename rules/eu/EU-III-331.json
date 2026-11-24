@@ -1,0 +1,50 @@
+{
+  "rule_id": "EU-III-331",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "331",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Bornan-2-one; 1,7,7-Trimethylbi-cyclo[2.2.1]-2-heptanone",
+    "inci": [
+      "Camphor"
+    ],
+    "cas": [
+      "76-22-2",
+      "21368-68-3",
+      "464-49-3",
+      "464-48-2"
+    ],
+    "ec": [
+      "200-945-0",
+      "244-350-4",
+      "207-355-2",
+      "207-354-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "other": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 331",
+    "introduced_by": "Commission Regulation (EU) 2023/1545 (M49)",
+    "verbatim": "331 | Bornan-2-one; 1,7,7-Trimethylbi-cyclo[2.2.1]-2-heptanone ( 40 ) | Camphor | 76-22-2/ 21368-68-3/ 464-49-3/ 464-48-2 | 200-945-0/ 244-350-4/ 207-355-2/ 207-354-7 |  |  | The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+}

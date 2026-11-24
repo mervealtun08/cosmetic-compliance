@@ -1,0 +1,45 @@
+{
+  "rule_id": "EU-III-25",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "25",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Zinc 4-hydroxybenzene sulphonate",
+    "inci": [
+      "Zinc phenolsulfonate"
+    ],
+    "cas": [
+      "127-82-2"
+    ],
+    "ec": [
+      "204-867-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "unmapped_scope"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Deodorants, antiperspirants and astringent lotions",
+    "max_concentration": "6 % (as % anhydrous substance)",
+    "label_warnings": "Avoid contact with eyes"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 25",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "25 | Zinc 4-hydroxybenzene sulphonate | Zinc phenolsulfonate | 127-82-2 | 204-867-8 | Deodorants, antiperspirants and astringent lotions | 6 % (as % anhydrous substance) |  | Avoid contact with eyes"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'Deodorants, antiperspirants and astringent lotions'; sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); etiket uyarisi var (i)."
+}

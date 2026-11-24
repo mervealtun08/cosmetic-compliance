@@ -1,0 +1,44 @@
+{
+  "rule_id": "TR-III-148",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "148",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Allil 2-metilbut oksiasetat",
+    "inci": [
+      "Allyl 2-methylbut oxyacetate"
+    ],
+    "cas": [
+      "67634-01-9"
+    ],
+    "ec": [
+      "266-804-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Esterdeki serbest allil alkol düzeyi % 0,1’den az olmalıdır"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 148",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "148 | Allil 2-metilbut oksiasetat | Allyl 2-methylbut oxyacetate | 67634- 01-9 | 266-804- 0 |  |  | Esterdeki serbest allil alkol düzeyi % 0,1’den az olmalıdır | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
+  "eu_counterpart": "EU-III-148"
+}

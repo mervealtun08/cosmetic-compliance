@@ -1,0 +1,46 @@
+{
+  "rule_id": "EU-III-377",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "377",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "4-Hydroxyphenyl-alpha-D-glucopyranoside",
+    "inci": [
+      "Alpha-Arbutin"
+    ],
+    "cas": [
+      "84380-01-8"
+    ],
+    "ec": [
+      "617-561-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "face_products",
+      "body_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Face cream (b) Body lotion",
+    "max_concentration": "(a) 2 % (b) 0,5 %",
+    "other": "Hydroquinone levels shall remain as low as possible in formulations containing alpha-Arbutin and shall not be higher than the unavoidable trace level."
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 377",
+    "introduced_by": "Commission Regulation (EU) 2024/996 (M51)",
+    "verbatim": "377 | 4-Hydroxyphenyl-alpha-D-glucopyranoside ( 44 ) | Alpha-Arbutin | 84380-01-8 | 617-561-8 | (a) Face cream (b) Body lotion | (a) 2 % (b) 0,5 % | Hydroquinone levels shall remain as low as possible in formulations containing alpha-Arbutin and shall not be higher than the unavoidable trace level. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+}

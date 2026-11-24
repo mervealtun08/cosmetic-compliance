@@ -1,0 +1,47 @@
+{
+  "rule_id": "EU-III-350",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "350",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Citrus aurantium amara and dulcis flower oil",
+    "inci": [
+      "Citrus Aurantium Amara Flower Oil Citrus Aurantium Dulcis Flower Oil"
+    ],
+    "cas": [
+      "72968-50-4",
+      "8028-48-6",
+      "8016-38-4"
+    ],
+    "ec": [
+      "277-143-2",
+      "232-433-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "other": "The presence of the substance or substances shall be indicated as ‘Citrus Aurantium Flower Oil’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 350",
+    "introduced_by": "Commission Regulation (EU) 2023/1545 (M49)",
+    "verbatim": "350 | Citrus aurantium amara and dulcis flower oil ( 40 ) | Citrus Aurantium Amara Flower Oil Citrus Aurantium Dulcis Flower Oil | 72968-50-4 8028-48-6/ 8016-38-4 | 277-143-2 232-433-8/ - |  |  | The presence of the substance or substances shall be indicated as ‘Citrus Aurantium Flower Oil’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+}

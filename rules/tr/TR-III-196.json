@@ -1,0 +1,47 @@
+{
+  "rule_id": "TR-III-196",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "196",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Verbena absolut",
+    "inci": [
+      "Lippia citriodora absolute"
+    ],
+    "cas": [
+      "8024-12-2",
+      "85116-63-8"
+    ],
+    "ec": [
+      "285-515-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "max_concentration": "0,2 %",
+    "other": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır."
+  },
+  "dates": {
+    "applies_from": "2024-03-05",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 196",
+    "introduced_by": "RG 05.03.2024/32480 (Değişik satır)",
+    "verbatim": "196 (Değişik satır:RG-5/3/2024-32480) | Verbena absolut (38) (39) | Lippia citriodora absolute | 8024-12-2/ 85116-63-8 | - 285-515-0 |  | 0,2 % | Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); diger kosul var (h).",
+  "eu_counterpart": "EU-III-196"
+}

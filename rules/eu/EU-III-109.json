@@ -1,0 +1,44 @@
+{
+  "rule_id": "EU-III-109",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "109",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Pinus mugo leaf and twig oil and extract",
+    "inci": [
+      "Pinus Mugo Leaf Oil; Pinus Mugo Twig Leaf Extract; Pinus Mugo Twig Oil"
+    ],
+    "cas": [
+      "90082-72-7"
+    ],
+    "ec": [
+      "290-163-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "other": "The presence of the substance or substances shall be indicated as ‘Pinus Mugo’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. The peroxide value shall be less than 10 mmoles/L ( 15 )"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 109",
+    "introduced_by": "Commission Regulation (EU) 2023/1545 (M49)",
+    "verbatim": "109 | Pinus mugo leaf and twig oil and extract ( 38 ) | Pinus Mugo Leaf Oil; Pinus Mugo Twig Leaf Extract; Pinus Mugo Twig Oil | 90082-72-7 | 290-163-6 |  |  | The presence of the substance or substances shall be indicated as ‘Pinus Mugo’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. The peroxide value shall be less than 10 mmoles/L ( 15 ) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+}

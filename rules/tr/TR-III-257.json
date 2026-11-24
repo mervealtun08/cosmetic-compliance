@@ -1,0 +1,46 @@
+{
+  "rule_id": "TR-III-257",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "257",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Polidokanol",
+    "inci": [
+      "Laureth-9"
+    ],
+    "cas": [
+      "3055-99-0"
+    ],
+    "ec": [
+      "221-284-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Durulanmayan ürünler (b) Durulanan ürünler",
+    "max_concentration": "(a) % 3,0 (b) % 4,0"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 257",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "257 | Polidokanol | Laureth-9 | 3055-99- 0 | 221-284- 4 | (a) Durulanmayan ürünler (b) Durulanan ürünler | (a) % 3,0 (b) % 4,0 |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f).",
+  "eu_counterpart": "EU-III-257"
+}

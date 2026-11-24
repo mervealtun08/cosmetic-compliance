@@ -1,0 +1,43 @@
+{
+  "rule_id": "EU-III-99",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "99",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Inorganic sulfites and bisulfites",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products",
+      "face_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Oxidative hair dye products (b) Hair straightening products (c) Self-tanning products for the face (d) Other self-tanning products",
+    "max_concentration": "(a) 0,67 % (as free SO 2 ) (b) 6,7 % (as free SO 2 ) (c) 0,45 % (as free SO 2 ) (d) 0,40 % (as free SO 2 )",
+    "other": "For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 99",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "99 | Inorganic sulfites and bisulfites ( 11 ) |  |  |  | (a) Oxidative hair dye products (b) Hair straightening products (c) Self-tanning products for the face (d) Other self-tanning products | (a) 0,67 % (as free SO 2 ) (b) 6,7 % (as free SO 2 ) (c) 0,45 % (as free SO 2 ) (d) 0,40 % (as free SO 2 ) | For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+}

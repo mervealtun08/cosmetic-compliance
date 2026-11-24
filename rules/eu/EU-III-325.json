@@ -1,0 +1,46 @@
+{
+  "rule_id": "EU-III-325",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "325",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2,6-Di-tert-butyl-p-cresol; 2,6-Di-tert-butyl-4- methylphenol",
+    "inci": [
+      "BHT"
+    ],
+    "cas": [
+      "128-37-0"
+    ],
+    "ec": [
+      "204-881-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "oral_products",
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "a) Mouthwash b) Toothpaste c) Other leave-on and rinse-off products",
+    "max_concentration": "a) 0,001 % b) 0,1 % c) 0,8 %"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 325",
+    "introduced_by": "Commission Regulation (EU) 2022/135 (M43)",
+    "verbatim": "325 | 2,6-Di-tert-butyl-p-cresol; 2,6-Di-tert-butyl-4- methylphenol ( 34 ) | BHT | 128-37-0 | 204-881-4 | a) Mouthwash b) Toothpaste c) Other leave-on and rinse-off products | a) 0,001 % b) 0,1 % c) 0,8 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
+}

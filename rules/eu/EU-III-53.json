@@ -1,0 +1,44 @@
+{
+  "rule_id": "EU-III-53",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "53",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "(1-Hydroxyethylidene-diphosphonic acid) and its salts",
+    "inci": [
+      "Etidronic acid"
+    ],
+    "cas": [
+      "2809-21-4"
+    ],
+    "ec": [
+      "220-552-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Hair- product (b) Soap",
+    "max_concentration": "1,5 % (as etidronic acid) 0,2 % (as etidronic acid)"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 53",
+    "introduced_by": "Commission Regulation (EU) 2019/1966 (M36)",
+    "verbatim": "53 | (1-Hydroxyethylidene-diphosphonic acid) and its salts | Etidronic acid | 2809-21-4 | 220-552-8 | (a) Hair- product (b) Soap | 1,5 % (as etidronic acid) 0,2 % (as etidronic acid) |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
+}

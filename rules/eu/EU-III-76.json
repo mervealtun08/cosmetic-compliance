@@ -1,0 +1,44 @@
+{
+  "rule_id": "EU-III-76",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "76",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2-Propenal, 3-phenyl-",
+    "inci": [
+      "Cinnamal"
+    ],
+    "cas": [
+      "104-55-2"
+    ],
+    "ec": [
+      "203-213-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "other": "The presence of the substance must be indicated in the list of ingredients referred to in Article 19(1)(g) when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 76",
+    "introduced_by": "Commission Regulation (EU) 2026/909 (M54)",
+    "verbatim": "76 | 2-Propenal, 3-phenyl- | Cinnamal | 104-55-2 | 203-213-9 |  |  | The presence of the substance must be indicated in the list of ingredients referred to in Article 19(1)(g) when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+}

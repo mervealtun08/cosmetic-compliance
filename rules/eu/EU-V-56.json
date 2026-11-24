@@ -18,9 +18,48 @@
   },
   "scope": {
     "product_types": [
-      "all"
+      "rinse_off_products",
+      "leave_on_products",
+      "deodorants_antiperspirants"
+    ],
+    "excluded_product_types": [
+      "lip_products",
+      "oral_products",
+      "body_lotion",
+      "children_under_3_products"
     ]
   },
+  "limits": [
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 0.02,
+      "concentration_in": "ready_for_use_preparation",
+      "original_value": "(a) 0,02 %"
+    },
+    {
+      "applies_to": "leave_on_products",
+      "max_percent": 0.01,
+      "concentration_in": "ready_for_use_preparation",
+      "original_value": "(b) 0,01 %"
+    },
+    {
+      "applies_to": "deodorants_antiperspirants",
+      "max_percent": 0.0075,
+      "concentration_in": "ready_for_use_preparation",
+      "original_value": "(c) 0,0075 %"
+    }
+  ],
+  "warnings": [
+    {
+      "text": "Not to be used for children under 3 years of age",
+      "required_when": "(a) rinse-off products (except bath products/shower gels and shampoo), (b) leave-on products, and (c) deodorants/anti-perspirants"
+    }
+  ],
+  "unrepresentable_conditions": [
+    "(a) Not to be used in products for children under 3 years of age, except in bath products/shower gels and shampoo",
+    "(b) Not to be used in body lotion and body cream",
+    "(b) and (c) Not to be used in products for children under 3 years of age"
+  ],
   "raw_columns": {
     "product_type_body_parts": "(a) Rinse-off products (b) Leave-on products (c) Deo-dorants/anti-perspirants",
     "max_concentration": "(a) 0,02 % (b) 0,01 %, (c) 0,0075 %",
@@ -39,8 +78,8 @@
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
     "verbatim": "56 | 3-Iodo-2-propynylbutylcarbamate | Iodopropynyl butylcarbamate | 55406-53-6 | 259-627-5 | (a) Rinse-off products (b) Leave-on products (c) Deo-dorants/anti-perspirants | (a) 0,02 % (b) 0,01 %, (c) 0,0075 % | Not to be used in oral and lip products (a) Not to be used in products for children under 3 years of age, except in bath products/shower gels and shampoo (b) Not to be used in body lotion and body cream ( 13 ) (b) and (c) Not to be used in products for children under 3 years of age | (a) Not to be used for children under 3 years of age ( 11 ) (b) and (c) Not to be used for children under 3 years of age ( 12 )"
   },
-  "status": "draft",
+  "status": "auto_checked",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım sonrası (a)/(b)/(c) limitleri ve deodorant kategorisi yapılandırıldı."
 }

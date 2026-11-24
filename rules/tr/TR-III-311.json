@@ -1,0 +1,46 @@
+{
+  "rule_id": "TR-III-311",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "311",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Difenil(2,4,6- trimetilbenzoil)fosfin e oksit",
+    "inci": [
+      "Trimethyl-benzoyl diphenylphosphin e oxide"
+    ],
+    "cas": [
+      "75980-60-8"
+    ],
+    "ec": [
+      "278-355-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "nail_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Yapay tırnak sistemleri",
+    "max_concentration": "% 5,0",
+    "other": "Profesyonel kullanım",
+    "label_warnings": "Sadece profesyonel kullanım içindir. Cilt ile temasından kaçınınız. Kullanma talimatını dikkatle okuyunuz."
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 311",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "311 | Difenil(2,4,6- trimetilbenzoil)fosfin e oksit | Trimethyl- benzoyl diphenylphosphin e oxide | 75980- 60-8 | 278-355- 8 | Yapay tırnak sistemleri | % 5,0 | Profesyonel kullanım | Sadece profesyonel kullanım içindir. Cilt ile temasından kaçınınız. Kullanma talimatını dikkatle okuyunuz."
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+}

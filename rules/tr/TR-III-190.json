@@ -1,0 +1,50 @@
+{
+  "rule_id": "TR-III-190",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "190",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Benzenmetanaminyu m, N-etil-N- [4-[[4- [etil-[(3- sülfofenil)- metil]-amino]- fenil](2- sülfofenil)metilen]- 2,5- siklohekzadien-1- iliden]-3-sülfo, inner tuzları, disodyumtuzuve onun amonyum ve aluminyum tuzları  ; (CI 42090)",
+    "inci": [
+      "Acid Blue 9; Acid Blue 9 Ammonium salt; Acid Blue 9 Aluminum Lake"
+    ],
+    "cas": [
+      "3844-45-9",
+      "2650-18-2",
+      "68921-42-6"
+    ],
+    "ec": [
+      "223-339-8",
+      "220-168-0",
+      "272-939-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri",
+    "max_concentration": "% 0,5"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 190",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "190 | Benzenmetanaminyu m, N-etil-N- [4-[[4- [etil-[(3- sülfofenil)- metil]-amino]- fenil](2- sülfofenil)metilen]- 2,5- siklohekzadien- 1- iliden]-3-sülfo, inner tuzları, disodyumtuzuve onun amonyum ve aluminyum tuzları (17) ; (CI 42090) | Acid Blue 9; Acid Blue 9 Ammonium salt; Acid Blue 9 Aluminum Lake | 3844-45- 9/ 2650- 18-2/ 68921- 42-6 | 223-339- 8/ 220- 168-0/ 272-939- 6 | Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri | % 0,5 |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f).",
+  "eu_counterpart": "EU-III-190"
+}

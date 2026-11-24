@@ -55,13 +55,12 @@ def main():
         if e_ec != t_ec:
             ec_diff.append((entry, sorted(e_ec - t_ec), sorted(t_ec - e_ec)))
             problem = True
-        if e["scope"]["product_types"] != t["scope"]["product_types"]:
-            scope_diff.append((entry, e["scope"]["product_types"], t["scope"]["product_types"]))
+        if e["scope"] != t["scope"]:
+            scope_diff.append((entry, e["scope"], t["scope"]))
             problem = True
         if not problem:
             same += 1
 
-        # TR kuralina AB karsiligini yaz (yalnizca otomatik aktarilmis dosyalarda)
         if "Otomatik aktarım" in t.get("notes", "") and t.get("eu_counterpart") != e["rule_id"]:
             t["eu_counterpart"] = e["rule_id"]
             tr_path.write_text(json.dumps(t, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
@@ -95,7 +94,7 @@ def main():
         L.append(f"| {entry} | {', '.join(a) or '-'} | {', '.join(b) or '-'} |")
     L += ["", "## Kapsam (ürün tipi) farkları", "", "| Numara | AB | TR |", "|---|---|---|"]
     for entry, a, b in scope_diff:
-        L.append(f"| {entry} | {', '.join(a)} | {', '.join(b)} |")
+        L.append(f"| {entry} | {json.dumps(a, ensure_ascii=False)} | {json.dumps(b, ensure_ascii=False)} |")
     L += ["", "## Aynı numara, farklı madde", "", "| Numara | AB | TR |", "|---|---|---|"]
     for entry, e, t in other_substance:
         L.append(f"| {entry} | {short(e['substance']['name'], 50)} ({', '.join(e['substance']['cas'])}) | "

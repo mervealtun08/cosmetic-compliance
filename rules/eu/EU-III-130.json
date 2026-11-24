@@ -1,0 +1,41 @@
+{
+  "rule_id": "EU-III-130",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "130",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Terpenes and terpenoids",
+    "inci": null,
+    "cas": [
+      "68917-63-5"
+    ],
+    "ec": [
+      "272-842-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Peroxide value less than 10 mmoles/L ( 15 )"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 130",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "130 | Terpenes and terpenoids |  | 68917-63-5 | 272-842-9 |  |  | Peroxide value less than 10 mmoles/L ( 15 ) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+}

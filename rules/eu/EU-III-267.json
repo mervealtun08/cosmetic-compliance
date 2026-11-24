@@ -1,0 +1,45 @@
+{
+  "rule_id": "EU-III-267",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "267",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "[7-Hydroxy-8-[(2-methoxyphenyl)azo]-2-naphthyl]trimethylammonium chloride",
+    "inci": [
+      "Basic Red 76"
+    ],
+    "cas": [
+      "68391-30-0"
+    ],
+    "ec": [
+      "269-941-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Hair dye substance in non-oxidative hair dye products",
+    "max_concentration": "2,0 %"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 267",
+    "introduced_by": "Commission Regulation (EU) No 1197/2013 (M4)",
+    "verbatim": "267 | [7-Hydroxy-8-[(2-methoxyphenyl)azo]-2-naphthyl]trimethylammonium chloride | Basic Red 76 | 68391-30-0 | 269-941-4 | Hair dye substance in non-oxidative hair dye products | 2,0 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
+}

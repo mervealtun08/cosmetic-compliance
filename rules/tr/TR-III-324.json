@@ -1,0 +1,55 @@
+{
+  "rule_id": "TR-III-324",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "324",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Metil 2-hidroksibenzoat",
+    "inci": [
+      "Methyl Salicylate"
+    ],
+    "cas": [
+      "119-36-8"
+    ],
+    "ec": [
+      "204-317-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products",
+      "face_products",
+      "body_products"
+    ],
+    "excluded_product_types": [
+      "inhalation_exposure_products",
+      "eye_products",
+      "lip_products",
+      "oral_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "( a)Durulanmayan cilt ürünleri ( yüz makyaj ürünleri, sprey/aerosol formundaki vücut losyonları, sprey, sprey/aerosol formundaki deodorant ve hidroalkolik parfümler hariç) ve durulanmayan saç ürünleri (sprey/ aerosol formdakiler hariç) (b) Yüz makyaj ürünleri ( dudak ürünleri, göz makyaj ürünleri ve makyaj çıkartıcılar hariç ) (c) Göz makyaj ürünleri ve makyaj çıkarıcılar (d) Durulanmayan saç ürünleri ( sprey/ aerosol) (e) Deodorant sprey/aerosol (f) Vücut losyon sprey/aerosol (g) Durulanan cilt ürünleri (el yıkama hariç) ve durulanan saç ürünleri h) El yıkama (i) Hidroalkolik bazlı parfümler j) Dudak ürünleri k) Diş macunu (l) 6-10 yaş çocuklar için ağız çalkalama ürünü (m) 10 yaş üstü çocuklar ve yetişkinler için ağız çalkalama ürünü (n) Ağız spreyi",
+    "max_concentration": "(a) % 0,06 b) % 0,05 c) % 0,002 d) % 0,009 e) % 0,003 f) % 0,04 g) % 0,06 h) % 0,6 i) % 0,6 j) % 0,03 k) % 2,52 l) % 0,1 m)% 0,6 n) % 0,65",
+    "other": "“Diş Macunu” (k) hariç, 6 yaş altı çocuklara yönelik preparatlarda kullanılmaz. Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır."
+  },
+  "dates": {
+    "applies_from": "2024-03-05",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 324",
+    "introduced_by": "RG 05.03.2024/32480 (Değişik satır)",
+    "verbatim": "324 (Değişik satır:RG-5/3/2024-32480) | Metil 2-hidroksibenzoat (38) | Methyl Salicylate | 119-36-8 | 204-317- 7 | ( a)Durulanmayan cilt ürünleri ( yüz makyaj ürünleri, sprey/aerosol formundaki vücut losyonları, sprey, sprey/aerosol formundaki deodorant ve hidroalkolik parfümler hariç) ve durulanmayan saç ürünleri (sprey/ aerosol formdakiler hariç) (b) Yüz makyaj ürünleri ( dudak ürünleri, göz makyaj ürünleri ve makyaj çıkartıcılar hariç ) (c) Göz makyaj ürünleri ve makyaj çıkarıcılar (d) Durulanmayan saç ürünleri ( sprey/ aerosol) (e) Deodorant sprey/aerosol (f) Vücut losyon sprey/aerosol (g) Durulanan cilt ürünleri (el yıkama hariç) ve durulanan saç ürünleri h) El yıkama (i) Hidroalkolik bazlı parfümler j) Dudak ürünleri k) Diş macunu (l) 6-10 yaş çocuklar için ağız çalkalama ürünü (m) 10 yaş üstü çocuklar ve yetişkinler için ağız çalkalama ürünü (n) Ağız spreyi | (a) % 0,06 b) % 0,05 c) % 0,002 d) % 0,009 e) % 0,003 f) % 0,04 g) % 0,06 h) % 0,6 i) % 0,6 j) % 0,03 k) % 2,52 l) % 0,1 m)% 0,6 n) % 0,65 | “Diş Macunu” (k) hariç, 6 yaş altı çocuklara yönelik preparatlarda kullanılmaz. Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h).",
+  "eu_counterpart": "EU-III-324"
+}

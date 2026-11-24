@@ -50,5 +50,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
 }

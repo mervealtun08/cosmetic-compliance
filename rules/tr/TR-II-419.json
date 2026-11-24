@@ -5,7 +5,7 @@
   "entry": "419",
   "rule_type": "prohibition",
   "substance": {
-    "name": "İnsan Tüketimi Amacıyla Kullanılmayan Hayvansal Yan Ürünler Yönetmeliği(3), Madde 7’ de sırasıyla tanımlanan Kategori 1 maddesi ve Kategori 2 maddesi ve türemiş bileşenler",
+    "name": "İnsan Tüketimi Amacıyla Kullanılmayan Hayvansal Yan Ürünler Yönetmeliği, Madde 7’ de sırasıyla tanımlanan Kategori 1 maddesi ve Kategori 2 maddesi ve türemiş bileşenler",
     "inci": null,
     "cas": [],
     "ec": [],
@@ -32,6 +32,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-419"
 }

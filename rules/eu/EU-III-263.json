@@ -1,0 +1,45 @@
+{
+  "rule_id": "EU-III-263",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "263",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Ethanol, 2,2’-[[4-[(4-aminophenyl)azo]phenyl]imino]bis-",
+    "inci": [
+      "Disperse Black 9"
+    ],
+    "cas": [
+      "20721-50-0"
+    ],
+    "ec": [
+      "243-987-5"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Hair dye substance in non-oxidative hair dye products",
+    "max_concentration": "0,3 % (of the mixture in the ratio 1:1 of 2,2’-[4-(4-aminophenylazo)phenylimino]diethanol and lignosulfate)"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 263",
+    "introduced_by": "Commission Regulation (EU) No 483/2013 (M2)",
+    "verbatim": "263 | Ethanol, 2,2’-[[4-[(4-aminophenyl)azo]phenyl]imino]bis- | Disperse Black 9 | 20721-50-0 | 243-987-5 | Hair dye substance in non-oxidative hair dye products | 0,3 % (of the mixture in the ratio 1:1 of 2,2’-[4-(4-aminophenylazo)phenylimino]diethanol and lignosulfate) |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
+}

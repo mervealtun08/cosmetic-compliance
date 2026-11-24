@@ -5,7 +5,7 @@
   "entry": "58",
   "rule_type": "restriction",
   "substance": {
-    "name": "Ethyl-N-alpha-dodecanoyl-L-arginate hydrochloride ( 14 )",
+    "name": "Ethyl-N-alpha-dodecanoyl-L-arginate hydrochloride",
     "inci": [
       "Ethyl Lauroyl Arginate HCl"
     ],
@@ -18,7 +18,12 @@
   },
   "scope": {
     "product_types": [
-      "all"
+      "unmapped_scope"
+    ],
+    "excluded_product_types": [
+      "inhalation_exposure_products",
+      "lip_products",
+      "oral_products"
     ]
   },
   "raw_columns": {
@@ -42,5 +47,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): '(a) Mouthwashes: (a) 0,15 % | (b) Other products: (b) 0,4 % '; sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
 }

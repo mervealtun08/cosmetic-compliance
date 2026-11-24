@@ -1,0 +1,50 @@
+{
+  "rule_id": "EU-III-86",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "86",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Citronellol/ (±) 3,7-Dimethyl-6-octen-1-ol (3 R )-3,7-dimethyloct-6-en-1-ol (3 S )-3,7-dimethyloct-6-en-1-ol ▼B",
+    "inci": [
+      "Citronellol"
+    ],
+    "cas": [
+      "106-22-9",
+      "26489-01-0",
+      "1117-61-9",
+      "7540-51-4"
+    ],
+    "ec": [
+      "203-375-0",
+      "247-737-6",
+      "214-250-5",
+      "231-415-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "other": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 86",
+    "introduced_by": "Commission Regulation (EU) 2023/1545 (M49)",
+    "verbatim": "86 | Citronellol/ (±) 3,7-Dimethyl-6-octen-1-ol (3 R )-3,7-dimethyloct-6-en-1-ol (3 S )-3,7-dimethyloct-6-en-1-ol ▼B | Citronellol | 106-22-9/ 26489-01-0 1117-61-9 7540-51-4 | 203-375-0/ 247-737-6 214-250-5 231-415-7 |  |  | The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+}

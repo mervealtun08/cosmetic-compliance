@@ -1,0 +1,44 @@
+{
+  "rule_id": "TR-III-123",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "123",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Cupressus sempervirens yağ ve ekstresi",
+    "inci": [
+      "Cupressus Sempervirens Leaf Oil; Bark Extract; Cupressus Sempervirens Cone Extract; Cupressus Sempervirens Fruit Extract; Cupressus Sempervirens Leaf Extract; Cupressus Sempervirens Leaf/Nut/Stem Oil; Cupressus Sempervirens Leaf/Stem Extract; Cupressus Sempervirens Leaf Water; Cupressus Sempervirens Seed Extract; Cupressus Sempervirens Oil"
+    ],
+    "cas": [
+      "84696-07-1"
+    ],
+    "ec": [
+      "283-626-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Peroksit değeri 10 mmol /L’den az (15)"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 123",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "123 | Cupressus sempervirens yağ ve ekstresi | Cupressus Sempervirens Leaf Oil; Bark Extract; Cupressus Sempervirens Cone Extract; Cupressus Sempervirens Fruit Extract; Cupressus Sempervirens Leaf Extract; Cupressus Sempervirens Leaf/Nut/Stem Oil; Cupressus Sempervirens Leaf/Stem Extract; Cupressus Sempervirens Leaf Water; Cupressus Sempervirens Seed Extract; Cupressus Sempervirens Oil | 84696- 07-1 | 283-626- 9 |  |  | Peroksit değeri 10 mmol /L’den az (15) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
+  "eu_counterpart": "EU-III-123"
+}

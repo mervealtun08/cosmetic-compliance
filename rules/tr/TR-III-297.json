@@ -1,0 +1,52 @@
+{
+  "rule_id": "TR-III-297",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "297",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2-(2-Etoksie thoksi)etanol Dietilen Glikol Monoetil Eter (DEGEE)",
+    "inci": [
+      "Ethoxydiglycol"
+    ],
+    "cas": [
+      "111-90-0"
+    ],
+    "ec": [
+      "203-919-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products",
+      "eye_products",
+      "oral_products",
+      "hair_products"
+    ],
+    "excluded_product_types": [
+      "inhalation_exposure_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Okside edici saç boyası ürünleri Okside edici olmayan saç boyası ürünleri (c) Saç boyası ürünleri hariç durulanan ürünler (d) Sprey olmayan diğer kozmetik ürünler (e)Aşağıdki sprey ürünler: Saf kokular , saç spreyleri, ter önleyici etkili ürünler ve deodorantlar",
+    "max_concentration": "%7 %5 (c) %10 (d) % 2,6 (e)% 2,6",
+    "other": "(a) dan (e) ye : Etoksidiglikol içindeki Etilen glikol safsızlık seviyesi ≤ %0,1 olmalıdır. Göz ve ağız ürünlerinde kullanılmamalıdır."
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 297",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "297 | 2-(2-Etoksie thoksi)etanol Dietilen Glikol Monoetil Eter (DEGEE) | Ethoxydiglycol | 111-90-0 | 203-919- 7 | Okside edici saç boyası ürünleri Okside edici olmayan saç boyası ürünleri (c) Saç boyası ürünleri hariç durulanan ürünler (d) Sprey olmayan diğer kozmetik ürünler (e)Aşağıdki sprey ürünler: Saf kokular , saç spreyleri, ter önleyici etkili ürünler ve deodorantlar | %7 %5 (c) %10 (d) % 2,6 (e)% 2,6 | (a) dan (e) ye : Etoksidiglikol içindeki Etilen glikol safsızlık seviyesi ≤ %0,1 olmalıdır. Göz ve ağız ürünlerinde kullanılmamalıdır. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h).",
+  "eu_counterpart": "EU-III-297"
+}

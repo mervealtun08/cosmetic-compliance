@@ -1,0 +1,44 @@
+{
+  "rule_id": "TR-III-110",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "110",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Pinus sylvestris yağ ve ekstresi",
+    "inci": [
+      "Pinus Sylvestris oil; Pinus Sylvestris leaf extract; Pinus Sylvestris Leaf Oil; Pinus Sylvestris Leaf Water; Pinus Sylvestris Cone Extract; Pinus Sylvestris Bark Extract; Pinus Sylvestris Bud Extract Pinus Sylvestris Twig Leaf Extract Pinus Sylvestris twig Leaf Oil"
+    ],
+    "cas": [
+      "84012-35-1"
+    ],
+    "ec": [
+      "281-679-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Peroksit değeri 10 mmol /L’den az (15)"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 110",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "110 | Pinus sylvestris yağ ve ekstresi | Pinus Sylvestris oil; Pinus Sylvestris leaf extract; Pinus Sylvestris Leaf Oil; Pinus Sylvestris Leaf Water; Pinus Sylvestris Cone Extract; Pinus Sylvestris Bark Extract; Pinus Sylvestris Bud Extract Pinus Sylvestris Twig Leaf Extract Pinus Sylvestris twig Leaf Oil | 84012- 35-1 | 281-679- 2 |  |  | Peroksit değeri 10 mmol /L’den az (15) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
+  "eu_counterpart": "EU-III-110"
+}

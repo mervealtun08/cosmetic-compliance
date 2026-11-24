@@ -1,0 +1,45 @@
+{
+  "rule_id": "EU-III-322",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "322",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1,3-Dihydroxy-2-propanone",
+    "inci": [
+      "Dihydroxyacetone"
+    ],
+    "cas": [
+      "96-26-4"
+    ],
+    "ec": [
+      "202-494-5"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Hair dye substance in non-oxidative hair dye products ( 32 ) (b) Self-tanning products ( 32 )",
+    "max_concentration": "(a) 6,25 % (b) 10 %"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 322",
+    "introduced_by": "Commission Regulation (EU) 2021/1099 (M41)",
+    "verbatim": "322 | 1,3-Dihydroxy-2-propanone | Dihydroxyacetone | 96-26-4 | 202-494-5 | (a) Hair dye substance in non-oxidative hair dye products ( 32 ) (b) Self-tanning products ( 32 ) | (a) 6,25 % (b) 10 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
+}

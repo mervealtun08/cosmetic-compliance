@@ -1,0 +1,40 @@
+{
+  "rule_id": "EU-III-60",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "60",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Fatty acid dialkylamides and dialkanolamides",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "max_concentration": "Maximum secondary amine content: 0,5 %",
+    "other": "— Not to be used with nitrosating systems — Maximum secondary amine content: 5 % (applies to raw materials) — Maximum nitrosamine content: 50 μg/kg — Keep in nitrite-free containers"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 60",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "60 | Fatty acid dialkylamides and dialkanolamides |  |  |  |  | Maximum secondary amine content: 0,5 % | — Not to be used with nitrosating systems — Maximum secondary amine content: 5 % (applies to raw materials) — Maximum nitrosamine content: 50 μg/kg — Keep in nitrite-free containers | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); diger kosul var (h)."
+}

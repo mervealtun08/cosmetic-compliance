@@ -1,0 +1,47 @@
+{
+  "rule_id": "EU-III-307",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "307",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Hydrolyzed wheat protein",
+    "inci": [
+      "Hydrolyzed Wheat Protein"
+    ],
+    "cas": [
+      "94350-06-8",
+      "222400-28-4",
+      "70084-87-6",
+      "100209-50-5"
+    ],
+    "ec": [
+      "305-225-0",
+      "309-358-5"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Maximum molecular weight average of the peptides in hydrolysates: 3,5 kDa ( 23 )"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 307",
+    "introduced_by": "Commission Regulation (EU) 2017/2228 (M25)",
+    "verbatim": "307 | Hydrolyzed wheat protein | Hydrolyzed Wheat Protein | 94350-06-8 / 222400-28-4 / 70084-87-6 / 100209-50-5 | 305-225-0 309-358-5 ▼M27 |  |  | Maximum molecular weight average of the peptides in hydrolysates: 3,5 kDa ( 23 ) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+}

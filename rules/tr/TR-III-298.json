@@ -1,0 +1,44 @@
+{
+  "rule_id": "TR-III-298",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "298",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Di[2-[4-[(E)-2-[4- [bis(2- hidroksietil)aminofen il]vinil]piridin-1- ium] butanoil]aminoetil]di- sulfanil diklorür",
+    "inci": [
+      "HC Red No 17 1449471-67-3"
+    ],
+    "cas": [],
+    "ec": [],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "unmapped_scope"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "% 0,5",
+    "max_concentration": "Nitroza edici madde/maddelerle kullanmayınız. Maksimum nitrozamin içeriği: μg/kg — Nitrit içermeyen kaplarda saklayınız.",
+    "other": "50"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 298",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "298 | Di[2-[4-[(E)-2-[4- [bis(2- hidroksietil)aminofen il]vinil]piridin-1- ium] butanoil]aminoetil]di- sulfanil diklorür | HC Red No 17 1449471- 67-3   |  | Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri | % 0,5 | Nitroza edici madde/maddelerle kullanmayınız. Maksimum nitrozamin içeriği: μg/kg — Nitrit içermeyen kaplarda saklayınız. | 50 | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): '% 0,5'; sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h).",
+  "eu_counterpart": "EU-III-298"
+}

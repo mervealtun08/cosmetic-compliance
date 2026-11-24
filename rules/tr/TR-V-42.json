@@ -30,6 +30,15 @@
       "all"
     ]
   },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.3,
+      "basis": "as_equivalent",
+      "equivalent_to": "klor heksidin",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
   "raw_columns": {
     "max_concentration": "% 0,3 (klor heksidin olarak)"
   },
@@ -43,11 +52,11 @@
     "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
     "location": "Ek V, referans numarası 42",
     "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
-    "verbatim": "42 | N,N″-bis(4-kloro fenil)-3,12- diimino-2,4,11,13-tetraazatetra dekandiamidin ve onun diglukonat, diasetat ve dihidroklorür | Chlorhexidine, Chlorhexidine Diacetate, Chlorhexidine Digluconate, Chlorhexidine Dihydrochloride | 55-56-1, 56-95-1, 18472-51-0, 3697-42-5 | 200-238-7, 200-302-4, 242-354-0, 223-026-6 |  | % 0,3 (klor heksidin olarak) |  | "
+    "verbatim": "42 | N,N″-bis(4-kloro fenil)-3,12- diimino- 2,4,11,13-tetraazatetra dekandiamidin ve onun diglukonat, diasetat ve dihidroklorür | Chlorhexidine, Chlorhexidine Diacetate, Chlorhexidine Digluconate, Chlorhexidine Dihydrochloride | 55-56-1, 56-95-1, 18472-51-0, 3697-42-5 | 200-238-7, 200-302-4, 242-354-0, 223-026-6 |  | % 0,3 (klor heksidin olarak) |  | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik).",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
   "eu_counterpart": "EU-V-42"
 }

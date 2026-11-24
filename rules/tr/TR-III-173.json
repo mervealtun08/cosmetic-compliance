@@ -1,0 +1,45 @@
+{
+  "rule_id": "TR-III-173",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "173",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Metil oktin karbonat; Metil non-2-inoat",
+    "inci": [
+      "Methyl octine carbonate"
+    ],
+    "cas": [
+      "111-80-8"
+    ],
+    "ec": [
+      "203-909-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "oral_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Ağız bakım ürünleri (b) Diğer ürünler",
+    "max_concentration": "(b) Tek başına kullanıldığında % 0,002. Metil heptin karbonat ile kombine halde bulunduğunda bitmiş üründeki toplam düzeyi %0,01’i aşmamalıdır (bahsedilen metil oktin karbonat düzeyi % 0,002’den fazla olmamalıdır.)"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 173",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "173 | Metil oktin karbonat; Metil non-2-inoat | Methyl octine carbonate | 111-80-8 | 203-909- 2 | (a) Ağız bakım ürünleri (b) Diğer ürünler | (b) Tek başına kullanıldığında % 0,002. Metil heptin karbonat ile kombine halde bulunduğunda bitmiş üründeki toplam düzeyi %0,01’i aşmamalıdır (bahsedilen metil oktin karbonat düzeyi % 0,002’den fazla olmamalıdır.) |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f).",
+  "eu_counterpart": "EU-III-173"
+}

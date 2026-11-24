@@ -1,0 +1,47 @@
+{
+  "rule_id": "TR-III-236",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "236",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2-[(2-metoksi-4- nitrofenil)amino]etan ol ve tuzları",
+    "inci": [
+      "2-Hydroxyethy lamino-5-nitroanisole"
+    ],
+    "cas": [
+      "66095-81-6"
+    ],
+    "ec": [
+      "266-138-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri",
+    "max_concentration": "%0,2",
+    "other": "Nitroza edici madde/maddelerle kullanmayınız. Maksimum nitrozamin içeriği 50 μg/kg Nitrit içermeyen kaplarda saklayınız."
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 236",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "236 | 2-[(2-metoksi-4- nitrofenil)amino]etan ol ve tuzları | 2-Hydroxyethy lamino-5- nitroanisole | 66095- 81-6 | 266-138- 0 | Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri | %0,2 | Nitroza edici madde/maddelerle kullanmayınız. Maksimum nitrozamin içeriği 50 μg/kg Nitrit içermeyen kaplarda saklayınız. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h).",
+  "eu_counterpart": "EU-III-236"
+}

@@ -62,5 +62,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2)."
 }

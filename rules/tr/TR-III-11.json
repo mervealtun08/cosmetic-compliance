@@ -1,0 +1,53 @@
+{
+  "rule_id": "TR-III-11",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "11",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Diklorofen",
+    "inci": [
+      "Dichlorophen"
+    ],
+    "cas": [
+      "97-23-4"
+    ],
+    "ec": [
+      "202-567-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "%0,5",
+    "label_warnings": "Diklorofen içeir."
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 11",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "11 | Diklorofen | Dichlorophen | 97-23-4 | 202-567- 1 |  | %0,5 |  | Diklorofen içeir."
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: etiket uyarisi var (i).",
+  "eu_counterpart": "EU-III-11"
+}

@@ -1,0 +1,55 @@
+{
+  "rule_id": "EU-III-380",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "380",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Hexyl 2-hydroxybenzoate",
+    "inci": [
+      "Hexyl Salicylate"
+    ],
+    "cas": [
+      "6259-76-3"
+    ],
+    "ec": [
+      "228-408-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "lip_products",
+      "oral_products",
+      "rinse_off_products",
+      "leave_on_products",
+      "face_products",
+      "hand_products",
+      "body_products",
+      "hair_products"
+    ],
+    "excluded_product_types": [
+      "children_under_3_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Hydroalcoholic-based fragrances (except hydroalcoholic-based fragrances intended for children below 3 years of age) (b) All rinse-off products (except shower gel/bath products, hand wash, hair conditioner and shampoo intended for children below 3 years of age) (c) All leave-on products (except hair conditioner, body lotion, face cream, hand cream, lipstick/lip balm and fragrance products intended for children below 3 years of age) (d) Toothpaste (e) Mouthwash (f) Shower gel/bath products, hand wash, shampoo, hair conditioner, body, face and hand (skin) care products, lipstick/lip balm and fragrance products intended for children below 3 years of age",
+    "max_concentration": "(a) 2 % (b) 0,5 % (c) 0,3 % (d) 0,001 % (e) 0,001 % (f) 0,1 %",
+    "other": "Not to be used in preparations for children under 3 years of age, with the exception of (d) ‘Toothpaste’ and (f)."
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 380",
+    "introduced_by": "Commission Regulation (EU) 2026/78 (M53)",
+    "verbatim": "380 | Hexyl 2-hydroxybenzoate | Hexyl Salicylate | 6259-76-3 | 228-408-6 | (a) Hydroalcoholic-based fragrances (except hydroalcoholic-based fragrances intended for children below 3 years of age) (b) All rinse-off products (except shower gel/bath products, hand wash, hair conditioner and shampoo intended for children below 3 years of age) (c) All leave-on products (except hair conditioner, body lotion, face cream, hand cream, lipstick/lip balm and fragrance products intended for children below 3 years of age) (d) Toothpaste (e) Mouthwash (f) Shower gel/bath products, hand wash, shampoo, hair conditioner, body, face and hand (skin) care products, lipstick/lip balm and fragrance products intended for children below 3 years of age | (a) 2 % (b) 0,5 % (c) 0,3 % (d) 0,001 % (e) 0,001 % (f) 0,1 % | Not to be used in preparations for children under 3 years of age, with the exception of (d) ‘Toothpaste’ and (f). | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+}

@@ -14,7 +14,7 @@
   },
   "scope": {
     "product_types": [
-      "all"
+      "lip_products"
     ]
   },
   "raw_columns": {
@@ -36,5 +36,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: sinir degeri yapilandirilmadi (h); diger kosul var (i)."
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). ELLE KONTROL: sinir degeri yapilandirilmadi (h); diger kosul var (i)."
 }

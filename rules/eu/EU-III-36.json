@@ -1,0 +1,45 @@
+{
+  "rule_id": "EU-III-36",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "36",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Hexadecyl ammonium fluoride",
+    "inci": [
+      "Cetylamine Hydrofluoride"
+    ],
+    "cas": [
+      "3151-59-5"
+    ],
+    "ec": [
+      "221-588-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "oral_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Oral products",
+    "max_concentration": "0,15 % calculated as F. When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %",
+    "label_warnings": "Contains Cetylamine hydrofluoride. For any toothpaste with compounds containing fluorine in a concentration of 0,1 to 0,15 % calculated as F unless it is already labelled as contra-indicated for children (e.g. ‘for adult use only’) the following labelling is obligatory: ‘Children of 6 years and younger: use a pea-sized amount for supervised brushing to minimise swallowing. In case of intake of fluoride from other sources consult a dentist or doctor.’"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 36",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "36 | Hexadecyl ammonium fluoride | Cetylamine Hydrofluoride | 3151-59-5 | 221-588-7 | Oral products | 0,15 % calculated as F. When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 % |  | Contains Cetylamine hydrofluoride. For any toothpaste with compounds containing fluorine in a concentration of 0,1 to 0,15 % calculated as F unless it is already labelled as contra-indicated for children (e.g. ‘for adult use only’) the following labelling is obligatory: ‘Children of 6 years and younger: use a pea-sized amount for supervised brushing to minimise swallowing. In case of intake of fluoride from other sources consult a dentist or doctor.’"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); etiket uyarisi var (i)."
+}

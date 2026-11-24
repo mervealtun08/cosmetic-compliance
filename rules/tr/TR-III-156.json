@@ -1,0 +1,46 @@
+{
+  "rule_id": "TR-III-156",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "156",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Cuminum cyminum yağ ve ekstresi",
+    "inci": [
+      "Cuminum Cyminum Fruit Oil; Cyminum Fruit Extact ; Cyminum Seed Oil; Cuminum Cyminum Seed Extract; Cuminum Cyminum Seed Powder"
+    ],
+    "cas": [
+      "84775-51-9"
+    ],
+    "ec": [
+      "283-881-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Durulanmayan ürünler (b) Durulanan ürünler",
+    "max_concentration": "(a) % 0,4 kimyon yağı"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 156",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "156 | Cuminum cyminum yağ ve ekstresi | Cuminum Cyminum Fruit Oil; Cyminum Fruit Extact ; Cyminum Seed Oil; Cuminum Cyminum Seed Extract; Cuminum Cyminum Seed Powder | 84775- 51-9 | 283-881- 6 | (a) Durulanmayan ürünler (b) Durulanan ürünler | (a) % 0,4 kimyon yağı |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f).",
+  "eu_counterpart": "EU-III-156"
+}

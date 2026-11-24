@@ -261,7 +261,20 @@
         "hair_dye_products",
         "eyelash_dye_products",
         "rinse_off_products",
-        "eye_products"
+        "eye_products",
+        "leave_on_products",
+        "inhalation_exposure_products",
+        "nail_products",
+        "hair_products",
+        "face_products",
+        "body_products",
+        "hand_products",
+        "foot_products",
+        "lip_products",
+        "deodorants_antiperspirants",
+        "sunscreen_products",
+        "children_under_3_products",
+        "unmapped_scope"
       ]
     },
     "user_group": {
@@ -275,13 +288,40 @@
         "applies_to": {
           "description": "Urun tipi ya da madde durumu (tek ester / karisim).",
           "enum": [
-            "all", "single_ester", "mixture_of_esters",
-            "general", "body_lotion", "other_leave_on_and_rinse_off",
-            "oral_hygiene", "toothpaste_children"
+            "all",
+            "single_ester",
+            "mixture_of_esters",
+            "general",
+            "body_lotion",
+            "other_leave_on_and_rinse_off",
+            "mucous_membrane_products",
+            "oral_products",
+            "oral_hygiene",
+            "toothpaste_children",
+            "shampoo",
+            "inhalation_exposure",
+            "hair_dye_products",
+            "eyelash_dye_products",
+            "rinse_off_products",
+            "eye_products",
+            "leave_on_products",
+            "inhalation_exposure_products",
+            "nail_products",
+            "hair_products",
+            "face_products",
+            "body_products",
+            "hand_products",
+            "foot_products",
+            "lip_products",
+            "deodorants_antiperspirants",
+            "sunscreen_products",
+            "children_under_3_products",
+            "unmapped_scope"
           ]
         },
         "max_percent": { "$ref": "#/$defs/percent" },
-        "basis": { "enum": ["as_is", "as_acid", "retinol_equivalent"] },
+        "basis": { "enum": ["as_is", "as_acid", "retinol_equivalent", "as_equivalent"] },
+        "equivalent_to": { "type": ["string", "null"] },
         "concentration_in": { "enum": ["ready_for_use_preparation", "finished_product"] },
         "original_value": { "type": "string" }
       }

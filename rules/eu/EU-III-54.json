@@ -1,0 +1,48 @@
+{
+  "rule_id": "EU-III-54",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "54",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1-Phenoxypropan-2-ol",
+    "inci": [
+      "Phenoxyisopropanol"
+    ],
+    "cas": [
+      "770-35-4"
+    ],
+    "ec": [
+      "212-222-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products"
+    ],
+    "excluded_product_types": [
+      "oral_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Use only in rinse-off products Not to be used in oral products",
+    "max_concentration": "2 %",
+    "other": "For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 54",
+    "introduced_by": "Commission Regulation (EU) 2019/1966 (M36)",
+    "verbatim": "54 | 1-Phenoxypropan-2-ol ( 7 ) | Phenoxyisopropanol | 770-35-4 | 212-222-7 | Use only in rinse-off products Not to be used in oral products | 2 % | For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+}

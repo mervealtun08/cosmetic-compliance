@@ -1,0 +1,47 @@
+{
+  "rule_id": "TR-III-325",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "325",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2,6-Di-Tert-Butil-4-Metilfenol",
+    "inci": [
+      "Butylated Hydroxytoluene"
+    ],
+    "cas": [
+      "128-37-0"
+    ],
+    "ec": [
+      "204-881-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "oral_products",
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "a) Ağız çalkalama suyu b) Diş macunu c) Diğer durulanan ve durulanmayan ürünler",
+    "max_concentration": "a) % 0,001 b) % 0,1 c) % 0,8"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 325",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "325 | 2,6-Di-Tert-Butil-4-Metilfenol (34) | Butylated Hydroxytoluene | 128-37-0 | 204-881-4 | a) Ağız çalkalama suyu b) Diş macunu c) Diğer durulanan ve durulanmayan ürünler | a) % 0,001 b) % 0,1 c) % 0,8 |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f).",
+  "eu_counterpart": "EU-III-325"
+}

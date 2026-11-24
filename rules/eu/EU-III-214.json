@@ -1,0 +1,47 @@
+{
+  "rule_id": "EU-III-214",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "214",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Disodium 5,7-dinitro-8-oxido-2-naphthalenesulfonate CI 10316",
+    "inci": [
+      "Acid Yellow 1"
+    ],
+    "cas": [
+      "846-70-8"
+    ],
+    "ec": [
+      "212-690-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Hair dye substance in oxidative hair dye products (b) Hair dye substance in non-oxidative hair dye products ▼M1",
+    "max_concentration": "(b) 0,2 %",
+    "other": "(a) After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 1,0 %",
+    "label_warnings": "(a) To be printed on the label: The mixing ratio. For (a) and (b): ‘ Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 214",
+    "introduced_by": "Commission Regulation (EU) 2017/237 (M18)",
+    "verbatim": "214 | Disodium 5,7-dinitro-8-oxido-2-naphthalenesulfonate CI 10316 | Acid Yellow 1 | 846-70-8 | 212-690-2 | (a) Hair dye substance in oxidative hair dye products (b) Hair dye substance in non-oxidative hair dye products ▼M1 | (b) 0,2 % | (a) After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 1,0 % | (a) To be printed on the label: The mixing ratio. For (a) and (b): ‘ Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+}

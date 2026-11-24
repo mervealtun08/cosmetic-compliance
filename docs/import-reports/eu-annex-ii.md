@@ -1,6 +1,6 @@
 # AB Ek II otomatik aktarım raporu
 
-- Program: import_eu_annex_ii.py v0.1
+- Program: import_eu_annex_ii.py v0.2
 - Kaynak: `eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf` (PDF s. 35-139)
 - Okunan referans numarası: **1762**
 - 'Moved or deleted' (kaldırılmış) giriş: **25**

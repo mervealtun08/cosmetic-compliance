@@ -1,0 +1,45 @@
+{
+  "rule_id": "EU-III-375",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "375",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "5-Hydroxy-2-(hydroxymethyl)-4H-pyrane-4-one",
+    "inci": [
+      "Kojic Acid"
+    ],
+    "cas": [
+      "501-30-4"
+    ],
+    "ec": [
+      "207-922-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "face_products",
+      "hand_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Face and hand products",
+    "max_concentration": "1 %"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 375",
+    "introduced_by": "Commission Regulation (EU) 2024/996 (M51)",
+    "verbatim": "375 | 5-Hydroxy-2-(hydroxymethyl)-4H-pyrane-4-one ( 44 ) | Kojic Acid | 501-30-4 | 207-922-4 | Face and hand products | 1 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
+}

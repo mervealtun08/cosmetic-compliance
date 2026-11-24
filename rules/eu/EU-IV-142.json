@@ -18,7 +18,8 @@
   },
   "scope": {
     "product_types": [
-      "all"
+      "lip_products",
+      "eye_products"
     ]
   },
   "raw_columns": {
@@ -40,5 +41,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: urun tipi ifadesi taninmadi: '(a) Lip products (b) Eye shadow'; sinir degeri yapilandirilmadi (h)."
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (h)."
 }

@@ -1,0 +1,45 @@
+{
+  "rule_id": "TR-III-1b",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "1b",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Tetraboratlar (aynı zamanda 1a’ya bakınız)",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "hair_products"
+    ],
+    "excluded_product_types": [
+      "children_under_3_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Banyo ürünleri Saç ürünleri",
+    "max_concentration": "%18 (borik asit olarak) %8 (borik asit olarak)",
+    "other": "(a) 3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır.",
+    "label_warnings": "3 yaş altı çocuklar için kullanılmamalıdır. İyice durulayınız."
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 1b",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "1b | Tetraboratlar (aynı zamanda 1a’ya bakınız) |  |  |  | Banyo ürünleri Saç ürünleri | %18 (borik asit olarak) %8 (borik asit olarak) | (a) 3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır. | 3 yaş altı çocuklar için kullanılmamalıdır. İyice durulayınız."
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+}

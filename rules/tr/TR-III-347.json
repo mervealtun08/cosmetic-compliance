@@ -1,0 +1,49 @@
+{
+  "rule_id": "TR-III-347",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "347",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Cananga odorata çiçek yağı ve ekstrakt; Ylang Ylang çiçek yağı and ektrakt",
+    "inci": [
+      "Cananga Odorata Flower Extract; Cananga Odorata Flower Oil"
+    ],
+    "cas": [
+      "83863-30-3",
+      "8006-81-3",
+      "68606-83-7",
+      "93686-30-7"
+    ],
+    "ec": [
+      "281-092-1",
+      "297-681-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "other": "Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Cananga Odorata Oil/Extract’ olarak belirtilmiş olmalıdır."
+  },
+  "dates": {
+    "applies_from": "2024-03-05",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 347",
+    "introduced_by": "RG 05.03.2024/32480 (Ek satır)",
+    "verbatim": "347 (Ek satır:RG-5/3/2024-32480) | Cananga odorata çiçek yağı ve ekstrakt; Ylang Ylang çiçek yağı and ektrakt (40) | Cananga Odorata Flower Extract; Cananga Odorata Flower Oil | 83863-30-3/ 8006-81-3/ 68606-83-7/ 93686-30-7 | 281-092-1/ -/ -/ 297-681-1 |  |  | Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Cananga Odorata Oil/Extract’ olarak belirtilmiş olmalıdır. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
+  "eu_counterpart": "EU-III-347"
+}

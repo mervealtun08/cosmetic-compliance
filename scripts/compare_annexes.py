@@ -2,15 +2,6 @@
 AB ve TR kurallarini verilen eklerde (varsayilan: V ve VI) referans numarasi uzerinden
 eslestirir ve karsilastirir.
 
-Karsilastirilanlar:
-- hangi numaralar yalniz bir tarafta var
-- CAS listeleri
-- iki tarafta da sayiya cevrilmis sinirlar (max_percent)
-- kosul sutunlarinin (f urun tipi, h diger, i uyari) bir tarafta dolu, digerinde bos olmasi
-  (metinler farkli dilde oldugu icin icerik degil, VARLIK karsilastirilir)
-
-Eslesen otomatik TR kurallarina "eu_counterpart" yazar. Elle yazilmis kurallara dokunmaz.
-
 Calistirma:  py scripts/compare_annexes.py          (Ek V ve VI)
              py scripts/compare_annexes.py III IV   (baska ekler)
 """
@@ -58,17 +49,19 @@ def compare_annex(annex):
     same, linked = 0, 0
     for entry in sorted(set(eu) | set(tr), key=sort_key):
         if entry not in tr:
-            only_eu.append(eu[entry][1]); continue
+            only_eu.append(eu[entry][1])
+            continue
         if entry not in eu:
-            only_tr.append(tr[entry][1]); continue
+            only_tr.append(tr[entry][1])
+            continue
         (_, e), (tr_path, t) = eu[entry], tr[entry]
         problem = False
         e_cas, t_cas = set(e["substance"]["cas"]), set(t["substance"]["cas"])
         if e_cas != t_cas:
             cas_diff.append((entry, sorted(e_cas - t_cas), sorted(t_cas - e_cas), e["substance"]["name"]))
             problem = True
-        e_lim = sorted(l["max_percent"] for l in e.get("limits", []))
-        t_lim = sorted(l["max_percent"] for l in t.get("limits", []))
+        e_lim = sorted((l.get("applies_to", "all"), l["max_percent"]) for l in e.get("limits", []))
+        t_lim = sorted((l.get("applies_to", "all"), l["max_percent"]) for l in t.get("limits", []))
         if e_lim and t_lim and e_lim != t_lim:
             lim_diff.append((entry, e_lim, t_lim, e["substance"]["name"]))
             problem = True
@@ -108,6 +101,7 @@ def compare_annex(annex):
     L += ["", "## Koşul sütunu farkları", "", "| No | Sütun | AB | TR | Madde |", "|---|---|---|---|---|"]
     L += [f"| {n} | {c} | {a} | {b} | {short(m)} |" for n, c, a, b, m in col_diff]
     report = Path(f"docs/import-reports/eu-tr-annex-{annex.lower()}-comparison.md")
+    report.parent.mkdir(parents=True, exist_ok=True)
     report.write_text("\n".join(L) + "\n", encoding="utf-8")
 
     print(f"--- Ek {annex} ---  AB: {len(eu)}  |  TR: {len(tr)}")

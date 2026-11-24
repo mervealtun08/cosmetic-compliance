@@ -1,0 +1,43 @@
+{
+  "rule_id": "EU-III-108",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "108",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Pinus mugo pumilio oil and extract",
+    "inci": [
+      "Pinus Mugo Pumilio Twig Leaf Extract; Pinus Mugo Pumilio Twig Leaf Oil"
+    ],
+    "cas": [
+      "90082-73-8"
+    ],
+    "ec": [
+      "290-164-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Peroxide value less than 10 mmoles/L ( 15 )"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 108",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "108 | Pinus mugo pumilio oil and extract | Pinus Mugo Pumilio Twig Leaf Extract; Pinus Mugo Pumilio Twig Leaf Oil | 90082-73-8 | 290-164-1 |  |  | Peroxide value less than 10 mmoles/L ( 15 ) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h)."
+}

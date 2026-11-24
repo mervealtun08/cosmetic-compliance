@@ -2,10 +2,11 @@
 AB 1223/2009 konsolide metninin Ek V (koruyucular) ve Ek VI (UV filtreleri) tablolarini
 EUR-Lex HTML dosyasindan okuyup rules/eu/EU-V-<no>.json ve rules/eu/EU-VI-<no>.json uretir.
 
-TR programi (import_tr_annex_v_vi.py) ile ayni kurallari uygular:
-- Madde kimligi ve kaynak sutunlari (f, g, h, i) aynen aktarilir.
-- Sinir yalnizca basit durumda (tek alt satir, f bos, g'de tek yuzde) sayiya cevrilir.
-- Elle yazilmis kural dosyalarina DOKUNMAZ, yalnizca karsilastirir.
+Duzeltmeler (v0.2):
+- f ve h sutunlari ortak parse_scope(f, h) ile ayristirilir; f doluyken ASLA ["all"] atanmaz.
+- EU-VI-32 gibi h (other) sutununda inhalasyon/ek kosul iceren kurallarda kor `limits`
+  uretilmez; motor belirsizlikte "uzman incelemesi" dondurur.
+- Dipnot numaralari madde adi ve INCI alanlarindan temizlenir.
 
 Calistirma (proje klasorundeyken):  py scripts/import_eu_annex_v_vi.py
 """
@@ -21,10 +22,15 @@ try:
 except ImportError:
     sys.exit("HATA: beautifulsoup4 paketi kurulu degil:  py -m pip install beautifulsoup4 lxml")
 
+try:
+    from scope_parser import parse_scope
+except ImportError:
+    from scripts.scope_parser import parse_scope
+
 SOURCE = Path("sources/raw/eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html")
 OUT_DIR = Path("rules/eu")
 IDENTIFIER = "CELEX 02009R1223-20260518"
-VERSION = "import_eu_annex_v_vi.py v0.1"
+VERSION = "import_eu_annex_v_vi.py v0.2"
 
 CAS_RE = re.compile(r"\b\d{2,7}\s*-\s*\d{2}\s*-\s*\d\b")
 EC_RE = re.compile(r"\b\d{3}\s*-\s*\d{3}\s*-\s*\d\b")
@@ -32,6 +38,7 @@ REF_RE = re.compile(r"^(\d+[a-z]?)$")
 MARKER_RE = re.compile(r"▼\s*(B|M\d+)")
 PERCENT_RE = re.compile(r"(\d+(?:,\d+)?)\s*%")
 FOOTNOTE_RE = re.compile(r"\(\s*\d{1,2}\s*\)")
+SUBITEM_RE = re.compile(r"(?:^|\s)\([a-z]\)", re.I)
 
 
 def clean(text):
@@ -65,9 +72,8 @@ def annex_table(soup, annex):
 
 
 def grid_rows(table):
-    """rowspan'li hucreleri asagi kopyalayarak her satiri 9 sutuna tamamlar.
-    Isaret satirlari (▼M32 gibi) ('marker', kod) olarak dondurulur."""
-    carry = {}                                  # sutun -> [kalan_satir, metin]
+    """rowspan'li hucreleri asagi kopyalayarak her satiri 9 sutuna tamamlar."""
+    carry = {}
     for tr in table.find_all("tr"):
         tds = tr.find_all(["td", "th"])
         texts = [clean(td.get_text(" ", strip=True)) for td in tds]
@@ -127,18 +133,33 @@ def joined(subrows, col):
     return out
 
 
-def simple_limit(subrows):
-    fs, gs = joined(subrows, 5), joined(subrows, 6)
-    if fs or len(gs) != 1:
+def simple_limit(subrows, h_text, scope):
+    """Yalnizca h (other) bosken ve scope tek bir gecerli kategoriye cozulmusken limit uretir."""
+    if h_text:
+        return None
+    gs = joined(subrows, 6)
+    if len(gs) != 1:
+        return None
+    ptypes = scope.get("product_types", [])
+    if len(ptypes) != 1 or ptypes[0] == "unmapped_scope":
         return None
     g = FOOTNOTE_RE.sub("", gs[0]).strip()
+    if SUBITEM_RE.search(g):
+        return None
     found = PERCENT_RE.findall(g)
     if len(found) != 1:
         return None
     rest = PERCENT_RE.sub("", g).strip()
+    val = float(found[0].replace(",", "."))
+    applies_to = ptypes[0]
     if rest in ("", "(acid)", "(as acid)"):
-        return {"applies_to": "all", "max_percent": float(found[0].replace(",", ".")),
+        return {"applies_to": applies_to, "max_percent": val,
                 "basis": "as_acid" if "acid" in rest else "as_is",
+                "concentration_in": "ready_for_use_preparation"}
+    m_en = re.fullmatch(r"\(as\s+(.+?)\)", rest, re.I)
+    if m_en:
+        return {"applies_to": applies_to, "max_percent": val,
+                "basis": "as_equivalent", "equivalent_to": m_en.group(1).strip(),
                 "concentration_in": "ready_for_use_preparation"}
     return None
 
@@ -148,7 +169,6 @@ def build_rule(annex, e, amendment_names):
     b, c, d, ecol = (" ".join(joined(sub, i)) for i in (1, 2, 3, 4))
     if re.match(r"^Moved or deleted", b, re.I) or not (b or c or d):
         return None, ["kaldirilmis/bos"]
-    # f ve g alt satirlarda farkliysa cift olarak sakla: "f: g"
     if len(sub) > 1 and any(r[5] for r in sub):
         f = " | ".join(f"{r[5]}: {r[6]}" for r in sub if r[5] or r[6])
         g = " | ".join(joined(sub, 6))
@@ -164,11 +184,13 @@ def build_rule(annex, e, amendment_names):
         applies_from = None
         introduced_by = f"{amendment_names.get(e['marker'], 'değişiklik')} ({e['marker']})"
 
-    if len(cas) > 1 and "," in c:
-        inci = [x.strip() for x in c.split(",") if x.strip()]
+    b_clean = re.sub(r"\s+", " ", FOOTNOTE_RE.sub("", b)).strip()
+    c_clean = re.sub(r"\s+", " ", FOOTNOTE_RE.sub("", c)).strip()
+    if len(cas) > 1 and "," in c_clean:
+        inci = [x.strip() for x in c_clean.split(",") if x.strip()]
     else:
-        inci = [c] if c else None
-    substance = {"name": b or c, "inci": inci, "cas": cas, "ec": ec}
+        inci = [c_clean] if c_clean else None
+    substance = {"name": b_clean or c_clean, "inci": inci, "cas": cas, "ec": ec}
     if "nano" in c.lower():
         substance["form"] = "nano"
     if not cas:
@@ -178,9 +200,13 @@ def build_rule(annex, e, amendment_names):
     bad = [x for x in cas if not cas_ok(x)]
     if bad:
         flags.append(f"CAS kontrol hanesi hatali: {', '.join(bad)}")
-    limit = simple_limit(sub)
+
+    scope, scope_flags = parse_scope(f, h)
+    flags.extend(scope_flags)
+
+    limit = simple_limit(sub, h, scope)
     if limit is None:
-        flags.append("sinir degeri yapilandirilmadi (g/f sutunu karmasik)")
+        flags.append("sinir degeri yapilandirilmadi (g/f/h sutunu karmasik)")
     if f:
         flags.append("urun tipi kosulu var (f)")
     if h:
@@ -195,7 +221,7 @@ def build_rule(annex, e, amendment_names):
         "entry": e["ref"],
         "rule_type": "restriction",
         "substance": substance,
-        "scope": {"product_types": ["all"]},
+        "scope": scope,
     }
     if limit:
         rule["limits"] = [limit]
@@ -214,7 +240,7 @@ def build_rule(annex, e, amendment_names):
         "status": "draft",
         "verified_by": None,
         "verified_date": None,
-        "notes": f"Otomatik aktarım ({VERSION}). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı."
+        "notes": f"Otomatik aktarım ({VERSION})."
                  + ("" if applies_from else " applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek.")
                  + (" ELLE KONTROL: " + "; ".join(flags) + "." if flags else ""),
     })
@@ -248,6 +274,7 @@ def compare(manual, auto):
 def main():
     if not SOURCE.exists():
         sys.exit(f"HATA: {SOURCE} bulunamadi. Betigi proje klasorunden calistirin.")
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
     soup = BeautifulSoup(SOURCE.read_text(encoding="utf-8"), "lxml")
     names = amendment_list(soup)
     for annex in ("V", "VI"):

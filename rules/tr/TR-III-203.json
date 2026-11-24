@@ -1,0 +1,50 @@
+{
+  "rule_id": "TR-III-203",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "203",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "6-Metoksi-N2- metil-2,3-piridindiamin hidroklorür ve dihidroklorür tuzu",
+    "inci": [
+      "6-Methoxy-2-Methylamino-3-Aminopyridine HCl"
+    ],
+    "cas": [
+      "90817-34-8",
+      "83732-72-3"
+    ],
+    "ec": [
+      "280-622-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "eyelash_dye_products",
+      "hair_dye_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Okside edici saç boyalarında kullanılan saç boya maddeleri (b) Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri (c) Kirpik boyama amaçlı ürünler",
+    "max_concentration": "(b) % 0,68 serbest baz olarak (% 1,0 dihidroklorür olarak).",
+    "other": "(a) ve (c) için: Oksidatif koşullar altında karıştırıldıktan sonra saça veya kirpiklere uygulanan serbest baz olarak hesaplanan maksimum konsantrasyon % 0,68’i aşmamalıdır (dihidroklorür olarak % 1,0). (a), (b) ve (c) için: — Nitroza edici madde/maddelerle kullanmayınız. Maksimum nitrozamin içeriği 50 μg/kg Nitrit içermeyen kaplarda saklayınız. (c) Sadece profesyonel kullanım içindir.",
+    "label_warnings": "(a) Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “ Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini artırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.” (b) Alerjik reaksiyona neden olabilir. (c) Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “Sadece profesyonel kullanım içindir.” “ Bu ürün şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda tüketicinin kirpikleri boyanmamalıdır: Yüzünde bir kızarıklık varsa veya saç derisi hassas, tahriş olmuş ve hasarlı ise, Saç ya da kirpik boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa. Ürünün gözle teması halinde derhal durulayınız.”"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 203",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "203 | 6-Metoksi-N2- metil- 2,3-piridindiamin hidroklorür ve dihidroklorür tuzu ( 17) | 6-Methoxy-2- Methylamino-3- Aminopyridine HCl | 90817- 34-8/ 83732- 72- 3 | — / 280- 622-9 | (a) Okside edici saç boyalarında kullanılan saç boya maddeleri (b) Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri (c) Kirpik boyama amaçlı ürünler | (b) % 0,68 serbest baz olarak (% 1,0 dihidroklorür olarak). | (a) ve (c) için: Oksidatif koşullar altında karıştırıldıktan sonra saça veya kirpiklere uygulanan serbest baz olarak hesaplanan maksimum konsantrasyon % 0,68’i aşmamalıdır (dihidroklorür olarak % 1,0). (a), (b) ve (c) için: — Nitroza edici madde/maddelerle kullanmayınız. Maksimum nitrozamin içeriği 50 μg/kg Nitrit içermeyen kaplarda saklayınız. (c) Sadece profesyonel kullanım içindir. | (a) Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “ Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini artırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.” (b) Alerjik reaksiyona neden olabilir. (c) Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “Sadece profesyonel kullanım içindir.” “ Bu ürün şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda tüketicinin kirpikleri boyanmamalıdır: Yüzünde bir kızarıklık varsa veya saç derisi hassas, tahriş olmuş ve hasarlı ise, Saç ya da kirpik boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa. Ürünün gözle teması halinde derhal durulayınız.”"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
+  "eu_counterpart": "EU-III-203"
+}

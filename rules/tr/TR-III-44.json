@@ -1,0 +1,51 @@
+{
+  "rule_id": "TR-III-44",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "44",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1,3-Bis (hidroksi metil)imid azolidin-2-tiyon",
+    "inci": [
+      "Dimethylol ethylene thiourea"
+    ],
+    "cas": [
+      "15534-95-9"
+    ],
+    "ec": [
+      "239-579-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "nail_products",
+      "hair_products"
+    ],
+    "excluded_product_types": [
+      "inhalation_exposure_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Saç ürünleri Tırnak ürünleri",
+    "max_concentration": "% 2 % 2",
+    "other": "Aerosol dağıtıcılarda (spreylerde) kullanılmamalıdır. pH < 4",
+    "label_warnings": "Dimetilol etilen tiyoüre içerir."
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 44",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "44 | 1,3-Bis (hidroksi metil)imid azolidin- 2-tiyon | Dimethylol ethylene thiourea | 15534- 95-9 | 239-579- 1 | Saç ürünleri Tırnak ürünleri | % 2 % 2 | Aerosol dağıtıcılarda (spreylerde) kullanılmamalıdır. pH < 4 | Dimetilol etilen tiyoüre içerir."
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
+  "eu_counterpart": "EU-III-44"
+}

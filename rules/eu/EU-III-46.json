@@ -1,0 +1,47 @@
+{
+  "rule_id": "EU-III-46",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "46",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "6-Methylcoumarin",
+    "inci": [
+      "6-Methyl Coumarin"
+    ],
+    "cas": [
+      "92-48-8"
+    ],
+    "ec": [
+      "202-158-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "oral_products",
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Oral products",
+    "max_concentration": "0,003 %",
+    "other": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 46",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "46 | 6-Methylcoumarin ( 38 ) | 6-Methyl Coumarin | 92-48-8 | 202-158-8 | Oral products | 0,003 % | The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+}

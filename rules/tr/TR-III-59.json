@@ -1,0 +1,48 @@
+{
+  "rule_id": "TR-III-59",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "59",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Talk: Hidrate magnezyum silikat",
+    "inci": [
+      "Talc"
+    ],
+    "cas": [
+      "14807-96-6"
+    ],
+    "ec": [
+      "238-877-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "unmapped_scope"
+    ],
+    "excluded_product_types": [
+      "children_under_3_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "3 yaş altı çocuklar için hazırlanan toz ürünler Diğer ürünler",
+    "label_warnings": "(a) Tozu çocukların burun ve ağızlarından uzak tutunuz."
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 59",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "59 | Talk: Hidrate magnezyum silikat | Talc | 14807- 96-6 | 238-877- 9 | 3 yaş altı çocuklar için hazırlanan toz ürünler Diğer ürünler |  |  | (a) Tozu çocukların burun ve ağızlarından uzak tutunuz."
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): '3 yaş altı çocuklar için hazırlanan toz ürünler Diğer ürünle'; urun tipi kosulu var (f); etiket uyarisi var (i).",
+  "eu_counterpart": "EU-III-59"
+}

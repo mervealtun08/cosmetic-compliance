@@ -1,11 +1,11 @@
 # TR Ek II otomatik aktarım raporu
 
-- Program: import_tr_annex_ii.py v0.1
+- Program: import_tr_annex_ii.py v0.2
 - Kaynak: `tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx`
 - Okunan referans numarası: **1690**
 - Yazılan/güncellenen dosya: **1689**
 - Elle yazılmış olduğu için korunan dosya: **1**
-- CAS numarası olmayan satır: **66**
+- CAS numarası olmayan satır: **67**
 - Elle kontrol listesine düşen satır: **406**
 
 ## Elle yazılmış kurallarla karşılaştırma
@@ -393,7 +393,7 @@
 | TR-II-1122 | Yakıtlar, dizel, kömür hidrojenlenmiş solvanı ektraksiyonu, hidrojenle… | Word tablosunda bozuk hucre duzeni (ad sirasi kontrol edilmeli) |
 | TR-II-1123 | Zift, a/a cinsinden % 0,005’den fazla benzo[a]piren içerirse | sinir degeri |
 | TR-II-1127 | Mineral yün, bu EK’te spesifik olarak belirtilen yerler dışında; [alka… | istisna/kosul; sinir degeri |
-| TR-II-1133 | Costus kök yağı kullanıldığında (Saussüre lappa Clarke), koku bileşeni… | kullanim baglami; Word tablosunda bozuk hucre duzeni (ad sirasi kontrol edilmeli) |
+| TR-II-1133 | Costus kök yağı kullanıldığında (Saussüre lappa Clarke), koku bileşeni | kullanim baglami; Word tablosunda bozuk hucre duzeni (ad sirasi kontrol edilmeli); EC sutununda taninmayan ifade: '8023889' |
 | TR-II-1134 | 7-Etoksi-4-metilkumarin, koku bileşeni olarak kullanıldığında | kullanim baglami |
 | TR-II-1135 | Hekzahidrokumarin, koku bileşeni olarak kullanıldığında | kullanim baglami |
 | TR-II-1136 | Myroksilon pereirae (Royle) Klotzsch (Peru balsamı, ham)’ın sızması, k… | kullanim baglami |
@@ -406,7 +406,7 @@
 | TR-II-1210 | Ekstrakt kalıntıları (kömür), kreozot yağı asidi, yıkama yağı ekstrakt… | sinir degeri |
 | TR-II-1211 | Kreozot yağı, düşük kaynama sıcaklığı distilatı, yıkama yağı, a/a cins… | sinir degeri |
 | TR-II-1241 | Disperse Red 15, Disperse Violet 1’de safsızlık olarak bulunduğu durum… | istisna/kosul |
-| TR-II-1291 | (8-[(4-Amino-2-nitrofenil)azo]-7-hidroksi-2-naftil)trimetilamonyum ve … | istisna/kosul |
+| TR-II-1291 | (8-[(4-Amino-2-nitrofenil)azo]-7-hidroksi-2-naftil)trimetilamonyum ve … | istisna/kosul; kullanim baglami |
 | TR-II-1339 | 1,4-Dihidroksibenzen (Hidrokinon), Ek III 14 üncü satır hariç olmak üz… | istisna/kosul |
 | TR-II-1368 | Disodyum [29H,31H-ftalosiyanindisülfonato(4-)- N29,N30,N31,N32]kuprat(… | kullanim baglami |
 | TR-II-1369 | Polikloro bakır fitalosiyanin (Pigment Green 7; CI 74260) N29,N30,N31,… | kullanim baglami |

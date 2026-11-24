@@ -1,0 +1,46 @@
+{
+  "rule_id": "TR-III-25",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "25",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Çinko 4-hidroksi benzen sülfonat",
+    "inci": [
+      "Zinc phenolsulfonate"
+    ],
+    "cas": [
+      "127-82-2"
+    ],
+    "ec": [
+      "204-867-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "unmapped_scope"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Deodorantlar, ter önleyiciler ve astrenjan losyonlar",
+    "max_concentration": "%6 (% susuz madde olarak)",
+    "label_warnings": "Gözle temasından kaçınınız."
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 25",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "25 | Çinko 4-hidroksi benzen sülfonat | Zinc phenolsulfonate | 127-82-2 | 204-867- 8 | Deodorantlar, ter önleyiciler ve astrenjan losyonlar | %6 (% susuz madde olarak) |  | Gözle temasından kaçınınız."
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'Deodorantlar, ter önleyiciler ve astrenjan losyonlar'; sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); etiket uyarisi var (i).",
+  "eu_counterpart": "EU-III-25"
+}

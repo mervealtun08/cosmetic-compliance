@@ -1,0 +1,49 @@
+{
+  "rule_id": "EU-III-372",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "372",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Hydroxyapatite",
+    "inci": [
+      "Hydroxyapatite (nano)"
+    ],
+    "cas": [
+      "1306-06-5"
+    ],
+    "ec": [
+      "215-145-7"
+    ],
+    "form": "nano"
+  },
+  "scope": {
+    "product_types": [
+      "oral_products"
+    ],
+    "excluded_product_types": [
+      "inhalation_exposure_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Toothpaste (b) Mouthwash",
+    "max_concentration": "(a) 10 % (b) 0,465 %",
+    "other": "For (a) and (b): Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation. Only nanomaterials having the following characteristics are allowed: — [composed of] rod-shaped particles of which at least 95,8 % (in particle number) have an aspect ratio less than 3, and the remaining 4,2 % have an aspect ratio not exceeding 4,9; — the particles are not coated or surface modified"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 372",
+    "introduced_by": "Commission Regulation (EU) 2024/858 (M50)",
+    "verbatim": "372 | Hydroxyapatite ( 43 ) | Hydroxyapatite (nano) | 1306-06-5 | 215-145-7 | (a) Toothpaste (b) Mouthwash | (a) 10 % (b) 0,465 % | For (a) and (b): Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation. Only nanomaterials having the following characteristics are allowed: — [composed of] rod-shaped particles of which at least 95,8 % (in particle number) have an aspect ratio less than 3, and the remaining 4,2 % have an aspect ratio not exceeding 4,9; — the particles are not coated or surface modified | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+}

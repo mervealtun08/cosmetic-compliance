@@ -1,0 +1,44 @@
+{
+  "rule_id": "EU-III-379",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "379",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Silver (powder) [100 nm < particle diameter < 1 mm]",
+    "inci": [
+      "Silver"
+    ],
+    "cas": [
+      "7440-22-4"
+    ],
+    "ec": [
+      "231-131-3"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "oral_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Toothpaste (b) Mouthwash",
+    "max_concentration": "For (a) and (b): 0,05 %"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 379",
+    "introduced_by": "Commission Regulation (EU) 2026/78 (M53)",
+    "verbatim": "379 | Silver (powder) [100 nm < particle diameter < 1 mm] | Silver | 7440-22-4 | 231-131-3 | (a) Toothpaste (b) Mouthwash | For (a) and (b): 0,05 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
+}

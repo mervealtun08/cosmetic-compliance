@@ -1,0 +1,44 @@
+{
+  "rule_id": "EU-III-85",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "85",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Benzyl benzoate",
+    "inci": [
+      "Benzyl benzoate"
+    ],
+    "cas": [
+      "120-51-4"
+    ],
+    "ec": [
+      "204-402-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "other": "The presence of the substance must be indicated in the list of ingredients referred to in Article 19(1)(g) when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 85",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "85 | Benzyl benzoate | Benzyl benzoate | 120-51-4 | 204-402-9 |  |  | The presence of the substance must be indicated in the list of ingredients referred to in Article 19(1)(g) when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h)."
+}

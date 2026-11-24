@@ -1,0 +1,49 @@
+{
+  "rule_id": "TR-III-2a",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "2a",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Tiyoglikolik asit ve tuzları",
+    "inci": [
+      "Thioglycolic acid"
+    ],
+    "cas": [
+      "68-11-1"
+    ],
+    "ec": [
+      "200-677-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "eyelash_dye_products",
+      "rinse_off_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Saç dalgalandırıcı veya düzleştirici ürünler (b) Tüy dökücüler (depilatuvarlar) (c) Diğer durulanan saç ürünleri (d) Kirpik perması için kullanılan ürünler",
+    "max_concentration": "(a) % 8 % 11 (b) % 5 (c) % 2 (d) %11 Yukarıda belirtilen yüzdeler tiyoglikolik asit olarak hesaplanmıştır.",
+    "other": "(a) Genel kullanım kullanıma hazır üründe pH 7 – 9,5 Profesyonel kullanım kullanıma hazır üründe pH 7 – 9,5 (b) kullanıma hazır üründe pH 7 – 12,7 (c) kullanıma hazır üründe pH 7 – 9,5 (d) Profesyonel kullanım kullanıma hazır üründe pH 7 – 9,5",
+    "label_warnings": "Kullanım koşulları: (a), (b), (c), (d) Göz ile temasından kaçınınız. Gözle temas halinde derhal bol su ile durulayınız. (a), (c), (d) Uygun eldiven kullanınız. Etikette belirtilecek uyarılar: (a) (i), (b), (c) Tiyoglikolat içerir. Kullanım talimatlarına uyunuz. Çocukların erişebileceği yerlerden uzak tutunuz. (a) (ii), (d) Sadece profesyonel kullanım içindir. Tiyoglikolat içerir. Kullanım talimatlarına uyunuz."
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 2a",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "2a | Tiyoglikolik asit ve tuzları | Thioglycolic acid | 68-11-1 | 200-677- 4 | (a) Saç dalgalandırıcı veya düzleştirici ürünler (b) Tüy dökücüler (depilatuvarlar) (c) Diğer durulanan saç ürünleri (d) Kirpik perması için kullanılan ürünler | (a) % 8 % 11 (b) % 5 (c) % 2 (d) %11 Yukarıda belirtilen yüzdeler tiyoglikolik asit olarak hesaplanmıştır. | (a) Genel kullanım kullanıma hazır üründe pH 7 – 9,5 Profesyonel kullanım kullanıma hazır üründe pH 7 – 9,5 (b) kullanıma hazır üründe pH 7 – 12,7 (c) kullanıma hazır üründe pH 7 – 9,5 (d) Profesyonel kullanım kullanıma hazır üründe pH 7 – 9,5 | Kullanım koşulları: (a), (b), (c), (d) Göz ile temasından kaçınınız. Gözle temas halinde derhal bol su ile durulayınız. (a), (c), (d) Uygun eldiven kullanınız. Etikette belirtilecek uyarılar: (a) (i), (b), (c) Tiyoglikolat içerir. Kullanım talimatlarına uyunuz. Çocukların erişebileceği yerlerden uzak tutunuz. (a) (ii), (d) Sadece profesyonel kullanım içindir. Tiyoglikolat içerir. Kullanım talimatlarına uyunuz."
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
+  "eu_counterpart": "EU-III-2a"
+}

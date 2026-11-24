@@ -1,0 +1,47 @@
+{
+  "rule_id": "EU-III-308",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "308",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Tagetes minuta flower extract  Tagetes minuta flower oil",
+    "inci": [
+      "Tagetes minuta flower extract Tagetes minuta flower oil"
+    ],
+    "cas": [
+      "91770-75-1",
+      "8016-84-0"
+    ],
+    "ec": [
+      "294-862-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Leave-on products (b) Rinse-off products",
+    "max_concentration": "(a) 0,01 % (b) 0,1 %",
+    "other": "For (a) and (b): Alpha terthienyl (terthiophen) content in the extract/oil ≤ 0,35 %. For (a): Not to be used in sunscreen products and products marketed for exposure to natural/artificial UV light. For (a) and (b): In case of combined use with Tagetes patula (entry 309), the total combined content of Tagetes in ready for use preparation shall not exceed the maximum concentration limits set out in column (g)."
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 308",
+    "introduced_by": "Commission Regulation (EU) 2017/2228 (M25)",
+    "verbatim": "308 | Tagetes minuta flower extract ( 24 ) Tagetes minuta flower oil ( 25 ) | Tagetes minuta flower extract Tagetes minuta flower oil | 91770-75-1; 91770-75-1/8016-84-0 | 294-862-7; 294-862-7 | (a) Leave-on products (b) Rinse-off products | (a) 0,01 % (b) 0,1 % | For (a) and (b): Alpha terthienyl (terthiophen) content in the extract/oil ≤ 0,35 %. For (a): Not to be used in sunscreen products and products marketed for exposure to natural/artificial UV light. For (a) and (b): In case of combined use with Tagetes patula (entry 309), the total combined content of Tagetes in ready for use preparation shall not exceed the maximum concentration limits set out in column (g). | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+}

@@ -1,0 +1,47 @@
+{
+  "rule_id": "TR-III-9b",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "9b",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1-Metil-2,6-bis-(2- hidroksietilamino)- benzen",
+    "inci": [
+      "2,6-Dihydro-xyethylamino-toluene"
+    ],
+    "cas": [
+      "149330-25-6"
+    ],
+    "ec": [
+      "443-210-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Okside edici saç boyalarında kullanılan saç boya maddeleri",
+    "other": "Oksidatif koşullar altında karıştırıldıktan sonra saça uygulanan serbest baz olarak hesaplanan maksimum konsantrasyon % 1,0’i aşmamalıdır. Nitroza edici madde/maddelerle kullanmayınız. Maksimum nitrozamin içeriği 50 μg/kg Nitrit içermeyen kaplarda saklayınız.",
+    "label_warnings": "Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “ Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç derisi hassas, tahriş olmuş ve hasarlı ise, Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 9b",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "9b | 1-Metil-2,6-bis-(2- hidroksietilamino)- benzen | 2,6-Dihydro- xyethylamino- toluene | 149330- 25-6 | 443-210- 1 | Okside edici saç boyalarında kullanılan saç boya maddeleri |  | Oksidatif koşullar altında karıştırıldıktan sonra saça uygulanan serbest baz olarak hesaplanan maksimum konsantrasyon % 1,0’i aşmamalıdır. Nitroza edici madde/maddelerle kullanmayınız. Maksimum nitrozamin içeriği 50 μg/kg Nitrit içermeyen kaplarda saklayınız. | Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “ Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç derisi hassas, tahriş olmuş ve hasarlı ise, Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
+  "eu_counterpart": "EU-III-9b"
+}

@@ -5,13 +5,11 @@
   "entry": "54",
   "rule_type": "restriction",
   "substance": {
-    "name": "Benzalkonyum klorür, bromür ve sakkarinat ( 10)",
+    "name": "Benzalkonyum klorür, bromür ve sakkarinat",
     "inci": [
       "Benzalkonium chloride",
-      "benzalkonium",
-      "bromide",
-      "benzalkonium",
-      "saccharinate"
+      "benzalkonium bromide",
+      "benzalkonium saccharinate"
     ],
     "cas": [
       "8001-54-5",
@@ -38,6 +36,15 @@
       "all"
     ]
   },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.1,
+      "basis": "as_equivalent",
+      "equivalent_to": "Benzalkonyum klorür",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
   "raw_columns": {
     "max_concentration": "% 0,1 (Benzalkonyum klorür olarak)",
     "label_warnings": "Göz ile temasından kaçınınız."
@@ -57,6 +64,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); etiket uyarisi var (i).",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2). ELLE KONTROL: etiket uyarisi var (i).",
   "eu_counterpart": "EU-V-54"
 }

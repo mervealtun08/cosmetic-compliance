@@ -7,13 +7,13 @@
   "substance": {
     "name": "Alkyl (C 12-22 ) trimethyl ammonium bromide and chloride",
     "inci": [
-      "Behentrimonium chloride ( 15 )",
+      "Behentrimonium chloride",
       "cetrimonium bromide",
-      "cetrimonium chloride ( 16 )",
+      "cetrimonium chloride",
       "laurtrimonium bromide",
       "laurtrimonium chloride",
       "steartrimonium bromide",
-      "steartrimonium chloride ( 16 ) ▼B"
+      "steartrimonium chloride ▼B"
     ],
     "cas": [
       "17301-53-0",
@@ -65,5 +65,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
 }

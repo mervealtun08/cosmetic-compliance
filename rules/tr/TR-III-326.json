@@ -1,0 +1,53 @@
+{
+  "rule_id": "TR-III-326",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "326",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1H-Inden-1,3(2H)-dion, 2-(2-kinolinil)-, sulfonlanmış, sodium tuzları (CI 47005) ,",
+    "inci": [
+      "Acid Yellow 3"
+    ],
+    "cas": [
+      "8004-92-0"
+    ],
+    "ec": [
+      "305-897-5"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_products"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "hair_products",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "product_type_body_parts": "Oksidatif olmayan saç boyama ürünleri",
+    "max_concentration": "%0,5"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 326",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "326 | 1H-Inden-1,3(2H)-dion, 2-(2-kinolinil)-, sulfonlanmış, sodium tuzları (CI 47005) (35), (36) | Acid Yellow 3 | 8004-92-0 | 305-897-5 | Oksidatif olmayan saç boyama ürünleri | %0,5 |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi kosulu var (f).",
+  "eu_counterpart": "EU-III-326"
+}

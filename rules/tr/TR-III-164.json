@@ -1,0 +1,52 @@
+{
+  "rule_id": "TR-III-164",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "164",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Rose keton-5  ; 1-(2,4,4-Trimetil-2- siklohekzen-1-il)-2- buten-1-on",
+    "inci": [
+      "Rose ketone-5"
+    ],
+    "cas": [
+      "33673-71-1"
+    ],
+    "ec": [
+      "251-632-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.02,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "% 0,02"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 164",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "164 | Rose keton-5 (16) ; 1- (2,4,4-Trimetil-2- siklohekzen-1-il)-2- buten-1-on | Rose ketone-5 | 33673- 71-1 | 251-632- 0 |  | % 0,02 |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-164"
+}

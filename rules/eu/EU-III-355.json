@@ -1,0 +1,46 @@
+{
+  "rule_id": "EU-III-355",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "355",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Eucalyptus globulus oil",
+    "inci": [
+      "Eucalyptus Globulus Leaf Oil; Eucalyptus Globulus Leaf/Twig Oil"
+    ],
+    "cas": [
+      "97926-40-4",
+      "8000-48-4"
+    ],
+    "ec": [
+      "308-257-3",
+      "616-775-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "other": "The presence of the substance or substances shall be indicated as ‘Eucalyptus Globulus Oil’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 355",
+    "introduced_by": "Commission Regulation (EU) 2023/1545 (M49)",
+    "verbatim": "355 | Eucalyptus globulus oil ( 40 ) | Eucalyptus Globulus Leaf Oil; Eucalyptus Globulus Leaf/Twig Oil | 97926-40-4/ 8000-48-4/ 8000-48-4 | 308-257-3/ 616-775-9/ 616-775-9 |  |  | The presence of the substance or substances shall be indicated as ‘Eucalyptus Globulus Oil’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+}

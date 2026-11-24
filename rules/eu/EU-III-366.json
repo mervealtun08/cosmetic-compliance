@@ -1,0 +1,55 @@
+{
+  "rule_id": "EU-III-366",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "366",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Rosa damascena flower oil/extract; Rosa alba flower oil/extract; Rosa canina flower oil; Rosa centifolia oil/extract; Rosa gallica flower oil; Rosa moschata flower oil; Rosa rugosa flower oil",
+    "inci": [
+      "Rosa Damascena Flower Oil; Rosa Damascena Flower Extract Rosa Alba Flower Oil; Rosa Alba Flower Extract Rosa Canina Flower Oil Rosa Centifolia Flower Oil; Rosa Centifolia Flower Extract Rosa Gallica Flower Oil Rosa Moschata Flower Oil Rosa Rugosa Flower Oil"
+    ],
+    "cas": [
+      "8007-01-0",
+      "90106-38-0",
+      "93334-48-6",
+      "84696-47-9",
+      "84604-12-6",
+      "84604-13-7",
+      "92347-25-6"
+    ],
+    "ec": [
+      "290-260-3",
+      "297-122-1",
+      "283-652-0",
+      "283-289-8",
+      "283-290-3",
+      "296-213-3"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "other": "The presence of the substance or substances shall be indicated as ‘Rose Flower Oil/Extract’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 366",
+    "introduced_by": "Commission Regulation (EU) 2023/1545 (M49)",
+    "verbatim": "366 | Rosa damascena flower oil/extract; Rosa alba flower oil/extract; Rosa canina flower oil; Rosa centifolia oil/extract; Rosa gallica flower oil; Rosa moschata flower oil; Rosa rugosa flower oil ( 40 ) | Rosa Damascena Flower Oil; Rosa Damascena Flower Extract Rosa Alba Flower Oil; Rosa Alba Flower Extract Rosa Canina Flower Oil Rosa Centifolia Flower Oil; Rosa Centifolia Flower Extract Rosa Gallica Flower Oil Rosa Moschata Flower Oil Rosa Rugosa Flower Oil | 8007-01-0/ 90106-38-0/ 93334-48-6 84696-47-9 84604-12-6 84604-13-7 - 92347-25-6 | -/ 290-260-3 297-122-1 283-652-0 283-289-8 283-290-3 - 296-213-3 |  |  | The presence of the substance or substances shall be indicated as ‘Rose Flower Oil/Extract’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+}

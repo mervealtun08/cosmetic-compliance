@@ -1,0 +1,46 @@
+{
+  "rule_id": "EU-III-95",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "95",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Hydroquinone methylether/Mequinol",
+    "inci": [
+      "p-Hydroxyanisol"
+    ],
+    "cas": [
+      "150-76-5"
+    ],
+    "ec": [
+      "205-769-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "nail_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Artificial nail systems",
+    "max_concentration": "0,02 % (after mixing for use)",
+    "other": "Professional use",
+    "label_warnings": "For professional use only Avoid skin contact Read directions for use carefully"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 95",
+    "introduced_by": "Commission Regulation (EU) 2023/1545 (M49)",
+    "verbatim": "95 | Hydroquinone methylether/Mequinol | p-Hydroxyanisol | 150-76-5 | 205-769-8 | Artificial nail systems | 0,02 % (after mixing for use) | Professional use | For professional use only Avoid skin contact Read directions for use carefully"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+}

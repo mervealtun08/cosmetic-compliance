@@ -1,0 +1,52 @@
+{
+  "rule_id": "EU-III-11",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "11",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Dichlorophen",
+    "inci": [
+      "Dichlorophen"
+    ],
+    "cas": [
+      "97-23-4"
+    ],
+    "ec": [
+      "202-567-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "0,5 %",
+    "label_warnings": "Contains Dichlorophen"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 11",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "11 | Dichlorophen | Dichlorophen | 97-23-4 | 202-567-1 |  | 0,5 % |  | Contains Dichlorophen"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: etiket uyarisi var (i)."
+}

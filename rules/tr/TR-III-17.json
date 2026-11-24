@@ -1,0 +1,46 @@
+{
+  "rule_id": "TR-III-17",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "17",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Sodyum nitrit",
+    "inci": [
+      "Sodium nitrite"
+    ],
+    "cas": [
+      "7632-00-0"
+    ],
+    "ec": [
+      "231-555-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "unmapped_scope"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Korozyon önleyici",
+    "max_concentration": "%0,2",
+    "other": "Sekonder ve/veya tersiyer aminlerle ya da nitrozamin oluşturabilecek diğer maddelerle kullanılmamalıdır."
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 17",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "17 | Sodyum nitrit | Sodium nitrite | 7632-00- 0 | 231-555- 9 | Korozyon önleyici | %0,2 | Sekonder ve/veya tersiyer aminlerle ya da nitrozamin oluşturabilecek diğer maddelerle kullanılmamalıdır. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'Korozyon önleyici'; sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h).",
+  "eu_counterpart": "EU-III-17"
+}

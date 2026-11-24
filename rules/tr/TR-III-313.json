@@ -1,0 +1,46 @@
+{
+  "rule_id": "TR-III-313",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "313",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2-Hydroksietil Metakrilat",
+    "inci": [
+      "HEMA"
+    ],
+    "cas": [
+      "868-77-9"
+    ],
+    "ec": [
+      "212-782-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "nail_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Tırnak ürünleri",
+    "other": "Yalnızca profesyonel kullanım",
+    "label_warnings": "Yalnızca profesyonel kullanım için Alerjik reaksiyona sebep olabilir."
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 313",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "313 | 2-Hydroksietil Metakrilat | HEMA | 868-77-9 | 212-782- 2 | Tırnak ürünleri |  | Yalnızca profesyonel kullanım | Yalnızca profesyonel kullanım için Alerjik reaksiyona sebep olabilir."
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
+  "eu_counterpart": "EU-III-313"
+}

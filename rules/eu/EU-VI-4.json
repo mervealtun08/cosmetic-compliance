@@ -5,7 +5,7 @@
   "entry": "4",
   "rule_type": "restriction",
   "substance": {
-    "name": "2-Hydroxy-4-methoxy-benzophenone/Oxybenzone ( 6 )",
+    "name": "2-Hydroxy-4-methoxy-benzophenone/Oxybenzone",
     "inci": [
       "Benzophenone-3"
     ],
@@ -18,7 +18,13 @@
   },
   "scope": {
     "product_types": [
-      "all"
+      "lip_products",
+      "face_products",
+      "hand_products",
+      "body_products"
+    ],
+    "excluded_product_types": [
+      "inhalation_exposure_products"
     ]
   },
   "raw_columns": {
@@ -42,5 +48,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
 }

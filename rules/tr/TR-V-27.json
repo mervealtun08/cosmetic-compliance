@@ -42,11 +42,11 @@
     "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
     "location": "Ek V, referans numarası 27",
     "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
-    "verbatim": "27 | N,N″-metilen bis[N′-[3-(hidroksi metil)-2,5-dioksoi midazolidin-4-il]üre] | Imidazolidinyl urea | 39236-46-9 | 254-372-6 |  | % 0,6 |  | "
+    "verbatim": "27 | N,N″-metilen bis[N′-[3- (hidroksi metil)-2,5-dioksoi midazolidin-4-il]üre] | Imidazolidinyl urea | 39236-46-9 | 254-372-6 |  | % 0,6 |  | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı.",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
   "eu_counterpart": "EU-V-27"
 }

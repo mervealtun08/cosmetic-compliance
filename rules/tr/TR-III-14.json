@@ -1,0 +1,47 @@
+{
+  "rule_id": "TR-III-14",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "14",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Hidrokinon",
+    "inci": [
+      "Hydroquinone"
+    ],
+    "cas": [
+      "123-31-9"
+    ],
+    "ec": [
+      "204-617-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "nail_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Yapay tırnak sistemleri",
+    "max_concentration": "% 0,02 (Uygulama için karıştırıldıktan sonra)",
+    "other": "Sadece profesyonel kullanım",
+    "label_warnings": "Sadece profesyonel kullanım içindir. Deriyle temastan sakınınız. Kullanım talimatlarını dikkatlice okuyunuz."
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 14",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "14 | Hidrokinon | Hydroquinone | 123-31-9 | 204-617- 8 | Yapay tırnak sistemleri | % 0,02 (Uygulama için karıştırıldıktan sonra) | Sadece profesyonel kullanım | Sadece profesyonel kullanım içindir. Deriyle temastan sakınınız. Kullanım talimatlarını dikkatlice okuyunuz."
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
+  "eu_counterpart": "EU-III-14"
+}

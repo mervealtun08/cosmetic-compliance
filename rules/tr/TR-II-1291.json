@@ -18,7 +18,7 @@
   },
   "scope": {
     "product_types": [
-      "hair_dye_products"
+      "all"
     ]
   },
   "dates": {
@@ -36,6 +36,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1). ELLE KONTROL: istisna/kosul.",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2). ELLE KONTROL: istisna/kosul; kullanim baglami.",
   "eu_counterpart": "EU-II-1291"
 }

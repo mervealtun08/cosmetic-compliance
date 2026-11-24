@@ -18,9 +18,17 @@
   },
   "scope": {
     "product_types": [
-      "all"
+      "rinse_off_products"
     ]
   },
+  "limits": [
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 0.15,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
   "raw_columns": {
     "product_type_body_parts": "Durulanan ürünler",
     "max_concentration": "% 0,15"
@@ -40,6 +48,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2). ELLE KONTROL: urun tipi kosulu var (f).",
   "eu_counterpart": "EU-V-55"
 }

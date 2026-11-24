@@ -1,0 +1,50 @@
+{
+  "rule_id": "EU-III-93",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "93",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2,4-Pyrimidinediamine, 3-oxide",
+    "inci": [
+      "Diaminopyrimidine oxide"
+    ],
+    "cas": [
+      "74638-76-9"
+    ],
+    "ec": []
+  },
+  "scope": {
+    "product_types": [
+      "hair_products"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "hair_products",
+      "max_percent": 1.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "product_type_body_parts": "Hair products",
+    "max_concentration": "1,5 %"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 93",
+    "introduced_by": "Commission Regulation (EU) 2023/1545 (M49)",
+    "verbatim": "93 | 2,4-Pyrimidinediamine, 3-oxide | Diaminopyrimidine oxide | 74638-76-9 | — | Hair products | 1,5 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: urun tipi kosulu var (f)."
+}

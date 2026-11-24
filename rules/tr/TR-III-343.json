@@ -1,0 +1,51 @@
+{
+  "rule_id": "TR-III-343",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "343",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2-(4-metilsikloheks-3-en-1-il)propan-2-ol; p-Ment-1-en-8-ol (alpha-Terpineol); 1-metil-4-(1-metilvinil)aiklohekzan-1-ol (beta-Terpineol); 1-metil-4-(1-metiletiliden)siklohekzan-1-ol (gamma-Terpineol)",
+    "inci": [
+      "Terpineol"
+    ],
+    "cas": [
+      "8000-41-7",
+      "98-55-5",
+      "138-87-4",
+      "586-81-2"
+    ],
+    "ec": [
+      "232-268-1",
+      "202-680-6",
+      "205-342-6",
+      "209-584-3"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "other": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır."
+  },
+  "dates": {
+    "applies_from": "2024-03-05",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 343",
+    "introduced_by": "RG 05.03.2024/32480 (Ek satır)",
+    "verbatim": "343 (Ek satır:RG-5/3/2024-32480) | 2-(4-metilsikloheks-3-en-1-il)propan-2-ol; p-Ment-1-en-8-ol (alpha-Terpineol); 1-metil-4-(1-metilvinil)aiklohekzan-1-ol (beta-Terpineol); 1-metil-4-(1-metiletiliden)siklohekzan-1-ol (gamma-Terpineol) (40) | Terpineol | 8000-41-7/ 98-55-5/ 138-87-4/ 586-81-2 | 232-268-1/ 202-680-6/ 205-342-6/ 209-584-3 |  |  | Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
+  "eu_counterpart": "EU-III-343"
+}

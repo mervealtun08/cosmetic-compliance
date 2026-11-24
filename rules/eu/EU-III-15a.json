@@ -1,0 +1,49 @@
+{
+  "rule_id": "EU-III-15a",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "15a",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Potassium or sodium hydroxide",
+    "inci": [
+      "Potassium hydroxide/sodium hydroxide"
+    ],
+    "cas": [
+      "1310-58-3",
+      "1310-73-2"
+    ],
+    "ec": [
+      "215-181-3",
+      "215-185-5"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "nail_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Nail cuticle solvent (b) Hair straightener (c) pH adjuster for depilatories (d) Other uses as pH adjuster ▼B",
+    "max_concentration": "(a) 5 % ( 4 ) 2 % ( 4 ) 4,5 % ( 4 )",
+    "other": "General use Professional use (c) pH < 12,7 (d) pH < 11",
+    "label_warnings": "(a) Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children For professional use only Avoid contact with eyes Can cause blindness (c) Keep out of reach of children Avoid contact with eyes"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 15a",
+    "introduced_by": "Commission Regulation (EU) 2016/622 (M13)",
+    "verbatim": "15a | Potassium or sodium hydroxide ( 20 ) | Potassium hydroxide/sodium hydroxide | 1310-58-3/1310-73-2 | 215-181-3/215-185-5 | (a) Nail cuticle solvent (b) Hair straightener (c) pH adjuster for depilatories (d) Other uses as pH adjuster ▼B | (a) 5 % ( 4 ) 2 % ( 4 ) 4,5 % ( 4 ) | General use Professional use (c) pH < 12,7 (d) pH < 11 | (a) Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children For professional use only Avoid contact with eyes Can cause blindness (c) Keep out of reach of children Avoid contact with eyes"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+}

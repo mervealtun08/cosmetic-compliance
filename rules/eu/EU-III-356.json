@@ -1,0 +1,47 @@
+{
+  "rule_id": "EU-III-356",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "356",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Eugenia caryophyllus oil",
+    "inci": [
+      "Eugenia Caryophyllus Leaf Oil Eugenia Caryophyllus Flower Oil Eugenia Caryophyllus Stem oil Eugenia Caryophyllus Bud oil"
+    ],
+    "cas": [
+      "8000-34-8",
+      "8015-97-2",
+      "84961-50-2"
+    ],
+    "ec": [
+      "616-772-2",
+      "284-638-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "other": "The presence of the substance or substances shall be indicated as ‘Eugenia Caryophyllus Oil’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 356",
+    "introduced_by": "Commission Regulation (EU) 2023/1545 (M49)",
+    "verbatim": "356 | Eugenia caryophyllus oil ( 40 ) | Eugenia Caryophyllus Leaf Oil Eugenia Caryophyllus Flower Oil Eugenia Caryophyllus Stem oil Eugenia Caryophyllus Bud oil | 8000-34-8 / 8015-97-2/ 84961-50-2 84961-50-2 | 616-772-2/ -/ 284-638-7 284-638-7 |  |  | The presence of the substance or substances shall be indicated as ‘Eugenia Caryophyllus Oil’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+}

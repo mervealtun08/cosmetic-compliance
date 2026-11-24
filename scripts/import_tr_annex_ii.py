@@ -18,28 +18,30 @@ except ImportError:
     sys.exit("HATA: python-docx paketi kurulu degil. Once su komutu calistirin:\n"
              "  py -m pip install python-docx")
 
+try:
+    from scope_parser import parse_scope
+except ImportError:
+    from scripts.scope_parser import parse_scope
+
 SOURCE = Path("sources/raw/tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx")
 OUT_DIR = Path("rules/tr")
 REPORT = Path("docs/import-reports/tr-annex-ii.md")
 IDENTIFIER = "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480"
-VERSION = "import_tr_annex_ii.py v0.1"
+VERSION = "import_tr_annex_ii.py v0.2"
 
-# Ek II, Word dosyasindaki ilk iki tablo (ikincisi birincinin devami)
 ANNEX_II_TABLES = (0, 1)
 
 CAS_RE = re.compile(r"\b\d{2,7}\s*-\s*\d{2}\s*-\s*\d\b")
 EC_RE = re.compile(r"\b\d{3}\s*-\s*\d{3}\s*-\s*\d\b")
 REF_RE = re.compile(r"^(\d+[a-z]?)\b\s*(.*)$")
 ANNOT_RE = re.compile(r"\((Ek satır|Değişik satır|Mülga)\s*:\s*RG-(\d{1,2})/(\d{1,2})/(\d{4})-(\d+)\)")
+FOOTNOTE_RE = re.compile(r"\(\s*\d{1,2}\s*\)")
 
-# Ad icinde bu ifadeler geciyorsa satir elle kontrol listesine duser
 REVIEW_WORDS = {
     "istisna/kosul": re.compile(r"hariç|istisna|koşuluyla|koşulu ile|aşağıdaki|dışında", re.I),
     "sinir degeri": re.compile(r"ppm|%|mg/kg", re.I),
     "kullanim baglami": re.compile(r"kullanıldığında|olarak kullanıl", re.I),
 }
-HAIR_DYE_RE = re.compile(r"saç boyalarında|saç boyası ürünlerinde|saç ve kirpik boyası", re.I)
-EYELASH_RE = re.compile(r"kirpik boya", re.I)
 INDEX_NO_RE = re.compile(r"\b\d{3}-\d{3}-\d{2}-[\dX]\b")
 MARKER_RE = re.compile(r"\[\d+\]|[—–-]")
 GROUP_WORDS = re.compile(r"bileşikleri|türevleri|tuzları ve esterleri|izomerleri|ve tuzları", re.I)
@@ -61,12 +63,15 @@ def row_cells(row):
 
 
 def split_cells(cells):
-    """Hucreleri (no, ad, cas, ec) dortlusune cevirir. Bozuk duzenli satirlari isaretler."""
-    if len(cells) == 4:
-        return cells, False
-    if len(cells) > 4:
-        return [cells[0], " ".join(cells[1:-2]), cells[-2], cells[-1]], True
-    return (cells + ["", "", "", ""])[:4], True
+    """Hucreleri (no, ad, cas, ec) dortlusune cevirir. Sondaki bos hucre kaymasini onler."""
+    trimmed = list(cells)
+    while len(trimmed) > 4 and trimmed[-1] == "":
+        trimmed.pop()
+    if len(trimmed) == 4:
+        return trimmed, False
+    if len(trimmed) > 4:
+        return [trimmed[0], " ".join(trimmed[1:-2]), trimmed[-2], trimmed[-1]], True
+    return (trimmed + ["", "", "", ""])[:4], True
 
 
 def norm_numbers(regex, text):
@@ -89,7 +94,7 @@ def read_entries(document):
             m = REF_RE.match(ref_cell)
             if m:
                 ref = m.group(1)
-                if ref in entries:          # ayni numara iki satira bolunmus (or. 1375)
+                if ref in entries:
                     current = entries[ref]
                     current["merged_rows"] = True
                 else:
@@ -98,9 +103,9 @@ def read_entries(document):
                     entries[ref] = current
                     order.append(ref)
             elif ref_cell == "" and current is not None and (name or cas_raw or ec_raw):
-                pass                        # onceki kaydin devam satiri
+                pass
             else:
-                continue                    # baslik satirlari
+                continue
             if name:
                 current["name"].append(name)
             if cas_raw:
@@ -112,7 +117,8 @@ def read_entries(document):
 
 
 def build_rule(e):
-    name = " ".join(e["name"])
+    raw_name = " ".join(e["name"])
+    name = re.sub(r"\s+", " ", FOOTNOTE_RE.sub("", raw_name)).strip()
     cas_raw = " ".join(e["cas_raw"])
     ec_raw = " ".join(e["ec_raw"])
     cas = norm_numbers(CAS_RE, cas_raw)
@@ -132,12 +138,12 @@ def build_rule(e):
         if "(" in e["ref_raw"]:
             flags.append(f"taninmayan referans notu: {e['ref_raw']}")
 
-    product_types = ["all"]
-    if HAIR_DYE_RE.search(name):
-        product_types = ["hair_dye_products"] + (["eyelash_dye_products"] if EYELASH_RE.search(name) else [])
+    scope, scope_flags = parse_scope(name, is_annex_ii=True)
+    flags.extend(scope_flags)
+
     for label, rx in REVIEW_WORDS.items():
-        if label == "kullanim baglami" and HAIR_DYE_RE.search(name) and not re.search("koku", name, re.I):
-            continue  # sac boyasi baglami scope alanina islendi
+        if label == "kullanim baglami" and scope["product_types"] != ["all"] and not re.search("koku", name, re.I):
+            continue
         if rx.search(name):
             flags.append(label)
     if e["irregular"]:
@@ -172,7 +178,7 @@ def build_rule(e):
         "entry": e["ref"],
         "rule_type": "prohibition",
         "substance": substance,
-        "scope": {"product_types": product_types},
+        "scope": scope,
         "dates": {
             "applies_from": applies_from,
             "placing_prohibited_from": None,
@@ -183,7 +189,7 @@ def build_rule(e):
             "identifier": IDENTIFIER,
             "location": f"Ek II, referans numarası {e['ref']}",
             "introduced_by": introduced_by,
-            "verbatim": f"{e['ref_raw']} | {name} | {cas_raw} | {ec_raw}",
+            "verbatim": f"{e['ref_raw']} | {raw_name} | {cas_raw} | {ec_raw}",
         },
         "status": "draft",
         "verified_by": None,

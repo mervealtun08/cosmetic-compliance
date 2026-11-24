@@ -1,0 +1,47 @@
+{
+  "rule_id": "TR-III-63",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "63",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Stronsiyum hidroksit",
+    "inci": [
+      "Strontium hydroxide"
+    ],
+    "cas": [
+      "18480-07-4"
+    ],
+    "ec": [
+      "242-367-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "unmapped_scope"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Tüy dökücüler için pH ayarlayıcı",
+    "max_concentration": "%3,5 (stronsiyum olarak)",
+    "other": "pH ≤ 12,7",
+    "label_warnings": "Çocukların ulaşabilecekleri yerlerden uzak tutunuz. Gözle temasından kaçınınız."
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 63",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "63 | Stronsiyum hidroksit | Strontium hydroxide | 18480- 07-4 | 242-367- 1 | Tüy dökücüler için pH ayarlayıcı | %3,5 (stronsiyum olarak) | pH ≤ 12,7 | Çocukların ulaşabilecekleri yerlerden uzak tutunuz. Gözle temasından kaçınınız."
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'Tüy dökücüler için pH ayarlayıcı'; sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
+  "eu_counterpart": "EU-III-63"
+}

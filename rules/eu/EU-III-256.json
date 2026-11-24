@@ -1,0 +1,45 @@
+{
+  "rule_id": "EU-III-256",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "256",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "4-[(2-Nitrophenyl)amino]phenol",
+    "inci": [
+      "HC Orange No 1"
+    ],
+    "cas": [
+      "54381-08-7"
+    ],
+    "ec": [
+      "259-132-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Hair dye substance in non-oxidative hair dye products",
+    "max_concentration": "1,0 %"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 256",
+    "introduced_by": "Commission Regulation (EU) No 658/2013 (M3)",
+    "verbatim": "256 | 4-[(2-Nitrophenyl)amino]phenol | HC Orange No 1 | 54381-08-7 | 259-132-4 | Hair dye substance in non-oxidative hair dye products | 1,0 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
+}

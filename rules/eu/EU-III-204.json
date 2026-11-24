@@ -1,0 +1,47 @@
+{
+  "rule_id": "EU-III-204",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "204",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2,3-Dihydro-1H-indole-5,6-diol and its hydrobromide salt",
+    "inci": [
+      "Dihydroxy indoline Dihydroxy indoline HBr"
+    ],
+    "cas": [
+      "29539-03-5",
+      "138937-28-7"
+    ],
+    "ec": [
+      "421-170-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Hair dye substance in non-oxidative hair dye products",
+    "max_concentration": "2,0 %",
+    "label_warnings": "Can cause allergic reaction"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 204",
+    "introduced_by": "Commission Regulation (EU) 2017/237 (M18)",
+    "verbatim": "204 | 2,3-Dihydro-1H-indole-5,6-diol and its hydrobromide salt ( 17 ) | Dihydroxy indoline Dihydroxy indoline HBr | 29539-03-5 / 138937-28-7 | — / 421-170-6 | Hair dye substance in non-oxidative hair dye products | 2,0 % |  | Can cause allergic reaction"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); etiket uyarisi var (i)."
+}

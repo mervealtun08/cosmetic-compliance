@@ -19,11 +19,16 @@ except ImportError:
     sys.exit("HATA: pdfplumber paketi kurulu degil. Once su komutu calistirin:\n"
              "  py -m pip install pdfplumber")
 
+try:
+    from scope_parser import parse_scope
+except ImportError:
+    from scripts.scope_parser import parse_scope
+
 SOURCE = Path("sources/raw/eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf")
 OUT_DIR = Path("rules/eu")
 REPORT = Path("docs/import-reports/eu-annex-ii.md")
 IDENTIFIER = "CELEX 02009R1223-20260518"
-VERSION = "import_eu_annex_ii.py v0.1"
+VERSION = "import_eu_annex_ii.py v0.2"
 
 # Ek II'nin PDF'teki sayfa araligi (1'den baslayarak). docs/inventory.md'deki tabloya bakin.
 FIRST_PAGE, LAST_PAGE = 35, 139
@@ -43,8 +48,6 @@ REVIEW_WORDS = {
     "sinir degeri": re.compile(r"ppm|%|mg/kg", re.I),
     "kullanim baglami": re.compile(r"when used|used as", re.I),
 }
-HAIR_DYE_RE = re.compile(r"hair dye|hair and eyelash dye|eyelash dye", re.I)
-EYELASH_RE = re.compile(r"eyelash", re.I)
 GROUP_WORDS = re.compile(r"compounds|derivatives|and its salts|and their salts|its salts|isomers|esters", re.I)
 
 
@@ -79,16 +82,15 @@ def read_entries(pdf):
         for line in page_lines(pdf.pages[pno - 1]):
             texts = [w["text"] for w in line]
             if any("02009R1223" in t for t in texts):
-                continue                                  # sayfa ust bilgisi
+                continue
             if len(line) == 1 and MARKER_RE.match(texts[0]):
                 code = MARKER_RE.match(texts[0]).group(1)
-                if code == "B" or code.startswith("M"):   # C (duzeltme) isaretleri kaynagi degistirmez
+                if code == "B" or code.startswith("M"):
                     marker = code
-                continue                                  # degisiklik isareti (▼M48 gibi)
-            # 7-8 punto: tablo basliklari ve dipnotlar -> atla
+                continue
             body = [w for w in line if not (7.0 <= w["size"] < 8.0)]
             if any(7.0 <= w["size"] < 8.0 for w in line) and not any(w["size"] >= 8.0 for w in line):
-                continue                                  # tamamen dipnot satiri
+                continue
             body = [w for w in body if not CORR_RE.match(w["text"]) and not MARKER_RE.match(w["text"])]
             if not body:
                 continue
@@ -106,7 +108,7 @@ def read_entries(pdf):
                 entries[ref] = current
                 order.append(ref)
             elif ref_words or current is None:
-                continue                                  # tanimsiz sol sutun icerigi
+                continue
             elif pno not in current["pages"]:
                 current["pages"].append(pno)
             current["name"] += [w["text"] for w in name_words]
@@ -117,7 +119,7 @@ def read_entries(pdf):
 
 def join_name(tokens):
     text = " ".join(tokens)
-    text = text.replace("\xad ", "").replace("\xad", "")     # satir sonu tirelemesi
+    text = text.replace("\xad ", "").replace("\xad", "")
     return re.sub(r"\s+", " ", text).strip()
 
 
@@ -139,11 +141,11 @@ def build_rule(e, amendments):
         if e["marker"] not in amendments:
             flags.append(f"degisiklik adi bulunamadi: {e['marker']}")
 
-    product_types = ["all"]
-    if HAIR_DYE_RE.search(name):
-        product_types = ["hair_dye_products"] + (["eyelash_dye_products"] if EYELASH_RE.search(name) else [])
+    scope, scope_flags = parse_scope(name, is_annex_ii=True)
+    flags.extend(scope_flags)
+
     for label, rx in REVIEW_WORDS.items():
-        if label == "kullanim baglami" and HAIR_DYE_RE.search(name):
+        if label == "kullanim baglami" and scope["product_types"] != ["all"]:
             continue
         if rx.search(name):
             flags.append(label)
@@ -171,7 +173,7 @@ def build_rule(e, amendments):
         "entry": e["ref"],
         "rule_type": "prohibition",
         "substance": substance,
-        "scope": {"product_types": product_types},
+        "scope": scope,
         "dates": {
             "applies_from": applies_from,
             "placing_prohibited_from": None,
@@ -261,7 +263,7 @@ def main():
     print(f"Korunan (elle yazilmis)  : {kept}")
     print(f"Elle kontrol listesinde  : {len(flagged)}")
     for rid, diffs in comparisons:
-        print(f"Karsilastirma {rid}: " + ("AYNI" if not diffs else "FARK -> " + " | ".join(diffs)))
+        print(f"Karsilastirma {rid}: " + ("AYNI" if not d else "FARK -> " + " | ".join(diffs)))
     print(f"Rapor: {REPORT}")
 
 

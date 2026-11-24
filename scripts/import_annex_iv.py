@@ -2,13 +2,11 @@
 Ek IV (izin verilen boyar maddeler) tablosunu hem AB (EUR-Lex HTML) hem TR (Word) kaynagindan
 okuyup rules/eu/EU-IV-<no>.json ve rules/tr/TR-IV-<no>.json uretir.
 
-Ek IV'te urun tipi sutunu (g) birkac standart ifadeden olusur; bunlar kapali sozluge cevrilir:
-  bos                                   -> product_types: ["all"]
-  Rinse-off products / Durulanan urunler -> product_types: ["rinse_off_products"]
-  ...mucous membranes / Mukoz membrana... -> excluded_product_types: ["mucous_membrane_products"]
-  ...eye products / Goz urunlerinde...    -> excluded_product_types: ["eye_products"]
-Taninmayan ifadeler raw_columns'ta kalir ve elle kontrol listesine duser.
-Elle yazilmis kural dosyalarina DOKUNMAZ, yalnizca karsilastirir.
+Duzeltmeler (v0.2):
+- g ve i sutunlari ortak parse_scope(g, i) ile ayristirilir; taninmayan urun tipi ifadelerinde
+  ASLA ["all"] atanmaz, ["unmapped_scope"] atanir.
+- limits[].applies_to tekil urun kategorisiyle eslestirilir.
+- i (other) sutunu doluysa limits otomatik uretilmez.
 
 Calistirma:  py scripts/import_annex_iv.py
 """
@@ -25,10 +23,15 @@ try:
 except ImportError:
     sys.exit("HATA: paketler eksik:  py -m pip install python-docx beautifulsoup4 lxml")
 
+try:
+    from scope_parser import parse_scope
+except ImportError:
+    from scripts.scope_parser import parse_scope
+
 EU_SOURCE = Path("sources/raw/eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html")
 TR_SOURCE = Path("sources/raw/tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx")
-TR_TABLES = range(204, 224)          # Word dosyasinda Ek IV tablolari
-VERSION = "import_annex_iv.py v0.1"
+TR_TABLES = range(204, 224)
+VERSION = "import_annex_iv.py v0.2"
 
 CAS_RE = re.compile(r"\b\d{2,7}\s*-\s*\d{2}\s*-\s*\d\b")
 EC_RE = re.compile(r"\b\d{3}\s*-\s*\d{3}\s*-\s*\d\b")
@@ -37,6 +40,7 @@ REF_RE = re.compile(r"^(\d+[a-z]?)\b")
 ANNOT_RE = re.compile(r"\((Ek satır|Değişik satır|Mülga satır|Mülga)\s*:\s*RG-(\d{1,2})/(\d{1,2})/(\d{4})-(\d+)\)")
 MARKER_RE = re.compile(r"▼\s*(B|M\d+)")
 PERCENT_RE = re.compile(r"%\s*(\d+(?:,\d+)?)|(\d+(?:,\d+)?)\s*%")
+FOOTNOTE_RE = re.compile(r"\(\s*\d{1,2}\s*\)")
 
 COLOURS = {
     "green": "green", "yeşil": "green", "yellow": "yellow", "sarı": "yellow",
@@ -45,11 +49,6 @@ COLOURS = {
     "brown": "brown", "kahverengi": "brown", "black": "black", "siyah": "black",
     "white": "white", "beyaz": "white",
 }
-SCOPE_PHRASES = [
-    (re.compile(r"^rinse-off products\.?$|^durulanan ürünler\.?$", re.I), "only", "rinse_off_products"),
-    (re.compile(r"mucous membrane|mukoz membran", re.I), "exclude", "mucous_membrane_products"),
-    (re.compile(r"eye products|göz ürün", re.I), "exclude", "eye_products"),
-]
 
 
 def clean(text):
@@ -158,8 +157,9 @@ def build(jur, e, names=None):
             applies_from, introduced_by = "2023-11-08", "RG 08.05.2023/32184 mük. (asıl metin)"
         location = f"Ek IV, referans numarası {e['ref']}"
 
+    b_clean = re.sub(r"\s+", " ", FOOTNOTE_RE.sub("", b)).strip()
     cis = CI_RE.findall(c)
-    substance = {"name": b, "inci": None, "cas": nums(CAS_RE, d), "ec": nums(EC_RE, ecol)}
+    substance = {"name": b_clean, "inci": None, "cas": nums(CAS_RE, d), "ec": nums(EC_RE, ecol)}
     if cis:
         substance["colour_index"] = cis[0]
         if len(set(cis)) > 1:
@@ -176,25 +176,17 @@ def build(jur, e, names=None):
     if bad:
         flags.append(f"CAS kontrol hanesi hatali: {', '.join(bad)}")
 
-    scope = {"product_types": ["all"]}
-    for part in [p for p in re.split(r"(?<=\.)\s+", g) if p] if g else []:
-        for rx, kind, value in SCOPE_PHRASES:
-            if rx.search(part):
-                if kind == "only":
-                    scope["product_types"] = [value]
-                else:
-                    scope.setdefault("excluded_product_types", []).append(value)
-                break
-        else:
-            flags.append(f"urun tipi ifadesi taninmadi: '{part[:60]}'")
+    scope, scope_flags = parse_scope(g, i)
+    flags.extend(scope_flags)
 
     rule = {"rule_id": f"{jur}-IV-{e['ref']}", "jurisdiction": jur, "annex": "IV", "entry": e["ref"],
             "rule_type": "permitted_with_conditions", "substance": substance, "scope": scope}
     if h:
         found = PERCENT_RE.findall(h)
-        if len(found) == 1 and len(h) < 15:
+        ptypes = scope.get("product_types", [])
+        if not i and len(found) == 1 and len(h) < 15 and len(ptypes) == 1 and ptypes[0] != "unmapped_scope":
             val = found[0][0] or found[0][1]
-            rule["limits"] = [{"applies_to": "all", "max_percent": float(val.replace(",", ".")),
+            rule["limits"] = [{"applies_to": ptypes[0], "max_percent": float(val.replace(",", ".")),
                                "basis": "as_is", "concentration_in": "ready_for_use_preparation"}]
         else:
             flags.append("sinir degeri yapilandirilmadi (h)")
@@ -230,6 +222,7 @@ def compare(manual, auto):
 
 def run(jur, entries, names=None):
     out_dir = Path("rules") / jur.lower()
+    out_dir.mkdir(parents=True, exist_ok=True)
     written, kept, skipped, flagged, comparisons = 0, 0, [], [], []
     for e in entries:
         rule, flags = build(jur, e, names)
@@ -248,6 +241,7 @@ def run(jur, entries, names=None):
         if flags:
             flagged.append((rule["rule_id"], rule["substance"]["name"], flags))
     report = Path(f"docs/import-reports/{jur.lower()}-annex-iv.md")
+    report.parent.mkdir(parents=True, exist_ok=True)
     lines = [f"# {jur} Ek IV otomatik aktarım raporu", "", f"- Program: {VERSION}",
              f"- Okunan referans numarası: **{len(entries)}**",
              f"- Kaldırılmış/boş: **{len(skipped)}** {', '.join(skipped)}",

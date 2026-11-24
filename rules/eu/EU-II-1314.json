@@ -17,7 +17,8 @@
   },
   "scope": {
     "product_types": [
-      "hair_dye_products"
+      "hair_dye_products",
+      "hair_products"
     ]
   },
   "dates": {
@@ -35,5 +36,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

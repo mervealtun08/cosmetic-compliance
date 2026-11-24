@@ -1,0 +1,47 @@
+{
+  "rule_id": "EU-III-72",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "72",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "7-Hydroxycitronellal",
+    "inci": [
+      "Hydroxycitronellal"
+    ],
+    "cas": [
+      "107-75-5"
+    ],
+    "ec": [
+      "203-518-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "oral_products",
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Oral products (b) Other products ▼M49",
+    "max_concentration": "(b) 1,0 %",
+    "other": "(a) (b) The presence of the substance must be indicated in the list of ingredients referred to in Article 19(1)(g) when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 72",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "72 | 7-Hydroxycitronellal | Hydroxycitronellal | 107-75-5 | 203-518-7 | (a) Oral products (b) Other products ▼M49 | (b) 1,0 % | (a) (b) The presence of the substance must be indicated in the list of ingredients referred to in Article 19(1)(g) when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+}

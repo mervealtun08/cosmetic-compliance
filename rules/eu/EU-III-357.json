@@ -1,0 +1,48 @@
+{
+  "rule_id": "EU-III-357",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "357",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Jasminum grandiflorum / officinale oil and extract",
+    "inci": [
+      "Jasminum Grandiflorum Flower Extract; Jasminum Officinale Oil; Jasminum Officinale Flower Extract"
+    ],
+    "cas": [
+      "84776-64-7",
+      "90045-94-6",
+      "8022-96-6",
+      "8024-43-9"
+    ],
+    "ec": [
+      "283-993-5",
+      "289-960-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "other": "The presence of the substance or substances shall be indicated as ‘Jasmine Oil/Extract’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 357",
+    "introduced_by": "Commission Regulation (EU) 2023/1545 (M49)",
+    "verbatim": "357 | Jasminum grandiflorum / officinale oil and extract ( 40 ) | Jasminum Grandiflorum Flower Extract; Jasminum Officinale Oil; Jasminum Officinale Flower Extract | 84776-64-7/ 90045-94-6/ 8022-96-6/ 8024-43-9 90045-94-6 | 283-993-5/ 289-960-1/ -/ - 289-960-1 |  |  | The presence of the substance or substances shall be indicated as ‘Jasmine Oil/Extract’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+}

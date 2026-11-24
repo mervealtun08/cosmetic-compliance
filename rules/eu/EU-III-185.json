@@ -1,0 +1,53 @@
+{
+  "rule_id": "EU-III-185",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "185",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Benzene, methyl-",
+    "inci": [
+      "Toluene"
+    ],
+    "cas": [
+      "108-88-3"
+    ],
+    "ec": [
+      "203-625-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "nail_products"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "nail_products",
+      "max_percent": 25.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "product_type_body_parts": "Nail products",
+    "max_concentration": "25 %",
+    "label_warnings": "Keep out of reach of children To be used by adults only"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 185",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "185 | Benzene, methyl- | Toluene | 108-88-3 | 203-625-9 | Nail products | 25 % |  | Keep out of reach of children To be used by adults only"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: urun tipi kosulu var (f); etiket uyarisi var (i)."
+}

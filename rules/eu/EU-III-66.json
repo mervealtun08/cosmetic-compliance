@@ -1,0 +1,41 @@
+{
+  "rule_id": "EU-III-66",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "66",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Polyacrylamides",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "leave_on_products",
+      "body_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Body- leave-on products (b) Other products",
+    "other": "(a) Maximum residual acrylamide content 0,1 mg/kg (b) Maximum residual acrylamide content 0,5 mg/kg"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 66",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "66 | Polyacrylamides |  |  |  | (a) Body- leave-on products (b) Other products |  | (a) Maximum residual acrylamide content 0,1 mg/kg (b) Maximum residual acrylamide content 0,5 mg/kg | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi kosulu var (f); diger kosul var (h)."
+}

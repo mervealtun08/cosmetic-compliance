@@ -1,0 +1,49 @@
+{
+  "rule_id": "EU-III-171",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "171",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Methoxy dicyclopentadiene carboxaldehyde; Octahydro-5-methoxy-4,7-Methano-1H-indene-2-carboxaldehyde",
+    "inci": [
+      "Scentenal"
+    ],
+    "cas": [
+      "86803-90-9"
+    ],
+    "ec": []
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "0,5 %"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 171",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "171 | Methoxy dicyclopentadiene carboxaldehyde; Octahydro-5-methoxy-4,7-Methano-1H-indene-2-carboxaldehyde | Scentenal | 86803-90-9 | — |  | 0,5 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+}

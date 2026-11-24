@@ -1,0 +1,51 @@
+{
+  "rule_id": "EU-III-373",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "373",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Genisteol; 4',5,7-Trihydroxyisoflavone; 5,7-dihydroxy-3-(4-hydroxyphenyl)-4-benzopyrone",
+    "inci": [
+      "Genistein"
+    ],
+    "cas": [
+      "446-72-0"
+    ],
+    "ec": [
+      "207-174-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.007,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "0,007 %"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 373",
+    "introduced_by": "Commission Regulation (EU) 2024/996 (M51)",
+    "verbatim": "373 | Genisteol; 4',5,7-Trihydroxyisoflavone; 5,7-dihydroxy-3-(4-hydroxyphenyl)-4-benzopyrone ( 44 ) | Genistein | 446-72-0 | 207-174-9 |  | 0,007 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+}

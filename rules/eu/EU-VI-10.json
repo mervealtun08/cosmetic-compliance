@@ -5,7 +5,7 @@
   "entry": "10",
   "rule_type": "restriction",
   "substance": {
-    "name": "2-Cyano-3,3-diphenyl acrylic acid, 2- ethylhexyl ester/Octocrylene ( 6 ) ( 7 )",
+    "name": "2-Cyano-3,3-diphenyl acrylic acid, 2- ethylhexyl ester/Octocrylene",
     "inci": [
       "Octocrylene"
     ],
@@ -18,7 +18,10 @@
   },
   "scope": {
     "product_types": [
-      "all"
+      "unmapped_scope"
+    ],
+    "excluded_product_types": [
+      "inhalation_exposure_products"
     ]
   },
   "raw_columns": {
@@ -40,5 +43,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'a) Propellant spray products b) Other products'; sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f)."
 }

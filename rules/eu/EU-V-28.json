@@ -23,16 +23,11 @@
   "scope": {
     "product_types": [
       "all"
+    ],
+    "excluded_product_types": [
+      "inhalation_exposure_products"
     ]
   },
-  "limits": [
-    {
-      "applies_to": "all",
-      "max_percent": 0.1,
-      "basis": "as_is",
-      "concentration_in": "ready_for_use_preparation"
-    }
-  ],
   "raw_columns": {
     "max_concentration": "0,1 %",
     "other": "Not to be used in applications that may lead to exposure of the end-user's lungs by inhalation"
@@ -52,5 +47,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h)."
 }

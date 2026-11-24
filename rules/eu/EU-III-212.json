@@ -1,0 +1,46 @@
+{
+  "rule_id": "EU-III-212",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "212",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2-Methyl-1-naphthyl acetate",
+    "inci": [
+      "1-Acetoxy-2-Methylnaphthalene"
+    ],
+    "cas": [
+      "5697-02-9"
+    ],
+    "ec": [
+      "454-690-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Hair dye substance in oxidative hair dye products",
+    "other": "After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 2,0 % (When both 2-Methyl-1-Naphthol and 1-Acetoxy-2-Methylnaphthalene are present in a hair dye formulation, the maximum concentration on the head of 2-Methyl-1-Naphthol should not exceed 2,0 %).",
+    "label_warnings": "To be printed on the label: The mixing ratio. ‘ Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 212",
+    "introduced_by": "Commission Regulation (EU) 2017/237 (M18)",
+    "verbatim": "212 | 2-Methyl-1-naphthyl acetate | 1-Acetoxy-2-Methylnaphthalene | 5697-02-9 | 454-690-7 | Hair dye substance in oxidative hair dye products |  | After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 2,0 % (When both 2-Methyl-1-Naphthol and 1-Acetoxy-2-Methylnaphthalene are present in a hair dye formulation, the maximum concentration on the head of 2-Methyl-1-Naphthol should not exceed 2,0 %). | To be printed on the label: The mixing ratio. ‘ Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+}

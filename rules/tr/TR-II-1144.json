@@ -5,7 +5,7 @@
   "entry": "1144",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Diaminotoluen, teknik ürün - [4- metil-m-fenilendiamin] (4) ve [2-metil-m- fenilendiamin] (5) karışımı Metil-fenilendiamin",
+    "name": "Diaminotoluen, teknik ürün - [4- metil-m-fenilendiamin] ve [2-metil-m- fenilendiamin] karışımı Metil-fenilendiamin",
     "inci": null,
     "cas": [
       "25376-45-8"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1144"
 }

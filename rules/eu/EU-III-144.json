@@ -1,0 +1,43 @@
+{
+  "rule_id": "EU-III-144",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "144",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Allyl phenylacetate; 2-Propenyl Benzeneacetate",
+    "inci": [
+      "Allyl phenylacetate"
+    ],
+    "cas": [
+      "1797-74-6"
+    ],
+    "ec": [
+      "217-281-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Level of free allyl alcohol in the ester shall be less than 0,1 %"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 144",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "144 | Allyl phenylacetate; 2-Propenyl Benzeneacetate | Allyl phenylacetate | 1797-74-6 | 217-281-2 |  |  | Level of free allyl alcohol in the ester shall be less than 0,1 % | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+}

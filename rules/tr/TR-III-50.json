@@ -1,0 +1,46 @@
+{
+  "rule_id": "TR-III-50",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "50",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Aluminyum zirconium klorür hidroksit bileşikleri AlxZr(OH)yClz ve aluminyum zirkonyum klorür hidroksit glisin kompleksleri",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "unmapped_scope"
+    ],
+    "excluded_product_types": [
+      "inhalation_exposure_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Ter önleyiciler",
+    "max_concentration": "%20 (susuz alüminyum zirkonyum klorür hidroksit olarak) % 5,4 (zirkonyum olarak)",
+    "other": "Alüminyum atom sayılarının zirkonyum atom sayılarına oranı 2 ile 10 arasında olmalıdır (Al+Zr) atom sayılarının klorür atom sayılarına oranı 0,9 ile 2,1 arasında olmalıdır. 3. Aerosol dağıtıcılarda (spreylerde) kullanılmamalıdır.",
+    "label_warnings": "Tahriş olmuş veya hasarlı cilde uygulamayınız."
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 50",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "50 | Aluminyum zirconium klorür hidroksit bileşikleri AlxZr(OH)yClz ve aluminyum zirkonyum klorür hidroksit glisin kompleksleri |  |  |  | Ter önleyiciler | %20 (susuz alüminyum zirkonyum klorür hidroksit olarak) % 5,4 (zirkonyum olarak) | Alüminyum atom sayılarının zirkonyum atom sayılarına oranı 2 ile 10 arasında olmalıdır (Al+Zr) atom sayılarının klorür atom sayılarına oranı 0,9 ile 2,1 arasında olmalıdır. 3. Aerosol dağıtıcılarda (spreylerde) kullanılmamalıdır. | Tahriş olmuş veya hasarlı cilde uygulamayınız."
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'Ter önleyiciler'; sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
+  "eu_counterpart": "EU-III-50"
+}

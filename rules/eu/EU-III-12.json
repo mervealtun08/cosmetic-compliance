@@ -1,0 +1,48 @@
+{
+  "rule_id": "EU-III-12",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "12",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Hydrogen peroxide and other compounds or mixtures that release hydrogen peroxide, including carbamide peroxide and zinc peroxide, with the exception of the following substances in Annex II: — No 1397, 1398, 1399",
+    "inci": [
+      "Hydrogen peroxide"
+    ],
+    "cas": [
+      "7722-84-1"
+    ],
+    "ec": [
+      "231-765-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "oral_products",
+      "nail_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Hair products (b) Skin products (c) Nail hardening products (d) Oral products, including mouth rinse, tooth paste and tooth whitening or bleaching products (e) Tooth whitening or bleaching products (f) Products intended for eyelashes ▼M32 ————— ▼M1",
+    "max_concentration": "(a) 12 % of H 2 O 2 (40 volumes), present or released (b) 4 % of H 2 O 2 , present or released (c) 2 % of H 2 O 2 , present or released (d) ≤ 0,1 % of H 2 O 2 , present or released (e) > 0,1 % ≤ 6 % of H 2 O 2 , present or released (f) 2 % of H 2 O 2 , present or released",
+    "other": "(e) To be only sold to dental practitioners. For each cycle of use, first use by dental practitioners as defined under Directive 2005/36/EC of the European Parliament and of the Council ( 14 ) or under their direct supervision if an equivalent level of safety is ensured. Afterwards to be provided to the consumer to complete the cycle of use. Not to be used on a person under 18 years of age. (f) For professional use only",
+    "label_warnings": "(a) (f) Wear suitable gloves (a) (b) (c) (e) Contains hydrogen peroxide Avoid contact with eyes Rinse immediately if product comes into contact with them. (e) Concentration of H 2 O 2 present or released indicated in percentage. Not to be used on a person under 18 years of age. To be only sold to dental practitioners. For each cycle of use, the first use to be only done by dental practitioners or under their direct supervision if an equivalent level of safety is ensured. Afterwards to be provided to the consumer to complete the cycle of use. f) To be printed on the label: ‘For professional use only. Avoid contact with eyes. Rinse eyes immediately if product comes into contact with them. Contains hydrogen peroxide’"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 12",
+    "introduced_by": "Commission Regulation (EU) 2019/831 (M32)",
+    "verbatim": "12 | Hydrogen peroxide and other compounds or mixtures that release hydrogen peroxide, including carbamide peroxide and zinc peroxide, with the exception of the following substances in Annex II: — No 1397, 1398, 1399 | Hydrogen peroxide | 7722-84-1 | 231-765-0 | (a) Hair products (b) Skin products (c) Nail hardening products (d) Oral products, including mouth rinse, tooth paste and tooth whitening or bleaching products (e) Tooth whitening or bleaching products (f) Products intended for eyelashes ▼M32 ————— ▼M1 | (a) 12 % of H 2 O 2 (40 volumes), present or released (b) 4 % of H 2 O 2 , present or released (c) 2 % of H 2 O 2 , present or released (d) ≤ 0,1 % of H 2 O 2 , present or released (e) > 0,1 % ≤ 6 % of H 2 O 2 , present or released (f) 2 % of H 2 O 2 , present or released | (e) To be only sold to dental practitioners. For each cycle of use, first use by dental practitioners as defined under Directive 2005/36/EC of the European Parliament and of the Council ( 14 ) or under their direct supervision if an equivalent level of safety is ensured. Afterwards to be provided to the consumer to complete the cycle of use. Not to be used on a person under 18 years of age. (f) For professional use only | (a) (f) Wear suitable gloves (a) (b) (c) (e) Contains hydrogen peroxide Avoid contact with eyes Rinse immediately if product comes into contact with them. (e) Concentration of H 2 O 2 present or released indicated in percentage. Not to be used on a person under 18 years of age. To be only sold to dental practitioners. For each cycle of use, the first use to be only done by dental practitioners or under their direct supervision if an equivalent level of safety is ensured. Afterwards to be provided to the consumer to complete the cycle of use. f) To be printed on the label: ‘For professional use only. Avoid contact with eyes. Rinse eyes immediately if product comes into contact with them. Contains hydrogen peroxide’"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+}

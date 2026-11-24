@@ -1,0 +1,50 @@
+{
+  "rule_id": "TR-III-15a",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "15a",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Potasyum veya sodyum hidroksit",
+    "inci": [
+      "Potassium hydroxide/ sodium hydroxide"
+    ],
+    "cas": [
+      "1310-58-3",
+      "1310-73-2"
+    ],
+    "ec": [
+      "215-181-3",
+      "215-185-5"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "nail_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Tırnak eti temizleyicisi (b) Saç düzleştirici (c) Tüy dökücüler için pH ayarlayıcı (d) Diğer pH ayarlayıcısı olarak kullanımlar",
+    "max_concentration": "(a) % 5 ( 4) (b) (i) % 2 ( 4) (b) (ii) % 4,5 ( 4)",
+    "other": "(b) (i) Genel Kullanım (b) (ii) Profesyonel Kullanım (c) pH < 12,7 (d) pH < 11",
+    "label_warnings": "(a) Alkali içerir. Göz ile temasından kaçınınız. Körlüğe neden olabilir. Çocukların erişebileceği yerlerden uzak tutunuz. (b) (i) Alkali içerir. Göz ile temasından kaçınınız. Körlüğe neden olabilir. Çocukların erişebileceği yerlerden uzak tutunuz. (b) (ii) Sadece profesyonel kullanım içindir. Göz ile temasından kaçınınız. Körlüğe neden olabilir. (c) Çocukların erişebileceği yerlerden uzak tutunuz. Göz ile temasından kaçınınız."
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 15a",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "15a | Potasyum veya sodyum hidroksit (20) | Potassium hydroxide/ sodium hydroxide | 1310-58- 3/ 1310- 73-2 | 215-181- 3/ 215- 185-5 | (a) Tırnak eti temizleyicisi (b) Saç düzleştirici (c) Tüy dökücüler için pH ayarlayıcı (d) Diğer pH ayarlayıcısı olarak kullanımlar | (a) % 5 ( 4) (b) (i) % 2 ( 4) (b) (ii) % 4,5 ( 4) | (b) (i) Genel Kullanım (b) (ii) Profesyonel Kullanım (c) pH < 12,7 (d) pH < 11 | (a) Alkali içerir. Göz ile temasından kaçınınız. Körlüğe neden olabilir. Çocukların erişebileceği yerlerden uzak tutunuz. (b) (i) Alkali içerir. Göz ile temasından kaçınınız. Körlüğe neden olabilir. Çocukların erişebileceği yerlerden uzak tutunuz. (b) (ii) Sadece profesyonel kullanım içindir. Göz ile temasından kaçınınız. Körlüğe neden olabilir. (c) Çocukların erişebileceği yerlerden uzak tutunuz. Göz ile temasından kaçınınız."
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
+  "eu_counterpart": "EU-III-15a"
+}

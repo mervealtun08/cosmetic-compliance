@@ -1,0 +1,46 @@
+{
+  "rule_id": "TR-III-310",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "310",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1-(4-Klorofenoksi)-1-(imidazol-1-il)-3,3- dimetilbutan-2-on",
+    "inci": [
+      "Climbazole"
+    ],
+    "cas": [
+      "38083-17-9"
+    ],
+    "ec": [
+      "253-775-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Durulanan kepek önleyici şampuanlar",
+    "max_concentration": "% 2,0",
+    "other": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır."
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 310",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "310 | 1-(4-Klorofenoksi)-1- (imidazol-1-il)-3,3- dimetilbutan-2-on (28) | Climbazole | 38083- 17-9 | 253-775- 4 | Durulanan kepek önleyici şampuanlar | % 2,0 | Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h).",
+  "eu_counterpart": "EU-III-310"
+}

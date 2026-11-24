@@ -1,0 +1,44 @@
+{
+  "rule_id": "EU-III-174",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "174",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Amylvinylcarbinyl acetate; 1-Octen-3-yl acetate",
+    "inci": [
+      "Amylvinylcarbinyl acetate"
+    ],
+    "cas": [
+      "2442-10-6"
+    ],
+    "ec": [
+      "219-474-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "oral_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Oral products (b) Other products ▼M49",
+    "max_concentration": "(b) 0,3 %"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 174",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "174 | Amylvinylcarbinyl acetate; 1-Octen-3-yl acetate | Amylvinylcarbinyl acetate | 2442-10-6 | 219-474-7 | (a) Oral products (b) Other products ▼M49 | (b) 0,3 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
+}

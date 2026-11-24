@@ -1,0 +1,46 @@
+{
+  "rule_id": "EU-III-265",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "265",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1,4-Diaminoanthraquinone",
+    "inci": [
+      "Disperse Violet 1"
+    ],
+    "cas": [
+      "128-95-0"
+    ],
+    "ec": [
+      "204-922-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Hair dye substance in non-oxidative hair dye products",
+    "max_concentration": "0,5 %",
+    "other": "Impurity of Disperse Red 15 in Disperse Violet 1 for hair dye formulations should be < 1 % (w/w)"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 265",
+    "introduced_by": "Commission Regulation (EU) No 1197/2013 (M4)",
+    "verbatim": "265 | 1,4-Diaminoanthraquinone | Disperse Violet 1 | 128-95-0 | 204-922-6 | Hair dye substance in non-oxidative hair dye products | 0,5 % | Impurity of Disperse Red 15 in Disperse Violet 1 for hair dye formulations should be < 1 % (w/w) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+}

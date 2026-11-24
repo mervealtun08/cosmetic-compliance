@@ -1,0 +1,45 @@
+{
+  "rule_id": "EU-III-17",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "17",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Sodium nitrite",
+    "inci": [
+      "Sodium nitrite"
+    ],
+    "cas": [
+      "7632-00-0"
+    ],
+    "ec": [
+      "231-555-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "unmapped_scope"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Rust inhibitor",
+    "max_concentration": "0,2 %",
+    "other": "Not to be used with secondary and/or tertiary amines or other substances forming nitrosamines"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 17",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "17 | Sodium nitrite | Sodium nitrite | 7632-00-0 | 231-555-9 | Rust inhibitor | 0,2 % | Not to be used with secondary and/or tertiary amines or other substances forming nitrosamines | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'Rust inhibitor'; sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+}

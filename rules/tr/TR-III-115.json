@@ -1,0 +1,44 @@
+{
+  "rule_id": "TR-III-115",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "115",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Pinus species yağ ve ekstresi",
+    "inci": [
+      "Pinus Strobus Bark Extract; Pinus Strobus Cone Extract; Pinus Strobus Twig oil Pinus Species Twig Leaf Extract Pinus Species Twig Leaf Oil"
+    ],
+    "cas": [
+      "94266-48-5"
+    ],
+    "ec": [
+      "304-455-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Peroksit değeri 10 mmol /L’den az (15)"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 115",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "115 | Pinus species yağ ve ekstresi | Pinus Strobus Bark Extract; Pinus Strobus Cone Extract; Pinus Strobus Twig oil Pinus Species Twig Leaf Extract Pinus Species Twig Leaf Oil | 94266- 48-5 | 304-455- 9 |  |  | Peroksit değeri 10 mmol /L’den az (15) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
+  "eu_counterpart": "EU-III-115"
+}

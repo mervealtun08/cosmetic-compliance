@@ -1,0 +1,44 @@
+{
+  "rule_id": "TR-III-135",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "135",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Allil bütirat; 2- Propenil Butanoat",
+    "inci": [
+      "Allyl butyrate"
+    ],
+    "cas": [
+      "2051-78-7"
+    ],
+    "ec": [
+      "218-129-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Esterdeki serbest allil alkol düzeyi % 0,1’den az olmalıdır"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 135",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "135 | Allil bütirat; 2- Propenil Butanoat | Allyl butyrate | 2051-78- 7 | 218-129- 8 |  |  | Esterdeki serbest allil alkol düzeyi % 0,1’den az olmalıdır | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
+  "eu_counterpart": "EU-III-135"
+}

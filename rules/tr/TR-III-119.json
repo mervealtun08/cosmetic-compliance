@@ -1,0 +1,44 @@
+{
+  "rule_id": "TR-III-119",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "119",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Thuja occidentalis yağ ve ekstresi",
+    "inci": [
+      "Thuja Occidentalis Bark Extract; Occidentalis Leaf; Occidentalis Leaf Oil; Occidentalis Stem Extract ; Thuja Occidentalis Stem Oil; Thuja Occidentalis Root Extract"
+    ],
+    "cas": [
+      "90131-58-1"
+    ],
+    "ec": [
+      "290-370-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Peroksit değeri 10 mmol /L’den az (15)"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 119",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "119 | Thuja occidentalis yağ ve ekstresi | Thuja Occidentalis Bark Extract; Occidentalis Leaf; Occidentalis Leaf Oil; Occidentalis Stem Extract ; Thuja Occidentalis Stem Oil; Thuja Occidentalis Root Extract | 90131- 58-1 | 290-370- 1 |  |  | Peroksit değeri 10 mmol /L’den az (15) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
+  "eu_counterpart": "EU-III-119"
+}

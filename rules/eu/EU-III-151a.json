@@ -1,0 +1,43 @@
+{
+  "rule_id": "EU-III-151a",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "151a",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Allyl phenethyl ether",
+    "inci": [
+      "Allyl phenethyl ether"
+    ],
+    "cas": [
+      "14289-65-7"
+    ],
+    "ec": [
+      "238-212-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Level of free allyl alcohol in the ether shall be less than 0,1 %"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 151a",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "151a | Allyl phenethyl ether | Allyl phenethyl ether | 14289-65-7 | 238-212-2 |  |  | Level of free allyl alcohol in the ether shall be less than 0,1 % | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+}

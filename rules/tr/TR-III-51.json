@@ -1,0 +1,47 @@
+{
+  "rule_id": "TR-III-51",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "51",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Bis(8- hidroksikinolinyum) sülfat",
+    "inci": [
+      "Oxyquinoline sulphate"
+    ],
+    "cas": [
+      "134-31-6"
+    ],
+    "ec": [
+      "205-137-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Durulanan saç ürünlerinde hidrojen peroksidin stabilize edilmesi için Durulanmayan saç ürünlerinde hidrojen peroksidin stabilize edilmesi için",
+    "max_concentration": "%0,3 (baz olarak) %0,03 (baz olarak)"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 51",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "51 | Bis(8- hidroksikinolinyum) sülfat | Oxyquinoline sulphate | 134-31-6 | 205-137- 1 | Durulanan saç ürünlerinde hidrojen peroksidin stabilize edilmesi için Durulanmayan saç ürünlerinde hidrojen peroksidin stabilize edilmesi için | %0,3 (baz olarak) %0,03 (baz olarak) |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f).",
+  "eu_counterpart": "EU-III-51"
+}

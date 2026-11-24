@@ -30,6 +30,15 @@
       "all"
     ]
   },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.3,
+      "basis": "as_equivalent",
+      "equivalent_to": "chlorhexidine",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
   "raw_columns": {
     "max_concentration": "0,3 % (as chlorhexidine)"
   },
@@ -48,5 +57,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2)."
 }

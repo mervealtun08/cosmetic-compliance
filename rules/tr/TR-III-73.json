@@ -1,0 +1,52 @@
+{
+  "rule_id": "TR-III-73",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "73",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Fenol, 2-metoksi-4-(1-propenil) (E)-2-metoksi-4-(prop-1-enil)fenol; (trans-Isoöjenol) (Z)-2-metoksi-4-(prop-1-enil)fenol; (cis-Isoöjenol)",
+    "inci": [
+      "Isoeugenol"
+    ],
+    "cas": [
+      "97-54-1",
+      "5932-68-3",
+      "5912-86-7"
+    ],
+    "ec": [
+      "202-590-7",
+      "227-678-2",
+      "227-633-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "oral_products",
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "a) Ağız ürünleri b) Diğer ürünler",
+    "max_concentration": "b)0,02 %",
+    "other": "(a) (b) Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır."
+  },
+  "dates": {
+    "applies_from": "2024-03-05",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 73",
+    "introduced_by": "RG 05.03.2024/32480 (Değişik satır)",
+    "verbatim": "73 (Değişik satır:RG-5/3/2024-32480) | Fenol, 2-metoksi-4-(1-propenil) (E)-2-metoksi-4-(prop-1-enil)fenol; (trans-Isoöjenol) (Z)-2-metoksi-4-(prop-1-enil)fenol; (cis-Isoöjenol) | Isoeugenol | 97-54-1 5932-68-3 5912-86-7 | 202-590-7 227-678-2 227-633-7 | a) Ağız ürünleri b) Diğer ürünler | b)0,02 % | (a) (b) Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h).",
+  "eu_counterpart": "EU-III-73"
+}

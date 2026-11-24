@@ -1,0 +1,50 @@
+{
+  "rule_id": "EU-III-338",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "338",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Menthol; dl-menthol; l-menthol; d-menthol",
+    "inci": [
+      "Menthol"
+    ],
+    "cas": [
+      "89-78-1",
+      "1490-04-6",
+      "2216-51-5",
+      "15356-60-2"
+    ],
+    "ec": [
+      "201-939-0",
+      "216-074-4",
+      "218-690-9",
+      "239-387-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "other": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 338",
+    "introduced_by": "Commission Regulation (EU) 2023/1545 (M49)",
+    "verbatim": "338 | Menthol; dl-menthol; l-menthol; d-menthol ( 40 ) | Menthol | 89-78-1 / 1490-04-6 / 2216-51-5 / 15356-60-2 | 201-939-0/ 216-074-4/ 218-690-9/ 239-387-8 |  |  | The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+}

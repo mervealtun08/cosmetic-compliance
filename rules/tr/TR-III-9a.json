@@ -1,0 +1,52 @@
+{
+  "rule_id": "TR-III-9a",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "9a",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1,4-Benzendiamin, 2- metil 2,5-Diaminotoluen sülfat",
+    "inci": [
+      "Toluene-2",
+      "5-Diamine Toluene-2",
+      "5-Diamine Sulfate"
+    ],
+    "cas": [
+      "95-70-5",
+      "615-50-9"
+    ],
+    "ec": [
+      "202-442-1",
+      "210-431-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "eyelash_dye_products",
+      "hair_dye_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Okside edici saç boyalarında kullanılan saç boya maddeleri (b) Kirpik boyama amaçlı ürünler",
+    "other": "(a) (i) Genel kullanım (a)(ii) Profesyonel kullanım (b) Profesyonel kullanım (a) ve (b) için: Oksidatif koşullar altında karıştırıldıktan sonra saça veya kirpiklere uygulanan serbest bz olarak hesaplanan maksimum konsantrasyon % 2,0’yi veya sülfat tuzu olarak hesplanan maksimum konsantrasyon % 3,6’yı aşmamalıdır.",
+    "label_warnings": "(a) Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “ Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. Yüzünüzde bir kızarıklık varsa veya saç derisi hassas, tahriş olmuş ve hasarlı ise, Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.” Fenilendiaminler (Toluendiaminler) içerir. (i) Kirpik boyamak için kullanmayınız. (a) (ii) Uygun eldiven kullanınız. “Sadece profesyonel kullanım içindir.” (b) Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “ Bu ürün şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda tüketicinin kirpikleri boyanmamalıdır: Yüzünde bir kızarıklık varsa veya saç derisi hassas, tahriş olmuş ve hasarlı ise, Saç veya kirpik boyaları nedeniyle daha önce bir reaksiyon yaşamışsa, Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşamışsa.” Gözle temas halinde derhal bol su ile durulayınız. Fenilendiamin (Toluendiaminler) içerir. Uygun eldiven kullanınız. Sadece profesyonel kullanım içindir.”"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 9a",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "9a | 1,4-Benzendiamin, 2- metil 2,5-Diaminotoluen sülfat | Toluene-2,5- Diamine Toluene-2,5- Diamine Sulfate (1) | 95-70-5 615-50-9 | 202-442- 1 210-431- 8 | (a) Okside edici saç boyalarında kullanılan saç boya maddeleri (b) Kirpik boyama amaçlı ürünler |  | (a) (i) Genel kullanım (a)(ii) Profesyonel kullanım (b) Profesyonel kullanım (a) ve (b) için: Oksidatif koşullar altında karıştırıldıktan sonra saça veya kirpiklere uygulanan serbest bz olarak hesaplanan maksimum konsantrasyon % 2,0’yi veya sülfat tuzu olarak hesplanan maksimum konsantrasyon % 3,6’yı aşmamalıdır. | (a) Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “ Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. Yüzünüzde bir kızarıklık varsa veya saç derisi hassas, tahriş olmuş ve hasarlı ise, Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.” Fenilendiaminler (Toluendiaminler) içerir. (i) Kirpik boyamak için kullanmayınız. (a) (ii) Uygun eldiven kullanınız. “Sadece profesyonel kullanım içindir.” (b) Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “ Bu ürün şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda tüketicinin kirpikleri boyanmamalıdır: Yüzünde bir kızarıklık varsa veya saç derisi hassas, tahriş olmuş ve hasarlı ise, Saç veya kirpik boyaları nedeniyle daha önce bir reaksiyon yaşamışsa, Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşamışsa.” Gözle temas halinde derhal bol su ile durulayınız. Fenilendiamin (Toluendiaminler) içerir. Uygun eldiven kullanınız. Sadece profesyonel kullanım içindir.”"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
+  "eu_counterpart": "EU-III-9a"
+}

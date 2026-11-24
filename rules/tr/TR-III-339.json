@@ -1,0 +1,45 @@
+{
+  "rule_id": "TR-III-339",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "339",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "3-Metil-5-(2,2,3-Trimetil-3-siklopentenil)pent-4-en-2-ol",
+    "inci": [
+      "Trimethylcyclopentenyl Methylisopentenol"
+    ],
+    "cas": [
+      "67801-20-1"
+    ],
+    "ec": [
+      "267-140-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "other": "Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır."
+  },
+  "dates": {
+    "applies_from": "2024-03-05",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 339",
+    "introduced_by": "RG 05.03.2024/32480 (Ek satır)",
+    "verbatim": "339 (Ek satır:RG-5/3/2024-32480) | 3-Metil-5-(2,2,3-Trimetil-3-siklopentenil)pent-4-en-2-ol (40) | Trimethylcyclopentenyl Methylisopentenol | 67801-20-1 | 267-140-4 |  |  | Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
+  "eu_counterpart": "EU-III-339"
+}

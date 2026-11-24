@@ -1,0 +1,46 @@
+{
+  "rule_id": "TR-III-15d",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "15d",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Potasyum hidroksit",
+    "inci": [
+      "Potassium hydroxide"
+    ],
+    "cas": [
+      "1310-58-3"
+    ],
+    "ec": [
+      "215-181-3"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "unmapped_scope"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Nasır yumuşatıcı /aşındırıcı",
+    "max_concentration": "% 1,5 ( 4)",
+    "label_warnings": "Alkali içerir. Gözle temasından kaçınınız. Çocukların erişebileceği yerlerden uzak tutunuz. Kullanma talimatını dikkatle okuyunuz."
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 15d",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "15d | Potasyum hidroksit (21) | Potassium hydroxide | 1310-58- 3 | 215-181- 3 | Nasır yumuşatıcı /aşındırıcı | % 1,5 ( 4) |  | Alkali içerir. Gözle temasından kaçınınız. Çocukların erişebileceği yerlerden uzak tutunuz. Kullanma talimatını dikkatle okuyunuz."
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'Nasır yumuşatıcı /aşındırıcı'; sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); etiket uyarisi var (i).",
+  "eu_counterpart": "EU-III-15d"
+}

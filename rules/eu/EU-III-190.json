@@ -1,0 +1,49 @@
+{
+  "rule_id": "EU-III-190",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "190",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Benzenemethanaminium, N-ethyl-N-[4-[[4-[ethyl-[(3-sulfophenyl)-methyl]-amino]-phenyl](2-sulfophenyl)methylene]-2,5-cyclohexadien-1-ylidene]-3-sulfo, inner salts, disodium salt and its ammonium and aluminium salts  ; (CI 42090)",
+    "inci": [
+      "Acid Blue 9; Acid Blue 9 Ammonium Salt; Acid Blue 9 Aluminum Lake"
+    ],
+    "cas": [
+      "3844-45-9",
+      "2650-18-2",
+      "68921-42-6"
+    ],
+    "ec": [
+      "223-339-8",
+      "220-168-0",
+      "272-939-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Hair dye substance in non-oxidative hair dye products",
+    "max_concentration": "0,5 %"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 190",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "190 | Benzenemethanaminium, N-ethyl-N-[4-[[4-[ethyl-[(3-sulfophenyl)-methyl]-amino]-phenyl](2-sulfophenyl)methylene]-2,5-cyclohexadien-1-ylidene]-3-sulfo, inner salts, disodium salt and its ammonium and aluminium salts ( 17 ) ; (CI 42090) | Acid Blue 9; Acid Blue 9 Ammonium Salt; Acid Blue 9 Aluminum Lake | 3844-45-9 / 2650-18-2 / 68921-42-6 | 223-339-8 / 220-168-0 / 272-939-6 | Hair dye substance in non-oxidative hair dye products | 0,5 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
+}

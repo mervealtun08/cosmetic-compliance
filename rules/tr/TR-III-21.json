@@ -1,0 +1,47 @@
+{
+  "rule_id": "TR-III-21",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "21",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Cinchonan-9-ol, 6'- metoksi-, (8.alfa., 9R)- ve tuzları",
+    "inci": [
+      "Quinine"
+    ],
+    "cas": [
+      "130-95-0"
+    ],
+    "ec": [
+      "205-003-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Durulanan saç ürünleri (b) Durulanmayan saç ürünleri",
+    "max_concentration": "(a) %0,5 (kinin bazı olarak) (b) %0,2 (kinin"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 21",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "21 | Cinchonan-9-ol, 6'- metoksi-, (8.alfa., 9R)- ve tuzları | Quinine | 130-95-0 | 205-003- 2 | (a) Durulanan saç ürünleri (b) Durulanmayan saç ürünleri | (a) %0,5 (kinin bazı olarak) (b) %0,2 (kinin |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f).",
+  "eu_counterpart": "EU-III-21"
+}

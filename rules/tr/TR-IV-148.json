@@ -40,6 +40,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: CI numarasi yok (c sutununda ad var); diger kosul var (i).",
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). ELLE KONTROL: CI numarasi yok (c sutununda ad var); diger kosul var (i).",
   "eu_counterpart": "EU-IV-148"
 }

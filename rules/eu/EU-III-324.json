@@ -1,0 +1,56 @@
+{
+  "rule_id": "EU-III-324",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "324",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Methyl 2-hydroxybenzoate",
+    "inci": [
+      "Methyl Salicylate"
+    ],
+    "cas": [
+      "119-36-8"
+    ],
+    "ec": [
+      "204-317-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "lip_products",
+      "eye_products",
+      "oral_products",
+      "rinse_off_products",
+      "leave_on_products",
+      "face_products",
+      "hand_products",
+      "body_products",
+      "hair_products"
+    ],
+    "excluded_product_types": [
+      "inhalation_exposure_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Leave-on skin products (except face makeup, spray/aerosol body lotion, spray/aerosol deodorant and hydroalcoholic-based fragrances) and leave on hair products (except spray/aerosol products) (b) Face makeup (except lip products, eye makeup and makeup remover) (c) Eye makeup and makeup remover (d) Leave-on hair products (spray/aerosol) (e) Deodorant spray/aerosol (f) Body lotion spray/aerosol (g) Rinse-off skin products (except hand wash) and rinse-off hair products (h) Hand wash (i) Hydroalcoholic-based fragrances (j) Lip products (k) Toothpaste (l) Mouthwash intended for children aged 6–10 years (m) Mouthwash intended for children above 10 years of age and adults (n) Mouth spray ▼C12",
+    "max_concentration": "(a) 0,06 % (b) 0,05 % (c) 0,002 % (d) 0,009 % (e) 0,003 % (f) 0,04 % (g) 0,06 % (h) 0,6 % (i) 0,6 % (j) 0,03 % (k) 2,52 % (l) 0,1 % (m) 0,6 % (n) 0,65 %",
+    "other": "Not to be used in preparations for children under 6 years of age, with the exception of (k) ‘Toothpaste’. The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 324",
+    "introduced_by": "Commission Regulation (EU) 2022/135 (M43)",
+    "verbatim": "324 | Methyl 2-hydroxybenzoate ( 38 ) | Methyl Salicylate | 119-36-8 | 204-317-7 | (a) Leave-on skin products (except face makeup, spray/aerosol body lotion, spray/aerosol deodorant and hydroalcoholic-based fragrances) and leave on hair products (except spray/aerosol products) (b) Face makeup (except lip products, eye makeup and makeup remover) (c) Eye makeup and makeup remover (d) Leave-on hair products (spray/aerosol) (e) Deodorant spray/aerosol (f) Body lotion spray/aerosol (g) Rinse-off skin products (except hand wash) and rinse-off hair products (h) Hand wash (i) Hydroalcoholic-based fragrances (j) Lip products (k) Toothpaste (l) Mouthwash intended for children aged 6–10 years (m) Mouthwash intended for children above 10 years of age and adults (n) Mouth spray ▼C12 | (a) 0,06 % (b) 0,05 % (c) 0,002 % (d) 0,009 % (e) 0,003 % (f) 0,04 % (g) 0,06 % (h) 0,6 % (i) 0,6 % (j) 0,03 % (k) 2,52 % (l) 0,1 % (m) 0,6 % (n) 0,65 % | Not to be used in preparations for children under 6 years of age, with the exception of (k) ‘Toothpaste’. The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+}

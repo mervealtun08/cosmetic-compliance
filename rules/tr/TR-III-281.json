@@ -1,0 +1,48 @@
+{
+  "rule_id": "TR-III-281",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "281",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1-Metilamino-2- nitro-5-(2,3- dihidroksi- propiloksi)- benzen",
+    "inci": [
+      "2-Nitro-5-Glyceryl Methylaniline"
+    ],
+    "cas": [
+      "80062-31-3"
+    ],
+    "ec": [
+      "279-383-3"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Okside edici saç boyalarında kullanılan saç boya maddeleri Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri",
+    "max_concentration": "(b) % 1,0",
+    "other": "(a) Oksidatif koşullar altında karıştırıldıktan sonra saça uygulanan maksimum konsantrasyon % 0,8’i aşmamalıdır. (a) ve (b) için : — Nitroza edici madde/maddelerle kullanmayınız. —Maksimum nitrozamin içeriği 50 μg/kg —Nitrit içermeyen kaplarda saklayınız.",
+    "label_warnings": "(a) Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “ Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 281",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "281 | 1-Metilamino-2- nitro-5-(2,3- dihidroksi- propiloksi)- benzen | 2-Nitro-5- Glyceryl Methylaniline | 80062- 31-3 | 279-383- 3 | Okside edici saç boyalarında kullanılan saç boya maddeleri Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri | (b) % 1,0 | (a) Oksidatif koşullar altında karıştırıldıktan sonra saça uygulanan maksimum konsantrasyon % 0,8’i aşmamalıdır. (a) ve (b) için : — Nitroza edici madde/maddelerle kullanmayınız. —Maksimum nitrozamin içeriği 50 μg/kg —Nitrit içermeyen kaplarda saklayınız. | (a) Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “ Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
+  "eu_counterpart": "EU-III-281"
+}

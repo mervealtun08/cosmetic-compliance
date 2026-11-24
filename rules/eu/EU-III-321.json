@@ -1,0 +1,53 @@
+{
+  "rule_id": "EU-III-321",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "321",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Titanium dioxide in powder form containing 1 % or more of particles with aerodynamic diameter ≤ 10 μm",
+    "inci": [
+      "Titanium Dioxide"
+    ],
+    "cas": [
+      "13463-67-7",
+      "1317-70-0",
+      "1317-80-2"
+    ],
+    "ec": [
+      "236-675-5",
+      "215-280-1",
+      "215-282-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "face_products",
+      "hair_products"
+    ],
+    "excluded_product_types": [
+      "inhalation_exposure_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) face products in loose powder form (b) hair aerosol spray products (c) other products",
+    "max_concentration": "(a) 25 %; (b) 1,4 % for general consumers, and 1.1 % for professional use.",
+    "other": "(a) (b) Only in the pigmentary form (c) Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 321",
+    "introduced_by": "Commission Regulation (EU) 2021/850 (M40)",
+    "verbatim": "321 | Titanium dioxide in powder form containing 1 % or more of particles with aerodynamic diameter ≤ 10 μm | Titanium Dioxide | 13463-67-7/1317-70-0/1317-80-2 | 236-675-5/215-280-1/215-282-2 | (a) face products in loose powder form (b) hair aerosol spray products (c) other products | (a) 25 %; (b) 1,4 % for general consumers, and 1.1 % for professional use. | (a) (b) Only in the pigmentary form (c) Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+}

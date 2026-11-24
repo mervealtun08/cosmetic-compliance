@@ -40,11 +40,11 @@
     "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
     "location": "Ek VI, referans numarası 25",
     "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
-    "verbatim": "25 | 2,2'-(6-(4-Metoksifenil)-1,3,5- triazin-2,4-diyl)bis(5-((2- etilhekzil)oksi)fenol) / Bemotrizinol | Bis- Ethylhexyloxyphe nol Methoxyphenyl Triazine | 187393- 00-6 |  |  | %10 |  | "
+    "verbatim": "25 | 2,2'-(6-(4-Metoksifenil)-1,3,5- triazin- 2,4-diyl)bis(5-((2- etilhekzil)oksi)fenol) / Bemotrizinol | Bis- Ethylhexyloxyphe nol Methoxyphenyl Triazine | 187393- 00-6 |  |  | %10 |  | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı.",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
   "eu_counterpart": "EU-VI-25"
 }

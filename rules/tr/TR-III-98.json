@@ -1,0 +1,54 @@
+{
+  "rule_id": "TR-III-98",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "98",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Benzoik asit, 2- hidroksi",
+    "inci": [
+      "Salicylic acid"
+    ],
+    "cas": [
+      "69-72-7"
+    ],
+    "ec": [
+      "200-712-3"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "oral_products",
+      "rinse_off_products",
+      "body_products",
+      "hair_products"
+    ],
+    "excluded_product_types": [
+      "eye_products",
+      "children_under_3_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Durulanan saç ürünleri (b) Vücut losyonu, göz farı, rimel, göz kalemi, ruj ve roll-on deodorant hariç Diğer ürünler (c) Vücut losyonu, göz farı, rimel, göz kalemi, ruj ve roll-on deodorant",
+    "max_concentration": "(a) %3,0 (b) %2,0 (c) %0,5",
+    "other": "(a) (b) (c) 3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır. Nihai kullanıcının solunum yolu ile akciğerlerinin maruziyetine neden olabilecek uygulamalarda kullanılmamalıdır. Ağız bakım ürünlerinde kullanılmamalıdır. Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır. Bu seviyeler her çeşit salisilik asit kullanımı için geçerlidir.",
+    "label_warnings": "(a) (b) (c) 3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır (10)"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 98",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "98 | Benzoik asit, 2- hidroksi (9) | Salicylic acid | 69-72-7 | 200-712- 3 | (a) Durulanan saç ürünleri (b) Vücut losyonu, göz farı, rimel, göz kalemi, ruj ve roll-on deodorant hariç Diğer ürünler (c) Vücut losyonu, göz farı, rimel, göz kalemi, ruj ve roll-on deodorant | (a) %3,0 (b) %2,0 (c) %0,5 | (a) (b) (c) 3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır. Nihai kullanıcının solunum yolu ile akciğerlerinin maruziyetine neden olabilecek uygulamalarda kullanılmamalıdır. Ağız bakım ürünlerinde kullanılmamalıdır. Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır. Bu seviyeler her çeşit salisilik asit kullanımı için geçerlidir. | (a) (b) (c) 3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır (10)"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
+  "eu_counterpart": "EU-III-98"
+}

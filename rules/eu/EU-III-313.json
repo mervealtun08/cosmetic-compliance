@@ -1,0 +1,45 @@
+{
+  "rule_id": "EU-III-313",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "313",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2-Hydroxyethyl Methacrylate",
+    "inci": [
+      "HEMA"
+    ],
+    "cas": [
+      "868-77-9"
+    ],
+    "ec": [
+      "212-782-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "nail_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Nail products",
+    "other": "Professional use only",
+    "label_warnings": "For professional use only Can cause an allergic reaction"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 313",
+    "introduced_by": "Commission Regulation (EU) 2020/1682 (M37)",
+    "verbatim": "313 | 2-Hydroxyethyl Methacrylate ( 30 ) | HEMA | 868-77-9 | 212-782-2 | Nail products |  | Professional use only | For professional use only Can cause an allergic reaction"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+}

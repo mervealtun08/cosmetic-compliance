@@ -1,0 +1,45 @@
+{
+  "rule_id": "EU-III-320",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "320",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Indigofera tinctoria , dried and pulverised leaves of Indigofera tinctoria L",
+    "inci": [
+      "Indigofera tinctoria leaf Indigofera tinctoria leaf powder Indigofera tinctoria leaf extract Indigofera tinctoria extract"
+    ],
+    "cas": [
+      "84775-63-3"
+    ],
+    "ec": [
+      "283-892-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Hair dye substance in non-oxidative hair dye products",
+    "max_concentration": "As from 3 June 2021: 25 %"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 320",
+    "introduced_by": "Commission Regulation (EU) 2020/1682 (M37)",
+    "verbatim": "320 | Indigofera tinctoria , dried and pulverised leaves of Indigofera tinctoria L | Indigofera tinctoria leaf Indigofera tinctoria leaf powder Indigofera tinctoria leaf extract Indigofera tinctoria extract | 84775-63-3 | 283-892-6 | Hair dye substance in non-oxidative hair dye products | As from 3 June 2021: 25 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
+}

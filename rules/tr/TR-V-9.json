@@ -5,7 +5,7 @@
   "entry": "9",
   "rule_type": "restriction",
   "substance": {
-    "name": "İnorganik sülfitler ve hidrojen- sülfitler (5)",
+    "name": "İnorganik sülfitler ve hidrojen- sülfitler",
     "inci": [
       "Sodium sulfite",
       "ammonium bisulfite",
@@ -42,6 +42,15 @@
       "all"
     ]
   },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.2,
+      "basis": "as_equivalent",
+      "equivalent_to": "serbest SO2",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
   "raw_columns": {
     "max_concentration": "%0,2 (serbest SO2 olarak)"
   },
@@ -60,6 +69,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik).",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
   "eu_counterpart": "EU-V-9"
 }

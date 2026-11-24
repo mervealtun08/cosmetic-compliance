@@ -1,0 +1,45 @@
+{
+  "rule_id": "TR-III-166",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "166",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "trans-2-hekzenal",
+    "inci": [
+      "trans-2-hexenal"
+    ],
+    "cas": [
+      "6728-26-3"
+    ],
+    "ec": [
+      "229-778-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "oral_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Ağız bakım ürünleri (b) Diğer ürünler",
+    "max_concentration": "(b) % 0,002"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 166",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "166 | trans-2-hekzenal | trans-2-hexenal | 6728-26- 3 | 229-778- 1 | (a) Ağız bakım ürünleri (b) Diğer ürünler | (b) % 0,002 |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f).",
+  "eu_counterpart": "EU-III-166"
+}

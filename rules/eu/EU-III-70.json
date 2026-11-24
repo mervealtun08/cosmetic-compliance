@@ -1,0 +1,59 @@
+{
+  "rule_id": "EU-III-70",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "70",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "3,7-Dimethyl-2,6-octadienal  (E)-3,7- dimethylocta-2,6- dienal  (Z)-3,7- dimethylocta-2,6- dienal",
+    "inci": [
+      "Citral Geranial Neral ▼B"
+    ],
+    "cas": [
+      "5392-40-5",
+      "141-27-5",
+      "106-26-3"
+    ],
+    "ec": [
+      "226-394-6",
+      "205-476-5",
+      "203-379-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "lip_products",
+      "eye_products",
+      "oral_products",
+      "nail_products",
+      "rinse_off_products",
+      "leave_on_products",
+      "face_products",
+      "hair_products"
+    ],
+    "excluded_product_types": [
+      "inhalation_exposure_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Lip make-up products, lipstick, lip salves (b) Deodorants and antiperspirants (c) Eye products, face make-up and make-up remover (d) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) (e) Leave-on skin products (except lip products, deodorants and antiperspirants, fragrance products, eye products, face make-up and make-up remover) and nail products (f) Oral products (g) Hair leave-on products (h) Skin and hair rinse-off products (i) Leave-on products for the anogenital area (baby wipes and intimate wipes)",
+    "max_concentration": "(a) 0,11 % (b) 0,032 % (c) 0,65 % (d) 0,6 % (e) 0,15 % (f) 0,35 % (g) 1,2 % (h) 1,2 % (i) 0,063 %",
+    "other": "The presence of the substance or substances shall be indicated as ‘Citral’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 70",
+    "introduced_by": "Commission Regulation (EU) 2026/909 (M54)",
+    "verbatim": "70 | 3,7-Dimethyl-2,6-octadienal ( 46 ) (E)-3,7- dimethylocta-2,6- dienal ( 47 ) (Z)-3,7- dimethylocta-2,6- dienal ( 47 ) | Citral Geranial Neral ▼B | 5392-40-5 141-27-5 106-26-3 | 226-394-6 205-476-5 203-379-2 | (a) Lip make-up products, lipstick, lip salves (b) Deodorants and antiperspirants (c) Eye products, face make-up and make-up remover (d) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) (e) Leave-on skin products (except lip products, deodorants and antiperspirants, fragrance products, eye products, face make-up and make-up remover) and nail products (f) Oral products (g) Hair leave-on products (h) Skin and hair rinse-off products (i) Leave-on products for the anogenital area (baby wipes and intimate wipes) | (a) 0,11 % (b) 0,032 % (c) 0,65 % (d) 0,6 % (e) 0,15 % (f) 0,35 % (g) 1,2 % (h) 1,2 % (i) 0,063 % | The presence of the substance or substances shall be indicated as ‘Citral’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+}

@@ -1,0 +1,50 @@
+{
+  "rule_id": "EU-III-382",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "382",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Vetiveria zizanioides, ext., acetylated  Oils, vetiver, acetylated",
+    "inci": [
+      "Acetylated Vetiveria Zizanioides Root Extract; Acetylated Vetiveria Zizanioides Root Oil"
+    ],
+    "cas": [
+      "84082-84-8",
+      "68917-34-0"
+    ],
+    "ec": [
+      "282-031-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products"
+    ],
+    "excluded_product_types": [
+      "inhalation_exposure_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) (b) Deodorant (c) Make-up products (d) Leave-on products (except (a), (b) and (c)) (e) Rinse-off products",
+    "max_concentration": "(a) 0,9 % (b) 0,05 % (c) 0,05 % (d) 0,1 % (e) 0,2 %",
+    "other": "For (a) – (e): stabilised with 1 % alpha- tocopherol (applies to raw materials)."
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 382",
+    "introduced_by": "Commission Regulation (EU) 2026/909 (M54)",
+    "verbatim": "382 | Vetiveria zizanioides, ext., acetylated ( 46 ) Oils, vetiver, acetylated ( 46 ) | Acetylated Vetiveria Zizanioides Root Extract; Acetylated Vetiveria Zizanioides Root Oil | 84082-84-8/ 68917-34-0 | 282-031-1/- | (a) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) (b) Deodorant (c) Make-up products (d) Leave-on products (except (a), (b) and (c)) (e) Rinse-off products | (a) 0,9 % (b) 0,05 % (c) 0,05 % (d) 0,1 % (e) 0,2 % | For (a) – (e): stabilised with 1 % alpha- tocopherol (applies to raw materials). | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+}

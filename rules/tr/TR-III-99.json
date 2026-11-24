@@ -1,0 +1,43 @@
+{
+  "rule_id": "TR-III-99",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "99",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "İnorganik sülfitler ve bisülfitler",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "face_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Oksidatif saç boyaları Saç düzleştirici ürünler Otobronzan yüz ürünleri Diğer otobronzan ürünler",
+    "max_concentration": "(a) % 0,67 (serbest SO2 olarak) (b) % 6,7 (serbest SO2 olarak ) (c) % 0,45 (serbest SO2 olarak) (d) % 0,40 (serbest SO2 olarak )",
+    "other": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır."
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 99",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "99 | İnorganik sülfitler ve bisülfitler (11) |  |  |  | Oksidatif saç boyaları Saç düzleştirici ürünler Otobronzan yüz ürünleri Diğer otobronzan ürünler | (a) % 0,67 (serbest SO2 olarak) (b) % 6,7 (serbest SO2 olarak ) (c) % 0,45 (serbest SO2 olarak) (d) % 0,40 (serbest SO2 olarak ) | Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h).",
+  "eu_counterpart": "EU-III-99"
+}

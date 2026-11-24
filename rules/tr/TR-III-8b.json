@@ -1,0 +1,50 @@
+{
+  "rule_id": "TR-III-8b",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "8b",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "p-Fenilendiamin ve tuzları",
+    "inci": [
+      "p-Phenylene diamine; p-Phenylene diamine HCl; p-Phenylene-diamine Sulphate"
+    ],
+    "cas": [
+      "106-50-3",
+      "624-18-0",
+      "16245-77-5"
+    ],
+    "ec": [
+      "203-404-7",
+      "210-834-9",
+      "240-357-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "eyelash_dye_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Kirpik boyama amaçlı ürünler",
+    "other": "Oksidatif koşullar altında karıştırıldıktan sonra kirpiklere uygulanan serbest baz olarak hesaplanan maksimum konsantrasyon % 2’yi aşmamalıdır. Sadece profesyonel kullanım içindir.",
+    "label_warnings": "Aşağıdakiler etikette belirtilmelidir. Karışım oranı. “Sadece profesyonel kullanım içindir. “ Bu ürün şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda tüketicinin kirpikleri boyanmamalıdır: Yüzünde bir kızarıklık varsa veya saç derisi hassas, tahriş olmuş ve hasarlı ise, Saç ya da kirpik boyaları nedeniyle daha önce bir reaksiyon yaşamışsa, Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşamışsa. Ürünün gözle teması halinde derhal durulayınız. Fenilendiaminler içerir. Uygun eldiven kullanınız.”"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 8b",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "8b | p-Fenilendiamin ve tuzları | p-Phenylene diamine; p-Phenylene diamine HCl; p-Phenylene- diamine Sulphate | 106-50-3 / 624-18-0 / 16245- 77-5 | 203-404- 7 / 210-834- 9 / 240-357- 1 | Kirpik boyama amaçlı ürünler |  | Oksidatif koşullar altında karıştırıldıktan sonra kirpiklere uygulanan serbest baz olarak hesaplanan maksimum konsantrasyon % 2’yi aşmamalıdır. Sadece profesyonel kullanım içindir. | Aşağıdakiler etikette belirtilmelidir. Karışım oranı. “Sadece profesyonel kullanım içindir. “ Bu ürün şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda tüketicinin kirpikleri boyanmamalıdır: Yüzünde bir kızarıklık varsa veya saç derisi hassas, tahriş olmuş ve hasarlı ise, Saç ya da kirpik boyaları nedeniyle daha önce bir reaksiyon yaşamışsa, Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşamışsa. Ürünün gözle teması halinde derhal durulayınız. Fenilendiaminler içerir. Uygun eldiven kullanınız.”"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
+  "eu_counterpart": "EU-III-8b"
+}

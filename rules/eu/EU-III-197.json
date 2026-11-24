@@ -1,0 +1,48 @@
+{
+  "rule_id": "EU-III-197",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "197",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Ethyl-N-alpha-dodecanoyl-L-arginate hydrochloride",
+    "inci": [
+      "Ethyl Lauroyl Arginate HCl"
+    ],
+    "cas": [
+      "60372-77-2"
+    ],
+    "ec": [
+      "434-630-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "unmapped_scope"
+    ],
+    "excluded_product_types": [
+      "inhalation_exposure_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) soap (b) anti-dandruff shampoos (c) deodorants, not in form of spray",
+    "max_concentration": "0,8 %",
+    "other": "For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 197",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "197 | Ethyl-N-alpha-dodecanoyl-L-arginate hydrochloride ( 18 ) | Ethyl Lauroyl Arginate HCl | 60372-77-2 | 434-630-6 | (a) soap (b) anti-dandruff shampoos (c) deodorants, not in form of spray | 0,8 % | For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): '(a) soap (b) anti-dandruff shampoos (c) deodorants, not in f'; sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+}

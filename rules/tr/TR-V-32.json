@@ -5,7 +5,7 @@
   "entry": "32",
   "rule_type": "restriction",
   "substance": {
-    "name": "1-(4-Klorofenoksi)-1-(imidazol-1il)-3,3-dimetilbutan-2-on ( 20)",
+    "name": "1-(4-Klorofenoksi)-1-(imidazol-1il)-3,3-dimetilbutan-2-on",
     "inci": [
       "Climbazole"
     ],
@@ -18,7 +18,10 @@
   },
   "scope": {
     "product_types": [
-      "all"
+      "rinse_off_products",
+      "face_products",
+      "foot_products",
+      "hair_products"
     ]
   },
   "raw_columns": {
@@ -35,11 +38,11 @@
     "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
     "location": "Ek V, referans numarası 32",
     "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
-    "verbatim": "32 | 1-(4-Klorofenoksi)-1-(imidazol-1il)-3,3-dimetilbutan-2-on ( 20) | Climbazole | 38083-17-9 | 253-775-4 | (a)Saç losyonları (b)Yüz kremleri (c)Ayak bakım ürünleri (d)Durulanan şampuanlar | (a) % 0,2 (b) % 0,2 (c) % 0,2 (d) % 0,5 |  | "
+    "verbatim": "32 | 1-(4-Klorofenoksi)-1-(imidazol- 1il)-3,3-dimetilbutan-2-on ( 20) | Climbazole | 38083-17-9 | 253-775-4 | (a)Saç losyonları (b)Yüz kremleri (c)Ayak bakım ürünleri (d)Durulanan şampuanlar | (a) % 0,2 (b) % 0,2 (c) % 0,2 (d) % 0,5 |  | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2). ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f).",
   "eu_counterpart": "EU-V-32"
 }

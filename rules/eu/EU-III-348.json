@@ -1,0 +1,45 @@
+{
+  "rule_id": "EU-III-348",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "348",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Cinnamomum cassia leaf Oil",
+    "inci": [
+      "Cinnamomum Cassia Leaf Oil"
+    ],
+    "cas": [
+      "8007-80-5",
+      "84961-46-6"
+    ],
+    "ec": [
+      "284-635-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "other": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 348",
+    "introduced_by": "Commission Regulation (EU) 2023/1545 (M49)",
+    "verbatim": "348 | Cinnamomum cassia leaf Oil ( 40 ) | Cinnamomum Cassia Leaf Oil | 8007-80-5/ 84961-46-6 | -/ 284-635-0 |  |  | The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+}

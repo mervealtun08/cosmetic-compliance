@@ -1,0 +1,51 @@
+{
+  "rule_id": "EU-III-170",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "170",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Isobergamate; Menthadiene-7-methyl formate",
+    "inci": [
+      "Isobergamate"
+    ],
+    "cas": [
+      "68683-20-5"
+    ],
+    "ec": [
+      "272-066-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "raw_columns": {
+    "max_concentration": "0,1 %"
+  },
+  "dates": {
+    "applies_from": null,
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 170",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "170 | Isobergamate; Menthadiene-7-methyl formate | Isobergamate | 68683-20-5 | 272-066-0 |  | 0,1 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+}
