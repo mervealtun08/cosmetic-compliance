@@ -7,7 +7,9 @@
   "substance": {
     "name": "Pinus pumila yaprak ve dal yağı ve ekstraktı",
     "inci": [
-      "Pinus Pumila Needle Extract; Pinus Pumila Twig Leaf Extract; Pinus Pumila Twig Leaf Oil"
+      "Pinus Pumila Needle Extract",
+      "Pinus Pumila Twig Leaf Extract",
+      "Pinus Pumila Twig Leaf Oil"
     ],
     "cas": [
       "97676-05-6"
@@ -26,8 +28,8 @@
   },
   "dates": {
     "applies_from": "2024-03-05",
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "placing_prohibited_from": "2026-07-31",
+    "availability_prohibited_from": "2028-07-31"
   },
   "source": {
     "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",

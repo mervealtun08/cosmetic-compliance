@@ -20,6 +20,40 @@
       "216-074-4",
       "218-690-9",
       "239-387-8"
+    ],
+    "components": [
+      {
+        "cas": [
+          "89-78-1"
+        ],
+        "ec": [
+          "201-939-0"
+        ]
+      },
+      {
+        "cas": [
+          "1490-04-6"
+        ],
+        "ec": [
+          "216-074-4"
+        ]
+      },
+      {
+        "cas": [
+          "2216-51-5"
+        ],
+        "ec": [
+          "218-690-9"
+        ]
+      },
+      {
+        "cas": [
+          "15356-60-2"
+        ],
+        "ec": [
+          "239-387-8"
+        ]
+      }
     ]
   },
   "scope": {
@@ -32,8 +66,8 @@
   },
   "dates": {
     "applies_from": "2024-03-05",
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "placing_prohibited_from": "2026-07-31",
+    "availability_prohibited_from": "2028-07-31"
   },
   "source": {
     "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",

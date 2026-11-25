@@ -28,7 +28,7 @@
     "label_warnings": "(a) Contains alkali Avoid contact with eyes Keep out of reach of children Can cause blindness (b) Contains alkali Keep out of reach of children Avoid contact with eyes"
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2013-07-11",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -36,11 +36,11 @@
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex III, reference number 15c",
-    "introduced_by": "Commission Regulation (EU) 2016/622 (M13)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
     "verbatim": "15c | Calcium hydroxide | Calcium hydroxide | 1305-62-0 | 215-137-3 | (a) Hair straighteners containing two components: calcium hydroxide and a guanidine salt (b) pH adjuster for depilatories (c) Other uses (e.g. pH adjuster, processing aid) | (a) 7 % (as calcium hydroxide) | (b) pH < 12,7 (c) pH < 11 | (a) Contains alkali Avoid contact with eyes Keep out of reach of children Can cause blindness (b) Contains alkali Keep out of reach of children Avoid contact with eyes"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
 }

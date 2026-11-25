@@ -16,7 +16,25 @@
       "252-305-5"
     ],
     "is_group": true,
-    "matching": "manual_review"
+    "matching": "manual_review",
+    "components": [
+      {
+        "cas": [
+          "3442-21-5"
+        ],
+        "ec": [
+          "222-351-0"
+        ]
+      },
+      {
+        "cas": [
+          "34977-63-4"
+        ],
+        "ec": [
+          "252-305-5"
+        ]
+      }
+    ]
   },
   "scope": {
     "product_types": [

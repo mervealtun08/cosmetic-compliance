@@ -32,7 +32,7 @@
     "label_warnings": "(a) Not to be used for children under 10 years of age"
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2013-07-11",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -46,5 +46,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: kategori hem izinli hem haric alt bolumlerde: oral_products (elle kontrol); cok bolumlu kapsam ('diger urunler' dahil): alt bolumler elle yapilandirilacak; sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M1 (sources/eu_amendment_dates.json). ELLE KONTROL: kategori hem izinli hem haric alt bolumlerde: oral_products (elle kontrol); cok bolumlu kapsam ('diger urunler' dahil): alt bolumler elle yapilandirilacak; sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
 }

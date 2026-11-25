@@ -16,7 +16,25 @@
       "239-377-3"
     ],
     "is_group": true,
-    "matching": "manual_review"
+    "matching": "manual_review",
+    "components": [
+      {
+        "cas": [
+          "6373-74-6"
+        ],
+        "ec": [
+          "228-921-5"
+        ]
+      },
+      {
+        "cas": [
+          "15347-52-1"
+        ],
+        "ec": [
+          "239-377-3"
+        ]
+      }
+    ]
   },
   "scope": {
     "product_types": [

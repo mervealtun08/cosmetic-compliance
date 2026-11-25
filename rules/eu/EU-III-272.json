@@ -28,7 +28,7 @@
     "label_warnings": "(a) To be printed on the label: The mixing ratio. ‘ Hair colourants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’ (b) As from 3 March 2018, to be printed on the label: The mixing ratio. ‘ This product can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase the risk of allergy. Eyelashes shall not be coloured if the consumer: — has a rash on the face or sensitive, irritated and damaged scalp, — has experienced any reaction after colouring hair or eyelashes, — has experienced a reaction to a temporary “black henna” tattoo in the past. For professional use only. Rinse eyes immediately if product comes into contact with them’."
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2017-03-03",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -36,11 +36,11 @@
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex III, reference number 272",
-    "introduced_by": "Commission Regulation (EU) No 1197/2013 (M4)",
+    "introduced_by": "Commission Regulation (EU) 2017/237 (M18)",
     "verbatim": "272 | 4-Aminophenol | p-Aminophenol | 123-30-8 | 204-616-2 | (a) Hair dye substance in oxidative hair dye products (b) Products intended for colouring eyelashes |  | (a) (b) After mixing under oxidative conditions the maximum concentration applied to hair or eyelashes must not exceed 0,9 % (b) Professional use | (a) To be printed on the label: The mixing ratio. ‘ Hair colourants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’ (b) As from 3 March 2018, to be printed on the label: The mixing ratio. ‘ This product can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase the risk of allergy. Eyelashes shall not be coloured if the consumer: — has a rash on the face or sensitive, irritated and damaged scalp, — has experienced any reaction after colouring hair or eyelashes, — has experienced a reaction to a temporary “black henna” tattoo in the past. For professional use only. Rinse eyes immediately if product comes into contact with them’."
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M18 (sources/eu_amendment_dates.json). ELLE KONTROL: urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
 }

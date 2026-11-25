@@ -34,7 +34,7 @@
     "max_concentration": "0,5 %"
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2016-08-10",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -48,5 +48,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M9; maddeye özgü hüküm (sources/eu_amendment_dates.json). ELLE KONTROL: urun tipi kosulu var (f)."
 }

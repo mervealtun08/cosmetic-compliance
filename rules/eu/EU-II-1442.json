@@ -20,6 +20,53 @@
       "250-788-7",
       "253-461-7",
       "235-688-3"
+    ],
+    "components": [
+      {
+        "name": "Nickel(II) silicate",
+        "cas": [
+          "21784-78-1"
+        ],
+        "ec": [
+          "244-578-4"
+        ]
+      },
+      {
+        "name": "Dinickel orthosilicate",
+        "cas": [
+          "13775-54-7"
+        ],
+        "ec": [
+          "237-411-1"
+        ]
+      },
+      {
+        "name": "Nickel silicate (3:4)",
+        "cas": [
+          "31748-25-1"
+        ],
+        "ec": [
+          "250-788-7"
+        ]
+      },
+      {
+        "name": "Silicic acid, nickel salt",
+        "cas": [
+          "37321-15-6"
+        ],
+        "ec": [
+          "253-461-7"
+        ]
+      },
+      {
+        "name": "trinickelate(3-)",
+        "cas": [
+          "12519-85-6"
+        ],
+        "ec": [
+          "235-688-3"
+        ]
+      }
     ]
   },
   "scope": {
@@ -28,7 +75,7 @@
     ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2019-06-12",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -42,5 +89,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M32 (sources/eu_amendment_dates.json)."
 }

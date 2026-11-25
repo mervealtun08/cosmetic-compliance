@@ -20,6 +20,40 @@
       "259-175-9",
       "268-978-3",
       "268-979-9"
+    ],
+    "components": [
+      {
+        "cas": [
+          "54464-57-2"
+        ],
+        "ec": [
+          "259-174-3"
+        ]
+      },
+      {
+        "cas": [
+          "54464-59-4"
+        ],
+        "ec": [
+          "259-175-9"
+        ]
+      },
+      {
+        "cas": [
+          "68155-66-8"
+        ],
+        "ec": [
+          "268-978-3"
+        ]
+      },
+      {
+        "cas": [
+          "68155-67-9"
+        ],
+        "ec": [
+          "268-979-9"
+        ]
+      }
     ]
   },
   "scope": {
@@ -31,9 +65,9 @@
     "other": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
   },
   "dates": {
-    "applies_from": null,
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "applies_from": "2023-08-16",
+    "placing_prohibited_from": "2026-08-01",
+    "availability_prohibited_from": "2028-08-01"
   },
   "source": {
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
@@ -45,5 +79,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M49; dipnot (40) (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul var (h)."
 }

@@ -7,7 +7,8 @@
   "substance": {
     "name": "Benzoic acid and its sodium salt",
     "inci": [
-      "Benzoic acid Sodium Benzoate"
+      "Benzoic acid",
+      "Sodium Benzoate"
     ],
     "cas": [
       "65-85-0",
@@ -16,6 +17,26 @@
     "ec": [
       "200-618-2",
       "208-534-8"
+    ],
+    "components": [
+      {
+        "inci": "Benzoic acid",
+        "cas": [
+          "65-85-0"
+        ],
+        "ec": [
+          "200-618-2"
+        ]
+      },
+      {
+        "inci": "Sodium Benzoate",
+        "cas": [
+          "532-32-1"
+        ],
+        "ec": [
+          "208-534-8"
+        ]
+      }
     ]
   },
   "scope": {

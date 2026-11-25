@@ -14,6 +14,26 @@
     "ec": [
       "209-322-8",
       "241-922-5"
+    ],
+    "components": [
+      {
+        "name": "Malachite green hydrochloride",
+        "cas": [
+          "569-64-2"
+        ],
+        "ec": [
+          "209-322-8"
+        ]
+      },
+      {
+        "name": "Malachite green oxalate",
+        "cas": [
+          "18015-76-4"
+        ],
+        "ec": [
+          "241-922-5"
+        ]
+      }
     ]
   },
   "scope": {

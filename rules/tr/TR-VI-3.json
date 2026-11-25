@@ -38,8 +38,8 @@
   },
   "dates": {
     "applies_from": "2023-11-08",
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "placing_prohibited_from": "2025-01-01",
+    "availability_prohibited_from": "2025-07-01"
   },
   "source": {
     "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",

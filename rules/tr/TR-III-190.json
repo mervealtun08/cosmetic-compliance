@@ -7,7 +7,9 @@
   "substance": {
     "name": "Benzenmetanaminyu m, N-etil-N- [4-[[4- [etil-[(3- sülfofenil)- metil]-amino]- fenil](2- sülfofenil)metilen]- 2,5- siklohekzadien-1- iliden]-3-sülfo, inner tuzları, disodyumtuzuve onun amonyum ve aluminyum tuzları  ; (CI 42090)",
     "inci": [
-      "Acid Blue 9; Acid Blue 9 Ammonium salt; Acid Blue 9 Aluminum Lake"
+      "Acid Blue 9",
+      "Acid Blue 9 Ammonium Salt",
+      "Acid Blue 9 Aluminum Lake"
     ],
     "cas": [
       "3844-45-9",
@@ -18,6 +20,36 @@
       "223-339-8",
       "220-168-0",
       "272-939-6"
+    ],
+    "components": [
+      {
+        "name": "Benzenmetanaminyu m, N-etil-N- [4-[[4- [etil-[(3- sülfofenil)-",
+        "cas": [
+          "3844-45-9"
+        ],
+        "ec": [
+          "223-339-8"
+        ]
+      },
+      {
+        "name": "Benzenmetanaminyu m, N-etil-N- [4-[[4- [etil-[(3- sülfofenil)-",
+        "cas": [
+          "2650-18-2"
+        ],
+        "ec": [
+          "220-168-0"
+        ]
+      },
+      {
+        "name": "metil]-amino]- fenil](2- sülfofenil)metilen]- 2,5- siklohekzadien- 1- iliden]-3-sülfo, inner tuzları, disodyumtuzuve onun amonyum ve aluminyum tuzları ; (CI 42090)",
+        "inci": "Acid Blue 9 Acid Blue 9 Ammonium salt Acid Blue 9 Aluminum Lake Acid Blue 9 Acid Blue 9 Aluminum Lake",
+        "cas": [
+          "68921-42-6"
+        ],
+        "ec": [
+          "272-939-6"
+        ]
+      }
     ]
   },
   "scope": {

@@ -7,7 +7,14 @@
   "substance": {
     "name": "Lavandula hibrida yağ/ekstresi; Lavandula intermedia yağ/ekstresi; Lavandula angustifolia yağ/ekstresi",
     "inci": [
-      "Lavandula Hybrida Oil; Lavandula Hybrida Extract; Lavandula Hybrida Flower Extract; Lavandula Intermedia Flower/Leaf/Stem Extract; Lavandula Intermedia Flower/Leaf/Stem Oil; Lavandula Intermedia Oil Lavandula Angustifolia Oil; Lavandula Angustifolia Flower/Leaf/Stem Extract"
+      "Lavandula Hybrida Oil",
+      "Lavandula Hybrida Extract",
+      "Lavandula Hybrida Flower Extract",
+      "Lavandula Intermedia Flower/Leaf/Stem Extract",
+      "Lavandula Intermedia Flower/Leaf/Stem Oil",
+      "Lavandula Intermedia Oil",
+      "Lavandula Angustifolia Oil",
+      "Lavandula Angustifolia Flower/Leaf/Stem Extract"
     ],
     "cas": [
       "91722-69-9",
@@ -24,6 +31,100 @@
       "296-408-3",
       "283-994-0",
       "289-995-2"
+    ],
+    "components": [
+      {
+        "name": "Lavandula hibrida yağ/ekstresi",
+        "cas": [
+          "91722-69-9"
+        ],
+        "ec": [
+          "294-470-6"
+        ]
+      },
+      {
+        "name": "Lavandula hibrida yağ/ekstresi",
+        "cas": [
+          "8022-15-9"
+        ],
+        "ec": []
+      },
+      {
+        "name": "Lavandula hibrida yağ/ekstresi",
+        "cas": [
+          "93455-96-0"
+        ],
+        "ec": []
+      },
+      {
+        "name": "Lavandula hibrida yağ/ekstresi",
+        "cas": [
+          "93455-97-1"
+        ],
+        "ec": []
+      },
+      {
+        "name": "Lavandula hibrida yağ/ekstresi",
+        "cas": [
+          "92623-76-2"
+        ],
+        "ec": [
+          "296-408-3"
+        ]
+      },
+      {
+        "name": "Lavandula intermedia yağ/ekstresi",
+        "inci": "Lavandula Intermedia Flower/Leaf/Stem Extract",
+        "cas": [
+          "84776-65-8"
+        ],
+        "ec": [
+          "283-994-0"
+        ]
+      },
+      {
+        "name": "Lavandula intermedia yağ/ekstresi",
+        "inci": "Lavandula Intermedia Flower/Leaf/Stem Oil",
+        "cas": [
+          "8000-28-0"
+        ],
+        "ec": []
+      },
+      {
+        "name": "Lavandula intermedia yağ/ekstresi",
+        "inci": "Lavandula Intermedia Oil",
+        "cas": [
+          "90063-37-9"
+        ],
+        "ec": [
+          "289-995-2"
+        ]
+      },
+      {
+        "name": "Lavandula angustifolia yağ/ekstresi",
+        "cas": [
+          "84776-65-8"
+        ],
+        "ec": [
+          "283-994-0"
+        ]
+      },
+      {
+        "name": "Lavandula angustifolia yağ/ekstresi",
+        "cas": [
+          "8000-28-0"
+        ],
+        "ec": []
+      },
+      {
+        "name": "Lavandula angustifolia yağ/ekstresi",
+        "cas": [
+          "90063-37-9"
+        ],
+        "ec": [
+          "289-995-2"
+        ]
+      }
     ]
   },
   "scope": {
@@ -36,8 +137,8 @@
   },
   "dates": {
     "applies_from": "2024-03-05",
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "placing_prohibited_from": "2026-07-31",
+    "availability_prohibited_from": "2028-07-31"
   },
   "source": {
     "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",

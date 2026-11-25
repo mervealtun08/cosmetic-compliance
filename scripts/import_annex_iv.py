@@ -17,6 +17,7 @@ import warnings
 from pathlib import Path
 
 from rule_protection import is_protected
+from amendments import default_index, introduced_by as amendment_introduced_by
 from source_text import strip_markers
 
 try:
@@ -41,7 +42,7 @@ EC_RE = re.compile(r"\b\d{3}\s*-\s*\d{3}\s*-\s*\d\b")
 CI_RE = re.compile(r"\b(\d{5})\b")
 REF_RE = re.compile(r"^(\d+[a-z]?)\b")
 ANNOT_RE = re.compile(r"\((Ek satır|Değişik satır|Mülga satır|Mülga)\s*:\s*RG-(\d{1,2})/(\d{1,2})/(\d{4})-(\d+)\)")
-MARKER_RE = re.compile(r"▼\s*(B|M\d+)")
+MARKER_RE = re.compile(r"▼\s*(B|M\d+|C\d+)")
 PERCENT_RE = re.compile(r"%\s*(\d+(?:,\d+)?)|(\d+(?:,\d+)?)\s*%")
 FOOTNOTE_RE = re.compile(r"\(\s*\d{1,2}\s*\)")
 
@@ -145,7 +146,7 @@ def build(jur, e, names=None):
             applies_from, introduced_by = "2013-07-11", "Regulation (EC) No 1223/2009 (B, asıl metin)"
         else:
             applies_from = None
-            introduced_by = f"{names.get(e['marker'], 'değişiklik')} ({e['marker']})"
+            introduced_by = amendment_introduced_by(e["marker"], default_index())
         location = f"Annex IV, reference number {e['ref']}"
     else:
         src_file, ident = TR_SOURCE.name, "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480"

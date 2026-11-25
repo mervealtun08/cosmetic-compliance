@@ -27,9 +27,9 @@
     "max_concentration": "1 %"
   },
   "dates": {
-    "applies_from": null,
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "applies_from": "2024-04-24",
+    "placing_prohibited_from": "2025-02-01",
+    "availability_prohibited_from": "2025-11-01"
   },
   "source": {
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
@@ -41,5 +41,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M51; dipnot (44) (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
 }

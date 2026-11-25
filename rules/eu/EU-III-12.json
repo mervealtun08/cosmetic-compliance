@@ -31,7 +31,7 @@
     "label_warnings": "(a) (f) Wear suitable gloves (a) (b) (c) (e) Contains hydrogen peroxide Avoid contact with eyes Rinse immediately if product comes into contact with them. (e) Concentration of H 2 O 2 present or released indicated in percentage. Not to be used on a person under 18 years of age. To be only sold to dental practitioners. For each cycle of use, the first use to be only done by dental practitioners or under their direct supervision if an equivalent level of safety is ensured. Afterwards to be provided to the consumer to complete the cycle of use. f) To be printed on the label: ‘For professional use only. Avoid contact with eyes. Rinse eyes immediately if product comes into contact with them. Contains hydrogen peroxide’"
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2019-06-12",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -45,5 +45,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M32 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
 }

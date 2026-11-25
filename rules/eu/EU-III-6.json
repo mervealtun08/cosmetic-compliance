@@ -7,7 +7,8 @@
   "substance": {
     "name": "Chlorates of alkali metals",
     "inci": [
-      "Sodium chlorate Potassium chlorate"
+      "Sodium chlorate",
+      "Potassium chlorate"
     ],
     "cas": [
       "7775-09-9",
@@ -16,6 +17,27 @@
     "ec": [
       "231-887-4",
       "223-289-7"
+    ],
+    "components": [
+      {
+        "name": "Chlorates of alkali metals",
+        "inci": "Sodium chlorate",
+        "cas": [
+          "7775-09-9"
+        ],
+        "ec": [
+          "231-887-4"
+        ]
+      },
+      {
+        "inci": "Potassium chlorate",
+        "cas": [
+          "3811-04-9"
+        ],
+        "ec": [
+          "223-289-7"
+        ]
+      }
     ]
   },
   "scope": {
@@ -28,7 +50,7 @@
     "max_concentration": "(a) 5 % (b) 3 %"
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2013-07-11",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -36,11 +58,11 @@
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex III, reference number 6",
-    "introduced_by": "Commission Regulation (EU) 2015/1190 (M9)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
     "verbatim": "6 | Chlorates of alkali metals | Sodium chlorate Potassium chlorate | 7775-09-9 3811-04-9 | 231-887-4 223-289-7 | (a) Toothpaste (b) Other products | (a) 5 % (b) 3 % |  | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: cok bolumlu kapsam ('diger urunler' dahil): alt bolumler elle yapilandirilacak; sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: cok bolumlu kapsam ('diger urunler' dahil): alt bolumler elle yapilandirilacak; sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
 }

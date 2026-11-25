@@ -7,7 +7,8 @@
   "substance": {
     "name": "Biphenyl-2-ol; 2-phenylphenol; 2-hydroxybiphenyl Sodium 2-biphenylate",
     "inci": [
-      "o-Phenylphenol Sodium o-Phenylphenate"
+      "o-Phenylphenol",
+      "Sodium o-Phenylphenate"
     ],
     "cas": [
       "90-43-7",
@@ -16,6 +17,26 @@
     "ec": [
       "201-993-5",
       "205-055-6"
+    ],
+    "components": [
+      {
+        "inci": "o-Phenylphenol",
+        "cas": [
+          "90-43-7"
+        ],
+        "ec": [
+          "201-993-5"
+        ]
+      },
+      {
+        "inci": "Sodium o-Phenylphenate",
+        "cas": [
+          "132-27-4"
+        ],
+        "ec": [
+          "205-055-6"
+        ]
+      }
     ]
   },
   "scope": {
@@ -35,7 +56,7 @@
     "label_warnings": "Avoid contact with eyes"
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2026-05-01",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -49,5 +70,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M53 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
 }

@@ -16,6 +16,28 @@
     "ec": [
       "232-458-4",
       "305-628-1"
+    ],
+    "components": [
+      {
+        "name": "Liquidambar styraciflua yağ ve",
+        "inci": "Liquidambar Styraciflua Oil",
+        "cas": [
+          "8046-19-3"
+        ],
+        "ec": [
+          "232-458-4"
+        ]
+      },
+      {
+        "name": "ekstresi (styrax)",
+        "inci": "Liquidambar Styraciflua Balsam Extract Liquidambar Styraciflua Balsam Oil",
+        "cas": [
+          "94891-28-8"
+        ],
+        "ec": [
+          "305-628-1"
+        ]
+      }
     ]
   },
   "scope": {

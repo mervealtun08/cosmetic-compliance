@@ -32,6 +32,71 @@
       "203-927-0",
       "214-294-5",
       "203-929-1"
+    ],
+    "components": [
+      {
+        "inci": "Behentrimonium chloride",
+        "cas": [
+          "17301-53-0"
+        ],
+        "ec": [
+          "241-327-0"
+        ]
+      },
+      {
+        "inci": "cetrimonium bromide",
+        "cas": [
+          "57-09-0"
+        ],
+        "ec": [
+          "200-311-3"
+        ]
+      },
+      {
+        "inci": "cetrimonium chloride",
+        "cas": [
+          "112-02-7"
+        ],
+        "ec": [
+          "203-928-6"
+        ]
+      },
+      {
+        "inci": "laurtrimonium bromide",
+        "cas": [
+          "1119-94-4"
+        ],
+        "ec": [
+          "214-290-3"
+        ]
+      },
+      {
+        "inci": "laurtrimonium chloride",
+        "cas": [
+          "112-00-5"
+        ],
+        "ec": [
+          "203-927-0"
+        ]
+      },
+      {
+        "inci": "steartrimonium bromide",
+        "cas": [
+          "1120-02-1"
+        ],
+        "ec": [
+          "214-294-5"
+        ]
+      },
+      {
+        "inci": "steartrimonium chloride",
+        "cas": [
+          "112-03-8"
+        ],
+        "ec": [
+          "203-929-1"
+        ]
+      }
     ]
   },
   "scope": {
@@ -51,7 +116,7 @@
     "max_concentration": "0,1 %"
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2014-08-29",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -65,5 +130,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M6 (sources/eu_amendment_dates.json)."
 }

@@ -18,7 +18,7 @@
     ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2023-12-01",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -32,5 +32,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: CAS sutununda taninmayan ifade: '607-285-6'; EC sutununda taninmayan ifade: '239110-15-7'."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M48 (sources/eu_amendment_dates.json). ELLE KONTROL: CAS sutununda taninmayan ifade: '607-285-6'; EC sutununda taninmayan ifade: '239110-15-7'."
 }

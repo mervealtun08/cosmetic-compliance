@@ -17,6 +17,36 @@
     "ec": [
       "247-500-7",
       "220-239-6"
+    ],
+    "components": [
+      {
+        "name": "5-Kloro2-metil-izotiyazol-",
+        "inci": "Methylchloroisothiazo",
+        "cas": [
+          "26172-55-4"
+        ],
+        "ec": [
+          "247-500-7"
+        ]
+      },
+      {
+        "name": "3(2H)-on ve 2- metilizotiyazol-",
+        "inci": "linone and",
+        "cas": [
+          "2682-20-4"
+        ],
+        "ec": [
+          "220-239-6"
+        ]
+      },
+      {
+        "name": "3(2H)-on karışımı",
+        "inci": "Methylisothiazolinone",
+        "cas": [
+          "55965-84-9"
+        ],
+        "ec": []
+      }
     ]
   },
   "scope": {

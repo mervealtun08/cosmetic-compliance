@@ -7,7 +7,10 @@
   "substance": {
     "name": "Pinus palustris yağ ve ekstresi",
     "inci": [
-      "Pinus Palustris Leaf Extract ; Pinus Palustris oil Pinus Palustris Twig Leaf Extract Pinus Palustris Twig Leaf Oil"
+      "Pinus Palustris Leaf Extract",
+      "Pinus Palustris Oil",
+      "Pinus Palustris Twig Leaf Extract",
+      "Pinus Palustris Twig Leaf Oil"
     ],
     "cas": [
       "97435-14-8",
@@ -15,6 +18,24 @@
     ],
     "ec": [
       "306-895-7"
+    ],
+    "components": [
+      {
+        "inci": "Pinus Palustris Leaf Extract",
+        "cas": [
+          "97435-14-8"
+        ],
+        "ec": [
+          "306-895-7"
+        ]
+      },
+      {
+        "inci": "Pinus Palustris oil Pinus Palustris Twig Leaf Extract Pinus Palustris Twig Leaf Oil",
+        "cas": [
+          "8002-09-3"
+        ],
+        "ec": []
+      }
     ]
   },
   "scope": {

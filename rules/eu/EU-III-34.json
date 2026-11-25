@@ -27,7 +27,7 @@
     "label_warnings": "Contains aluminium fluoride. For any toothpaste with compounds containing fluorine in a concentration of 0,1 to 0,15 % calculated as F unless it is already labelled as contra-indicated for children (e.g. ‘for adult use only’) the following labelling is obligatory: ‘Children of 6 years and younger: use a pea-sized amount for supervised brushing to minimise swallowing. In case of intake of fluoride from other sources consult a dentist or doctor.’"
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2013-07-11",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -41,5 +41,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); etiket uyarisi var (i)."
 }

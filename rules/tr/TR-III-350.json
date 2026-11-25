@@ -7,7 +7,8 @@
   "substance": {
     "name": "Citrus aurantium amara ve dulcis çiçek yağı",
     "inci": [
-      "Citrus Aurantium Amara Flower Oil Citrus Aurantium Dulcis Flower Oil"
+      "Citrus Aurantium Amara Flower Oil",
+      "Citrus Aurantium Dulcis Flower Oil"
     ],
     "cas": [
       "72968-50-4",
@@ -17,6 +18,31 @@
     "ec": [
       "277-143-2",
       "232-433-8"
+    ],
+    "components": [
+      {
+        "inci": "Citrus Aurantium Amara Flower Oil",
+        "cas": [
+          "72968-50-4"
+        ],
+        "ec": [
+          "277-143-2"
+        ]
+      },
+      {
+        "cas": [
+          "8028-48-6"
+        ],
+        "ec": [
+          "232-433-8"
+        ]
+      },
+      {
+        "cas": [
+          "8016-38-4"
+        ],
+        "ec": []
+      }
     ]
   },
   "scope": {
@@ -29,8 +55,8 @@
   },
   "dates": {
     "applies_from": "2024-03-05",
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "placing_prohibited_from": "2026-07-31",
+    "availability_prohibited_from": "2028-07-31"
   },
   "source": {
     "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",

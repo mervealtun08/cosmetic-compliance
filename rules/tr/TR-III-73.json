@@ -18,6 +18,35 @@
       "202-590-7",
       "227-678-2",
       "227-633-7"
+    ],
+    "components": [
+      {
+        "name": "Fenol, 2-metoksi-4-(1-propenil)",
+        "cas": [
+          "97-54-1"
+        ],
+        "ec": [
+          "202-590-7"
+        ]
+      },
+      {
+        "name": "(E)-2-metoksi-4-(prop-1-enil)fenol; (trans-Isoöjenol)",
+        "cas": [
+          "5932-68-3"
+        ],
+        "ec": [
+          "227-678-2"
+        ]
+      },
+      {
+        "name": "(Z)-2-metoksi-4-(prop-1-enil)fenol; (cis-Isoöjenol)",
+        "cas": [
+          "5912-86-7"
+        ],
+        "ec": [
+          "227-633-7"
+        ]
+      }
     ]
   },
   "scope": {

@@ -1,0 +1,426 @@
+[
+  {
+    "marker": "M1",
+    "celex": "32013R0344",
+    "title": "COMMISSION REGULATION (EU) No 344/2013",
+    "adopted": "4 April 2013",
+    "oj": "OJ L 114, 25.4.2013, p. 1",
+    "published": "2013-04-25"
+  },
+  {
+    "marker": "M2",
+    "celex": "32013R0483",
+    "title": "COMMISSION REGULATION (EU) No 483/2013",
+    "adopted": "24 May 2013",
+    "oj": "OJ L 139, 25.5.2013, p. 8",
+    "published": "2013-05-25"
+  },
+  {
+    "marker": "M3",
+    "celex": "32013R0658",
+    "title": "COMMISSION REGULATION (EU) No 658/2013",
+    "adopted": "10 July 2013",
+    "oj": "OJ L 190, 11.7.2013, p. 38",
+    "published": "2013-07-11"
+  },
+  {
+    "marker": "M4",
+    "celex": "32013R1197",
+    "title": "COMMISSION REGULATION (EU) No 1197/2013",
+    "adopted": "25 November 2013",
+    "oj": "OJ L 315, 26.11.2013, p. 34",
+    "published": "2013-11-26"
+  },
+  {
+    "marker": "M5",
+    "celex": "32014R0358",
+    "title": "COMMISSION REGULATION (EU) No 358/2014",
+    "adopted": "9 April 2014",
+    "oj": "OJ L 107, 10.4.2014, p. 5",
+    "published": "2014-04-10"
+  },
+  {
+    "marker": "M6",
+    "celex": "32014R0866",
+    "title": "COMMISSION REGULATION (EU) No 866/2014",
+    "adopted": "8 August 2014",
+    "oj": "OJ L 238, 9.8.2014, p. 3",
+    "published": "2014-08-09"
+  },
+  {
+    "marker": "M7",
+    "celex": "32014R1003",
+    "title": "COMMISSION REGULATION (EU) No 1003/2014",
+    "adopted": "18 September 2014",
+    "oj": "OJ L 282, 26.9.2014, p. 1",
+    "published": "2014-09-26"
+  },
+  {
+    "marker": "M8",
+    "celex": "32014R1004",
+    "title": "COMMISSION REGULATION (EU) No 1004/2014",
+    "adopted": "18 September 2014",
+    "oj": "OJ L 282, 26.9.2014, p. 5",
+    "published": "2014-09-26"
+  },
+  {
+    "marker": "M9",
+    "celex": "32015R1190",
+    "title": "COMMISSION REGULATION (EU) 2015/1190",
+    "adopted": "20 July 2015",
+    "oj": "OJ L 193, 21.7.2015, p. 115",
+    "published": "2015-07-21"
+  },
+  {
+    "marker": "M10",
+    "celex": "32015R1298",
+    "title": "COMMISSION REGULATION (EU) 2015/1298",
+    "adopted": "28 July 2015",
+    "oj": "OJ L 199, 29.7.2015, p. 22",
+    "published": "2015-07-29"
+  },
+  {
+    "marker": "M11",
+    "celex": "32016R0314",
+    "title": "COMMISSION REGULATION (EU) 2016/314",
+    "adopted": "4 March 2016",
+    "oj": "OJ L 60, 5.3.2016, p. 59",
+    "published": "2016-03-05"
+  },
+  {
+    "marker": "M12",
+    "celex": "32016R0621",
+    "title": "COMMISSION REGULATION (EU) 2016/621",
+    "adopted": "21 April 2016",
+    "oj": "OJ L 106, 22.4.2016, p. 4",
+    "published": "2016-04-22"
+  },
+  {
+    "marker": "M13",
+    "celex": "32016R0622",
+    "title": "COMMISSION REGULATION (EU) 2016/622",
+    "adopted": "21 April 2016",
+    "oj": "OJ L 106, 22.4.2016, p. 7",
+    "published": "2016-04-22"
+  },
+  {
+    "marker": "M14",
+    "celex": "32016R1120",
+    "title": "COMMISSION REGULATION (EU) 2016/1120",
+    "adopted": "11 July 2016",
+    "oj": "OJ L 187, 12.7.2016, p. 1",
+    "published": "2016-07-12"
+  },
+  {
+    "marker": "M15",
+    "celex": "32016R1121",
+    "title": "COMMISSION REGULATION (EU) 2016/1121",
+    "adopted": "11 July 2016",
+    "oj": "OJ L 187, 12.7.2016, p. 4",
+    "published": "2016-07-12"
+  },
+  {
+    "marker": "M16",
+    "celex": "32016R1143",
+    "title": "COMMISSION REGULATION (EU) 2016/1143",
+    "adopted": "13 July 2016",
+    "oj": "OJ L 189, 14.7.2016, p. 40",
+    "published": "2016-07-14"
+  },
+  {
+    "marker": "M17",
+    "celex": "32016R1198",
+    "title": "COMMISSION REGULATION (EU) 2016/1198",
+    "adopted": "22 July 2016",
+    "oj": "OJ L 198, 23.7.2016, p. 10",
+    "published": "2016-07-23"
+  },
+  {
+    "marker": "M18",
+    "celex": "32017R0237",
+    "title": "COMMISSION REGULATION (EU) 2017/237",
+    "adopted": "10 February 2017",
+    "oj": "OJ L 36, 11.2.2017, p. 12",
+    "published": "2017-02-11"
+  },
+  {
+    "marker": "M19",
+    "celex": "32017R0238",
+    "title": "COMMISSION REGULATION (EU) 2017/238",
+    "adopted": "10 February 2017",
+    "oj": "OJ L 36, 11.2.2017, p. 37",
+    "published": "2017-02-11"
+  },
+  {
+    "marker": "M20",
+    "celex": "32017R0745",
+    "title": "REGULATION (EU) 2017/745 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL",
+    "adopted": "5 April 2017",
+    "oj": "OJ L 117, 5.5.2017, p. 1",
+    "published": "2017-05-05"
+  },
+  {
+    "marker": "M22",
+    "celex": "32017R1224",
+    "title": "COMMISSION REGULATION (EU) 2017/1224",
+    "adopted": "6 July 2017",
+    "oj": "OJ L 174, 7.7.2017, p. 16",
+    "published": "2017-07-07"
+  },
+  {
+    "marker": "M23",
+    "celex": "32017R1410",
+    "title": "COMMISSION REGULATION (EU) 2017/1410",
+    "adopted": "2 August 2017",
+    "oj": "OJ L 202, 3.8.2017, p. 1",
+    "published": "2017-08-03"
+  },
+  {
+    "marker": "M24",
+    "celex": "32017R1413",
+    "title": "COMMISSION REGULATION (EU) 2017/1413",
+    "adopted": "3 August 2017",
+    "oj": "OJ L 203, 4.8.2017, p. 1",
+    "published": "2017-08-04"
+  },
+  {
+    "marker": "M25",
+    "celex": "32017R2228",
+    "title": "COMMISSION REGULATION (EU) 2017/2228",
+    "adopted": "4 December 2017",
+    "oj": "OJ L 319, 5.12.2017, p. 2",
+    "published": "2017-12-05"
+  },
+  {
+    "marker": "M26",
+    "celex": "32018R0885",
+    "title": "COMMISSION REGULATION (EU) 2018/885",
+    "adopted": "20 June 2018",
+    "oj": "OJ L 158, 21.6.2018, p. 1",
+    "published": "2018-06-21"
+  },
+  {
+    "marker": "M27",
+    "celex": "32018R0978",
+    "title": "COMMISSION REGULATION (EU) 2018/978",
+    "adopted": "9 July 2018",
+    "oj": "OJ L 176, 12.7.2018, p. 3",
+    "published": "2018-07-12"
+  },
+  {
+    "marker": "M28",
+    "celex": "32018R1847",
+    "title": "COMMISSION REGULATION (EU) 2018/1847",
+    "adopted": "26 November 2018",
+    "oj": "OJ L 300, 27.11.2018, p. 1",
+    "published": "2018-11-27"
+  },
+  {
+    "marker": "M29",
+    "celex": "32019R0680",
+    "title": "COMMISSION REGULATION (EU) 2019/680",
+    "adopted": "30 April 2019",
+    "oj": "OJ L 115, 2.5.2019, p. 3",
+    "published": "2019-05-02"
+  },
+  {
+    "marker": "M30",
+    "celex": "32019R0681",
+    "title": "COMMISSION REGULATION (EU) 2019/681",
+    "adopted": "30 April 2019",
+    "oj": "OJ L 115, 2.5.2019, p. 5",
+    "published": "2019-05-02"
+  },
+  {
+    "marker": "M31",
+    "celex": "32019R0698",
+    "title": "COMMISSION REGULATION (EU) 2019/698",
+    "adopted": "30 April 2019",
+    "oj": "OJ L 119, 7.5.2019, p. 66",
+    "published": "2019-05-07"
+  },
+  {
+    "marker": "M32",
+    "celex": "32019R0831",
+    "title": "COMMISSION REGULATION (EU) 2019/831",
+    "adopted": "22 May 2019",
+    "oj": "OJ L 137, 23.5.2019, p. 29",
+    "published": "2019-05-23"
+  },
+  {
+    "marker": "M33",
+    "celex": "32019R1257",
+    "title": "COMMISSION REGULATION (EU) 2019/1257",
+    "adopted": "23 July 2019",
+    "oj": "OJ L 196, 24.7.2019, p. 5",
+    "published": "2019-07-24"
+  },
+  {
+    "marker": "M34",
+    "celex": "32019R1857",
+    "title": "COMMISSION REGULATION (EU) 2019/1857",
+    "adopted": "6 November 2019",
+    "oj": "OJ L 286, 7.11.2019, p. 3",
+    "published": "2019-11-07"
+  },
+  {
+    "marker": "M35",
+    "celex": "32019R1858",
+    "title": "COMMISSION REGULATION (EU) 2019/1858",
+    "adopted": "6 November 2019",
+    "oj": "OJ L 286, 7.11.2019, p. 7",
+    "published": "2019-11-07"
+  },
+  {
+    "marker": "M36",
+    "celex": "32019R1966",
+    "title": "COMMISSION REGULATION (EU) 2019/1966",
+    "adopted": "27 November 2019",
+    "oj": "OJ L 307, 28.11.2019, p. 15",
+    "published": "2019-11-28"
+  },
+  {
+    "marker": "M37",
+    "celex": "32020R1682",
+    "title": "COMMISSION REGULATION (EU) 2020/1682",
+    "adopted": "12 November 2020",
+    "oj": "OJ L 379, 13.11.2020, p. 31",
+    "published": "2020-11-13"
+  },
+  {
+    "marker": "M38",
+    "celex": "32020R1683",
+    "title": "COMMISSION REGULATION (EU) 2020/1683",
+    "adopted": "12 November 2020",
+    "oj": "OJ L 379, 13.11.2020, p. 34",
+    "published": "2020-11-13"
+  },
+  {
+    "marker": "M39",
+    "celex": "32020R1684",
+    "title": "COMMISSION REGULATION (EU) 2020/1684",
+    "adopted": "12 November 2020",
+    "oj": "OJ L 379, 13.11.2020, p. 42",
+    "published": "2020-11-13"
+  },
+  {
+    "marker": "M40",
+    "celex": "32021R0850",
+    "title": "COMMISSION REGULATION (EU) 2021/850",
+    "adopted": "26 May 2021",
+    "oj": "OJ L 188, 28.5.2021, p. 44",
+    "published": "2021-05-28"
+  },
+  {
+    "marker": "M41",
+    "celex": "32021R1099",
+    "title": "COMMISSION REGULATION (EU) 2021/1099",
+    "adopted": "5 July 2021",
+    "oj": "OJ L 238, 6.7.2021, p. 29",
+    "published": "2021-07-06"
+  },
+  {
+    "marker": "M42",
+    "celex": "32021R1902",
+    "title": "COMMISSION REGULATION (EU) 2021/1902",
+    "adopted": "29 October 2021",
+    "oj": "OJ L 387, 3.11.2021, p. 120",
+    "published": "2021-11-03"
+  },
+  {
+    "marker": "M43",
+    "celex": "32022R0135",
+    "title": "COMMISSION REGULATION (EU) 2022/135",
+    "adopted": "31 January 2022",
+    "oj": "OJ L 22, 1.2.2022, p. 2",
+    "published": "2022-02-01"
+  },
+  {
+    "marker": "M44",
+    "celex": "32022R1176",
+    "title": "COMMISSION REGULATION (EU) 2022/1176",
+    "adopted": "7 July 2022",
+    "oj": "OJ L 183, 8.7.2022, p. 51",
+    "published": "2022-07-08"
+  },
+  {
+    "marker": "M45",
+    "celex": "32022R1181",
+    "title": "COMMISSION REGULATION (EU) 2022/1181",
+    "adopted": "8 July 2022",
+    "oj": "OJ L 184, 11.7.2022, p. 3",
+    "published": "2022-07-11"
+  },
+  {
+    "marker": "M46",
+    "celex": "32022R1531",
+    "title": "COMMISSION REGULATION (EU) 2022/1531",
+    "adopted": "15 September 2022",
+    "oj": "OJ L 240, 16.9.2022, p. 3",
+    "published": "2022-09-16"
+  },
+  {
+    "marker": "M47",
+    "celex": "32022R2195",
+    "title": "COMMISSION REGULATION (EU) 2022/2195",
+    "adopted": "10 November 2022",
+    "oj": "OJ L 292, 11.11.2022, p. 32",
+    "published": "2022-11-11"
+  },
+  {
+    "marker": "M48",
+    "celex": "32023R1490",
+    "title": "COMMISSION REGULATION (EU) 2023/1490",
+    "adopted": "19 July 2023",
+    "oj": "OJ L 183, 20.7.2023, p. 7",
+    "published": "2023-07-20"
+  },
+  {
+    "marker": "M49",
+    "celex": "32023R1545",
+    "title": "COMMISSION REGULATION (EU) 2023/1545",
+    "adopted": "26 July 2023",
+    "oj": "OJ L 188, 27.7.2023, p. 1",
+    "published": "2023-07-27"
+  },
+  {
+    "marker": "M50",
+    "celex": "32024R0858",
+    "title": "COMMISSION REGULATION (EU) 2024/858",
+    "adopted": "14 March 2024",
+    "oj": "OJ L 858, 15.3.2024, p. 1",
+    "published": "2024-03-15"
+  },
+  {
+    "marker": "M51",
+    "celex": "32024R0996",
+    "title": "COMMISSION REGULATION (EU) 2024/996",
+    "adopted": "3 April 2024",
+    "oj": "OJ L 996, 4.4.2024, p. 1",
+    "published": "2024-04-04"
+  },
+  {
+    "marker": "M52",
+    "celex": "32025R0877",
+    "title": "COMMISSION REGULATION (EU) 2025/877",
+    "adopted": "12 May 2025",
+    "oj": "OJ L 877, 13.5.2025, p. 1",
+    "published": "2025-05-13"
+  },
+  {
+    "marker": "M53",
+    "celex": "32026R0078",
+    "title": "COMMISSION REGULATION (EU) 2026/78",
+    "adopted": "12 January 2026",
+    "oj": "OJ L 78, 13.1.2026, p. 1",
+    "published": "2026-01-13"
+  },
+  {
+    "marker": "M54",
+    "celex": "32026R0909",
+    "title": "COMMISSION REGULATION (EU) 2026/909",
+    "adopted": "27 April 2026",
+    "oj": "OJ L 909, 28.4.2026, p. 1",
+    "published": "2026-04-28"
+  }
+]

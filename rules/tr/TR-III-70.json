@@ -7,7 +7,9 @@
   "substance": {
     "name": "3,7-Dimetil-2,6-oktadienal (E)-3,7-dimetilokta-2,6-dienal  (Z)-3,7-dimetilokta-2,6-dienal",
     "inci": [
-      "Citral Geranial Neral"
+      "Citral",
+      "Geranial",
+      "Neral"
     ],
     "cas": [
       "5392-40-5",
@@ -18,6 +20,38 @@
       "226-394-6",
       "205-476-5",
       "203-379-2"
+    ],
+    "components": [
+      {
+        "name": "3,7-Dimetil-2,6-oktadienal",
+        "inci": "Citral",
+        "cas": [
+          "5392-40-5"
+        ],
+        "ec": [
+          "226-394-6"
+        ]
+      },
+      {
+        "name": "(E)-3,7-dimetilokta-2,6-dienal",
+        "inci": "Geranial",
+        "cas": [
+          "141-27-5"
+        ],
+        "ec": [
+          "205-476-5"
+        ]
+      },
+      {
+        "name": "(Z)-3,7-dimetilokta-2,6-dienal",
+        "inci": "Neral",
+        "cas": [
+          "106-26-3"
+        ],
+        "ec": [
+          "203-379-2"
+        ]
+      }
     ]
   },
   "scope": {
@@ -30,8 +64,8 @@
   },
   "dates": {
     "applies_from": "2024-03-05",
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "placing_prohibited_from": "2026-07-31",
+    "availability_prohibited_from": "2028-07-31"
   },
   "source": {
     "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",

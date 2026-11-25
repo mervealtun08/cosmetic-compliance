@@ -26,7 +26,65 @@
       "274-566-4"
     ],
     "is_group": true,
-    "matching": "manual_review"
+    "matching": "manual_review",
+    "components": [
+      {
+        "cas": [
+          "90640-85-0"
+        ],
+        "ec": [
+          "292-606-9"
+        ]
+      },
+      {
+        "cas": [
+          "92061-93-3"
+        ],
+        "ec": [
+          "295-506-3"
+        ]
+      },
+      {
+        "cas": [
+          "90640-84-9"
+        ],
+        "ec": [
+          "292-605-3"
+        ]
+      },
+      {
+        "cas": [
+          "61789-28-4"
+        ],
+        "ec": [
+          "263-047-8"
+        ]
+      },
+      {
+        "cas": [
+          "70321-79-8"
+        ],
+        "ec": [
+          "274-565-9"
+        ]
+      },
+      {
+        "cas": [
+          "122384-77-4"
+        ],
+        "ec": [
+          "310-189-4"
+        ]
+      },
+      {
+        "cas": [
+          "70321-80-1"
+        ],
+        "ec": [
+          "274-566-4"
+        ]
+      }
+    ]
   },
   "scope": {
     "product_types": [
@@ -34,7 +92,7 @@
     ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2019-06-12",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -48,5 +106,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M32 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri."
 }

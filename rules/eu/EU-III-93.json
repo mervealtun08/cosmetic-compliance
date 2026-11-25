@@ -32,7 +32,7 @@
     "max_concentration": "1,5 %"
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2013-07-11",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -40,11 +40,11 @@
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex III, reference number 93",
-    "introduced_by": "Commission Regulation (EU) 2023/1545 (M49)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
     "verbatim": "93 | 2,4-Pyrimidinediamine, 3-oxide | Diaminopyrimidine oxide | 74638-76-9 | — | Hair products | 1,5 % |  | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi kosulu var (f)."
 }

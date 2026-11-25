@@ -17,6 +17,29 @@
     ],
     "ec": [
       "262-909-0"
+    ],
+    "components": [
+      {
+        "inci": "3-Amino-2,4- dichlorophenol 3-Amino-2,4- Dichlorophenol HCl",
+        "cas": [],
+        "ec": []
+      },
+      {
+        "name": "3-Amino-2,4- diklorofenol ve onun hidroklorürü",
+        "cas": [
+          "61693-42-3"
+        ],
+        "ec": [
+          "262-909-0"
+        ]
+      },
+      {
+        "name": "3-Amino-2,4- diklorofenol ve onun hidroklorürü",
+        "cas": [
+          "61693-43-4"
+        ],
+        "ec": []
+      }
     ]
   },
   "scope": {

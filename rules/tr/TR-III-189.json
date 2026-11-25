@@ -7,7 +7,8 @@
   "substance": {
     "name": "Trisodyum 5- hidroksi-1-(4- sülfofenil)-4-(4- sülfofenilazo)pirazol-3-karboksilat ve aluminyum lake  (CI 19140)",
     "inci": [
-      "Acid Yellow 23; Acid Yellow 23 Aluminum lake"
+      "Acid Yellow 23",
+      "Acid Yellow 23 Aluminum lake"
     ],
     "cas": [
       "1934-21-0",
@@ -16,6 +17,26 @@
     "ec": [
       "217-699-5",
       "235-428-9"
+    ],
+    "components": [
+      {
+        "inci": "Acid Yellow 23",
+        "cas": [
+          "1934-21-0"
+        ],
+        "ec": [
+          "217-699-5"
+        ]
+      },
+      {
+        "inci": "Acid Yellow 23 Aluminum lake",
+        "cas": [
+          "12225-21-7"
+        ],
+        "ec": [
+          "235-428-9"
+        ]
+      }
     ]
   },
   "scope": {

@@ -15,7 +15,7 @@
 |---|---|---|---|
 | 1394 | Diboron trioxide; boric oxide | 1303-86-2 | Commission Regulation (EU) 2019/831 (M32) |
 | 1395 | Boric acid [1] Boric acid [2] | 10043-35-3, 11113-50-1 | Commission Regulation (EU) 2019/831 (M32) |
-| 1396 | Borates, tetraborates, octaborates and boric acid salts and esters, in… | 12008-41-2, 12280-03-4, 10377-81-8, 68003-13-4, 12712-38-8, 1332-07-6, 1330-43-4, 12267-73-1, 13840-56-7, 1303-96-4, 12179-04-3 | Commission Regulation (EU) 2019/1966 (M36) |
+| 1396 | Borates, tetraborates, octaborates and boric acid salts and esters, in… | 12008-41-2, 12280-03-4, 10377-81-8, 68003-13-4, 12712-38-8, 1332-07-6, 1330-43-4, 12267-73-1, 13840-56-7, 1303-96-4, 12179-04-3 | Commission Regulation (EU) 2019/1966 (M36), düzeltme C6 (OJ L 324, 13.12.2019, p. 80) |
 | 1397 | Perboric acid (H BO (O )), monosodium salt 3 2 2 trihydrate [1] Perbor… | 13517-20-9, 37244-98-7, 10486-00-7, 15120-21-5, 7632-04-4, 10332-33-9, 10486-00-7, 11138-47-9, 12040-72-1, 10332-33-9, 121-43-7 | Commission Regulation (EU) 2026/78 (M53) |
 | 1725 | Styrene/Acrylates copolymer (nano) [INCI] ( 11 ) Sodium Styrene/Acryla… | 9010-92-8 | Commission Regulation (EU) 2024/858 (M50) |
 | 1726 | Copper (nano) [INCI] ( ), Colloidal Copper (nano) [INCI] ( 11 ) | 7440-50-8 | Commission Regulation (EU) 2024/858 (M50) |

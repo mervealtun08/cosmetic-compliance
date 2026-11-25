@@ -7,7 +7,8 @@
   "substance": {
     "name": "Cananga odorata flower oil and extract; Ylang Ylang flower oil and extract",
     "inci": [
-      "Cananga Odorata Flower Extract; Cananga Odorata Flower Oil"
+      "Cananga Odorata Flower Extract",
+      "Cananga Odorata Flower Oil"
     ],
     "cas": [
       "83863-30-3",
@@ -18,6 +19,36 @@
     "ec": [
       "281-092-1",
       "297-681-1"
+    ],
+    "components": [
+      {
+        "cas": [
+          "83863-30-3"
+        ],
+        "ec": [
+          "281-092-1"
+        ]
+      },
+      {
+        "cas": [
+          "8006-81-3"
+        ],
+        "ec": []
+      },
+      {
+        "cas": [
+          "68606-83-7"
+        ],
+        "ec": []
+      },
+      {
+        "cas": [
+          "93686-30-7"
+        ],
+        "ec": [
+          "297-681-1"
+        ]
+      }
     ]
   },
   "scope": {
@@ -29,9 +60,9 @@
     "other": "The presence of the substance or substances shall be indicated as ‘Cananga Odorata Oil/Extract’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration exceeds of the substance or substances: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
   },
   "dates": {
-    "applies_from": null,
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "applies_from": "2023-08-16",
+    "placing_prohibited_from": "2026-08-01",
+    "availability_prohibited_from": "2028-08-01"
   },
   "source": {
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
@@ -43,5 +74,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M49; dipnot (40) (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul var (h)."
 }

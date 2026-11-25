@@ -7,7 +7,7 @@
 | Ek II 1394–1397 (bor bileşikleri) | AB'de var, TR'de yok | Yasak (2019/831, M32) | TR Ek II'de yok (1393'ten 1400'e atlıyor) | Taranmış RG ile teyit edilecek |
 | Ek II 1725–1767 (43 madde) | AB'de var, TR'de yok | Yasak (2024/858, 2024/996, 2025/877, 2026/78, 2026/909) | TR'nin son değişikliği Mart 2024 | Liste: import-reports/eu-tr-annex-ii-comparison.md |
 | Ek II 1580 Simoksanil | CAS farkı | 57966-95-7 ve 166900-80-7 | Yalnızca 57966-95-7 | Kontrol edilecek |
-| III-328 Amyl Salicylate | Tarih | Arz yasağı 2026-08-01 | Arz yasağı 2026-07-31 | Uzmana sorulacak (ifade farkı olabilir) |
+| 2023/1545 alerjen satırları (III-328 Amyl Salicylate ve 58 satır daha; liste: import-reports/dates.md) | Tarih, sistematik 1 gün | "may be placed … until 31 July 2026 / made available until 31 July 2028" → yasağın ilk günü 2026-08-01 / 2028-08-01 | "31 Temmuz 2026 tarihinden itibaren piyasaya arz edilemez … 31 Temmuz 2028 tarihinden itibaren piyasada bulundurulamaz" → 2026-07-31 / 2028-07-31 | Uzmana sorulacak (çeviri farkı olabilir; TR metni AB'den 1 gün önce yasaklıyor) |
 | III-376 Retinol | AB'de var, TR'de yok | Sınır + uyarı (M51, 2024/996) | TR konsolide eklerde bulunamadı | Teyit edilecek |
 | IV-142 Gümüş (boyar madde) | Kapsam ve sınır farklı | Yalnız dudak ürünleri ve far, %0,2; toz, 100 nm-1 mm (2026/78, M53) | Her üründe, sınırsız | Uzmana sorulacak |
 | V-7 o-Fenilfenol | Kapsam ve koşul farklı | Sodyum tuzu eklendi (132-27-4), birlikte kullanımda toplam sınır, solunum yasağı (2026/78, M53) | Yalnız asit hali, bu koşullar yok | Uzmana sorulacak |
@@ -18,6 +18,8 @@
 | VI-28 DHHB | Koşul farklı | DnHexP safsızlığı ≤ 10 ppm (2026/909, M54) | Safsızlık sınırı yok | Uzmana sorulacak |
 | III-1a Borik asit, boratlar | AB'de yasak, TR'de izinli | Ek III/1a silinmiş; borik asit (10043-35-3) Ek II 1395'te yasak (2019/831, M32) | Ek III/1a'da talk %5, ağız bakım %0,1, diğer %3 (borik asit olarak) sınırlarıyla izinli | En önemli bulgulardan; Ek II 1394–1397 eksikliğiyle birlikte değerlendirilmeli |
 | III-311 TPO (75980-60-8) | AB'de yasak, TR'de izinli | Ek III/311 silinmiş; Ek II 1731'de yasak (2025/877, M52) | Ek III/311'de yapay tırnak sistemlerinde %5,0, yalnız profesyonel kullanım | En önemli bulgulardan |
+| III-24 Suda çözünen çinko tuzları, III-75, VI-28 DHHB | Geçiş tarihi yalnız AB'de | 2026/909 (M54) ile değişti; uyumsuz ürün 2027-01-01'den arz, 2028-07-01'den bulundurma yasak | Bu değişiklik TR'de yok | VI-28 satırı yukarıda; geçiş tarihleri dates.md'de |
+| III-70 Citral | Metin ve tarih farklı | 2026/909 (M54) ile yeniden değişti; arz yasağı 2027-01-01, bulundurma 2028-08-01 | 2023/1545 sürümü (RG 32480); arz yasağı 2026-07-31, bulundurma 2028-07-31 | Uzmana sorulacak |
 
 ## Kaynak veri kalitesi bulguları (otomatik aktarımda yakalanan)
 
@@ -26,6 +28,8 @@
 | II-1137 İzobutil nitrit | CAS kontrol hanesi hatalı | 542-56-2 (hatalı) | 542-56-3 (doğru) | Hata AB konsolide metninde |
 | III-157 Rose ketone | CAS kontrol hanesi hatalı | 23726-92-3 (doğru) | 23726-92-2 (hatalı) | Hata TR konsolide eklerinde |
 | III-298, III-305 | Word'de INCI ve CAS aynı hücrede, sütunlar kaymış | - | Var | import_annex_iii.py ile otomatik hizalanıyor (2026-11-25) |
+| III-306 Yer fıstığı yağı | İçe aktarıcı CAS/EC kaybetmişti | - | Word'de 61789-57-9 ve 277-298-6 var, kuralda yoktu | import_annex_iii.py düzeltildi (2026-11-25), kural yeniden üretildi |
+| III-157 Rose ketone 4 | INCI yazımı farklı | Rose ketone 4 (Damascenone) | Rose ketone 4 (Damascone) | TR metin hatası olabilir; taranmış RG ile kontrol edilecek |
 | II-1712 Fluopikolit | CAS ve EC sütunları yer değiştirmiş | Var | Var | TR, AB'den aynen devralmış |
 | II-331, 725, 736, 740, 755, 760, 761, 762, 1019, 1020, 1021, 1084, 1091, 1103, 1198 | EC sütununda CLP indeks numarası | Var | Var | TR, AB'den aynen devralmış |
 | II-1368, 1369 | TR metninde "saç boyalarında" ifadesi düşmüş | Saç boyasında yasak | "...N32kullanıldığında" | TR .docx aktarım hatası olabilir, taranmış RG ile kontrol edilecek |

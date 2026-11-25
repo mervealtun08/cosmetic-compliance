@@ -16,7 +16,25 @@
       "213-524-1"
     ],
     "is_group": true,
-    "matching": "manual_review"
+    "matching": "manual_review",
+    "components": [
+      {
+        "cas": [
+          "7057-57-0"
+        ],
+        "ec": [
+          "230-338-6"
+        ]
+      },
+      {
+        "cas": [
+          "966-62-1"
+        ],
+        "ec": [
+          "213-524-1"
+        ]
+      }
+    ]
   },
   "scope": {
     "product_types": [

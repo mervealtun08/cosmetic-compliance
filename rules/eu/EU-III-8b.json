@@ -7,7 +7,9 @@
   "substance": {
     "name": "p-Phenylenediamine and its salts",
     "inci": [
-      "p-Phenylenediamine; p-Phenylenediamine HCl; p-Phenylenediamine Sulphate"
+      "p-Phenylenediamine",
+      "p-Phenylenediamine HCl",
+      "p-Phenylenediamine Sulphate"
     ],
     "cas": [
       "106-50-3",
@@ -18,6 +20,35 @@
       "203-404-7",
       "210-834-9",
       "240-357-1"
+    ],
+    "components": [
+      {
+        "inci": "p-Phenylenediamine",
+        "cas": [
+          "106-50-3"
+        ],
+        "ec": [
+          "203-404-7"
+        ]
+      },
+      {
+        "inci": "p-Phenylenediamine HCl",
+        "cas": [
+          "624-18-0"
+        ],
+        "ec": [
+          "210-834-9"
+        ]
+      },
+      {
+        "inci": "p-Phenylenediamine Sulphate",
+        "cas": [
+          "16245-77-5"
+        ],
+        "ec": [
+          "240-357-1"
+        ]
+      }
     ]
   },
   "scope": {
@@ -31,7 +62,7 @@
     "label_warnings": "To be printed on the label: The mixing ratio. ‘For professional use only. This product can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase the risk of allergy. Eyelashes shall not be coloured if the consumer: — has a rash on the face or sensitive, irritated and damaged scalp, — has experienced any reaction after colouring hair or eyelashes, — has experienced a reaction to a temporary “black henna” tattoo in the past. Rinse eyes immediately if product comes into contact with them. Contains phenylenediamines. Wear suitable gloves.’"
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2013-07-11",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -39,11 +70,11 @@
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex III, reference number 8b",
-    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "introduced_by": "Commission Regulation (EU) No 1197/2013 (M4)",
     "verbatim": "8b | p-Phenylenediamine and its salts | p-Phenylenediamine; p-Phenylenediamine HCl; p-Phenylenediamine Sulphate | 106-50-3 / 624-18-0 / 16245-77-5 | 203-404-7 / 210-834-9 / 240-357-1 | Products intended for colouring eyelashes |  | After mixing under oxidative conditions the maximum concentration applied to eyelashes must not exceed 2 % calculated as free base For professional use only. | To be printed on the label: The mixing ratio. ‘For professional use only. This product can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase the risk of allergy. Eyelashes shall not be coloured if the consumer: — has a rash on the face or sensitive, irritated and damaged scalp, — has experienced any reaction after colouring hair or eyelashes, — has experienced a reaction to a temporary “black henna” tattoo in the past. Rinse eyes immediately if product comes into contact with them. Contains phenylenediamines. Wear suitable gloves.’"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M4 (sources/eu_amendment_dates.json). ELLE KONTROL: urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
 }

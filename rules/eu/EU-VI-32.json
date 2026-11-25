@@ -29,7 +29,7 @@
     "other": "— Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation — Do not use with nitrosating agents – Maximum nitrosamine content: 50 μg/kg — Keep in nitrite-free containers"
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2020-12-03",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -43,5 +43,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M39 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h)."
 }

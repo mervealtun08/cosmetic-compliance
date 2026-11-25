@@ -34,7 +34,7 @@
     "max_concentration": "0,3 %"
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2016-08-10",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -42,11 +42,11 @@
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex III, reference number 290",
-    "introduced_by": "Commission Regulation (EU) No 1197/2013 (M4)",
+    "introduced_by": "Commission Regulation (EU) 2015/1190 (M9)",
     "verbatim": "290 | Disodium 2,2′-(9,10-dioxoanthracene-1,4-diyldiimino)bis(5-methylsulphonate) | Acid Green 25 | 4403-90-1 | 224-546-6 | Hair dye substance in non-oxidative hair dye products | 0,3 % |  | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M9; maddeye özgü hüküm (sources/eu_amendment_dates.json). ELLE KONTROL: urun tipi kosulu var (f)."
 }

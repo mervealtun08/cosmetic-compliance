@@ -13,6 +13,22 @@
     ],
     "ec": [
       "253-242-6"
+    ],
+    "components": [
+      {
+        "cas": [
+          "36861-47-9"
+        ],
+        "ec": [
+          "253-242-6"
+        ]
+      },
+      {
+        "cas": [
+          "38102-62-4"
+        ],
+        "ec": []
+      }
     ]
   },
   "scope": {
@@ -21,9 +37,9 @@
     ]
   },
   "dates": {
-    "applies_from": null,
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "applies_from": "2024-04-24",
+    "placing_prohibited_from": "2025-05-01",
+    "availability_prohibited_from": "2026-05-01"
   },
   "source": {
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
@@ -35,5 +51,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M51; dipnot (12) (sources/eu_amendment_dates.json)."
 }

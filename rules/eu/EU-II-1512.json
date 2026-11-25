@@ -16,6 +16,35 @@
       "228-042-7",
       "205-551-2",
       "217-775-8"
+    ],
+    "components": [
+      {
+        "name": "Piperazine hydrochloride",
+        "cas": [
+          "6094-40-2"
+        ],
+        "ec": [
+          "228-042-7"
+        ]
+      },
+      {
+        "name": "Piperazine dihydrochloride",
+        "cas": [
+          "142-64-3"
+        ],
+        "ec": [
+          "205-551-2"
+        ]
+      },
+      {
+        "name": "Piperazine phosphate",
+        "cas": [
+          "1951-97-9"
+        ],
+        "ec": [
+          "217-775-8"
+        ]
+      }
     ]
   },
   "scope": {
@@ -24,7 +53,7 @@
     ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2019-06-12",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -38,5 +67,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M32 (sources/eu_amendment_dates.json)."
 }

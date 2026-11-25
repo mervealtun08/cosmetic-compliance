@@ -28,19 +28,19 @@
     "max_concentration": "a) 0,001 % b) 0,1 % c) 0,8 %"
   },
   "dates": {
-    "applies_from": null,
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "applies_from": "2022-12-01",
+    "placing_prohibited_from": "2023-07-01",
+    "availability_prohibited_from": "2024-01-01"
   },
   "source": {
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex III, reference number 325",
-    "introduced_by": "Commission Regulation (EU) 2022/135 (M43)",
+    "introduced_by": "Commission Regulation (EU) 2022/2195 (M47), düzeltme C12 (OJ L 90869, 6.11.2025, p. 1)",
     "verbatim": "325 | 2,6-Di-tert-butyl-p-cresol; 2,6-Di-tert-butyl-4- methylphenol ( 34 ) | BHT | 128-37-0 | 204-881-4 | a) Mouthwash b) Toothpaste c) Other leave-on and rinse-off products | a) 0,001 % b) 0,1 % c) 0,8 % |  | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M47; dipnot (34) (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
 }

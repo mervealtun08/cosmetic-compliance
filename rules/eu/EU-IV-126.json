@@ -29,7 +29,7 @@
     "other": "Purity > 97 %, with the following impurity profile: Ash content ≤ 0,15 %, total sulphur ≤ 0,65 %, total PAH ≤ 500 ppb and benzo(a)pyrene ≤ 5 ppb, dibenz(a,h)anthracene ≤ 5 ppb, total As ≤ 3 ppm, total Pb ≤ 10 ppm, total Hg ≤ 1 ppm."
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2016-08-01",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -43,5 +43,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (i)."
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). Tarihler: M14 (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul var (i)."
 }

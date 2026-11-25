@@ -27,7 +27,7 @@
     }
   ],
   "dates": {
-    "applies_from": null,
+    "applies_from": "2024-04-24",
     "placing_prohibited_from": "2025-11-01",
     "availability_prohibited_from": "2027-05-01"
   },

@@ -23,6 +23,44 @@
       "224-743-7",
       "266-865-3",
       "266-954-7"
+    ],
+    "components": [
+      {
+        "name": "Mixture of , & in dispersing agent (lignosulphate):",
+        "inci": "Disperse Blue 377 is a mixture of three dyes:",
+        "cas": [],
+        "ec": []
+      },
+      {
+        "name": "9,10-Anthracenedione-1,4-bis[(2-Hydroxyethyl)amino]",
+        "inci": "1,4-bis[(2-hydroxyethyl)amino]anthra-9,10-quinone",
+        "cas": [
+          "4471-41-4"
+        ],
+        "ec": [
+          "224-743-7"
+        ]
+      },
+      {
+        "name": "9,10-Anthracenedione-1-[(2-Hydroxyethyl)amino]-4-[(3-Hydroxypropyl)amino]",
+        "inci": "1-[(2-hydroxyethyl)amino]-4-[(3-hydroxypropyl)amino]anthra-9,10-quinone",
+        "cas": [
+          "67674-26-4"
+        ],
+        "ec": [
+          "266-865-3"
+        ]
+      },
+      {
+        "name": "9,10-anthracenedione-1,4-bis[(3-hydroxypropyl)amino",
+        "inci": "1,4-bis[(3-hydroxypropyl)amino]anthra-9,10-quinone",
+        "cas": [
+          "67701-36-4"
+        ],
+        "ec": [
+          "266-954-7"
+        ]
+      }
     ]
   },
   "scope": {
@@ -43,7 +81,7 @@
     "max_concentration": "2,0 %"
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2014-07-01",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -57,5 +95,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M4; maddeye özgü hüküm (sources/eu_amendment_dates.json). ELLE KONTROL: urun tipi kosulu var (f)."
 }

@@ -14,6 +14,26 @@
     "ec": [
       "290-353-9",
       "290-353-9"
+    ],
+    "components": [
+      {
+        "name": "Tagetes erecta çiçek ekstresi",
+        "cas": [
+          "90131-43-4"
+        ],
+        "ec": [
+          "290-353-9"
+        ]
+      },
+      {
+        "name": "Tagetes erecta çiçek yağı",
+        "cas": [
+          "90131-43-4"
+        ],
+        "ec": [
+          "290-353-9"
+        ]
+      }
     ]
   },
   "scope": {

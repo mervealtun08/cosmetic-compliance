@@ -17,6 +17,7 @@
       "68440-49-3",
       "93572-05-5",
       "61789-56-8",
+      "61789-57-9",
       "73138-79-1"
     ],
     "ec": [
@@ -26,7 +27,117 @@
       "294-643-6",
       "297-433-2",
       "263-069-8",
-      "263-070-3"
+      "263-070-3",
+      "277-298-6"
+    ],
+    "components": [
+      {
+        "name": "Yer fıstığı yağı, ekstresi ve türevleri",
+        "inci": "Arachis Hypogaea Oil",
+        "cas": [
+          "8002-03-7"
+        ],
+        "ec": [
+          "232-296-4"
+        ]
+      },
+      {
+        "inci": "Arachis Hypogaea Seedcoat Extract",
+        "cas": [
+          "8002-03-7"
+        ],
+        "ec": [
+          "232-296-4"
+        ]
+      },
+      {
+        "inci": "Arachis Hypogaea Flour",
+        "cas": [
+          "8002-03-7"
+        ],
+        "ec": [
+          "232-296-4"
+        ]
+      },
+      {
+        "inci": "Arachis Hypogaea Fruit Extract Arachis Hypogaea Sprout Extract",
+        "cas": [
+          "8002-03-7"
+        ],
+        "ec": [
+          "232-296-4"
+        ]
+      },
+      {
+        "inci": "Hydrogenated Peanut Oil",
+        "cas": [
+          "68425-36-5"
+        ],
+        "ec": [
+          "270-350-9"
+        ]
+      },
+      {
+        "inci": "Peanut Acid",
+        "cas": [
+          "91051-35-3"
+        ],
+        "ec": [
+          "293-087-1"
+        ]
+      },
+      {
+        "inci": "Peanut Glycerides",
+        "cas": [
+          "91744-77-3"
+        ],
+        "ec": [
+          "294-643-6"
+        ]
+      },
+      {
+        "inci": "Peanut Oil PEG-6 Esters",
+        "cas": [
+          "68440-49-3"
+        ],
+        "ec": []
+      },
+      {
+        "inci": "Peanutamid MEA Peanutamide MIPA",
+        "cas": [
+          "93572-05-5"
+        ],
+        "ec": [
+          "297-433-2"
+        ]
+      },
+      {
+        "inci": "Potassium Peanutate Sodium Peanutamphoacet ate",
+        "cas": [
+          "61789-56-8"
+        ],
+        "ec": [
+          "263-069-8"
+        ]
+      },
+      {
+        "inci": "Sodium Peanutate Sodium Peanutate",
+        "cas": [
+          "61789-57-9"
+        ],
+        "ec": [
+          "263-070-3"
+        ]
+      },
+      {
+        "inci": "Sulfated Peanut Oil",
+        "cas": [
+          "73138-79-1"
+        ],
+        "ec": [
+          "277-298-6"
+        ]
+      }
     ]
   },
   "scope": {
@@ -47,7 +158,7 @@
     "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
     "location": "Ek III, referans numarası 306",
     "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
-    "verbatim": "306 | Yer fıstığı yağı, ekstresi ve türevleri | Arachis Hypogaea Oil Seedcoat Extract Flour Fruit Extract Sprout Extract Hydrogenated Peanut Oil Peanut Acid Peanut Glycerides Peanut Oil PEG-6 Esters Peanutamid MEA Peanutamide MIPA Potassium Peanutate Sodium Peanutamphoacet ate Sodium Peanutate Sulfated Peanut | 8002-03- 7 68425- 36-5 91051- 35-3 91744- 77-3 68440- 49-3 93572- 05-5 61789- 56-8 57-9 73138- 79-1 | 232-296- 4 270-350- 9 293-087- 1 294-643- 6 297-433- 2 263-069- 8 263-070- 3 277-298- |  |  | Yer fıstığı proteini konsantrasyonu maksimum 0,5 ppm | "
+    "verbatim": "306 | Yer fıstığı yağı, ekstresi ve türevleri | Arachis Hypogaea Oil Seedcoat Extract Flour Fruit Extract Sprout Extract Hydrogenated Peanut Oil Peanut Acid Peanut Glycerides Peanut Oil PEG-6 Esters Peanutamid MEA Peanutamide MIPA Potassium Peanutate Sodium Peanutamphoacet ate Sodium Peanutate Sulfated Peanut | 8002-03- 7 8002-03- 7 8002-03- 7 8002-03- 7 68425- 36-5 91051- 35-3 91744- 77-3 68440- 49-3 93572- 05-5 61789- 56-8 61789- 57-9 73138- 79-1 | 232-296- 4 232-296- 4 232-296- 4 232-296- 4 270-350- 9 293-087- 1 294-643- 6 297-433- 2 263-069- 8 263-070- 3 277-298- 6 |  |  | Yer fıstığı proteini konsantrasyonu maksimum 0,5 ppm | "
   },
   "status": "draft",
   "verified_by": null,

@@ -7,7 +7,8 @@
   "substance": {
     "name": "Eucalyptus globulus yağı",
     "inci": [
-      "Eucalyptus Globulus Leaf Oil; Eucalyptus Globulus Leaf/Twig Oil"
+      "Eucalyptus Globulus Leaf Oil",
+      "Eucalyptus Globulus Leaf/Twig Oil"
     ],
     "cas": [
       "97926-40-4",
@@ -16,6 +17,33 @@
     "ec": [
       "308-257-3",
       "616-775-9"
+    ],
+    "components": [
+      {
+        "cas": [
+          "97926-40-4"
+        ],
+        "ec": [
+          "308-257-3"
+        ]
+      },
+      {
+        "cas": [
+          "8000-48-4"
+        ],
+        "ec": [
+          "616-775-9"
+        ]
+      },
+      {
+        "inci": "Eucalyptus Globulus Leaf/Twig Oil",
+        "cas": [
+          "8000-48-4"
+        ],
+        "ec": [
+          "616-775-9"
+        ]
+      }
     ]
   },
   "scope": {
@@ -28,8 +56,8 @@
   },
   "dates": {
     "applies_from": "2024-03-05",
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "placing_prohibited_from": "2026-07-31",
+    "availability_prohibited_from": "2028-07-31"
   },
   "source": {
     "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",

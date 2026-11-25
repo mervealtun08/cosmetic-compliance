@@ -7,7 +7,12 @@
   "substance": {
     "name": "Butil 4-hidroksi benzoat ve tuzları Propil 4-hidroksi benzoat ve tuzları",
     "inci": [
-      "Butylparaben Propylparaben Sodium propylparaben Sodium butylparaben Potassium butylparaben Potassium propylparaben"
+      "Butylparaben",
+      "propylparaben",
+      "sodium propylparaben",
+      "sodium butylparaben",
+      "potassium butylparaben",
+      "potassium propylparaben"
     ],
     "cas": [
       "94-26-8",
@@ -24,6 +29,62 @@
       "253-049-7",
       "254-009-1",
       "284-597-5"
+    ],
+    "components": [
+      {
+        "inci": "Butylparaben",
+        "cas": [
+          "94-26-8"
+        ],
+        "ec": [
+          "202-318-7"
+        ]
+      },
+      {
+        "inci": "Propylparaben",
+        "cas": [
+          "94-13-3"
+        ],
+        "ec": [
+          "202-307-7"
+        ]
+      },
+      {
+        "inci": "Sodium propylparaben",
+        "cas": [
+          "35285-69-9"
+        ],
+        "ec": [
+          "252-488-1"
+        ]
+      },
+      {
+        "inci": "Sodium butylparaben",
+        "cas": [
+          "36457-20-2"
+        ],
+        "ec": [
+          "253-049-7"
+        ]
+      },
+      {
+        "inci": "Potassium butylparaben",
+        "cas": [
+          "38566-94-8"
+        ],
+        "ec": [
+          "254-009-1"
+        ]
+      },
+      {
+        "inci": "Potassium propylparaben",
+        "cas": [
+          "84930-16-5"
+        ],
+        "ec": [
+          "284-597-5"
+        ]
+      }
     ]
   },
   "scope": {

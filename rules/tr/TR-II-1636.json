@@ -14,6 +14,31 @@
     ],
     "ec": [
       "206-801-3"
+    ],
+    "components": [
+      {
+        "name": "Perflorononan-1-oik asit",
+        "cas": [
+          "375-95-1"
+        ],
+        "ec": [
+          "206-801-3"
+        ]
+      },
+      {
+        "name": "ve sodyum",
+        "cas": [
+          "21049-39-8"
+        ],
+        "ec": []
+      },
+      {
+        "name": "ve amonyum",
+        "cas": [
+          "4149-60-4"
+        ],
+        "ec": []
+      }
     ]
   },
   "scope": {

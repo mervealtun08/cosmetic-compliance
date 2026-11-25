@@ -20,6 +20,44 @@
       "231-732-0",
       "227-813-5",
       "227-815-6"
+    ],
+    "components": [
+      {
+        "name": "1-metil-4-prop-1-en-2-il-siklohekzen; dl-limonen (racemic); Dipenten",
+        "cas": [
+          "138-86-3"
+        ],
+        "ec": [
+          "205-341-0"
+        ]
+      },
+      {
+        "name": "1-metil-4-prop-1-en-2-il-siklohekzen; dl-limonen (racemic); Dipenten",
+        "cas": [
+          "7705-14-8"
+        ],
+        "ec": [
+          "231-732-0"
+        ]
+      },
+      {
+        "name": "(R)-p-menta-1,8-dien; (d-limonen) (R)-p-menta-1,8-dien; (d-limonen) (S)-p-menta-1,8-dien; (l-limonen)",
+        "cas": [
+          "5989-27-5"
+        ],
+        "ec": [
+          "227-813-5"
+        ]
+      },
+      {
+        "name": "(S)-p-menta-1,8-dien; (l-limonen)",
+        "cas": [
+          "5989-54-8"
+        ],
+        "ec": [
+          "227-815-6"
+        ]
+      }
     ]
   },
   "scope": {
@@ -32,8 +70,8 @@
   },
   "dates": {
     "applies_from": "2024-03-05",
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "placing_prohibited_from": "2026-07-31",
+    "availability_prohibited_from": "2028-07-31"
   },
   "source": {
     "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",

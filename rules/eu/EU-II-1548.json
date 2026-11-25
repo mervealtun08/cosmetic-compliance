@@ -14,6 +14,26 @@
     "ec": [
       "615-339-5",
       "265-610-3"
+    ],
+    "components": [
+      {
+        "name": "Abamectin (combination of avermectin B1a and avermectin B1b) (ISO)",
+        "cas": [
+          "71751-41-2"
+        ],
+        "ec": [
+          "615-339-5"
+        ]
+      },
+      {
+        "name": "Avermectin B1a",
+        "cas": [
+          "65195-55-3"
+        ],
+        "ec": [
+          "265-610-3"
+        ]
+      }
     ]
   },
   "scope": {
@@ -22,7 +42,7 @@
     ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2019-06-12",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -36,5 +56,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M32 (sources/eu_amendment_dates.json)."
 }

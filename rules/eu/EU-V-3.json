@@ -38,7 +38,7 @@
     }
   ],
   "dates": {
-    "applies_from": null,
+    "applies_from": "2020-05-01",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },

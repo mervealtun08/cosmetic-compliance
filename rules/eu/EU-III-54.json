@@ -30,7 +30,7 @@
     "other": "For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product"
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2013-07-11",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -38,11 +38,11 @@
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex III, reference number 54",
-    "introduced_by": "Commission Regulation (EU) 2019/1966 (M36)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
     "verbatim": "54 | 1-Phenoxypropan-2-ol ( 7 ) | Phenoxyisopropanol | 770-35-4 | 212-222-7 | Use only in rinse-off products Not to be used in oral products | 2 % | For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
 }

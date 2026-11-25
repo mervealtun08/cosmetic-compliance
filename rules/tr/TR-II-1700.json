@@ -15,7 +15,23 @@
       "253-057-0"
     ],
     "is_group": true,
-    "matching": "manual_review"
+    "matching": "manual_review",
+    "components": [
+      {
+        "cas": [
+          "36483-57-5"
+        ],
+        "ec": [
+          "253-057-0"
+        ]
+      },
+      {
+        "cas": [
+          "1522-92-5"
+        ],
+        "ec": []
+      }
+    ]
   },
   "scope": {
     "product_types": [

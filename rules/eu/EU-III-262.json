@@ -34,7 +34,7 @@
     "max_concentration": "2,0 %"
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2013-09-01",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -42,11 +42,11 @@
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex III, reference number 262",
-    "introduced_by": "Commission Regulation (EU) No 483/2013 (M2)",
+    "introduced_by": "Commission Regulation (EU) No 658/2013 (M3)",
     "verbatim": "262 | Benzenaminium, 3-[(4,5-dihydro-3-methyl-5-oxo-1-phenyl-1H-pyrazol-4-yl)azo]-N,N,Ntrimethyl-, chloride | Basic Yellow 57 | 68391-31-1 | 269-943-5 | Hair dye substance in non-oxidative hair dye products | 2,0 % |  | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M3 (sources/eu_amendment_dates.json). ELLE KONTROL: urun tipi kosulu var (f)."
 }

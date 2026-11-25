@@ -20,6 +20,53 @@
       "274-460-8",
       "249-415-0",
       "249-644-6"
+    ],
+    "components": [
+      {
+        "name": "Perflorooktan sülfonik asit; heptadekaflorooktan-1- sülfonik asit",
+        "cas": [
+          "1763-23-1"
+        ],
+        "ec": [
+          "217-179-8"
+        ]
+      },
+      {
+        "name": "Potasyum perflorooktansülfonat; potasyum heptadekaflorooktan-1- sülfonat",
+        "cas": [
+          "2795-39-3"
+        ],
+        "ec": [
+          "220-527-1"
+        ]
+      },
+      {
+        "name": "Dietanolamin perflorooktan sülfonat",
+        "cas": [
+          "70225-14-8"
+        ],
+        "ec": [
+          "274-460-8"
+        ]
+      },
+      {
+        "name": "Amonyum perflorooktan sülfonat; amonyum heptadekafloro- oktansülfonat",
+        "cas": [
+          "29081-56-9"
+        ],
+        "ec": [
+          "249-415-0"
+        ]
+      },
+      {
+        "name": "Lityum perflorooktan sülfonat; lityum heptadekaflorooktansülfonat",
+        "cas": [
+          "29457-72-5"
+        ],
+        "ec": [
+          "249-644-6"
+        ]
+      }
     ]
   },
   "scope": {

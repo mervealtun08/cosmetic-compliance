@@ -32,6 +32,71 @@
       "203-927-0",
       "214-294-5",
       "203-929-1"
+    ],
+    "components": [
+      {
+        "inci": "Behentrimonium chloride",
+        "cas": [
+          "17301-53-0"
+        ],
+        "ec": [
+          "241-327-0"
+        ]
+      },
+      {
+        "inci": "Cetrimonium bromide",
+        "cas": [
+          "57-09-0"
+        ],
+        "ec": [
+          "200-311-3"
+        ]
+      },
+      {
+        "inci": "Cetrimonium chloride",
+        "cas": [
+          "112-02-7"
+        ],
+        "ec": [
+          "203-928-6"
+        ]
+      },
+      {
+        "inci": "Laurtrimonium bromide",
+        "cas": [
+          "1119-94-4"
+        ],
+        "ec": [
+          "214-290-3"
+        ]
+      },
+      {
+        "inci": "Laurtrimonium chloride",
+        "cas": [
+          "112-00-5"
+        ],
+        "ec": [
+          "203-927-0"
+        ]
+      },
+      {
+        "inci": "Steartrimonium bromide",
+        "cas": [
+          "1120-02-1"
+        ],
+        "ec": [
+          "214-294-5"
+        ]
+      },
+      {
+        "inci": "Steartrimonium chloride",
+        "cas": [
+          "112-03-8"
+        ],
+        "ec": [
+          "203-929-1"
+        ]
+      }
     ]
   },
   "scope": {

@@ -16,6 +16,24 @@
     "ec": [
       "244-240-6",
       "216-133-4"
+    ],
+    "components": [
+      {
+        "cas": [
+          "21145-77-7"
+        ],
+        "ec": [
+          "244-240-6"
+        ]
+      },
+      {
+        "cas": [
+          "1506-02-1"
+        ],
+        "ec": [
+          "216-133-4"
+        ]
+      }
     ]
   },
   "scope": {
@@ -31,7 +49,7 @@
     "max_concentration": "(a) leave-on products: 0,1 % except: hydroalcoholic products: 1 % fine fragrance: 2,5 % fragrance cream: 0,5 % (b) rinse-off products: 0,2 %"
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2013-07-11",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -45,5 +63,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
 }

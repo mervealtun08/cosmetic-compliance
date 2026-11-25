@@ -7,7 +7,8 @@
   "substance": {
     "name": "Trisodyum 1-(1- naftilazo)-2- hidroksinaftalen4′,6,8 -trisülfonat ve aluminyum lake  ; (CI 16255)",
     "inci": [
-      "Acid Red 18; Acid Red 18 Aluminum Lake"
+      "Acid Red 18",
+      "Acid Red 18 Aluminum Lake"
     ],
     "cas": [
       "2611-82-7",
@@ -16,6 +17,51 @@
     "ec": [
       "220-036-2",
       "235-438-3"
+    ],
+    "components": [
+      {
+        "name": "Trisodyum 1-(1- naftilazo)-2- hidroksinaftalen4′,6,8",
+        "inci": "Acid Red 18 Acid Red 18 Aluminum Lake Acid Red 18 Acid Red 18 Aluminum Lake",
+        "cas": [
+          "2611-82-7",
+          "12227-64-4"
+        ],
+        "ec": [
+          "220-036-2",
+          "235-438-3",
+          "220-036-2",
+          "235-438-3",
+          "220-036-2",
+          "235-438-3"
+        ]
+      },
+      {
+        "name": "-trisülfonat ve",
+        "inci": "Acid Red 18 Acid Red 18 Aluminum Lake",
+        "cas": [],
+        "ec": [
+          "220-036-2",
+          "235-438-3"
+        ]
+      },
+      {
+        "name": "aluminyum lake",
+        "inci": "Acid Red 18 Acid Red 18 Aluminum Lake",
+        "cas": [],
+        "ec": [
+          "220-036-2",
+          "235-438-3"
+        ]
+      },
+      {
+        "name": "(CI 16255)",
+        "inci": "Acid Red 18 Acid Red 18 Aluminum Lake",
+        "cas": [],
+        "ec": [
+          "220-036-2",
+          "235-438-3"
+        ]
+      }
     ]
   },
   "scope": {

@@ -16,6 +16,35 @@
       "228-042-7",
       "205-551-2",
       "217-775-8"
+    ],
+    "components": [
+      {
+        "name": "Piperazin hidroklorür",
+        "cas": [
+          "6094-40-2"
+        ],
+        "ec": [
+          "228-042-7"
+        ]
+      },
+      {
+        "name": "Piperazin dihidroklorür",
+        "cas": [
+          "142-64-3"
+        ],
+        "ec": [
+          "205-551-2"
+        ]
+      },
+      {
+        "name": "Piperazin fosfat",
+        "cas": [
+          "1951-97-9"
+        ],
+        "ec": [
+          "217-775-8"
+        ]
+      }
     ]
   },
   "scope": {

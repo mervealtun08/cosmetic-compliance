@@ -28,6 +28,92 @@
       "234-390-0",
       "234-390-0",
       "204-468-9"
+    ],
+    "components": [
+      {
+        "name": "Perboric acid (H 3 BO 2 (O 2 )), monosodium salt trihydrate",
+        "cas": [
+          "13517-20-9"
+        ],
+        "ec": [
+          "239-172-9"
+        ]
+      },
+      {
+        "name": "Perboric acid, sodium salt, tetrahydrate",
+        "cas": [
+          "37244-98-7"
+        ],
+        "ec": [
+          "234-390-0"
+        ]
+      },
+      {
+        "name": "Perboric acid (HBO(O 2 )), sodium salt, tetrahydrate",
+        "cas": [
+          "10486-00-7"
+        ],
+        "ec": []
+      },
+      {
+        "name": "Sodium peroxoborate, hexahydrate",
+        "cas": [],
+        "ec": []
+      },
+      {
+        "name": "Sodium perborate",
+        "cas": [
+          "15120-21-5"
+        ],
+        "ec": [
+          "239-172-9"
+        ]
+      },
+      {
+        "name": "Sodium peroxometaborate; sodium peroxoborate",
+        "cas": [
+          "7632-04-4",
+          "10332-33-9",
+          "10486-00-7"
+        ],
+        "ec": [
+          "231-556-4"
+        ]
+      },
+      {
+        "name": "Perboric acid, sodium salt",
+        "cas": [
+          "11138-47-9"
+        ],
+        "ec": [
+          "234-390-0"
+        ]
+      },
+      {
+        "name": "Perboric acid, sodium salt, monohydrate",
+        "cas": [
+          "12040-72-1"
+        ],
+        "ec": [
+          "234-390-0"
+        ]
+      },
+      {
+        "name": "Perboric acid (HBO(O 2 )), sodium salt, monohydrate",
+        "cas": [
+          "10332-33-9"
+        ],
+        "ec": []
+      },
+      {
+        "name": "Trimethyl borate",
+        "cas": [
+          "121-43-7"
+        ],
+        "ec": [
+          "204-468-9"
+        ]
+      }
     ]
   },
   "scope": {
@@ -36,7 +122,7 @@
     ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2026-05-01",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -50,5 +136,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M53 (sources/eu_amendment_dates.json)."
 }

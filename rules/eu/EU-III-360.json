@@ -7,7 +7,14 @@
   "substance": {
     "name": "Lavandula hybrida oil/extract; Lavandula intermedia oil/extract; Lavandula angustifolia oil/extract",
     "inci": [
-      "Lavandula Hybrida Oil; Lavandula Hybrida Extract; Lavandula Hybrida Flower Extract; Lavandula Intermedia Flower/Leaf/Stem Extract; Lavandula Intermedia Flower/Leaf/Stem Oil; Lavandula Intermedia Oil Lavandula Angustifolia Oil; Lavandula Angustifolia Flower/Leaf/Stem Extract"
+      "Lavandula Hybrida Oil",
+      "Lavandula Hybrida Extract",
+      "Lavandula Hybrida Flower Extract",
+      "Lavandula Intermedia Flower/Leaf/Stem Extract",
+      "Lavandula Intermedia Flower/Leaf/Stem Oil",
+      "Lavandula Intermedia Oil",
+      "Lavandula Angustifolia Oil",
+      "Lavandula Angustifolia Flower/Leaf/Stem Extract"
     ],
     "cas": [
       "91722-69-9",
@@ -24,6 +31,100 @@
       "296-408-3",
       "283-994-0",
       "289-995-2"
+    ],
+    "components": [
+      {
+        "name": "Lavandula hybrida oil/extract",
+        "cas": [
+          "91722-69-9"
+        ],
+        "ec": [
+          "294-470-6"
+        ]
+      },
+      {
+        "name": "Lavandula hybrida oil/extract",
+        "cas": [
+          "8022-15-9"
+        ],
+        "ec": []
+      },
+      {
+        "name": "Lavandula hybrida oil/extract",
+        "cas": [
+          "93455-96-0"
+        ],
+        "ec": []
+      },
+      {
+        "name": "Lavandula hybrida oil/extract",
+        "cas": [
+          "93455-97-1"
+        ],
+        "ec": []
+      },
+      {
+        "name": "Lavandula hybrida oil/extract",
+        "cas": [
+          "92623-76-2"
+        ],
+        "ec": [
+          "296-408-3"
+        ]
+      },
+      {
+        "name": "Lavandula intermedia oil/extract",
+        "inci": "Lavandula Intermedia Flower/Leaf/Stem Extract",
+        "cas": [
+          "84776-65-8"
+        ],
+        "ec": [
+          "283-994-0"
+        ]
+      },
+      {
+        "name": "Lavandula intermedia oil/extract",
+        "inci": "Lavandula Intermedia Flower/Leaf/Stem Oil",
+        "cas": [
+          "8000-28-0"
+        ],
+        "ec": []
+      },
+      {
+        "name": "Lavandula intermedia oil/extract",
+        "inci": "Lavandula Intermedia Oil",
+        "cas": [
+          "90063-37-9"
+        ],
+        "ec": [
+          "289-995-2"
+        ]
+      },
+      {
+        "name": "Lavandula angustifolia oil/extract",
+        "cas": [
+          "84776-65-8"
+        ],
+        "ec": [
+          "283-994-0"
+        ]
+      },
+      {
+        "name": "Lavandula angustifolia oil/extract",
+        "cas": [
+          "8000-28-0"
+        ],
+        "ec": []
+      },
+      {
+        "name": "Lavandula angustifolia oil/extract",
+        "cas": [
+          "90063-37-9"
+        ],
+        "ec": [
+          "289-995-2"
+        ]
+      }
     ]
   },
   "scope": {
@@ -35,9 +136,9 @@
     "other": "The presence of the substance or substances shall be indicated ‘Lavandula Oil/ Extract’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
   },
   "dates": {
-    "applies_from": null,
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "applies_from": "2023-08-16",
+    "placing_prohibited_from": "2026-08-01",
+    "availability_prohibited_from": "2028-08-01"
   },
   "source": {
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
@@ -49,5 +150,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M49; dipnot (40) (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul var (h)."
 }

@@ -7,7 +7,8 @@
   "substance": {
     "name": "2,3-Dihidro-1H- indol-5,6-diol ve onun hidrobromür tuzu",
     "inci": [
-      "Dihydroxy indoline Dihydroxy indoline HBr"
+      "Dihydroxy indoline",
+      "Dihydroxy indoline HBr"
     ],
     "cas": [
       "29539-03-5",
@@ -15,6 +16,22 @@
     ],
     "ec": [
       "421-170-6"
+    ],
+    "components": [
+      {
+        "cas": [
+          "29539-03-5"
+        ],
+        "ec": []
+      },
+      {
+        "cas": [
+          "138937-28-7"
+        ],
+        "ec": [
+          "421-170-6"
+        ]
+      }
     ]
   },
   "scope": {

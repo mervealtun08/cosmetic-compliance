@@ -7,7 +7,8 @@
   "substance": {
     "name": "Cananga odorata çiçek yağı ve ekstrakt; Ylang Ylang çiçek yağı and ektrakt",
     "inci": [
-      "Cananga Odorata Flower Extract; Cananga Odorata Flower Oil"
+      "Cananga Odorata Flower Extract",
+      "Cananga Odorata Flower Oil"
     ],
     "cas": [
       "83863-30-3",
@@ -18,6 +19,36 @@
     "ec": [
       "281-092-1",
       "297-681-1"
+    ],
+    "components": [
+      {
+        "cas": [
+          "83863-30-3"
+        ],
+        "ec": [
+          "281-092-1"
+        ]
+      },
+      {
+        "cas": [
+          "8006-81-3"
+        ],
+        "ec": []
+      },
+      {
+        "cas": [
+          "68606-83-7"
+        ],
+        "ec": []
+      },
+      {
+        "cas": [
+          "93686-30-7"
+        ],
+        "ec": [
+          "297-681-1"
+        ]
+      }
     ]
   },
   "scope": {
@@ -30,8 +61,8 @@
   },
   "dates": {
     "applies_from": "2024-03-05",
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "placing_prohibited_from": "2026-07-31",
+    "availability_prohibited_from": "2028-07-31"
   },
   "source": {
     "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",

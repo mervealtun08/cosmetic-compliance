@@ -116,7 +116,477 @@
       "266-018-8"
     ],
     "is_group": true,
-    "matching": "manual_review"
+    "matching": "manual_review",
+    "components": [
+      {
+        "name": "Damıtma ve / veya diğer işleme yöntemleri kullanılarak üretilen petrol, kömür, katran ve doğal gaz ve bunların türevleri, a/a cinsinden % 0,1’e eşit",
+        "cas": [
+          "85029-51-2"
+        ],
+        "ec": [
+          "285-076-5"
+        ]
+      },
+      {
+        "name": "Damıtma ve / veya diğer işleme yöntemleri kullanılarak üretilen petrol, kömür, katran ve doğal gaz ve bunların türevleri, a/a cinsinden % 0,1’e eşit",
+        "cas": [
+          "84650-04-4"
+        ],
+        "ec": [
+          "283-484-8"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "84989-09-3"
+        ],
+        "ec": [
+          "284-898-1"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "91995-49-2"
+        ],
+        "ec": [
+          "295-310-8"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "121620-47-1"
+        ],
+        "ec": [
+          "310-166-9"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "121620-48-2"
+        ],
+        "ec": [
+          "310-167-4"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "90640-90-7"
+        ],
+        "ec": [
+          "292-612-1"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "90641-04-6"
+        ],
+        "ec": [
+          "292-627-3"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "101896-27-9"
+        ],
+        "ec": [
+          "309-985-4"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "101794-91-6"
+        ],
+        "ec": [
+          "309-972-3"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "91995-48-1"
+        ],
+        "ec": [
+          "295-309-2"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "90641-05-7"
+        ],
+        "ec": [
+          "292-628-9"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "84989-12-8"
+        ],
+        "ec": [
+          "284-901-6"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "121620-46-0"
+        ],
+        "ec": [
+          "310-165-3"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "90640-81-6"
+        ],
+        "ec": [
+          "292-603-2"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "90640-82-7"
+        ],
+        "ec": [
+          "292-604-8"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "92061-92-2"
+        ],
+        "ec": [
+          "295-505-8"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "91995-15-2"
+        ],
+        "ec": [
+          "295-275-9"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "91995-16-3"
+        ],
+        "ec": [
+          "295-276-4"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "91995-17-4"
+        ],
+        "ec": [
+          "295-278-5"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "101316-87-4"
+        ],
+        "ec": [
+          "309-889-2"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "122384-78-5"
+        ],
+        "ec": [
+          "310-191-5"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "84988-93-2"
+        ],
+        "ec": [
+          "284-881-9"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "90640-88-3"
+        ],
+        "ec": [
+          "292-610-0"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "65996-83-0"
+        ],
+        "ec": [
+          "266-017-2"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "90640-89-4"
+        ],
+        "ec": [
+          "292-611-6"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "90641-06-8"
+        ],
+        "ec": [
+          "292-629-4"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "65996-85-2"
+        ],
+        "ec": [
+          "266-019-3"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "101316-86-3"
+        ],
+        "ec": [
+          "309-888-7"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "92062-22-1"
+        ],
+        "ec": [
+          "295-536-7"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "96690-55-0"
+        ],
+        "ec": [
+          "306-251-5"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "84989-04-8"
+        ],
+        "ec": [
+          "284-892-9"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "84989-05-9"
+        ],
+        "ec": [
+          "284-893-4"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "84989-06-0"
+        ],
+        "ec": [
+          "284-895-5"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "84989-03-7"
+        ],
+        "ec": [
+          "284-891-3"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "84989-07-1"
+        ],
+        "ec": [
+          "284-896-0"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "68477-23-6"
+        ],
+        "ec": [
+          "270-713-1"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "68555-24-8"
+        ],
+        "ec": [
+          "271-418-0"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "91079-47-9"
+        ],
+        "ec": [
+          "293-435-2"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "92062-26-5"
+        ],
+        "ec": [
+          "295-540-9"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "94114-29-1"
+        ],
+        "ec": [
+          "302-662-9"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "90641-00-2"
+        ],
+        "ec": [
+          "292-623-1"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "68513-87-1"
+        ],
+        "ec": [
+          "271-020-7"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "70321-67-4"
+        ],
+        "ec": [
+          "274-560-1"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "92062-29-8"
+        ],
+        "ec": [
+          "295-544-0"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "100801-63-6"
+        ],
+        "ec": [
+          "309-745-9"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "100801-65-8"
+        ],
+        "ec": [
+          "309-748-5"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "100801-66-9"
+        ],
+        "ec": [
+          "309-749-0"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "73665-18-6"
+        ],
+        "ec": [
+          "277-567-8"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "68815-21-4"
+        ],
+        "ec": [
+          "272-361-4"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "65996-86-3"
+        ],
+        "ec": [
+          "266-020-9"
+        ]
+      },
+      {
+        "name": "ve fazla benzen veya %0,005’e eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "65996-84-1"
+        ],
+        "ec": [
+          "266-018-8"
+        ]
+      }
+    ]
   },
   "scope": {
     "product_types": [

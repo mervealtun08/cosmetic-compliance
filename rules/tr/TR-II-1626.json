@@ -20,7 +20,50 @@
       "616-100-8"
     ],
     "is_group": true,
-    "matching": "manual_review"
+    "matching": "manual_review",
+    "components": [
+      {
+        "name": "Fenol, dodesil-, dallı yapıda",
+        "cas": [
+          "121158-58-5"
+        ],
+        "ec": [
+          "310-154-3"
+        ]
+      },
+      {
+        "name": "Fenol, 2-dodesil-, dallı yapıda",
+        "cas": [
+          "1801269-80-6"
+        ],
+        "ec": []
+      },
+      {
+        "name": "Fenol, 3-dodesil-, dallı yapıda",
+        "cas": [
+          "1801269-77-1"
+        ],
+        "ec": []
+      },
+      {
+        "name": "Fenol, 4-dodesil-, dallı yapıda",
+        "cas": [
+          "210555-94-5"
+        ],
+        "ec": [
+          "640-104-9"
+        ]
+      },
+      {
+        "name": "Fenol, (tetrapropenil) türevleri",
+        "cas": [
+          "74499-35-7"
+        ],
+        "ec": [
+          "616-100-8"
+        ]
+      }
+    ]
   },
   "scope": {
     "product_types": [

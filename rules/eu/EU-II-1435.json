@@ -17,6 +17,42 @@
       "233-071-3",
       "236-665-0",
       "236-666-6"
+    ],
+    "components": [
+      {
+        "name": "Nickel difluoride",
+        "cas": [
+          "10028-18-9"
+        ],
+        "ec": [
+          "233-071-3"
+        ]
+      },
+      {
+        "name": "Nickel dibromide",
+        "cas": [
+          "13462-88-9"
+        ],
+        "ec": [
+          "236-665-0"
+        ]
+      },
+      {
+        "name": "Nickel diiodide",
+        "cas": [
+          "13462-90-3"
+        ],
+        "ec": [
+          "236-666-6"
+        ]
+      },
+      {
+        "name": "Nickel potassium fluoride",
+        "cas": [
+          "11132-10-8"
+        ],
+        "ec": []
+      }
     ]
   },
   "scope": {
@@ -25,7 +61,7 @@
     ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2019-06-12",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -39,5 +75,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M32 (sources/eu_amendment_dates.json)."
 }

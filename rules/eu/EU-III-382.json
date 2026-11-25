@@ -7,7 +7,8 @@
   "substance": {
     "name": "Vetiveria zizanioides, ext., acetylated  Oils, vetiver, acetylated",
     "inci": [
-      "Acetylated Vetiveria Zizanioides Root Extract; Acetylated Vetiveria Zizanioides Root Oil"
+      "Acetylated Vetiveria Zizanioides Root Extract",
+      "Acetylated Vetiveria Zizanioides Root Oil"
     ],
     "cas": [
       "84082-84-8",
@@ -15,6 +16,24 @@
     ],
     "ec": [
       "282-031-1"
+    ],
+    "components": [
+      {
+        "inci": "Acetylated Vetiveria Zizanioides Root Extract",
+        "cas": [
+          "84082-84-8"
+        ],
+        "ec": [
+          "282-031-1"
+        ]
+      },
+      {
+        "inci": "Acetylated Vetiveria Zizanioides Root Oil",
+        "cas": [
+          "68917-34-0"
+        ],
+        "ec": []
+      }
     ]
   },
   "scope": {
@@ -33,9 +52,9 @@
     "other": "For (a) – (e): stabilised with 1 % alpha- tocopherol (applies to raw materials)."
   },
   "dates": {
-    "applies_from": null,
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "applies_from": "2026-05-18",
+    "placing_prohibited_from": "2027-01-01",
+    "availability_prohibited_from": "2028-07-01"
   },
   "source": {
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
@@ -47,5 +66,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M54; dipnot (46) (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
 }

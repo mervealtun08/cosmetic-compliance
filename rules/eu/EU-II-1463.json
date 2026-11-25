@@ -31,6 +31,105 @@
       "238-032-4",
       "271-112-7",
       "620-400-4"
+    ],
+    "components": [
+      {
+        "name": "Dialuminium nickel tetraoxide",
+        "cas": [
+          "12004-35-2"
+        ],
+        "ec": [
+          "234-454-8"
+        ]
+      },
+      {
+        "name": "Nickel titanium trioxide",
+        "cas": [
+          "12035-39-1"
+        ],
+        "ec": [
+          "234-825-4"
+        ]
+      },
+      {
+        "name": "Nickel titanium oxide",
+        "cas": [
+          "12653-76-8"
+        ],
+        "ec": [
+          "235-752-0"
+        ]
+      },
+      {
+        "name": "Nickel divanadium hexaoxide",
+        "cas": [
+          "52502-12-2"
+        ],
+        "ec": [
+          "257-970-5"
+        ]
+      },
+      {
+        "name": "Cobalt dimolybdenum nickel octaoxide",
+        "cas": [
+          "68016-03-5"
+        ],
+        "ec": [
+          "268-169-5"
+        ]
+      },
+      {
+        "name": "Nickel zirkonium trioxide",
+        "cas": [
+          "70692-93-2"
+        ],
+        "ec": [
+          "274-755-1"
+        ]
+      },
+      {
+        "name": "Molybdenum nickel tetraoxide",
+        "cas": [
+          "14177-55-0"
+        ],
+        "ec": [
+          "238-034-5"
+        ]
+      },
+      {
+        "name": "Nickel tungsten tetraoxide",
+        "cas": [
+          "14177-51-6"
+        ],
+        "ec": [
+          "238-032-4"
+        ]
+      },
+      {
+        "name": "Olivine, nickel green",
+        "cas": [
+          "68515-84-4"
+        ],
+        "ec": [
+          "271-112-7"
+        ]
+      },
+      {
+        "name": "Lithium nickel dioxide",
+        "cas": [
+          "12031-65-1"
+        ],
+        "ec": [
+          "620-400-4"
+        ]
+      },
+      {
+        "name": "Molybdenum nickel oxide",
+        "cas": [
+          "12673-58-4"
+        ],
+        "ec": []
+      }
     ]
   },
   "scope": {
@@ -39,7 +138,7 @@
     ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2019-06-12",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -53,5 +152,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M32 (sources/eu_amendment_dates.json)."
 }

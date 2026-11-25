@@ -16,6 +16,24 @@
     "ec": [
       "255-239-5",
       "276-957-5"
+    ],
+    "components": [
+      {
+        "cas": [
+          "41137-60-4"
+        ],
+        "ec": [
+          "255-239-5"
+        ]
+      },
+      {
+        "cas": [
+          "72869-86-4"
+        ],
+        "ec": [
+          "276-957-5"
+        ]
+      }
     ]
   },
   "scope": {
@@ -29,9 +47,9 @@
     "label_warnings": "For professional use only Can cause an allergic reaction"
   },
   "dates": {
-    "applies_from": null,
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "applies_from": "2020-12-03",
+    "placing_prohibited_from": "2021-06-03",
+    "availability_prohibited_from": "2021-09-03"
   },
   "source": {
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
@@ -43,5 +61,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M37; dipnot (31) (sources/eu_amendment_dates.json). ELLE KONTROL: urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
 }

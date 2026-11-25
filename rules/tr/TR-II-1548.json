@@ -14,6 +14,26 @@
     "ec": [
       "615-339-5",
       "265-610-3"
+    ],
+    "components": [
+      {
+        "name": "Abamektin (avermektin B1a ve avermektin B1b birleşimi) (ISO)",
+        "cas": [
+          "71751-41-2"
+        ],
+        "ec": [
+          "615-339-5"
+        ]
+      },
+      {
+        "name": "Avermektin B1a",
+        "cas": [
+          "65195-55-3"
+        ],
+        "ec": [
+          "265-610-3"
+        ]
+      }
     ]
   },
   "scope": {

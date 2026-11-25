@@ -26,7 +26,72 @@
       "274-566-4"
     ],
     "is_group": true,
-    "matching": "manual_review"
+    "matching": "manual_review",
+    "components": [
+      {
+        "name": "Damıtma ve / veya diğer işleme yöntemleri kullanılarak üretilen petrol, kömür, katran ve doğal gaz ve bunların türevleri, a/a cinsinden % 0,005’e",
+        "cas": [
+          "90640-85-0"
+        ],
+        "ec": [
+          "292-606-9"
+        ]
+      },
+      {
+        "name": "Damıtma ve / veya diğer işleme yöntemleri kullanılarak üretilen petrol, kömür, katran ve doğal gaz ve bunların türevleri, a/a cinsinden % 0,005’e",
+        "cas": [
+          "92061-93-3"
+        ],
+        "ec": [
+          "295-506-3"
+        ]
+      },
+      {
+        "name": "eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "90640-84-9"
+        ],
+        "ec": [
+          "292-605-3"
+        ]
+      },
+      {
+        "name": "eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "61789-28-4"
+        ],
+        "ec": [
+          "263-047-8"
+        ]
+      },
+      {
+        "name": "eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "70321-79-8"
+        ],
+        "ec": [
+          "274-565-9"
+        ]
+      },
+      {
+        "name": "eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "122384-77-4"
+        ],
+        "ec": [
+          "310-189-4"
+        ]
+      },
+      {
+        "name": "eşit ve fazla benzo[a]piren içerirse",
+        "cas": [
+          "70321-80-1"
+        ],
+        "ec": [
+          "274-566-4"
+        ]
+      }
+    ]
   },
   "scope": {
     "product_types": [

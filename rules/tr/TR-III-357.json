@@ -7,7 +7,9 @@
   "substance": {
     "name": "Jasminum grandiflorum / officinale yağ ve ekstresi",
     "inci": [
-      "Jasminum Grandiflorum Flower Extract; Jasminum Officinale Oil; Jasminum Officinale Flower Extract"
+      "Jasminum Grandiflorum Flower Extract",
+      "Jasminum Officinale Oil",
+      "Jasminum Officinale Flower Extract"
     ],
     "cas": [
       "84776-64-7",
@@ -18,6 +20,44 @@
     "ec": [
       "283-993-5",
       "289-960-1"
+    ],
+    "components": [
+      {
+        "cas": [
+          "84776-64-7"
+        ],
+        "ec": [
+          "283-993-5"
+        ]
+      },
+      {
+        "cas": [
+          "90045-94-6"
+        ],
+        "ec": [
+          "289-960-1"
+        ]
+      },
+      {
+        "cas": [
+          "8022-96-6"
+        ],
+        "ec": []
+      },
+      {
+        "cas": [
+          "8024-43-9"
+        ],
+        "ec": []
+      },
+      {
+        "cas": [
+          "90045-94-6"
+        ],
+        "ec": [
+          "289-960-1"
+        ]
+      }
     ]
   },
   "scope": {
@@ -30,8 +70,8 @@
   },
   "dates": {
     "applies_from": "2024-03-05",
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "placing_prohibited_from": "2026-07-31",
+    "availability_prohibited_from": "2028-07-31"
   },
   "source": {
     "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",

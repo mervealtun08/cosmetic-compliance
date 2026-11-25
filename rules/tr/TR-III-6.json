@@ -7,7 +7,8 @@
   "substance": {
     "name": "Alkali metal kloratları",
     "inci": [
-      "Sodium chlorate Potassium chlorate"
+      "Sodium chlorate",
+      "Potassium chlorate"
     ],
     "cas": [
       "7775-09-9",
@@ -16,6 +17,27 @@
     "ec": [
       "231-887-4",
       "223-289-7"
+    ],
+    "components": [
+      {
+        "name": "Alkali metal kloratları",
+        "inci": "Sodium chlorate",
+        "cas": [
+          "7775-09-9"
+        ],
+        "ec": [
+          "231-887-4"
+        ]
+      },
+      {
+        "inci": "Potassium chlorate",
+        "cas": [
+          "3811-04-9"
+        ],
+        "ec": [
+          "223-289-7"
+        ]
+      }
     ]
   },
   "scope": {

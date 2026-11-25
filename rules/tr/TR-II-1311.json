@@ -18,7 +18,33 @@
       "228-500-6"
     ],
     "is_group": true,
-    "matching": "manual_review"
+    "matching": "manual_review",
+    "components": [
+      {
+        "cas": [
+          "93-05-0"
+        ],
+        "ec": [
+          "202-214-1"
+        ]
+      },
+      {
+        "cas": [
+          "6065-27-6"
+        ],
+        "ec": [
+          "227-995-6"
+        ]
+      },
+      {
+        "cas": [
+          "6283-63-2"
+        ],
+        "ec": [
+          "228-500-6"
+        ]
+      }
+    ]
   },
   "scope": {
     "product_types": [

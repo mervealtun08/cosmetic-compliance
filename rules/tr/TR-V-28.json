@@ -18,6 +18,30 @@
     "ec": [
       "608-723-9",
       "608-042-7"
+    ],
+    "components": [
+      {
+        "name": "Polihekzametilen",
+        "inci": "Polyaminopropyl",
+        "cas": [
+          "32289-58-0"
+        ],
+        "ec": [
+          "608-723-9"
+        ]
+      },
+      {
+        "name": "biguanid hidroklorür",
+        "inci": "biguanide",
+        "cas": [
+          "27083-27-8",
+          "28757-47-3",
+          "133029-32-0"
+        ],
+        "ec": [
+          "608-042-7"
+        ]
+      }
     ]
   },
   "scope": {

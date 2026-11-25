@@ -7,7 +7,8 @@
   "substance": {
     "name": "Tagetes patula çiçek ekstresi Tagetes patula çiçek yağı",
     "inci": [
-      "Tagetes patula flower extract Tagetes patula flower oil"
+      "Tagetes patula flower extract",
+      "Tagetes patula flower oil"
     ],
     "cas": [
       "91722-29-1",
@@ -15,6 +16,30 @@
     ],
     "ec": [
       "294-431-3"
+    ],
+    "components": [
+      {
+        "cas": [
+          "91722-29-1"
+        ],
+        "ec": [
+          "294-431-3"
+        ]
+      },
+      {
+        "cas": [
+          "91722-29-1"
+        ],
+        "ec": [
+          "294-431-3"
+        ]
+      },
+      {
+        "cas": [
+          "8016-84-0"
+        ],
+        "ec": []
+      }
     ]
   },
   "scope": {

@@ -7,7 +7,16 @@
   "substance": {
     "name": "Rosa damascena flower oil/extract; Rosa alba flower oil/extract; Rosa canina flower oil; Rosa centifolia oil/extract; Rosa gallica flower oil; Rosa moschata flower oil; Rosa rugosa flower oil",
     "inci": [
-      "Rosa Damascena Flower Oil; Rosa Damascena Flower Extract Rosa Alba Flower Oil; Rosa Alba Flower Extract Rosa Canina Flower Oil Rosa Centifolia Flower Oil; Rosa Centifolia Flower Extract Rosa Gallica Flower Oil Rosa Moschata Flower Oil Rosa Rugosa Flower Oil"
+      "Rosa Damascena Flower Oil",
+      "Rosa Damascena Flower Extract",
+      "Rosa Alba Flower Oil",
+      "Rosa Alba Flower Extract",
+      "Rosa Canina Flower Oil",
+      "Rosa Centifolia Flower Oil",
+      "Rosa Centifolia Flower Extract",
+      "Rosa Gallica Flower Oil",
+      "Rosa Moschata Flower Oil",
+      "Rosa Rugosa Flower Oil"
     ],
     "cas": [
       "8007-01-0",
@@ -25,6 +34,76 @@
       "283-289-8",
       "283-290-3",
       "296-213-3"
+    ],
+    "components": [
+      {
+        "name": "Rosa damascena flower oil/extract",
+        "inci": "Rosa Damascena Flower Oil",
+        "cas": [
+          "8007-01-0"
+        ],
+        "ec": []
+      },
+      {
+        "name": "Rosa damascena flower oil/extract",
+        "inci": "Rosa Damascena Flower Extract",
+        "cas": [
+          "90106-38-0"
+        ],
+        "ec": [
+          "290-260-3"
+        ]
+      },
+      {
+        "name": "Rosa alba flower oil/extract",
+        "inci": "Rosa Alba Flower Oil Rosa Alba Flower Extract",
+        "cas": [
+          "93334-48-6"
+        ],
+        "ec": [
+          "297-122-1"
+        ]
+      },
+      {
+        "name": "Rosa canina flower oil",
+        "inci": "Rosa Canina Flower Oil",
+        "cas": [
+          "84696-47-9"
+        ],
+        "ec": [
+          "283-652-0"
+        ]
+      },
+      {
+        "name": "Rosa centifolia oil/extract",
+        "inci": "Rosa Centifolia Flower Oil Rosa Centifolia Flower Extract",
+        "cas": [
+          "84604-12-6"
+        ],
+        "ec": [
+          "283-289-8"
+        ]
+      },
+      {
+        "name": "Rosa gallica flower oil",
+        "inci": "Rosa Gallica Flower Oil",
+        "cas": [
+          "84604-13-7"
+        ],
+        "ec": [
+          "283-290-3"
+        ]
+      },
+      {
+        "name": "Rosa moschata flower oil; Rosa rugosa flower oil",
+        "inci": "Rosa Moschata Flower Oil Rosa Rugosa Flower Oil",
+        "cas": [
+          "92347-25-6"
+        ],
+        "ec": [
+          "296-213-3"
+        ]
+      }
     ]
   },
   "scope": {
@@ -36,9 +115,9 @@
     "other": "The presence of the substance or substances shall be indicated as ‘Rose Flower Oil/Extract’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
   },
   "dates": {
-    "applies_from": null,
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "applies_from": "2023-08-16",
+    "placing_prohibited_from": "2026-08-01",
+    "availability_prohibited_from": "2028-08-01"
   },
   "source": {
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
@@ -50,5 +129,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M49; dipnot (40) (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul var (h)."
 }

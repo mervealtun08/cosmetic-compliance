@@ -28,7 +28,7 @@
     "label_warnings": "— For professional use only — Avoid skin contact — Read directions for use carefully"
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2013-07-11",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -36,11 +36,11 @@
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex III, reference number 14",
-    "introduced_by": "Commission Regulation (EU) 2019/831 (M32)",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
     "verbatim": "14 | Hydroquinone | Hydroquinone | 123-31-9 | 204-617-8 | Artificial nail systems | 0,02 % (after mixing for use) | Professional use only | — For professional use only — Avoid skin contact — Read directions for use carefully"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
 }

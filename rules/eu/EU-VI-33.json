@@ -33,7 +33,7 @@
     "max_concentration": "10 % ( 9 )"
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2022-12-01",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -47,5 +47,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M47 (sources/eu_amendment_dates.json)."
 }

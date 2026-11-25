@@ -7,7 +7,9 @@
   "substance": {
     "name": "Cymbopogon citratus / schoenanthus/flexuosus oils",
     "inci": [
-      "Cymbopogon Schoenanthus Oil Cymbopogon Flexuosus Oil Cymbopogon Citratus Leaf Oil"
+      "Cymbopogon Schoenanthus Oil",
+      "Cymbopogon Flexuosus Oil",
+      "Cymbopogon Citratus Leaf Oil"
     ],
     "cas": [
       "8007-02-1",
@@ -17,6 +19,47 @@
     "ec": [
       "289-754-1",
       "295-161-9"
+    ],
+    "components": [
+      {
+        "cas": [
+          "8007-02-1"
+        ],
+        "ec": []
+      },
+      {
+        "cas": [
+          "89998-16-3"
+        ],
+        "ec": [
+          "289-754-1"
+        ]
+      },
+      {
+        "inci": "Cymbopogon Flexuosus Oil",
+        "cas": [
+          "91844-92-7"
+        ],
+        "ec": [
+          "295-161-9"
+        ]
+      },
+      {
+        "cas": [
+          "8007-02-1"
+        ],
+        "ec": [
+          "295-161-9"
+        ]
+      },
+      {
+        "cas": [
+          "91844-92-7"
+        ],
+        "ec": [
+          "295-161-9"
+        ]
+      }
     ]
   },
   "scope": {
@@ -28,9 +71,9 @@
     "other": "The presence of the substance or substances shall be indicated as ‘Lemongrass Oil’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
   },
   "dates": {
-    "applies_from": null,
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "applies_from": "2023-08-16",
+    "placing_prohibited_from": "2026-08-01",
+    "availability_prohibited_from": "2028-08-01"
   },
   "source": {
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
@@ -42,5 +85,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M49; dipnot (40) (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul var (h)."
 }

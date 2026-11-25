@@ -17,6 +17,24 @@
     ],
     "ec": [
       "262-909-0"
+    ],
+    "components": [
+      {
+        "inci": "3-Amino-2,4-dichlorophenol",
+        "cas": [
+          "61693-42-3"
+        ],
+        "ec": [
+          "262-909-0"
+        ]
+      },
+      {
+        "inci": "3-Amino-2,4-dichlorophenol HCl",
+        "cas": [
+          "61693-43-4"
+        ],
+        "ec": []
+      }
     ]
   },
   "scope": {
@@ -31,7 +49,7 @@
     "label_warnings": "(a) To be printed on the label: The mixing ratio. ‘ Hair colourants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’"
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2013-07-11",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -39,11 +57,11 @@
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex III, reference number 227",
-    "introduced_by": "Commission Regulation (EU) No 658/2013 (M3)",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
     "verbatim": "227 | 3-Amino-2,4-dichlorophenol and its hydrochloride | 3-Amino-2,4-dichlorophenol 3-Amino-2,4-dichlorophenol HCl | 61693-42-3 / 61693-43-4 | 262-909-0 / — | (a) Hair dye substance in oxidative hair dye products (b) Hair dye substance in non-oxidative hair dye products | (b) 1,5 % (as hydrochloride) | (a) After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 1,5 % (as hydrochloride) | (a) To be printed on the label: The mixing ratio. ‘ Hair colourants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
 }

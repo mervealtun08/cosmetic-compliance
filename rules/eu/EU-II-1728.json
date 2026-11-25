@@ -13,6 +13,29 @@
     ],
     "ec": [
       "231-165-9"
+    ],
+    "components": [
+      {
+        "name": "Gold (nano) , Colloidal Gold (nano)",
+        "cas": [
+          "7440-57-5"
+        ],
+        "ec": [
+          "231-165-9"
+        ]
+      },
+      {
+        "name": "Gold Thioethylamino Hyaluronic Acid (nano)",
+        "cas": [
+          "1360157-34-1"
+        ],
+        "ec": []
+      },
+      {
+        "name": "Acetyl heptapeptide-9 Colloidal gold (nano)",
+        "cas": [],
+        "ec": []
+      }
     ]
   },
   "scope": {
@@ -21,9 +44,9 @@
     ]
   },
   "dates": {
-    "applies_from": null,
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "applies_from": "2024-04-04",
+    "placing_prohibited_from": "2025-02-01",
+    "availability_prohibited_from": "2025-11-01"
   },
   "source": {
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
@@ -35,5 +58,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M50; dipnot (11) (sources/eu_amendment_dates.json)."
 }

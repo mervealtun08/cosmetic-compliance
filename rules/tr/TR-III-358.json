@@ -7,7 +7,8 @@
   "substance": {
     "name": "Juniperus virginiana yağ",
     "inci": [
-      "Juniperus Virginiana Oil; Juniperus Virginiana Wood Oil"
+      "Juniperus Virginiana Oil",
+      "Juniperus Virginiana Wood Oil"
     ],
     "cas": [
       "8000-27-9",
@@ -15,6 +16,24 @@
     ],
     "ec": [
       "285-370-3"
+    ],
+    "components": [
+      {
+        "inci": "Juniperus Virginiana Oil",
+        "cas": [
+          "8000-27-9"
+        ],
+        "ec": []
+      },
+      {
+        "inci": "Juniperus Virginiana Wood Oil",
+        "cas": [
+          "85085-41-2"
+        ],
+        "ec": [
+          "285-370-3"
+        ]
+      }
     ]
   },
   "scope": {
@@ -27,8 +46,8 @@
   },
   "dates": {
     "applies_from": "2024-03-05",
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "placing_prohibited_from": "2026-07-31",
+    "availability_prohibited_from": "2028-07-31"
   },
   "source": {
     "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",

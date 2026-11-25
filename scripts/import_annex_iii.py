@@ -18,6 +18,7 @@ import warnings
 from pathlib import Path
 
 from rule_protection import is_protected
+from amendments import default_index, introduced_by as amendment_introduced_by
 from source_text import strip_markers
 
 try:
@@ -42,7 +43,9 @@ EC_RE = re.compile(r"\b\d{3}\s*-\s*\d{3}\s*-\s*\d\b")
 REF_RE = re.compile(r"^(\d+[a-z]?)\b")
 ANNOT_RE = re.compile(r"\((Ek satır|Değişik satır|Mülga satır|Mülga)\s*:\s*RG-(\d{1,2})/(\d{1,2})/(\d{4})-(\d+)\)")
 MULGA_RE = re.compile(r"Mülga", re.I)
-MARKER_RE = re.compile(r"▼\s*(B|M\d+)")
+MARKER_RE = re.compile(r"▼\s*(B|M\d+|C\d+)")
+# Yalniz degisiklik isareti (ve silinmis satir cizgisi) iceren satir: "▼B", "▼M32 —————"
+MARKER_ONLY_RE = re.compile(r"^\s*(?:▼\s*(?:B|M\d+|C\d+|A\d+)\s*)+(?:—+\s*)?$")
 PERCENT_RE = re.compile(r"%\s*(\d+(?:,\d+)?)|(\d+(?:,\d+)?)\s*%")
 FOOTNOTE_RE = re.compile(r"\(\s*\d{1,2}\s*\)")
 HEADER_RE = re.compile(r"^(a|Reference|Referans)", re.I)
@@ -87,9 +90,14 @@ def eu_entries():
         raw_first = tds[0].get_text(" ", strip=True) if tds else ""
         inline = re.match(r"^\s*►\s*(M\d+)\s+\d", raw_first)
         texts = [clean(td.get_text(" ", strip=True)) for td in tds]
-        if len(tds) == 1 and not carry:
+        if len(tds) == 1 and (not carry or MARKER_ONLY_RE.match(texts[0])):
             m = MARKER_RE.search(texts[0])
             marker = m.group(1) if m else marker
+            # rowspan bu isaret satirini da kapsar; tasinan hucrelerin sayacini dusur
+            for col in list(carry):
+                carry[col][0] -= 1
+                if carry[col][0] == 0:
+                    del carry[col]
             continue
         row, it = [], iter(zip(tds, texts))
         for col in range(9):
@@ -156,10 +164,23 @@ def tr_entries():
 
 # ---------- kural uretme ----------
 
+NUMBER_COLUMNS = (3, 4)  # d: CAS, e: EC
+
+
 def column(rows, i):
+    """
+    Bir girisin satirlarindaki i. sutunu birlestirir. rowspan tekrarlarini atar.
+    CAS/EC sutunlarinda yalniz ART ARDA tekrar atilir: Word'de satir sonunda bolunmus numaralarin
+    parcalari ("61789-" / "56-8", "61789-" / "57-9") tekrar edebilir; hepsini atmak numara kaybettirir.
+    """
     out = []
     for r in rows:
-        if r[i] and r[i] not in out:
+        if not r[i]:
+            continue
+        if i in NUMBER_COLUMNS:
+            if not out or out[-1] != r[i]:
+                out.append(r[i])
+        elif r[i] not in out:
             out.append(r[i])
     return " ".join(out)
 
@@ -260,7 +281,7 @@ def build(jur, e, names):
             applies_from, introduced_by = "2013-07-11", "Regulation (EC) No 1223/2009 (B, asıl metin)"
         else:
             applies_from = None
-            introduced_by = f"{names.get(e['marker'], 'değişiklik')} ({e['marker']})"
+            introduced_by = amendment_introduced_by(e["marker"], default_index())
     else:
         src, ident, loc = TR_SOURCE.name, "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480", f"Ek III, referans numarası {e['ref']}"
         annot = ANNOT_RE.search(e["ref_raw"])

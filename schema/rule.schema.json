@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "rule.schema.json",
   "title": "Kozmetik mevzuat kural kaydi",
-  "description": "v0.1 - Pilot kurallardan cikarildi. Her kural dosyasi bu kaliba uymalidir.",
+  "description": "v0.3 - Pilot kurallardan cikarildi (v0.1); v0.2 sablon genisletmesi; v0.3 substance.components eklendi. Her kural dosyasi bu kaliba uymalidir.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -40,7 +40,23 @@
         "colour": { "enum": ["yellow", "orange", "red", "green", "blue", "violet", "brown", "black", "white"] },
         "form": { "enum": ["nano"] },
         "is_group": { "type": "boolean" },
-        "matching": { "enum": ["auto", "manual_review"] }
+        "matching": { "enum": ["auto", "manual_review"] },
+        "components": {
+          "description": "Cok bilesenli girislerde hangi CAS/EC/INCI'nin birbirine ait oldugu (kaynak satir/dizin yapisindan). Duz cas/ec dizileri bilesenlerin birlesimine esittir.",
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["cas", "ec"],
+            "properties": {
+              "name": { "type": "string", "minLength": 1 },
+              "inci": { "type": "string", "minLength": 1 },
+              "cas": { "type": "array", "items": { "$ref": "#/$defs/cas" } },
+              "ec": { "type": "array", "items": { "$ref": "#/$defs/ec" } }
+            }
+          }
+        }
       }
     },
 

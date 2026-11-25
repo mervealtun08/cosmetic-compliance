@@ -7,7 +7,10 @@
   "substance": {
     "name": "Narcissus poeticus/pseudonarcissus/jonquilla/tazetta ekstresi",
     "inci": [
-      "Narcissus Poeticus Extract Narcissus Pseudonarcissus Flower Extract Narcissus Jonquilla Extract Narcissus Tazetta Extract"
+      "Narcissus Poeticus Extract",
+      "Narcissus Pseudonarcissus Flower Extract",
+      "Narcissus Jonquilla Extract",
+      "Narcissus Tazetta Extract"
     ],
     "cas": [
       "90064-26-9",
@@ -19,6 +22,31 @@
       "290-087-3",
       "290-088-9",
       "290-086-8"
+    ],
+    "components": [
+      {
+        "name": "Narcissus poeticus/pseudonarcissus/jonquilla/tazetta ekstresi Narcissus poeticus/pseudonarcissus/jonquilla/tazetta ekstresi",
+        "inci": "Narcissus Poeticus Extract Narcissus Pseudonarcissus Flower Extract",
+        "cas": [
+          "90064-26-9",
+          "68917-12-4",
+          "90064-27-0"
+        ],
+        "ec": [
+          "290-087-3",
+          "290-088-9"
+        ]
+      },
+      {
+        "name": "Narcissus poeticus/pseudonarcissus/jonquilla/tazetta ekstresi",
+        "inci": "Narcissus Jonquilla Extract Narcissus Tazetta Extract",
+        "cas": [
+          "90064-25-8"
+        ],
+        "ec": [
+          "290-086-8"
+        ]
+      }
     ]
   },
   "scope": {
@@ -31,8 +59,8 @@
   },
   "dates": {
     "applies_from": "2024-03-05",
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "placing_prohibited_from": "2026-07-31",
+    "availability_prohibited_from": "2028-07-31"
   },
   "source": {
     "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",

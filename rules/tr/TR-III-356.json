@@ -7,7 +7,10 @@
   "substance": {
     "name": "Eugenia caryophyllus yağı",
     "inci": [
-      "Eugenia Caryophyllus Leaf Oil Eugenia Caryophyllus Flower Oil Eugenia Caryophyllus Stem oil Eugenia Caryophyllus Bud oil"
+      "Eugenia Caryophyllus Leaf Oil",
+      "Eugenia Caryophyllus Flower Oil",
+      "Eugenia Caryophyllus Stem oil",
+      "Eugenia Caryophyllus Bud oil"
     ],
     "cas": [
       "8000-34-8",
@@ -17,6 +20,57 @@
     "ec": [
       "616-772-2",
       "284-638-7"
+    ],
+    "components": [
+      {
+        "cas": [
+          "8000-34-8"
+        ],
+        "ec": [
+          "616-772-2"
+        ]
+      },
+      {
+        "cas": [
+          "8015-97-2"
+        ],
+        "ec": []
+      },
+      {
+        "cas": [
+          "84961-50-2"
+        ],
+        "ec": [
+          "284-638-7"
+        ]
+      },
+      {
+        "inci": "Eugenia Caryophyllus Flower Oil",
+        "cas": [
+          "84961-50-2"
+        ],
+        "ec": [
+          "284-638-7"
+        ]
+      },
+      {
+        "inci": "Eugenia Caryophyllus Stem oil",
+        "cas": [
+          "84961-50-2"
+        ],
+        "ec": [
+          "284-638-7"
+        ]
+      },
+      {
+        "inci": "Eugenia Caryophyllus Bud oil",
+        "cas": [
+          "84961-50-2"
+        ],
+        "ec": [
+          "284-638-7"
+        ]
+      }
     ]
   },
   "scope": {
@@ -29,8 +83,8 @@
   },
   "dates": {
     "applies_from": "2024-03-05",
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "placing_prohibited_from": "2026-07-31",
+    "availability_prohibited_from": "2028-07-31"
   },
   "source": {
     "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",

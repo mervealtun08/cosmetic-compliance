@@ -31,6 +31,105 @@
       "238-032-4",
       "271-112-7",
       "620-400-4"
+    ],
+    "components": [
+      {
+        "name": "Dialuminyum nikel tetraoksit",
+        "cas": [
+          "12004-35-2"
+        ],
+        "ec": [
+          "234-454-8"
+        ]
+      },
+      {
+        "name": "Nikel titanyum trioksit",
+        "cas": [
+          "12035-39-1"
+        ],
+        "ec": [
+          "234-825-4"
+        ]
+      },
+      {
+        "name": "Nikel titanyum oksit",
+        "cas": [
+          "12653-76-8"
+        ],
+        "ec": [
+          "235-752-0"
+        ]
+      },
+      {
+        "name": "Nikel divanadyum hekzaoksit",
+        "cas": [
+          "52502-12-2"
+        ],
+        "ec": [
+          "257-970-5"
+        ]
+      },
+      {
+        "name": "Kobalt dimolibden nikel oktaoksit",
+        "cas": [
+          "68016-03-5"
+        ],
+        "ec": [
+          "268-169-5"
+        ]
+      },
+      {
+        "name": "Nikel zirkonyum trioksit",
+        "cas": [
+          "70692-93-2"
+        ],
+        "ec": [
+          "274-755-1"
+        ]
+      },
+      {
+        "name": "Molibden nikel tetraoksit",
+        "cas": [
+          "14177-55-0"
+        ],
+        "ec": [
+          "238-034-5"
+        ]
+      },
+      {
+        "name": "Nikel tungsten tetraoksit",
+        "cas": [
+          "14177-51-6"
+        ],
+        "ec": [
+          "238-032-4"
+        ]
+      },
+      {
+        "name": "Olivin, nikel green",
+        "cas": [
+          "68515-84-4"
+        ],
+        "ec": [
+          "271-112-7"
+        ]
+      },
+      {
+        "name": "Lityum nikel dioksit",
+        "cas": [
+          "12031-65-1"
+        ],
+        "ec": [
+          "620-400-4"
+        ]
+      },
+      {
+        "name": "Molibden nikel oksit",
+        "cas": [
+          "12673-58-4"
+        ],
+        "ec": []
+      }
     ]
   },
   "scope": {

@@ -7,7 +7,8 @@
   "substance": {
     "name": "Trisodium 5-hydroxy-1-(4-sulphophenyl)-4-(4-sulphophenylazo)pyrazole-3-carboxylate and aluminium lake  ; (CI 19140)",
     "inci": [
-      "Acid Yellow 23; Acid Yellow 23 Aluminum lake"
+      "Acid Yellow 23",
+      "Acid Yellow 23 Aluminum lake"
     ],
     "cas": [
       "1934-21-0",
@@ -16,6 +17,26 @@
     "ec": [
       "217-699-5",
       "235-428-9"
+    ],
+    "components": [
+      {
+        "inci": "Acid Yellow 23",
+        "cas": [
+          "1934-21-0"
+        ],
+        "ec": [
+          "217-699-5"
+        ]
+      },
+      {
+        "inci": "Acid Yellow 23 Aluminum lake",
+        "cas": [
+          "12225-21-7"
+        ],
+        "ec": [
+          "235-428-9"
+        ]
+      }
     ]
   },
   "scope": {
@@ -36,7 +57,7 @@
     "max_concentration": "0,5 %"
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2013-07-11",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -50,5 +71,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json). ELLE KONTROL: urun tipi kosulu var (f)."
 }

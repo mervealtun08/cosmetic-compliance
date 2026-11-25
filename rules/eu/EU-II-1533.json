@@ -18,6 +18,44 @@
       "219-799-4",
       "227-534-9",
       "247-714-0"
+    ],
+    "components": [
+      {
+        "name": "4,4′-Methylenediphenyl diisocyanate; diphenylmethane-4,4′-diisocyanate",
+        "cas": [
+          "101-68-8"
+        ],
+        "ec": [
+          "202-966-0"
+        ]
+      },
+      {
+        "name": "2,2′-Methylenediphenyl diisocyanate; diphenylmethane-2,2′-diisocyanate",
+        "cas": [
+          "2536-05-2"
+        ],
+        "ec": [
+          "219-799-4"
+        ]
+      },
+      {
+        "name": "o -( p -Isocyanatobenzyl)phenyl isocyanate; diphenylmethane-2,4′-diisocyanate",
+        "cas": [
+          "5873-54-1"
+        ],
+        "ec": [
+          "227-534-9"
+        ]
+      },
+      {
+        "name": "Methylenediphenyl diisocyanate",
+        "cas": [
+          "26447-40-5"
+        ],
+        "ec": [
+          "247-714-0"
+        ]
+      }
     ]
   },
   "scope": {
@@ -26,7 +64,7 @@
     ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2019-06-12",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -40,5 +78,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M32 (sources/eu_amendment_dates.json)."
 }

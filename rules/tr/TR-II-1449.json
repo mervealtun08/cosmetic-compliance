@@ -16,6 +16,35 @@
       "269-051-6",
       "261-346-8",
       "620-395-9"
+    ],
+    "components": [
+      {
+        "name": "Kobalt nikel gri periklaz; C.I. Pigment Black 25; C.I. 77332",
+        "cas": [
+          "68186-89-0"
+        ],
+        "ec": [
+          "269-051-6"
+        ]
+      },
+      {
+        "name": "Kobalt nikel dioksit",
+        "cas": [
+          "58591-45-0"
+        ],
+        "ec": [
+          "261-346-8"
+        ]
+      },
+      {
+        "name": "Kobalt nikel oksit",
+        "cas": [
+          "12737-30-3"
+        ],
+        "ec": [
+          "620-395-9"
+        ]
+      }
     ]
   },
   "scope": {

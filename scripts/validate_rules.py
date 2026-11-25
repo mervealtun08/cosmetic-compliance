@@ -199,9 +199,22 @@ def check_semantic_consistency(rule: dict) -> tuple[list[str], list[str]]:
         if MARKER_RESIDUE_RE.search(txt or ""):
             problems.append(f"degisiklik isareti kalintisi (▼/—————): {where}")
 
-    # 8) CAS ve EC sayilari esit degilse hiza kaybolmus olabilir (yalniz bilgi)
-    if rule.get("annex") != "II" and sub.get("cas") and sub.get("ec") and len(sub["cas"]) != len(sub["ec"]):
+    # 8) CAS ve EC sayilari esit degilse hiza kaybolmus olabilir (yalniz bilgi; components varsa hiza orada)
+    comps = sub.get("components")
+    if not comps and rule.get("annex") != "II" and sub.get("cas") and sub.get("ec") \
+            and len(sub["cas"]) != len(sub["ec"]):
         notes.append(f"CAS ({len(sub['cas'])}) ve EC ({len(sub['ec'])}) sayilari esit degil; CAS-EC eslesmesi elle kontrol edilmeli")
+
+    # 9) components varsa birlesimi duz cas/ec dizileriyle birebir ayni olmali
+    if comps:
+        ccas = {c for comp in comps for c in comp.get("cas", [])}
+        cec = {e for comp in comps for e in comp.get("ec", [])}
+        if ccas != set(sub.get("cas", [])):
+            problems.append(f"components CAS kumesi duz cas ile ayni degil: fark {sorted(ccas ^ set(sub.get('cas', [])))}")
+        if cec != set(sub.get("ec", [])):
+            problems.append(f"components EC kumesi duz ec ile ayni degil: fark {sorted(cec ^ set(sub.get('ec', [])))}")
+        if any(not (comp.get("cas") or comp.get("ec") or comp.get("inci") or comp.get("name")) for comp in comps):
+            problems.append("components icinde tamamen bos bilesen var")
 
     return problems, notes
 

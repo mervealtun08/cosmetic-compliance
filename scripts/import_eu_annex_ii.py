@@ -14,6 +14,7 @@ import sys
 from pathlib import Path
 
 from rule_protection import is_protected
+from amendments import default_index, introduced_by as amendment_introduced_by
 
 try:
     import pdfplumber
@@ -87,7 +88,7 @@ def read_entries(pdf):
                 continue
             if len(line) == 1 and MARKER_RE.match(texts[0]):
                 code = MARKER_RE.match(texts[0]).group(1)
-                if code == "B" or code.startswith("M"):
+                if code == "B" or code[0] in "MC":
                     marker = code
                 continue
             body = [w for w in line if not (7.0 <= w["size"] < 8.0)]
@@ -139,8 +140,8 @@ def build_rule(e, amendments):
         introduced_by = "Regulation (EC) No 1223/2009 (B, asıl metin)"
     else:
         applies_from = None
-        introduced_by = f"{amendments.get(e['marker'], 'bilinmeyen değişiklik')} ({e['marker']})"
-        if e["marker"] not in amendments:
+        introduced_by = amendment_introduced_by(e["marker"], default_index())
+        if e["marker"] not in default_index():
             flags.append(f"degisiklik adi bulunamadi: {e['marker']}")
 
     scope, scope_flags = parse_scope(name, is_annex_ii=True)

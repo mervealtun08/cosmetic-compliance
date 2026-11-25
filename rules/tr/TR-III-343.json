@@ -20,6 +20,40 @@
       "202-680-6",
       "205-342-6",
       "209-584-3"
+    ],
+    "components": [
+      {
+        "cas": [
+          "8000-41-7"
+        ],
+        "ec": [
+          "232-268-1"
+        ]
+      },
+      {
+        "cas": [
+          "98-55-5"
+        ],
+        "ec": [
+          "202-680-6"
+        ]
+      },
+      {
+        "cas": [
+          "138-87-4"
+        ],
+        "ec": [
+          "205-342-6"
+        ]
+      },
+      {
+        "cas": [
+          "586-81-2"
+        ],
+        "ec": [
+          "209-584-3"
+        ]
+      }
     ]
   },
   "scope": {
@@ -32,8 +66,8 @@
   },
   "dates": {
     "applies_from": "2024-03-05",
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "placing_prohibited_from": "2026-07-31",
+    "availability_prohibited_from": "2028-07-31"
   },
   "source": {
     "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",

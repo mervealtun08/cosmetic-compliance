@@ -14,6 +14,26 @@
     "ec": [
       "226-798-2",
       "233-118-8"
+    ],
+    "components": [
+      {
+        "name": "Hidroksilamonyum klorür; hidroksilamin hidroklorür",
+        "cas": [
+          "5470-11-1"
+        ],
+        "ec": [
+          "226-798-2"
+        ]
+      },
+      {
+        "name": "Bis(hidroksilamonyum) sülfat; hidroksilamin sülfat (2:1)",
+        "cas": [
+          "10039-54-0"
+        ],
+        "ec": [
+          "233-118-8"
+        ]
+      }
     ]
   },
   "scope": {

@@ -7,7 +7,16 @@
   "substance": {
     "name": "Rosa damascena çiçek yağ/ekstre; Rosa alba çiçek yağ/ekstre; Rosa canina çiçek yağ; Rosa centifolia yağ/ekstre; Rosa gallica çiçek yağ; Rosa moschata çiçek yağ; Rosa rugosa çiçek yağ",
     "inci": [
-      "Rosa Damascena Flower Oil; Rosa Damascena Flower Extract Rosa Alba Flower Oil; Rosa Alba Flower Extract Rosa Canina Flower Oil Rosa Centifolia Flower Oil; Rosa Centifolia Flower Extract Rosa Gallica Flower Oil Rosa Moschata Flower Oil Rosa Rugosa Flower Oil"
+      "Rosa Damascena Flower Oil",
+      "Rosa Damascena Flower Extract",
+      "Rosa Alba Flower Oil",
+      "Rosa Alba Flower Extract",
+      "Rosa Canina Flower Oil",
+      "Rosa Centifolia Flower Oil",
+      "Rosa Centifolia Flower Extract",
+      "Rosa Gallica Flower Oil",
+      "Rosa Moschata Flower Oil",
+      "Rosa Rugosa Flower Oil"
     ],
     "cas": [
       "8007-01-0",
@@ -25,6 +34,76 @@
       "283-289-8",
       "283-290-3",
       "296-213-3"
+    ],
+    "components": [
+      {
+        "name": "Rosa damascena çiçek yağ/ekstre",
+        "inci": "Rosa Damascena Flower Oil",
+        "cas": [
+          "8007-01-0"
+        ],
+        "ec": []
+      },
+      {
+        "name": "Rosa damascena çiçek yağ/ekstre",
+        "inci": "Rosa Damascena Flower Extract",
+        "cas": [
+          "90106-38-0"
+        ],
+        "ec": [
+          "290-260-3"
+        ]
+      },
+      {
+        "name": "Rosa alba çiçek yağ/ekstre",
+        "inci": "Rosa Alba Flower Oil Rosa Alba Flower Extract",
+        "cas": [
+          "93334-48-6"
+        ],
+        "ec": [
+          "297-122-1"
+        ]
+      },
+      {
+        "name": "Rosa canina çiçek yağ",
+        "inci": "Rosa Canina Flower Oil",
+        "cas": [
+          "84696-47-9"
+        ],
+        "ec": [
+          "283-652-0"
+        ]
+      },
+      {
+        "name": "Rosa centifolia yağ/ekstre",
+        "inci": "Rosa Centifolia Flower Oil Rosa Centifolia Flower Extract",
+        "cas": [
+          "84604-12-6"
+        ],
+        "ec": [
+          "283-289-8"
+        ]
+      },
+      {
+        "name": "Rosa gallica çiçek yağ",
+        "inci": "Rosa Gallica Flower Oil",
+        "cas": [
+          "84604-13-7"
+        ],
+        "ec": [
+          "283-290-3"
+        ]
+      },
+      {
+        "name": "Rosa moschata çiçek yağ; Rosa rugosa çiçek yağ",
+        "inci": "Rosa Moschata Flower Oil Rosa Rugosa Flower Oil",
+        "cas": [
+          "92347-25-6"
+        ],
+        "ec": [
+          "296-213-3"
+        ]
+      }
     ]
   },
   "scope": {
@@ -37,8 +116,8 @@
   },
   "dates": {
     "applies_from": "2024-03-05",
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "placing_prohibited_from": "2026-07-31",
+    "availability_prohibited_from": "2028-07-31"
   },
   "source": {
     "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",

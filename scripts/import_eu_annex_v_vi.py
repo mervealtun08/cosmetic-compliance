@@ -17,6 +17,7 @@ import warnings
 from pathlib import Path
 
 from rule_protection import is_protected
+from amendments import default_index, introduced_by as amendment_introduced_by
 from source_text import strip_markers
 
 try:
@@ -38,7 +39,9 @@ VERSION = "import_eu_annex_v_vi.py v0.2"
 CAS_RE = re.compile(r"\b\d{2,7}\s*-\s*\d{2}\s*-\s*\d\b")
 EC_RE = re.compile(r"\b\d{3}\s*-\s*\d{3}\s*-\s*\d\b")
 REF_RE = re.compile(r"^(\d+[a-z]?)$")
-MARKER_RE = re.compile(r"▼\s*(B|M\d+)")
+MARKER_RE = re.compile(r"▼\s*(B|M\d+|C\d+)")
+# Yalniz degisiklik isareti (ve silinmis satir cizgisi) iceren satir: "▼B", "▼M32 —————"
+MARKER_ONLY_RE = re.compile(r"^\s*(?:▼\s*(?:B|M\d+|C\d+|A\d+)\s*)+(?:—+\s*)?$")
 PERCENT_RE = re.compile(r"(\d+(?:,\d+)?)\s*%")
 FOOTNOTE_RE = re.compile(r"\(\s*\d{1,2}\s*\)")
 SUBITEM_RE = re.compile(r"(?:^|\s)\([a-z]\)", re.I)
@@ -80,10 +83,15 @@ def grid_rows(table):
     for tr in table.find_all("tr"):
         tds = tr.find_all(["td", "th"])
         texts = [clean(td.get_text(" ", strip=True)) for td in tds]
-        if len(tds) == 1 and not carry:
+        if len(tds) == 1 and (not carry or MARKER_ONLY_RE.match(texts[0])):
             m = MARKER_RE.search(texts[0])
             if m:
                 yield ("marker", m.group(1))
+            # rowspan bu isaret satirini da kapsar; tasinan hucrelerin sayacini dusur
+            for col in list(carry):
+                carry[col][0] -= 1
+                if carry[col][0] == 0:
+                    del carry[col]
             continue
         row, it = [], iter(zip(tds, texts))
         for col in range(9):
@@ -186,7 +194,7 @@ def build_rule(annex, e, amendment_names):
         applies_from, introduced_by = "2013-07-11", "Regulation (EC) No 1223/2009 (B, asıl metin)"
     else:
         applies_from = None
-        introduced_by = f"{amendment_names.get(e['marker'], 'değişiklik')} ({e['marker']})"
+        introduced_by = amendment_introduced_by(e["marker"], default_index())
 
     b_clean = re.sub(r"\s+", " ", FOOTNOTE_RE.sub("", b)).strip()
     c_clean = re.sub(r"\s+", " ", FOOTNOTE_RE.sub("", c)).strip()

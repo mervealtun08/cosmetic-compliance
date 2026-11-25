@@ -16,6 +16,24 @@
     "ec": [
       "215-181-3",
       "215-185-5"
+    ],
+    "components": [
+      {
+        "cas": [
+          "1310-58-3"
+        ],
+        "ec": [
+          "215-181-3"
+        ]
+      },
+      {
+        "cas": [
+          "1310-73-2"
+        ],
+        "ec": [
+          "215-185-5"
+        ]
+      }
     ]
   },
   "scope": {
@@ -31,7 +49,7 @@
     "label_warnings": "(a) Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children For professional use only Avoid contact with eyes Can cause blindness (c) Keep out of reach of children Avoid contact with eyes"
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2016-05-12",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -45,5 +63,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M13 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
 }

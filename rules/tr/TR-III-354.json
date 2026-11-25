@@ -7,7 +7,9 @@
   "substance": {
     "name": "Cymbopogon citratus / schoenanthus/flexuosus yağı",
     "inci": [
-      "Cymbopogon Schoenanthus Oil Cymbopogon Flexuosus Oil Cymbopogon Citratus Leaf Oil"
+      "Cymbopogon Schoenanthus Oil",
+      "Cymbopogon Flexuosus Oil",
+      "Cymbopogon Citratus Leaf Oil"
     ],
     "cas": [
       "8007-02-1",
@@ -17,6 +19,47 @@
     "ec": [
       "289-754-1",
       "295-161-9"
+    ],
+    "components": [
+      {
+        "cas": [
+          "8007-02-1"
+        ],
+        "ec": []
+      },
+      {
+        "cas": [
+          "89998-16-3"
+        ],
+        "ec": [
+          "289-754-1"
+        ]
+      },
+      {
+        "inci": "Cymbopogon Flexuosus Oil",
+        "cas": [
+          "91844-92-7"
+        ],
+        "ec": [
+          "295-161-9"
+        ]
+      },
+      {
+        "cas": [
+          "8007-02-1"
+        ],
+        "ec": [
+          "295-161-9"
+        ]
+      },
+      {
+        "cas": [
+          "91844-92-7"
+        ],
+        "ec": [
+          "295-161-9"
+        ]
+      }
     ]
   },
   "scope": {
@@ -29,8 +72,8 @@
   },
   "dates": {
     "applies_from": "2024-03-05",
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "placing_prohibited_from": "2026-07-31",
+    "availability_prohibited_from": "2028-07-31"
   },
   "source": {
     "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",

@@ -1,9 +1,9 @@
 # AB–TR Ek III karşılaştırması
 
 - AB: **370** kural  |  TR: **358** kural
-- İki tarafta da olan ve karşılaştırılan alanlarda fark bulunmayan: **349**
+- İki tarafta da olan ve karşılaştırılan alanlarda fark bulunmayan: **350**
 - Yalnızca AB'de: **15**  |  Yalnızca TR'de: **3**
-- CAS farkı: **3**  |  Sınır farkı: **0**  |  Kapsam farkı: **4**  |  Koşul sütunu farkı: **3**
+- CAS farkı: **2**  |  Sınır farkı: **0**  |  Kapsam farkı: **4**  |  Koşul sütunu farkı: **3**
 - Eklenen eu_counterpart bağlantısı: **354**
 
 Not: Koşul metinleri farklı dilde olduğu için içerik değil, sütunun dolu/boş olması karşılaştırıldı. "Fark yok" sonucu, koşul metinlerinin aynı olduğu anlamına gelmez.
@@ -42,7 +42,6 @@ Not: Koşul metinleri farklı dilde olduğu için içerik değil, sütunun dolu/
 |---|---|---|---|
 | 24 | 1949-15-1, 4468-02-4, 546-46-3, 557-34-6, 5970-45-6, 7446-19-7, 7446-20-0, 7646-85-7, 7733-02-0 | - | Water-soluble zinc salts with the exception of zinc 4- hydro… |
 | 157 | 23726-92-3 | 23726-92-2 | 1-(2,6,6-trimethyl-2- cyclohexen-1-yl)-2-buten-1-one   1-(2,… |
-| 306 | 61789-57-9 | - | Peanut oil, extracts and derivatives |
 
 ## Sınır farkları (iki tarafta da sayıya çevrilmiş olanlar)
 

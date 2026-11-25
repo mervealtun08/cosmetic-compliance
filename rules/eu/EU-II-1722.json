@@ -14,6 +14,24 @@
     "ec": [
       "603-921-1",
       "682-791-8"
+    ],
+    "components": [
+      {
+        "cas": [
+          "135410-20-7"
+        ],
+        "ec": [
+          "603-921-1"
+        ]
+      },
+      {
+        "cas": [
+          "160430-64-8"
+        ],
+        "ec": [
+          "682-791-8"
+        ]
+      }
     ]
   },
   "scope": {
@@ -22,7 +40,7 @@
     ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2023-12-01",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -36,5 +54,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M48 (sources/eu_amendment_dates.json)."
 }

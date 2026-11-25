@@ -7,7 +7,9 @@
   "substance": {
     "name": "m-Aminofenol ve tuzları",
     "inci": [
-      "m-Aminophenol m-Aminophenol HCl m-Aminophenol sulfate"
+      "m-Aminophenol",
+      "m-Aminophenol HCl",
+      "m-Aminophenol sulfate"
     ],
     "cas": [
       "591-27-5",

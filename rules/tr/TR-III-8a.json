@@ -18,6 +18,35 @@
       "203-404-7",
       "210-834-9",
       "240-357-1"
+    ],
+    "components": [
+      {
+        "inci": "p-Phenylene- diamine",
+        "cas": [
+          "106-50-3"
+        ],
+        "ec": [
+          "203-404-7"
+        ]
+      },
+      {
+        "inci": "p-Phenylene- diamine HCl",
+        "cas": [
+          "624-18-0"
+        ],
+        "ec": [
+          "210-834-9"
+        ]
+      },
+      {
+        "inci": "p-Phenylene- diamine Sulphate",
+        "cas": [
+          "16245-77-5"
+        ],
+        "ec": [
+          "240-357-1"
+        ]
+      }
     ]
   },
   "scope": {

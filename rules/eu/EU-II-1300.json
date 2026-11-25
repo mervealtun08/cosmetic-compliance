@@ -16,7 +16,25 @@
       "289-276-3"
     ],
     "is_group": true,
-    "matching": "manual_review"
+    "matching": "manual_review",
+    "components": [
+      {
+        "cas": [
+          "2475-46-9"
+        ],
+        "ec": [
+          "219-604-2"
+        ]
+      },
+      {
+        "cas": [
+          "86722-66-9"
+        ],
+        "ec": [
+          "289-276-3"
+        ]
+      }
+    ]
   },
   "scope": {
     "product_types": [

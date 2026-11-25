@@ -7,7 +7,9 @@
   "substance": {
     "name": "Liquidambar orientalis oil and extract (styrax)",
     "inci": [
-      "Liquidambar Orientalis Resin Extract; Liquidambar Orientalis Balsam Extract; Liquidambar Orientalis Balsam Oil"
+      "Liquidambar Orientalis Resin Extract",
+      "Liquidambar Orientalis Balsam Extract",
+      "Liquidambar Orientalis Balsam Oil"
     ],
     "cas": [
       "94891-27-7"
@@ -33,7 +35,7 @@
     "max_concentration": "0,6 %"
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2013-07-11",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -47,5 +49,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json)."
 }

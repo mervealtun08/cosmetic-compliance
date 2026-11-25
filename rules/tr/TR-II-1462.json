@@ -25,6 +25,83 @@
       "235-033-1",
       "235-379-3",
       "234-828-0"
+    ],
+    "components": [
+      {
+        "name": "Nikel borür (NiB)",
+        "cas": [
+          "12007-00-0"
+        ],
+        "ec": [
+          "234-493-0"
+        ]
+      },
+      {
+        "name": "Dinikel borür",
+        "cas": [
+          "12007-01-1"
+        ],
+        "ec": [
+          "234-494-6"
+        ]
+      },
+      {
+        "name": "Trinikel borür",
+        "cas": [
+          "12007-02-2"
+        ],
+        "ec": [
+          "234-495-1"
+        ]
+      },
+      {
+        "name": "Nikel borür",
+        "cas": [],
+        "ec": [
+          "235-723-2"
+        ]
+      },
+      {
+        "name": "Nikel borür (NiB) Dinikel borür Trinikel borür Nikel borür Dinikel silisit Nikel disilisit Dinikel fosfit Nikel boron fosfit",
+        "cas": [
+          "12619-90-8"
+        ],
+        "ec": [
+          "235-033-1"
+        ]
+      },
+      {
+        "name": "Nikel borür (NiB) Dinikel borür Trinikel borür Nikel borür Dinikel silisit Nikel disilisit Dinikel fosfit Nikel boron fosfit",
+        "cas": [
+          "12059-14-2"
+        ],
+        "ec": [
+          "235-379-3"
+        ]
+      },
+      {
+        "name": "Nikel borür (NiB) Dinikel borür Trinikel borür Nikel borür Dinikel silisit Nikel disilisit Dinikel fosfit Nikel boron fosfit",
+        "cas": [
+          "12201-89-7"
+        ],
+        "ec": [
+          "234-828-0"
+        ]
+      },
+      {
+        "name": "Dinikel fosfit",
+        "cas": [
+          "12035-64-2"
+        ],
+        "ec": []
+      },
+      {
+        "name": "Nikel boron fosfit",
+        "cas": [
+          "65229-23-4"
+        ],
+        "ec": []
+      }
     ]
   },
   "scope": {

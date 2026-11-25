@@ -7,7 +7,10 @@
   "substance": {
     "name": "Eugenia caryophyllus oil",
     "inci": [
-      "Eugenia Caryophyllus Leaf Oil Eugenia Caryophyllus Flower Oil Eugenia Caryophyllus Stem oil Eugenia Caryophyllus Bud oil"
+      "Eugenia Caryophyllus Leaf Oil",
+      "Eugenia Caryophyllus Flower Oil",
+      "Eugenia Caryophyllus Stem oil",
+      "Eugenia Caryophyllus Bud oil"
     ],
     "cas": [
       "8000-34-8",
@@ -17,6 +20,57 @@
     "ec": [
       "616-772-2",
       "284-638-7"
+    ],
+    "components": [
+      {
+        "cas": [
+          "8000-34-8"
+        ],
+        "ec": [
+          "616-772-2"
+        ]
+      },
+      {
+        "cas": [
+          "8015-97-2"
+        ],
+        "ec": []
+      },
+      {
+        "cas": [
+          "84961-50-2"
+        ],
+        "ec": [
+          "284-638-7"
+        ]
+      },
+      {
+        "inci": "Eugenia Caryophyllus Flower Oil",
+        "cas": [
+          "84961-50-2"
+        ],
+        "ec": [
+          "284-638-7"
+        ]
+      },
+      {
+        "inci": "Eugenia Caryophyllus Stem oil",
+        "cas": [
+          "84961-50-2"
+        ],
+        "ec": [
+          "284-638-7"
+        ]
+      },
+      {
+        "inci": "Eugenia Caryophyllus Bud oil",
+        "cas": [
+          "84961-50-2"
+        ],
+        "ec": [
+          "284-638-7"
+        ]
+      }
     ]
   },
   "scope": {
@@ -28,9 +82,9 @@
     "other": "The presence of the substance or substances shall be indicated as ‘Eugenia Caryophyllus Oil’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
   },
   "dates": {
-    "applies_from": null,
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "applies_from": "2023-08-16",
+    "placing_prohibited_from": "2026-08-01",
+    "availability_prohibited_from": "2028-08-01"
   },
   "source": {
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
@@ -42,5 +96,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M49; dipnot (40) (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul var (h)."
 }

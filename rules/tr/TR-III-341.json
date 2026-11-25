@@ -18,6 +18,32 @@
       "234-262-4",
       "204-102-8",
       "201-027-2"
+    ],
+    "components": [
+      {
+        "cas": [
+          "11031-45-1"
+        ],
+        "ec": [
+          "234-262-4"
+        ]
+      },
+      {
+        "cas": [
+          "115-71-9"
+        ],
+        "ec": [
+          "204-102-8"
+        ]
+      },
+      {
+        "cas": [
+          "77-42-9"
+        ],
+        "ec": [
+          "201-027-2"
+        ]
+      }
     ]
   },
   "scope": {
@@ -30,8 +56,8 @@
   },
   "dates": {
     "applies_from": "2024-03-05",
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "placing_prohibited_from": "2026-07-31",
+    "availability_prohibited_from": "2028-07-31"
   },
   "source": {
     "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
