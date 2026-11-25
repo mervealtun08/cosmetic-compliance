@@ -32,6 +32,26 @@
     "max_concentration": "%0,6 (asit olarak)",
     "other": "Aerosol dağıtıcılarda (spreylerde) kullanılmamalıdır."
   },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.6,
+      "basis": "as_acid",
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "%0,6 (asit olarak)"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "no_aerosol_spray",
+      "source_text": "Aerosol dağıtıcılarda (spreylerde) kullanılmamalıdır"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

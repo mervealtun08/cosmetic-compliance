@@ -27,6 +27,70 @@
     "other": "(a) As from 3 September 2017, after mixing under oxidative conditions the maximum concentration applied to hair must not exceed 1,0 % For (a) and (b), as from 3 September 2017: — Do not use with nitrosating agents — Maximum nitrosamine content: 50 μg/kg — Keep in nitrite-free containers",
     "label_warnings": "(a) As from 3 March 2018, to be printed on the label: The mixing ratio. ‘ Hair colourants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past’."
   },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 1.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Hair dye substance in non-oxidative hair dye products",
+      "source_text": "As from 3 September 2017: 1,5 %"
+    },
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 1.0,
+      "basis": "as_is",
+      "concentration_in": "after_mixing_oxidative",
+      "subpart": "a",
+      "product_text": "Hair dye substance in oxidative hair dye products",
+      "source_text": "As from 3 September 2017, after mixing under oxidative conditions the maximum concentration applied to hair must not exceed 1,0 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "no_nitrosating_agents",
+      "subparts": [
+        "a",
+        "b"
+      ],
+      "source_text": "Do not use with nitrosating agents"
+    },
+    {
+      "type": "nitrite_free_container",
+      "subparts": [
+        "a",
+        "b"
+      ],
+      "source_text": "Keep in nitrite-free containers"
+    },
+    {
+      "type": "max_nitrosamine_content",
+      "value": 50.0,
+      "unit": "μg/kg",
+      "subparts": [
+        "a",
+        "b"
+      ],
+      "source_text": "Maximum nitrosamine content: 50 μg/kg"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a"
+      ],
+      "text": "As from 3 March 2018, to be printed on the label: The mixing ratio. ‘ Hair colourants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past’.",
+      "source_text": "As from 3 March 2018, to be printed on the label: The mixing ratio. ‘ Hair colourants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past’."
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "partial",
+    "label_warnings": "complete",
+    "unparsed": [
+      "h: (a,b) as from 3 September 2017: — — —"
+    ]
+  },
   "dates": {
     "applies_from": "2017-03-03",
     "placing_prohibited_from": null,

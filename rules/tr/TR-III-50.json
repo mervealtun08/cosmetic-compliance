@@ -26,6 +26,26 @@
     "other": "Alüminyum atom sayılarının zirkonyum atom sayılarına oranı 2 ile 10 arasında olmalıdır (Al+Zr) atom sayılarının klorür atom sayılarına oranı 0,9 ile 2,1 arasında olmalıdır. 3. Aerosol dağıtıcılarda (spreylerde) kullanılmamalıdır.",
     "label_warnings": "Tahriş olmuş veya hasarlı cilde uygulamayınız."
   },
+  "requirements": [
+    {
+      "type": "no_aerosol_spray",
+      "source_text": "Aerosol dağıtıcılarda (spreylerde) kullanılmamalıdır"
+    },
+    {
+      "type": "label_warning",
+      "text": "Tahriş olmuş veya hasarlı cilde uygulamayınız.",
+      "source_text": "Tahriş olmuş veya hasarlı cilde uygulamayınız."
+    }
+  ],
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "partial",
+    "label_warnings": "complete",
+    "unparsed": [
+      "g: %20 (susuz alüminyum zirkonyum klorür hidroksit olarak) % 5,4 (zirkonyum olarak)",
+      "h: Alüminyum atom sayılarının zirkonyum atom sayılarına oranı 2 ile 10 arasında olmalıdır (Al+Zr) atom sayılarının klorür atom sayılarına oranı 0,9 ile 2,1 arasında olmalıdır. 3"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

@@ -32,6 +32,26 @@
     "max_concentration": "0,6 % (as acid)",
     "other": "Not to be used in aerosol dispensers (sprays)"
   },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.6,
+      "basis": "as_acid",
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "0,6 % (as acid)"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "no_aerosol_spray",
+      "source_text": "Not to be used in aerosol dispensers (sprays)"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,

@@ -26,6 +26,34 @@
     "max_concentration": "%1,5",
     "other": "Saflık Kriterleri: 3,3',4,4'- Tetrakloroazobenzen ≤ 1 ppm 3,3',4,4'- Tetrakloroazoksi benzen ≤ 1 ppm Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır."
   },
+  "limits": [
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 1.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Durulanan ürünler",
+      "source_text": "%1,5"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "purpose_not_preservative",
+      "source_text": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır"
+    },
+    {
+      "type": "purpose_apparent_from_presentation",
+      "source_text": "Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "partial",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: Saflık Kriterleri: 3,3',4,4'- Tetrakloroazobenzen ≤ 1 ppm 3,3',4,4'- Tetrakloroazoksi benzen ≤ 1 ppm"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

@@ -32,6 +32,24 @@
     "max_concentration": "Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 2,5 Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 1,0 Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 0,5",
     "other": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır."
   },
+  "requirements": [
+    {
+      "type": "purpose_not_preservative",
+      "source_text": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır"
+    },
+    {
+      "type": "purpose_apparent_from_presentation",
+      "source_text": "Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır"
+    }
+  ],
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 2,5 Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 1,0 Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 0,5"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

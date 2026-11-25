@@ -24,6 +24,19 @@
   "raw_columns": {
     "other": "Level of free allyl alcohol in the ester shall be less than 0,1 %"
   },
+  "requirements": [
+    {
+      "type": "max_free_allyl_alcohol_in_ester",
+      "value": 0.1,
+      "unit": "%",
+      "source_text": "Level of free allyl alcohol in the ester shall be less than 0,1 %"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,

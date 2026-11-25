@@ -26,6 +26,25 @@
     "max_concentration": "%0,2",
     "other": "Sekonder ve/veya tersiyer aminlerle ya da nitrozamin oluşturabilecek diğer maddelerle kullanılmamalıdır."
   },
+  "limits": [
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 0.2,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Korozyon önleyici",
+      "source_text": "%0,2"
+    }
+  ],
+  "structuring": {
+    "limits": "partial",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: Sekonder ve/veya tersiyer aminlerle ya da nitrozamin oluşturabilecek diğer maddelerle kullanılmamalıdır",
+      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

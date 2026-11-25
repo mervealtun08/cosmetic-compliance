@@ -29,6 +29,15 @@
     "max_concentration": "% 0,2 (% 0,0024 gümüşe denk gelen)",
     "other": "Ağız bakım ürünleri ve göz ürünlerinde kullanılmamalıdır."
   },
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: % 0,2 (% 0,0024 gümüşe denk gelen)",
+      "h: Ağız bakım ürünleri ve göz ürünlerinde kullanılmamalıdır"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

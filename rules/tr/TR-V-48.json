@@ -29,6 +29,30 @@
     "other": "Aerosollerde (spreylerde) kullanılmamalıdır.",
     "label_warnings": "Glutaral ( 9) içerir."
   },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "% 0,1"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "Glutaral ( 9) içerir.",
+      "source_text": "Glutaral ( 9) içerir."
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "none",
+    "label_warnings": "complete",
+    "unparsed": [
+      "h: Aerosollerde (spreylerde) kullanılmamalıdır"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

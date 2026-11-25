@@ -24,6 +24,14 @@
     "product_type_body_parts": "Not to be used in products applied on mucous membranes",
     "other": "Purity criteria: aniline ≤ 0,2 % 2-naphtol ≤ 0,2 % 4-aminoazobenzene ≤ 0,1 % 1-(phenylazo)-2-naphtol ≤ 3 % 1-[2-(phenylazo)phenylazo]-2-napthalenol ≤ 2 %"
   },
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: Purity criteria: aniline ≤ 0,2 % 2-naphtol ≤ 0,2 % 4-aminoazobenzene ≤ 0,1 % 1-(phenylazo)-2-naphtol ≤ 3 % 1-[2-(phenylazo)phenylazo]-2-napthalenol ≤ 2 %"
+    ]
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,

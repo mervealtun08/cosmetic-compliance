@@ -27,6 +27,14 @@
   "raw_columns": {
     "other": "Nihai kullanıcının akciğerlerinin solunum yoluyla maruziyetine yol açabilecek uygulamalarda kullanılmamalıdır."
   },
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: Nihai kullanıcının akciğerlerinin solunum yoluyla maruziyetine yol açabilecek uygulamalarda kullanılmamalıdır"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

@@ -128,6 +128,35 @@
     "max_concentration": "(b) 0,02 %",
     "other": "(a) (b) The presence of the substance or substances shall be indicated as ‘Rose Ketones’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
   },
+  "limits": [
+    {
+      "applies_to": "other_products",
+      "max_percent": 0.02,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Other products",
+      "source_text": "0,02 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "ingredient_list_declaration",
+      "declared_as": "Rose Ketones",
+      "leave_on_above_percent": 0.001,
+      "rinse_off_above_percent": 0.01,
+      "subparts": [
+        "a",
+        "b"
+      ],
+      "source_text": "The presence of the substance or substances shall be indicated as ‘Rose Ketones’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2023-08-16",
     "placing_prohibited_from": "2026-08-01",

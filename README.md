@@ -22,11 +22,22 @@ py scripts/compare_annexes.py III IV V VI
 # 3. Zenginleştirme (yalnız kendi alanlarını yazar; tekrar çalıştırılınca sonuç değişmez)
 py scripts/enrich_components.py     # substance.components, birleşik INCI'nin bölünmesi
 py scripts/enrich_dates.py          # dates (AB: sources/eu_amendment_dates.json; TR: Word dipnotları)
+py scripts/enrich_conditions.py     # Ek III–VI: limits (alt bentli), requirements (koşul + etiket), structuring
 
 # 4. Doğrulama ve testler (hata 0 olmadan commit yapılmaz)
 py scripts/validate_rules.py
 py -m unittest discover -s tests
 ```
+
+Eklerin ön açıklamaları (ürün sınıfı tanımları, nano kuralı, Ek IV tuz/lak, Ek V tuz/ester ve formaldehit etiketi)
+kaynaktan birebir `definitions/preamble.json` dosyasına çıkarılır:
+
+```
+py scripts/build_preamble.py
+```
+
+Bir kuralın `structuring` alanı, koşul sütunlarının ne kadarının yapılandırıldığını söyler. `partial` veya `none`
+ise `structuring.unparsed` içindeki parçalar yalnız `raw_columns`'ta durur ve elle kontrol gerektirir.
 
 AB değişiklik tüzüklerinin metinleri bir kez indirilir ve tarih tablosu onlardan üretilir:
 

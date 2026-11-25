@@ -28,6 +28,22 @@
     "product_type_body_parts": "Rinse-off products",
     "max_concentration": "0,0015 % (of a mixture in the ratio 3:1 of 5-chloro-2-methylisothiazol 3(2H)-one and 2-methylisothiazol-3 (2H)-one)"
   },
+  "limits": [
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 0.0015,
+      "basis": "as_equivalent",
+      "equivalent_to": "a mixture in the ratio 3:1 of 5-chloro-2-methylisothiazol 3(2H)-one and 2-methylisothiazol-3 (2H)-one",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Rinse-off products",
+      "source_text": "0,0015 % (of a mixture in the ratio 3:1 of 5-chloro-2-methylisothiazol 3(2H)-one and 2-methylisothiazol-3 (2H)-one)"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2015-07-16",
     "placing_prohibited_from": "2015-07-16",

@@ -24,6 +24,27 @@
   "raw_columns": {
     "other": "For purposes other than inhibiting the development of microorganisms in the product. This purpose has to be apparent from the presentation of the product. The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
   },
+  "requirements": [
+    {
+      "type": "ingredient_list_declaration",
+      "leave_on_above_percent": 0.001,
+      "rinse_off_above_percent": 0.01,
+      "source_text": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+    },
+    {
+      "type": "purpose_not_preservative",
+      "source_text": "For purposes other than inhibiting the development of microorganisms in the product"
+    },
+    {
+      "type": "purpose_apparent_from_presentation",
+      "source_text": "This purpose has to be apparent from the presentation of the product"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2023-08-16",
     "placing_prohibited_from": "2026-08-01",

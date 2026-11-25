@@ -100,6 +100,22 @@
     "other": "Üç yaşın altındaki çocukların bez bölgesine uygulanmak üzere tasarlanmış durulanmayan ürünlerde kullanılmamalıdır.",
     "label_warnings": "Üç yaşından küçük çocuklar için tasarlanmış durulanmayan ürünler için: “Bebek bezi bölgesinde kullanılmamalıdır.”"
   },
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "Üç yaşından küçük çocuklar için tasarlanmış durulanmayan ürünler için: “Bebek bezi bölgesinde kullanılmamalıdır.”",
+      "source_text": "Üç yaşından küçük çocuklar için tasarlanmış durulanmayan ürünler için: “Bebek bezi bölgesinde kullanılmamalıdır.”"
+    }
+  ],
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "none",
+    "label_warnings": "complete",
+    "unparsed": [
+      "g: Tek başına konsantrasyonları toplamı için % 0, 14 (asit olarak). Butil ve propilparabenin ve tuzlarının tek tek konsantrasyonları nın toplamı % 0,14’ü geçmeyecek şekilde, 12 ve 12a numaralı satırlarda belirtilen madde karışımları için % 0,8 (asit olarak)",
+      "h: Üç yaşın altındaki çocukların bez bölgesine uygulanmak üzere tasarlanmış durulanmayan ürünlerde kullanılmamalıdır"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

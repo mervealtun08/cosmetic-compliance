@@ -97,6 +97,41 @@
     "other": "Bitmiş üründe C14 veya daha az uzunlukta alkil zinciri olan benzalkonyum klorür, bromür ve sakkarinat konsantrasyonları % 0,1’i geçmemelidir (benzalkonyum klorür olarak) Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır.",
     "label_warnings": "Gözle temasından kaçınınız."
   },
+  "limits": [
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 3.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "benzalkonyum klorür",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Durulanan saç (kafa) ürünleri",
+      "source_text": "%3 (benzalkonyum klorür olarak)"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "purpose_not_preservative",
+      "source_text": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır"
+    },
+    {
+      "type": "purpose_apparent_from_presentation",
+      "source_text": "Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır"
+    },
+    {
+      "type": "label_warning",
+      "text": "Gözle temasından kaçınınız.",
+      "source_text": "Gözle temasından kaçınınız."
+    }
+  ],
+  "structuring": {
+    "limits": "partial",
+    "other_conditions": "partial",
+    "label_warnings": "complete",
+    "unparsed": [
+      "h: Bitmiş üründe C14 veya daha az uzunlukta alkil zinciri olan benzalkonyum klorür, bromür ve sakkarinat konsantrasyonları % 0,1’i geçmemelidir (benzalkonyum klorür olarak)",
+      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

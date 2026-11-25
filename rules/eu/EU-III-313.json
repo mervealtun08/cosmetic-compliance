@@ -26,6 +26,22 @@
     "other": "Professional use only",
     "label_warnings": "For professional use only Can cause an allergic reaction"
   },
+  "requirements": [
+    {
+      "type": "professional_use_only",
+      "source_text": "Professional use only"
+    },
+    {
+      "type": "label_warning",
+      "text": "For professional use only Can cause an allergic reaction",
+      "source_text": "For professional use only Can cause an allergic reaction"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
+  },
   "dates": {
     "applies_from": "2020-12-03",
     "placing_prohibited_from": "2021-06-03",

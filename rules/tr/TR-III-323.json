@@ -30,6 +30,45 @@
     "max_concentration": "(a) %0,1 (b) %0,2",
     "other": "(a) için: Güneşten koruyucu ürünlerde ve doğal veya yapay UV ışığına maruz kalmak üzere pazarlanan ürünlerde kullanılmamalıdır. (a) ve (b) için: - Nitroza edici madde/maddelerle kullanmayınız. -Maksimum nitrözamin içeriği: 50 μg / kg -Nitrit içermeyen kaplarda saklanmalıdır."
   },
+  "limits": [
+    {
+      "applies_to": "leave_on_products",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Durulanmayan ürünler",
+      "source_text": "%0,1"
+    },
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 0.2,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Durulanan ürünler",
+      "source_text": "%0,2"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "no_nitrosating_agents",
+      "subparts": [
+        "a",
+        "b"
+      ],
+      "source_text": "Nitroza edici madde/maddelerle kullanmayınız"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "partial",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: (a) Güneşten koruyucu ürünlerde ve doğal veya yapay UV ışığına maruz kalmak üzere pazarlanan ürünlerde kullanılmamalıdır",
+      "h: (a,b) - . -Maksimum nitrözamin içeriği: 50 μg / kg -Nitrit içermeyen kaplarda saklanmalıdır"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": "2022-08-21",

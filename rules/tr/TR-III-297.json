@@ -31,6 +31,46 @@
     "max_concentration": "%7 %5 (c) %10 (d) % 2,6 (e)% 2,6",
     "other": "(a) dan (e) ye: Etoksidiglikol içindeki Etilen glikol safsızlık seviyesi ≤ %0,1 olmalıdır. Göz ve ağız ürünlerinde kullanılmamalıdır."
   },
+  "limits": [
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 10.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "Saç boyası ürünleri hariç durulanan ürünler",
+      "source_text": "%10"
+    },
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 2.6,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "d",
+      "product_text": "Sprey olmayan diğer kozmetik ürünler",
+      "source_text": "% 2,6"
+    },
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 2.6,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "e",
+      "product_text": "Aşağıdki sprey ürünler: Saf kokular , saç spreyleri, ter önleyici etkili ürünler ve deodorantlar",
+      "source_text": "% 2,6"
+    }
+  ],
+  "structuring": {
+    "limits": "partial",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: %7 %5",
+      "h: (a) dan",
+      "h: (e) ye: Etoksidiglikol içindeki Etilen glikol safsızlık seviyesi ≤ %0,1 olmalıdır. Göz ve ağız ürünlerinde kullanılmamalıdır",
+      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

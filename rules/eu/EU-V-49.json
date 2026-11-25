@@ -29,6 +29,23 @@
     "max_concentration": "0,3 %",
     "other": "Not to be used in oral products and in products applied on mucous membranes"
   },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.3,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "0,3 %"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: Not to be used in oral products and in products applied on mucous membranes"
+    ]
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,

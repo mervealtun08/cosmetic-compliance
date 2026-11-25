@@ -29,6 +29,26 @@
     "max_concentration": "(a) 5,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride and steartrimonium chloride set out in entry 286. (b) 3,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride and steartrimonium chloride set out in entry 286. (c) 3,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride and steartrimonium chloride set out in entry 286.",
     "other": "For purposes other than inhibiting the development of micro-organisms in the product. The purpose has to be apparent from the presentation of the product."
   },
+  "requirements": [
+    {
+      "type": "purpose_not_preservative",
+      "source_text": "For purposes other than inhibiting the development of micro-organisms in the product"
+    },
+    {
+      "type": "purpose_apparent_from_presentation",
+      "source_text": "The purpose has to be apparent from the presentation of the product"
+    }
+  ],
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: (a) 5,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride and steartrimonium chloride set out in entry 286.",
+      "g: (b) 3,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride and steartrimonium chloride set out in entry 286.",
+      "g: (c) 3,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride and steartrimonium chloride set out in entry 286."
+    ]
+  },
   "dates": {
     "applies_from": "2014-08-29",
     "placing_prohibited_from": null,

@@ -26,6 +26,27 @@
     "max_concentration": "% 0,1",
     "other": "Nitrözamin oluşumundan kaçınılmalıdır."
   },
+  "limits": [
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Durulanan ürünler",
+      "source_text": "% 0,1"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "avoid_nitrosamine_formation",
+      "source_text": "Nitrözamin oluşumundan kaçınılmalıdır"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

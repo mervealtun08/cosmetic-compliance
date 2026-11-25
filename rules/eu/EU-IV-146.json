@@ -23,6 +23,14 @@
   "raw_columns": {
     "other": "Purity criteria as set out in Commission Directive 95/45/EC (E 150a-d)"
   },
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: Purity criteria as set out in Commission Directive 95/45/EC (E 150a-"
+    ]
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,

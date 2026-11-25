@@ -46,6 +46,25 @@
     "other": "Yalnızca profesyonel kullanım",
     "label_warnings": "Yalnızca profesyonel kullanım için Alerjik reaksiyona sebep olabilir"
   },
+  "requirements": [
+    {
+      "type": "professional_use_only",
+      "source_text": "profesyonel kullanım"
+    },
+    {
+      "type": "label_warning",
+      "text": "Yalnızca profesyonel kullanım için Alerjik reaksiyona sebep olabilir",
+      "source_text": "Yalnızca profesyonel kullanım için Alerjik reaksiyona sebep olabilir"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "partial",
+    "label_warnings": "complete",
+    "unparsed": [
+      "h: Yalnızca"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

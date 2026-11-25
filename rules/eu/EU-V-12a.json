@@ -92,6 +92,27 @@
       "all"
     ]
   },
+  "raw_columns": {
+    "max_concentration": "0,14 % (as acid) for the sum of the individual concentrations 0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0,14 %",
+    "other": "Not to be used in leave-on products designed for application on the nappy area of children under three years of age.",
+    "label_warnings": "For leave-on products designed for children under three years of age: ‘Do not use on the nappy area’"
+  },
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "For leave-on products designed for children under three years of age: ‘Do not use on the nappy area’",
+      "source_text": "For leave-on products designed for children under three years of age: ‘Do not use on the nappy area’"
+    }
+  ],
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "none",
+    "label_warnings": "complete",
+    "unparsed": [
+      "g: 0,14 % (as acid) for the sum of the individual concentrations 0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0,14 %",
+      "h: Not to be used in leave-on products designed for application on the nappy area of children under three years of age"
+    ]
+  },
   "warnings": [
     {
       "text": "Do not use on the nappy area",
@@ -101,11 +122,6 @@
   "unrepresentable_conditions": [
     "Not to be used in leave-on products designed for application on the nappy area of children under three years of age."
   ],
-  "raw_columns": {
-    "max_concentration": "0,14 % (as acid) for the sum of the individual concentrations 0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0,14 %",
-    "other": "Not to be used in leave-on products designed for application on the nappy area of children under three years of age.",
-    "label_warnings": "For leave-on products designed for children under three years of age: ‘Do not use on the nappy area’"
-  },
   "dates": {
     "applies_from": "2015-04-16",
     "placing_prohibited_from": "2015-04-16",

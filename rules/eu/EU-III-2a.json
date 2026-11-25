@@ -29,6 +29,116 @@
     "other": "(a) (i) General use ready for use pH 7 to 9,5 (ii) Professional use ready for use pH 7 to 9,5 (b) ready for use pH 7 to 12,7 (c) ready for use pH 7 to 9,5 (d) For professional use ready for use pH 7 to 9,5",
     "label_warnings": "Conditions of use: (a) (b) (c) (d) Avoid contact with eyes Rinse eyes immediately if product comes into contact with them. (a) (c) (d) Wear suitable gloves Warnings to be printed on the label: (a)(i) (b) (c) Contains thioglycolate Follow the instructions Keep out of reach of children (a)(ii) (d) For professional use only Contains thioglycolate Follow the instructions"
   },
+  "limits": [
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 5.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Depilatories",
+      "source_text": "5 %"
+    },
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 2.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "Other hair rinse-off products",
+      "source_text": "2 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "ph_range",
+      "value": 7.0,
+      "value_max": 12.7,
+      "subparts": [
+        "b"
+      ],
+      "source_text": "ready for use pH 7 to 12,7"
+    },
+    {
+      "type": "ph_range",
+      "value": 7.0,
+      "value_max": 9.5,
+      "subparts": [
+        "c"
+      ],
+      "source_text": "ready for use pH 7 to 9,5"
+    },
+    {
+      "type": "ph_range",
+      "value": 7.0,
+      "value_max": 9.5,
+      "subparts": [
+        "d"
+      ],
+      "source_text": "ready for use pH 7 to 9,5"
+    },
+    {
+      "type": "professional_use_only",
+      "subparts": [
+        "d"
+      ],
+      "source_text": "For professional use"
+    },
+    {
+      "type": "label_warning",
+      "text": "Conditions of use",
+      "source_text": "Conditions of use"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "text": "Avoid contact with eyes Rinse eyes immediately if product comes into contact with them.",
+      "source_text": "Avoid contact with eyes Rinse eyes immediately if product comes into contact with them."
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a",
+        "c",
+        "d"
+      ],
+      "text": "Wear suitable gloves Warnings to be printed on the label:",
+      "source_text": "Wear suitable gloves Warnings to be printed on the label:"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "b",
+        "c"
+      ],
+      "text": "Contains thioglycolate Follow the instructions Keep out of reach of children",
+      "source_text": "Contains thioglycolate Follow the instructions Keep out of reach of children"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "d"
+      ],
+      "text": "For professional use only Contains thioglycolate Follow the instructions",
+      "source_text": "For professional use only Contains thioglycolate Follow the instructions"
+    }
+  ],
+  "structuring": {
+    "limits": "partial",
+    "other_conditions": "partial",
+    "label_warnings": "complete",
+    "unparsed": [
+      "g: (a) (i) 8 % (ii) 11 %",
+      "g: (d) 11 % The abovementioned percentages are calculated as thioglycolic acid",
+      "h: (a) (i) General use ready for use pH 7 to 9,5 (ii) Professional use ready for use pH 7 to 9,5",
+      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
+    ]
+  },
   "dates": {
     "applies_from": "2015-08-10",
     "placing_prohibited_from": null,

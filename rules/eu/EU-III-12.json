@@ -30,6 +30,65 @@
     "other": "(e) To be only sold to dental practitioners. For each cycle of use, first use by dental practitioners as defined under Directive 2005/36/EC of the European Parliament and of the Council ( 14 ) or under their direct supervision if an equivalent level of safety is ensured. Afterwards to be provided to the consumer to complete the cycle of use. Not to be used on a person under 18 years of age. (f) For professional use only",
     "label_warnings": "(a) (f) Wear suitable gloves (a) (b) (c) (e) Contains hydrogen peroxide Avoid contact with eyes Rinse immediately if product comes into contact with them. (e) Concentration of H 2 O 2 present or released indicated in percentage. Not to be used on a person under 18 years of age. To be only sold to dental practitioners. For each cycle of use, the first use to be only done by dental practitioners or under their direct supervision if an equivalent level of safety is ensured. Afterwards to be provided to the consumer to complete the cycle of use. f) To be printed on the label: ‘For professional use only. Avoid contact with eyes. Rinse eyes immediately if product comes into contact with them. Contains hydrogen peroxide’"
   },
+  "requirements": [
+    {
+      "type": "professional_use_only",
+      "subparts": [
+        "f"
+      ],
+      "source_text": "For professional use only"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a",
+        "f"
+      ],
+      "text": "Wear suitable gloves",
+      "source_text": "Wear suitable gloves"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a",
+        "b",
+        "c",
+        "e"
+      ],
+      "text": "Contains hydrogen peroxide Avoid contact with eyes Rinse immediately if product comes into contact with them.",
+      "source_text": "Contains hydrogen peroxide Avoid contact with eyes Rinse immediately if product comes into contact with them."
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "e"
+      ],
+      "text": "Concentration of H 2 O 2 present or released indicated in percentage. Not to be used on a person under 18 years of age. To be only sold to dental practitioners. For each cycle of use, the first use to be only done by dental practitioners or under their direct supervision if an equivalent level of safety is ensured. Afterwards to be provided to the consumer to complete the cycle of use.",
+      "source_text": "Concentration of H 2 O 2 present or released indicated in percentage. Not to be used on a person under 18 years of age. To be only sold to dental practitioners. For each cycle of use, the first use to be only done by dental practitioners or under their direct supervision if an equivalent level of safety is ensured. Afterwards to be provided to the consumer to complete the cycle of use."
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "f"
+      ],
+      "text": "To be printed on the label: ‘For professional use only. Avoid contact with eyes. Rinse eyes immediately if product comes into contact with them. Contains hydrogen peroxide’",
+      "source_text": "To be printed on the label: ‘For professional use only. Avoid contact with eyes. Rinse eyes immediately if product comes into contact with them. Contains hydrogen peroxide’"
+    }
+  ],
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "partial",
+    "label_warnings": "complete",
+    "unparsed": [
+      "g: (a) 12 % of H 2 O 2 (40 volumes), present or released",
+      "g: (b) 4 % of H 2 O 2 , present or released",
+      "g: (c) 2 % of H 2 O 2 , present or released",
+      "g: (d) ≤ 0,1 % of H 2 O 2 , present or released",
+      "g: (e) > 0,1 % ≤ 6 % of H 2 O 2 , present or released",
+      "g: (f) 2 % of H 2 O 2 , present or released",
+      "h: (e) To be only sold to dental practitioners. For each cycle of use, first use by dental practitioners as defined under Directive 2005/36/EC of the European Parliament and of the Council ( 14 ) or under their direct supervision if an equivalent level of safety is ensured. Afterwards to be provided to the consumer to complete the cycle of use. Not to be used on a person under 18 years of age"
+    ]
+  },
   "dates": {
     "applies_from": "2019-06-12",
     "placing_prohibited_from": null,

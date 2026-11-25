@@ -22,6 +22,17 @@
   "raw_columns": {
     "other": "E 160a(*)"
   },
+  "requirements": [
+    {
+      "type": "purity_criteria_reference",
+      "source_text": "E 160a(*)"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

@@ -26,6 +26,26 @@
     "max_concentration": "(b) Tek başına kullanıldığında % 0,01. Metil oktin karbonat ile kombine halde bulunduğunda, bitmiş üründeki toplam düzeyleri % 0,01’i aşmamalıdır. (bileşimde metil oktin karbonat düzeyi % 0,002’den fazla olmamalıdır.)",
     "other": "(a), (b) Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır."
   },
+  "requirements": [
+    {
+      "type": "ingredient_list_declaration",
+      "leave_on_above_percent": 0.001,
+      "rinse_off_above_percent": 0.01,
+      "subparts": [
+        "a",
+        "b"
+      ],
+      "source_text": "Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır."
+    }
+  ],
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: (b) Tek başına kullanıldığında % 0,01. Metil oktin karbonat ile kombine halde bulunduğunda, bitmiş üründeki toplam düzeyleri % 0,01’i aşmamalıdır. (bileşimde metil oktin karbonat düzeyi % 0,002’den fazla olmamalıdır.)"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

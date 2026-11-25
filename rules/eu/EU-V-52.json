@@ -31,6 +31,32 @@
     "max_concentration": "0,004 % (as AgCl)",
     "other": "20 % AgCl (w/w) on TiO 2 . Not to be used in products for children under 3 years of age, in oral products and in eye and lip products"
   },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.004,
+      "basis": "as_equivalent",
+      "equivalent_to": "AgCl",
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "0,004 % (as AgCl)"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "not_for_children_under_age",
+      "value": 3.0,
+      "unit": "years",
+      "source_text": "Not to be used in products for children under 3 years of age"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "partial",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: 20 % AgCl (w/w) on TiO 2 . , in oral products and in eye and lip products"
+    ]
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,

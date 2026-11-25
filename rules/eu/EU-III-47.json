@@ -24,6 +24,36 @@
     "max_concentration": "0,15 % calculated as F. When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %",
     "label_warnings": "Contains nicomethanol hydrofluoride. For any toothpaste with compounds containing fluorine in a concentration of 0,1 to 0,15 % calculated as F unless it is already labelled as contra-indicated for children (e.g. ‘for adult use only’) the following labelling is obligatory: ‘Children of 6 years and younger: use a pea-sized amount for supervised brushing to minimise swallowing. In case of intake of fluoride from other sources consult a dentist or doctor.’"
   },
+  "limits": [
+    {
+      "applies_to": "oral_products",
+      "max_percent": 0.15,
+      "basis": "as_equivalent",
+      "equivalent_to": "F",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Oral products",
+      "source_text": "0,15 % calculated as F. When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "group_total_max",
+      "text": "fluorine compounds",
+      "value": 0.15,
+      "unit": "%",
+      "source_text": "When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %"
+    },
+    {
+      "type": "label_warning",
+      "text": "Contains nicomethanol hydrofluoride. For any toothpaste with compounds containing fluorine in a concentration of 0,1 to 0,15 % calculated as F unless it is already labelled as contra-indicated for children (e.g. ‘for adult use only’) the following labelling is obligatory: ‘Children of 6 years and younger: use a pea-sized amount for supervised brushing to minimise swallowing. In case of intake of fluoride from other sources consult a dentist or doctor.’",
+      "source_text": "Contains nicomethanol hydrofluoride. For any toothpaste with compounds containing fluorine in a concentration of 0,1 to 0,15 % calculated as F unless it is already labelled as contra-indicated for children (e.g. ‘for adult use only’) the following labelling is obligatory: ‘Children of 6 years and younger: use a pea-sized amount for supervised brushing to minimise swallowing. In case of intake of fluoride from other sources consult a dentist or doctor.’"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete"
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,

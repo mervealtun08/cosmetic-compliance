@@ -48,6 +48,15 @@
     "product_type_body_parts": "Ağız bakım ürünleri hariç, tüm kozmetik ürünler",
     "max_concentration": "(a) Durulanmayan ürünler: % 0,1 Aşağıdakiler hariç olmak üzere; hidroalkolik ürünler: % 1 saf koku: % 2,5 kokulu krem: % 0,5 (b) durulanan ürünler: % 0,2"
   },
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: (a) Durulanmayan ürünler: % 0,1 Aşağıdakiler hariç olmak üzere; hidroalkolik ürünler: % 1 saf koku: % 2,5 kokulu krem: % 0,5",
+      "g: (b) durulanan ürünler: % 0,2"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

@@ -58,6 +58,14 @@
     "product_type_body_parts": "Durulanan ürünler",
     "max_concentration": "% 0,0015 (5- kloro-2- metilizotiyazol 3(2H)-on ve 2- metilizotiyazol-3 (2H)-on)’un 3:1 oranında karışımı)"
   },
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: % 0,0015 (5- kloro-2- metilizotiyazol 3(2H)-on ve 2- metilizotiyazol-3 (2H)-on)’un 3:1 oranında karışımı)"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

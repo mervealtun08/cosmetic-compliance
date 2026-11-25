@@ -27,6 +27,14 @@
     "product_type_body_parts": "Saf kokularda Tuvalet suyu (eau de toilette) Kokulu krem Diğer durulanmayan ürünler ve ağız bakım ürünlerinde Durulanan ürünler",
     "max_concentration": "% 0,01 % 0,004 % 0,002 % 0,0002 % 0,001"
   },
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: % 0,01 % 0,004 % 0,002 % 0,0002 % 0,001"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

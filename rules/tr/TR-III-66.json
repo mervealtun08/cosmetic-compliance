@@ -21,6 +21,15 @@
     "product_type_body_parts": "(a) Durulanmayan vücut bakım ürünleri (b) Diğer ürünler",
     "other": "(a) Maksimum akrilamid kalıntı içeriği 0,1 mg/kg (b) Maksimum akrilamid kalıntı içeriği 0,5 mg/kg"
   },
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: (a) Maksimum akrilamid kalıntı içeriği 0,1 mg/kg",
+      "h: (b) Maksimum akrilamid kalıntı içeriği 0,5 mg/kg"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

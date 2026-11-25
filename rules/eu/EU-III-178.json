@@ -25,6 +25,22 @@
     "product_type_body_parts": "(a) Oral products (b) Other products",
     "max_concentration": "(b) 0,002 %"
   },
+  "limits": [
+    {
+      "applies_to": "other_products",
+      "max_percent": 0.002,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Other products",
+      "source_text": "0,002 %"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,

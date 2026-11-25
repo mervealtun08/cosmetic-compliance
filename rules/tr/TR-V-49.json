@@ -29,6 +29,23 @@
     "max_concentration": "% 0,3",
     "other": "Ağız bakım ürünlerinde ve mukoz membrana uygulanan ürünlerde kullanılmamalıdır."
   },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.3,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "% 0,3"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: Ağız bakım ürünlerinde ve mukoz membrana uygulanan ürünlerde kullanılmamalıdır"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

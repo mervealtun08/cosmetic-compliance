@@ -33,6 +33,17 @@
   "raw_columns": {
     "other": "E 163(*)"
   },
+  "requirements": [
+    {
+      "type": "purity_criteria_reference",
+      "source_text": "E 163(*)"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

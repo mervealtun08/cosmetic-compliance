@@ -59,6 +59,32 @@
     "other": "Oksidatif koşullar altında karıştırıldıktan sonra kirpiklere uygulanan serbest baz olarak hesaplanan maksimum konsantrasyon % 2’yi aşmamalıdır. Sadece profesyonel kullanım içindir.",
     "label_warnings": "Aşağıdakiler etikette belirtilmelidir. Karışım oranı. “Sadece profesyonel kullanım içindir. “ Bu ürün şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda tüketicinin kirpikleri boyanmamalıdır: Yüzünde bir kızarıklık varsa veya saç derisi hassas, tahriş olmuş ve hasarlı ise, Saç ya da kirpik boyaları nedeniyle daha önce bir reaksiyon yaşamışsa, Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşamışsa. Ürünün gözle teması halinde derhal durulayınız. Fenilendiaminler içerir. Uygun eldiven kullanınız.”"
   },
+  "limits": [
+    {
+      "applies_to": "eyelash_dye_products",
+      "max_percent": 2.0,
+      "basis": "as_is",
+      "concentration_in": "after_mixing_oxidative",
+      "product_text": "Kirpik boyama amaçlı ürünler",
+      "source_text": "Oksidatif koşullar altında karıştırıldıktan sonra kirpiklere uygulanan serbest baz olarak hesaplanan maksimum konsantrasyon % 2’yi aşmamalıdır"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "professional_use_only",
+      "source_text": "Sadece profesyonel kullanım içindir"
+    },
+    {
+      "type": "label_warning",
+      "text": "Aşağıdakiler etikette belirtilmelidir. Karışım oranı. “Sadece profesyonel kullanım içindir. “ Bu ürün şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda tüketicinin kirpikleri boyanmamalıdır: Yüzünde bir kızarıklık varsa veya saç derisi hassas, tahriş olmuş ve hasarlı ise, Saç ya da kirpik boyaları nedeniyle daha önce bir reaksiyon yaşamışsa, Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşamışsa. Ürünün gözle teması halinde derhal durulayınız. Fenilendiaminler içerir. Uygun eldiven kullanınız.”",
+      "source_text": "Aşağıdakiler etikette belirtilmelidir. Karışım oranı. “Sadece profesyonel kullanım içindir. “ Bu ürün şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda tüketicinin kirpikleri boyanmamalıdır: Yüzünde bir kızarıklık varsa veya saç derisi hassas, tahriş olmuş ve hasarlı ise, Saç ya da kirpik boyaları nedeniyle daha önce bir reaksiyon yaşamışsa, Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşamışsa. Ürünün gözle teması halinde derhal durulayınız. Fenilendiaminler içerir. Uygun eldiven kullanınız.”"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

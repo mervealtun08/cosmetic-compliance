@@ -26,6 +26,31 @@
     "product_type_body_parts": "(a) Lip products (b) Eye shadow",
     "max_concentration": "For (a) and (b): 0,2 %"
   },
+  "limits": [
+    {
+      "applies_to": "lip_products",
+      "max_percent": 0.2,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Lip products",
+      "source_text": "0,2 %"
+    },
+    {
+      "applies_to": "eye_products",
+      "max_percent": 0.2,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Eye shadow",
+      "source_text": "0,2 %"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2026-05-01",
     "placing_prohibited_from": null,

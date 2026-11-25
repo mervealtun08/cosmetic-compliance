@@ -26,6 +26,28 @@
     "other": "After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 2,0 %",
     "label_warnings": "To be printed on the label: The mixing ratio. ‘ Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’"
   },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 2.0,
+      "basis": "as_is",
+      "concentration_in": "after_mixing_oxidative",
+      "product_text": "Hair dye substance in oxidative hair dye products",
+      "source_text": "After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 2,0 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "To be printed on the label: The mixing ratio. ‘ Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’",
+      "source_text": "To be printed on the label: The mixing ratio. ‘ Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
+  },
   "dates": {
     "applies_from": "2014-07-01",
     "placing_prohibited_from": null,

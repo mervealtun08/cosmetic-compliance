@@ -26,6 +26,36 @@
     "max_concentration": "3,5 % (as strontium). When mixed with other permitted strontium compounds the total strontium content must not exceed 3,5 %",
     "label_warnings": "Contains strontium acetate Frequent use by children is not advisable"
   },
+  "limits": [
+    {
+      "applies_to": "oral_products",
+      "max_percent": 3.5,
+      "basis": "as_equivalent",
+      "equivalent_to": "strontium",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Oral products",
+      "source_text": "3,5 % (as strontium). When mixed with other permitted strontium compounds the total strontium content must not exceed 3,5 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "group_total_max",
+      "text": "strontium compounds",
+      "value": 3.5,
+      "unit": "%",
+      "source_text": "When mixed with other permitted strontium compounds the total strontium content must not exceed 3,5 %"
+    },
+    {
+      "type": "label_warning",
+      "text": "Contains strontium acetate Frequent use by children is not advisable",
+      "source_text": "Contains strontium acetate Frequent use by children is not advisable"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete"
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,

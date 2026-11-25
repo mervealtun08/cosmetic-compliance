@@ -52,6 +52,14 @@
   "raw_columns": {
     "other": "Maximum molecular weight average of the peptides in hydrolysates: 3,5 kDa ( 23 )"
   },
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: Maximum molecular weight average of the peptides in hydrolysates: 3,5 kDa ( 23 )"
+    ]
+  },
   "dates": {
     "applies_from": "2017-12-25",
     "placing_prohibited_from": "2018-09-25",

@@ -59,6 +59,35 @@
     "max_concentration": "(a) 25 %; (b) 1,4 % for general consumers, and 1.1 % for professional use.",
     "other": "(a) (b) Only in the pigmentary form (c) Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation"
   },
+  "limits": [
+    {
+      "applies_to": "face_products",
+      "max_percent": 25.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "face products in loose powder form",
+      "source_text": "25 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "no_inhalation_exposure",
+      "subparts": [
+        "c"
+      ],
+      "source_text": "Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation"
+    }
+  ],
+  "structuring": {
+    "limits": "partial",
+    "other_conditions": "partial",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: (b) 1,4 % for general consumers, and 1.1 % for professional use.",
+      "h: (a,b) Only in the pigmentary form"
+    ]
+  },
   "dates": {
     "applies_from": "2021-10-01",
     "placing_prohibited_from": null,

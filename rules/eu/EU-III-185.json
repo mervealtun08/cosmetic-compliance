@@ -21,6 +21,11 @@
       "nail_products"
     ]
   },
+  "raw_columns": {
+    "product_type_body_parts": "Nail products",
+    "max_concentration": "25 %",
+    "label_warnings": "Keep out of reach of children To be used by adults only"
+  },
   "limits": [
     {
       "applies_to": "nail_products",
@@ -29,10 +34,17 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "product_type_body_parts": "Nail products",
-    "max_concentration": "25 %",
-    "label_warnings": "Keep out of reach of children To be used by adults only"
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "Keep out of reach of children To be used by adults only",
+      "source_text": "Keep out of reach of children To be used by adults only"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2013-07-11",

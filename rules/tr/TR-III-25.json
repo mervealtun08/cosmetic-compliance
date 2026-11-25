@@ -21,6 +21,11 @@
       "deodorants_antiperspirants"
     ]
   },
+  "raw_columns": {
+    "product_type_body_parts": "Deodorantlar, ter önleyiciler ve astrenjan losyonlar",
+    "max_concentration": "%6 (% susuz madde olarak)",
+    "label_warnings": "Gözle temasından kaçınınız."
+  },
   "limits": [
     {
       "applies_to": "deodorants_antiperspirants",
@@ -30,10 +35,17 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "product_type_body_parts": "Deodorantlar, ter önleyiciler ve astrenjan losyonlar",
-    "max_concentration": "%6 (% susuz madde olarak)",
-    "label_warnings": "Gözle temasından kaçınınız."
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "Gözle temasından kaçınınız.",
+      "source_text": "Gözle temasından kaçınınız."
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2023-11-08",

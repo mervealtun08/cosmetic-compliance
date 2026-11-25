@@ -45,6 +45,97 @@
     "other": "For (a) and (c): After mixing under oxidative conditions the maximum concentration applied to hair or eyelashes must not exceed 0,68 % calculated as free base (1,0 % as dihydrochloride). For (a) (b) and (c): — Do not use with nitrosating agents — Maximum nitrosamine content: 50 μg /kg — Keep in nitrite-free containers (c) For professional use only.",
     "label_warnings": "(a) To be printed on the label: The mixing ratio. ‘ Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’ (b) Can cause allergic reaction (c) To be printed on the label: The mixing ratio. ‘For professional use only. This product can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase the risk of allergy. Eyelashes shall not be coloured if the consumer: — has a rash on the face or sensitive, irritated and damaged scalp, — has experienced any reaction after colouring hair or eyelashes, — has experienced a reaction to a temporary “black henna” tattoo in the past. Rinse eyes immediately if product comes into contact with them.’"
   },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 0.68,
+      "basis": "as_is",
+      "concentration_in": "after_mixing_oxidative",
+      "subpart": "a",
+      "product_text": "Hair dye substance in oxidative hair dye products",
+      "source_text": "After mixing under oxidative conditions the maximum concentration applied to hair or eyelashes must not exceed 0,68 %"
+    },
+    {
+      "applies_to": "eyelash_dye_products",
+      "max_percent": 0.68,
+      "basis": "as_is",
+      "concentration_in": "after_mixing_oxidative",
+      "subpart": "c",
+      "product_text": "Products intended for colouring eyelashes",
+      "source_text": "After mixing under oxidative conditions the maximum concentration applied to hair or eyelashes must not exceed 0,68 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "no_nitrosating_agents",
+      "subparts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "source_text": "Do not use with nitrosating agents"
+    },
+    {
+      "type": "nitrite_free_container",
+      "subparts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "source_text": "Keep in nitrite-free containers"
+    },
+    {
+      "type": "max_nitrosamine_content",
+      "value": 50.0,
+      "unit": "μg/kg",
+      "subparts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "source_text": "Maximum nitrosamine content: 50 μg /kg"
+    },
+    {
+      "type": "professional_use_only",
+      "subparts": [
+        "c"
+      ],
+      "source_text": "For professional use only"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a"
+      ],
+      "text": "To be printed on the label: The mixing ratio. ‘ Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’",
+      "source_text": "To be printed on the label: The mixing ratio. ‘ Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "b"
+      ],
+      "text": "Can cause allergic reaction",
+      "source_text": "Can cause allergic reaction"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "c"
+      ],
+      "text": "To be printed on the label: The mixing ratio. ‘For professional use only. This product can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase the risk of allergy. Eyelashes shall not be coloured if the consumer: — has a rash on the face or sensitive, irritated and damaged scalp, — has experienced any reaction after colouring hair or eyelashes, — has experienced a reaction to a temporary “black henna” tattoo in the past. Rinse eyes immediately if product comes into contact with them.’",
+      "source_text": "To be printed on the label: The mixing ratio. ‘For professional use only. This product can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase the risk of allergy. Eyelashes shall not be coloured if the consumer: — has a rash on the face or sensitive, irritated and damaged scalp, — has experienced any reaction after colouring hair or eyelashes, — has experienced a reaction to a temporary “black henna” tattoo in the past. Rinse eyes immediately if product comes into contact with them.’"
+    }
+  ],
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "partial",
+    "label_warnings": "complete",
+    "unparsed": [
+      "g: (b) 0,68 % as free base (1,0 % as dihydrochloride)",
+      "h: (a,c) calculated as free base (1,0 % as dihydrochloride)"
+    ]
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,

@@ -21,6 +21,11 @@
       "eyelash_dye_products"
     ]
   },
+  "raw_columns": {
+    "product_type_body_parts": "Only for colouring eyelashes and eyebrows",
+    "max_concentration": "4 %",
+    "label_warnings": "Contains silver nitrate Rinse eyes immediately if product comes into contact with them"
+  },
   "limits": [
     {
       "applies_to": "eyelash_dye_products",
@@ -29,10 +34,17 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "product_type_body_parts": "Only for colouring eyelashes and eyebrows",
-    "max_concentration": "4 %",
-    "label_warnings": "Contains silver nitrate Rinse eyes immediately if product comes into contact with them"
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "Contains silver nitrate Rinse eyes immediately if product comes into contact with them",
+      "source_text": "Contains silver nitrate Rinse eyes immediately if product comes into contact with them"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2013-07-11",

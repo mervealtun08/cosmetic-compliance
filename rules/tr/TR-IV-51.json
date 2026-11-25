@@ -24,6 +24,14 @@
     "product_type_body_parts": "Mukoz membrana uygulanan ürünlerde kullanılmamalıdır.",
     "other": "Saflık kriterleri: anilin ≤ %0,2 2-naftol ≤ %0,2 4-amino azobenzen ≤ %0,1 1-(fenilazo)-2- naftol ≤%3 1-[2-(fenilazo) fenilazo]- 2- napthalenol ≤ %2"
   },
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: Saflık kriterleri: anilin ≤ %0,2 2-naftol ≤ %0,2 4-amino azobenzen ≤ %0,1 1-(fenilazo)-2- naftol ≤%3 1-[2-(fenilazo) fenilazo]- 2- napthalenol ≤ %2"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

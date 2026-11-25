@@ -26,6 +26,21 @@
     "max_concentration": "F olarak hesaplandığında % 0,15. Bu ekte izin verilen diğer Flor bileşikleri ile karışım halinde kullanıldığında toplam F konsantrasyonu % 0,15’i geçmemeli",
     "label_warnings": "Potasyum monoflorofosfat içerir. F olarak hesaplandığında % 0,1 ile % 0,15 arasında flor içeren diş macunlarının çocukların kullanımı için kontrendike olduğu etikette belirtilmedikçe (örn: “Sadece yetişkinler içindir”) aşağıdaki şekilde etiketleme yapılması zorunludur. “6 yaş ve daha küçük çocuklarda: yutmayı en aza indirgemek amacıyla yetişkin gözetiminde fırçanın üzerine bezelye büyüklüğünde sürülmelidir. Diğer yollardan florür alınması durumunda bir diş hekimine veya doktora danışınız.”"
   },
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "Potasyum monoflorofosfat içerir. F olarak hesaplandığında % 0,1 ile % 0,15 arasında flor içeren diş macunlarının çocukların kullanımı için kontrendike olduğu etikette belirtilmedikçe (örn: “Sadece yetişkinler içindir”) aşağıdaki şekilde etiketleme yapılması zorunludur. “6 yaş ve daha küçük çocuklarda: yutmayı en aza indirgemek amacıyla yetişkin gözetiminde fırçanın üzerine bezelye büyüklüğünde sürülmelidir. Diğer yollardan florür alınması durumunda bir diş hekimine veya doktora danışınız.”",
+      "source_text": "Potasyum monoflorofosfat içerir. F olarak hesaplandığında % 0,1 ile % 0,15 arasında flor içeren diş macunlarının çocukların kullanımı için kontrendike olduğu etikette belirtilmedikçe (örn: “Sadece yetişkinler içindir”) aşağıdaki şekilde etiketleme yapılması zorunludur. “6 yaş ve daha küçük çocuklarda: yutmayı en aza indirgemek amacıyla yetişkin gözetiminde fırçanın üzerine bezelye büyüklüğünde sürülmelidir. Diğer yollardan florür alınması durumunda bir diş hekimine veya doktora danışınız.”"
+    }
+  ],
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete",
+    "unparsed": [
+      "g: etiketsiz birden cok deger, yapilandirilmadi: F olarak hesaplandığında % 0,15. Bu ekte izin verilen diğer Flor bileşikleri ile karışım halinde kullanıldığında toplam F konsantrasyonu % 0,15’i geçmemeli"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

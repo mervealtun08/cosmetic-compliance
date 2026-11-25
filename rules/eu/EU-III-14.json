@@ -27,6 +27,25 @@
     "other": "Professional use only",
     "label_warnings": "— For professional use only — Avoid skin contact — Read directions for use carefully"
   },
+  "requirements": [
+    {
+      "type": "professional_use_only",
+      "source_text": "Professional use only"
+    },
+    {
+      "type": "label_warning",
+      "text": "— For professional use only — Avoid skin contact — Read directions for use carefully",
+      "source_text": "— For professional use only — Avoid skin contact — Read directions for use carefully"
+    }
+  ],
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "complete",
+    "label_warnings": "complete",
+    "unparsed": [
+      "g: 0,02 % (after mixing for use)"
+    ]
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,

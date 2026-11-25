@@ -21,6 +21,15 @@
     "max_concentration": "1 %, when used in lip products",
     "other": "Only in free acid form, when used in lip products"
   },
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: 1 %, when used in lip products",
+      "h: Only in free acid form, when used in lip products"
+    ]
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,

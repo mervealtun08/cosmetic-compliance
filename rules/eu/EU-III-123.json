@@ -33,6 +33,19 @@
   "raw_columns": {
     "other": "Peroxide value less than 10 mmoles/L ( 15 )"
   },
+  "requirements": [
+    {
+      "type": "max_peroxide_value",
+      "value": 10.0,
+      "unit": "mmol/L",
+      "source_text": "Peroxide value less than 10 mmoles/L"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,

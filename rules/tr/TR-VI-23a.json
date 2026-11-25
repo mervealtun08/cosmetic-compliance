@@ -29,6 +29,29 @@
     "max_concentration": "% 10 (5)",
     "other": "Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır. Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: Saflık ≥ 98.5 olmalı ve 2,2′-metilen- bis- (6 (2H-benzotriazol-2-il) -4- (izooktil) fenol) izomer fraksiyonu % 1.5’u geçmemelidir; 25 ° C'de suda çözünürlük <5 ng/ L olmalıdır; 25 ° C'de dağılım katsayısı (Log Pow): 12,7 olmalıdır; Kaplamasız olmalıdır; -Medyan partikül boyutu D50 (bu çapın altındaki sayının % 50'si) ≥ 120 nm kütle dağılımı ve / veya ≥ 60 nm sayı boyutu dağılımı olmalıdır."
   },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 10.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "% 10 (5)"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "no_inhalation_exposure",
+      "source_text": "Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "partial",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: Saflık ≥ 98.5 olmalı ve 2,2′-metilen- bis- (6 (2H-benzotriazol-2-il) -4- (izooktil) fenol) izomer fraksiyonu % 1.5’u geçmemelidir; 25 ° C'de suda çözünürlük <5 ng/ L olmalıdır; 25 ° C'de dağılım katsayısı (Log Pow): 12,7 olmalıdır; Kaplamasız olmalıdır; -Medyan partikül boyutu D50 (bu çapın altındaki sayının % 50'si) ≥ 120 nm kütle dağılımı ve / veya ≥ 60 nm sayı boyutu dağılımı olmalıdır"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

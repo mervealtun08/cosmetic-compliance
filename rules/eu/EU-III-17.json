@@ -26,6 +26,25 @@
     "max_concentration": "0,2 %",
     "other": "Not to be used with secondary and/or tertiary amines or other substances forming nitrosamines"
   },
+  "limits": [
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 0.2,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Rust inhibitor",
+      "source_text": "0,2 %"
+    }
+  ],
+  "structuring": {
+    "limits": "partial",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: Not to be used with secondary and/or tertiary amines or other substances forming nitrosamines",
+      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
+    ]
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,

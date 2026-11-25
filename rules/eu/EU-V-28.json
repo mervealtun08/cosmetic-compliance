@@ -32,6 +32,26 @@
     "max_concentration": "0,1 %",
     "other": "Not to be used in applications that may lead to exposure of the end-user's lungs by inhalation"
   },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "0,1 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "no_inhalation_exposure",
+      "source_text": "Not to be used in applications that may lead to exposure of the end-user's lungs by inhalation"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2019-06-12",
     "placing_prohibited_from": null,

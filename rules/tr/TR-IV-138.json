@@ -20,6 +20,14 @@
   "raw_columns": {
     "other": "Siyanür iyonu içermemelidir."
   },
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: Siyanür iyonu içermemelidir"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

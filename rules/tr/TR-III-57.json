@@ -27,6 +27,21 @@
     "max_concentration": "% 3,5 (stronsiyum olarak). İzin verilen diğer stronsiyum ürünleri ile karıştırıldığında toplam stronsiyum içeriği % 3,5’i aşmamalıdır. % 2,1 (stronsiyum olarak). İzin verilen diğer stronsiyum ürünleri ile karıştırıldığında toplam stronsiyum içeriği % 2,1’i aşmamalıdır.",
     "label_warnings": "Stronsiyum klorür içerir. Çocuklar tarafından sıkça kullanılması tavsiye edilmez."
   },
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "Stronsiyum klorür içerir. Çocuklar tarafından sıkça kullanılması tavsiye edilmez.",
+      "source_text": "Stronsiyum klorür içerir. Çocuklar tarafından sıkça kullanılması tavsiye edilmez."
+    }
+  ],
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete",
+    "unparsed": [
+      "g: etiketsiz birden cok deger, yapilandirilmadi: % 3,5 (stronsiyum olarak). İzin verilen diğer stronsiyum ürünleri ile karıştırıldığında toplam stronsiyum içeriği % 3,5’i aşmamalıdır. % 2,1 (stronsiyum olarak). İzin verilen diğer stronsiyum ürünleri ile karıştırıldığında toplam stronsiyum içeriği % 2,1’i aşmamalıdır."
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

@@ -176,6 +176,14 @@
   "raw_columns": {
     "other": "Maximum concentration of peanut proteins: 0,5 ppm ( 22 )"
   },
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: Maximum concentration of peanut proteins: 0,5 ppm ( 22 )"
+    ]
+  },
   "dates": {
     "applies_from": "2017-12-25",
     "placing_prohibited_from": "2018-09-25",

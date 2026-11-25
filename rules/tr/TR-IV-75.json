@@ -20,6 +20,14 @@
   "raw_columns": {
     "other": "%1’den fazla 2-(6- hidroksi-3-okso-3H- ksanten- 9-y1) benzoik asit ve %2 2-(bromo-6- hidroksi-3-okso- 3H-ksanten-9-il) benzoik asit olmamalıdır."
   },
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: %1’den fazla 2-(6- hidroksi-3-okso-3H- ksanten- 9-y1) benzoik asit ve %2 2-(bromo-6- hidroksi-3-okso- 3H-ksanten-9-il) benzoik asit olmamalıdır"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

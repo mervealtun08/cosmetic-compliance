@@ -25,6 +25,23 @@
     "max_concentration": "%0,002",
     "other": "Bu materyal, herhangi bir başka 2-alkinoik asit ester (örn, metil heptin karbonat) ile kombine halde kullanılmamalıdır."
   },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.002,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "%0,002"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: Bu materyal, herhangi bir başka 2-alkinoik asit ester (örn, metil heptin karbonat) ile kombine halde kullanılmamalıdır"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

@@ -31,6 +31,31 @@
     "other": "Aerosol dağıtıcılarda (spreylerde) kullanılmamalıdır. pH < 4",
     "label_warnings": "Dimetilol etilen tiyoüre içerir."
   },
+  "requirements": [
+    {
+      "type": "ph_max",
+      "value": 4.0,
+      "inclusive": false,
+      "source_text": "pH < 4"
+    },
+    {
+      "type": "no_aerosol_spray",
+      "source_text": "Aerosol dağıtıcılarda (spreylerde) kullanılmamalıdır"
+    },
+    {
+      "type": "label_warning",
+      "text": "Dimetilol etilen tiyoüre içerir.",
+      "source_text": "Dimetilol etilen tiyoüre içerir."
+    }
+  ],
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "complete",
+    "label_warnings": "complete",
+    "unparsed": [
+      "g: % 2 % 2"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

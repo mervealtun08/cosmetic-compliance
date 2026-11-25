@@ -21,6 +21,10 @@
       "rinse_off_products"
     ]
   },
+  "raw_columns": {
+    "product_type_body_parts": "Only for rinse-off products",
+    "max_concentration": "1,0 %"
+  },
   "limits": [
     {
       "applies_to": "rinse_off_products",
@@ -29,9 +33,10 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "product_type_body_parts": "Only for rinse-off products",
-    "max_concentration": "1,0 %"
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2013-07-11",

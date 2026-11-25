@@ -26,6 +26,31 @@
     "max_concentration": "% 0,8",
     "other": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır."
   },
+  "limits": [
+    {
+      "applies_to": "deodorants_antiperspirants",
+      "max_percent": 0.8,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Sabun Kepek önleyici şampuanlar Sprey formunda olmayan deodorantlar",
+      "source_text": "% 0,8"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "purpose_not_preservative",
+      "source_text": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır"
+    },
+    {
+      "type": "purpose_apparent_from_presentation",
+      "source_text": "Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

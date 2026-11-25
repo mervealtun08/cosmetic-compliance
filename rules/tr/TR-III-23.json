@@ -23,6 +23,31 @@
     "other": "pH ≤ 12,7",
     "label_warnings": "(a), (b) Çocukların ulaşabilecekleri yerlerden uzak tutunuz. Gözle temasından kaçınınız."
   },
+  "requirements": [
+    {
+      "type": "ph_max",
+      "value": 12.7,
+      "inclusive": true,
+      "source_text": "pH ≤ 12,7"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a",
+        "b"
+      ],
+      "text": "Çocukların ulaşabilecekleri yerlerden uzak tutunuz. Gözle temasından kaçınınız.",
+      "source_text": "Çocukların ulaşabilecekleri yerlerden uzak tutunuz. Gözle temasından kaçınınız."
+    }
+  ],
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "complete",
+    "label_warnings": "complete",
+    "unparsed": [
+      "g: % 2 (sülfür olarak) % 6 (sülfür olarak)"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

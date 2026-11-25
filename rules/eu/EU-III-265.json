@@ -26,6 +26,24 @@
     "max_concentration": "0,5 %",
     "other": "Impurity of Disperse Red 15 in Disperse Violet 1 for hair dye formulations should be < 1 % (w/w)"
   },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Hair dye substance in non-oxidative hair dye products",
+      "source_text": "0,5 %"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: Impurity of Disperse Red 15 in Disperse Violet 1 for hair dye formulations should be < 1 % (w/w)"
+    ]
+  },
   "dates": {
     "applies_from": "2014-07-01",
     "placing_prohibited_from": null,

@@ -30,6 +30,31 @@
     "other": "Purity criteria: 3,3',4,4'-Tetrachloroazobenzene ≤ 1 ppm 3,3',4,4'-Tetrachloroazoxybenzene ≤ 1 ppm Not to be used in toothpaste intended for children under 6 years of age.",
     "label_warnings": "For toothpaste containing Triclocarban the following labelling is obligatory: ‘ Not to be used for children under 6 years of age’."
   },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.2,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "All cosmetic products, with the exception of mouthwash.",
+      "source_text": "0,2 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "For toothpaste containing Triclocarban the following labelling is obligatory: ‘ Not to be used for children under 6 years of age’.",
+      "source_text": "For toothpaste containing Triclocarban the following labelling is obligatory: ‘ Not to be used for children under 6 years of age’."
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "none",
+    "label_warnings": "complete",
+    "unparsed": [
+      "h: Purity criteria: 3,3',4,4'-Tetrachloroazobenzene ≤ 1 ppm 3,3',4,4'-Tetrachloroazoxybenzene ≤ 1 ppm Not to be used in toothpaste intended for children under 6 years of age"
+    ]
+  },
   "dates": {
     "applies_from": "2024-04-24",
     "placing_prohibited_from": "2025-01-01",

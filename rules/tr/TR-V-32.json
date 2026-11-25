@@ -28,6 +28,49 @@
     "product_type_body_parts": "(a)Saç losyonları (b)Yüz kremleri (c)Ayak bakım ürünleri (d)Durulanan şampuanlar",
     "max_concentration": "(a) % 0,2 (b) % 0,2 (c) % 0,2 (d) % 0,5"
   },
+  "limits": [
+    {
+      "applies_to": "hair_products",
+      "max_percent": 0.2,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Saç losyonları",
+      "source_text": "% 0,2"
+    },
+    {
+      "applies_to": "face_products",
+      "max_percent": 0.2,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Yüz kremleri",
+      "source_text": "% 0,2"
+    },
+    {
+      "applies_to": "foot_products",
+      "max_percent": 0.2,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "Ayak bakım ürünleri",
+      "source_text": "% 0,2"
+    },
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "d",
+      "product_text": "Durulanan şampuanlar",
+      "source_text": "% 0,5"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

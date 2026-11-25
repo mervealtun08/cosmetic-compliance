@@ -25,6 +25,31 @@
     "product_type_body_parts": "(a) Toothpaste (b) Mouthwash",
     "max_concentration": "For (a) and (b): 0,05 %"
   },
+  "limits": [
+    {
+      "applies_to": "oral_products",
+      "max_percent": 0.05,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Toothpaste",
+      "source_text": "0,05 %"
+    },
+    {
+      "applies_to": "oral_products",
+      "max_percent": 0.05,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Mouthwash",
+      "source_text": "0,05 %"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2026-05-01",
     "placing_prohibited_from": null,

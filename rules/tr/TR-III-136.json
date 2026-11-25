@@ -24,6 +24,19 @@
   "raw_columns": {
     "other": "Esterdeki serbest allil alkol düzeyi % 0,1’den az olmalıdır"
   },
+  "requirements": [
+    {
+      "type": "max_free_allyl_alcohol_in_ester",
+      "value": 0.1,
+      "unit": "%",
+      "source_text": "Esterdeki serbest allil alkol düzeyi % 0,1’den az olmalıdır"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

@@ -41,6 +41,11 @@
       "hair_dye_products"
     ]
   },
+  "raw_columns": {
+    "product_type_body_parts": "Hair dye substance in non-oxidative hair dye products",
+    "max_concentration": "2,0 %",
+    "label_warnings": "Can cause allergic reaction"
+  },
   "limits": [
     {
       "applies_to": "hair_dye_products",
@@ -49,10 +54,17 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "product_type_body_parts": "Hair dye substance in non-oxidative hair dye products",
-    "max_concentration": "2,0 %",
-    "label_warnings": "Can cause allergic reaction"
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "Can cause allergic reaction",
+      "source_text": "Can cause allergic reaction"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2013-07-11",

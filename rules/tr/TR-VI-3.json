@@ -24,6 +24,10 @@
       "inhalation_exposure_products"
     ]
   },
+  "raw_columns": {
+    "product_type_body_parts": "İtici sprey ürünleri hariç yüz ürünleri",
+    "max_concentration": "% 7,34"
+  },
   "limits": [
     {
       "applies_to": "face_products",
@@ -32,9 +36,10 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "product_type_body_parts": "İtici sprey ürünleri hariç yüz ürünleri",
-    "max_concentration": "% 7,34"
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",

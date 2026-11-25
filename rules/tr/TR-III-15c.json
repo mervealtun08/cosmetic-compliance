@@ -27,6 +27,50 @@
     "other": "(b) pH < 12,7 (c) pH < 11",
     "label_warnings": "(a) Alkali içerir. Gözle temasından kaçınınız. Çocukların erişebileceği yerlerden uzak tutunuz. Körlüğe neden olabilir. (b)Alkali içerir. Çocukların erişebileceği yerlerden uzak tutunuz. Gözle temasından kaçınınız."
   },
+  "requirements": [
+    {
+      "type": "ph_max",
+      "value": 12.7,
+      "inclusive": false,
+      "subparts": [
+        "b"
+      ],
+      "source_text": "pH < 12,7"
+    },
+    {
+      "type": "ph_max",
+      "value": 11.0,
+      "inclusive": false,
+      "subparts": [
+        "c"
+      ],
+      "source_text": "pH < 11"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a"
+      ],
+      "text": "Alkali içerir. Gözle temasından kaçınınız. Çocukların erişebileceği yerlerden uzak tutunuz. Körlüğe neden olabilir.",
+      "source_text": "Alkali içerir. Gözle temasından kaçınınız. Çocukların erişebileceği yerlerden uzak tutunuz. Körlüğe neden olabilir."
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "b"
+      ],
+      "text": "Alkali içerir. Çocukların erişebileceği yerlerden uzak tutunuz. Gözle temasından kaçınınız.",
+      "source_text": "Alkali içerir. Çocukların erişebileceği yerlerden uzak tutunuz. Gözle temasından kaçınınız."
+    }
+  ],
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "complete",
+    "label_warnings": "complete",
+    "unparsed": [
+      "g: (a) %7 (kalsiyum hidroksit cinsinden)"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

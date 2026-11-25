@@ -19,6 +19,10 @@
       "hair_products"
     ]
   },
+  "raw_columns": {
+    "product_type_body_parts": "Hair products",
+    "max_concentration": "1,5 %"
+  },
   "limits": [
     {
       "applies_to": "hair_products",
@@ -27,9 +31,10 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "product_type_body_parts": "Hair products",
-    "max_concentration": "1,5 %"
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2013-07-11",

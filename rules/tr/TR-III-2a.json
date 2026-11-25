@@ -29,6 +29,160 @@
     "other": "(a) Genel kullanım kullanıma hazır üründe pH 7 – 9,5 Profesyonel kullanım kullanıma hazır üründe pH 7 – 9,5 (b) kullanıma hazır üründe pH 7 – 12,7 (c) kullanıma hazır üründe pH 7 – 9,5 (d) Profesyonel kullanım kullanıma hazır üründe pH 7 – 9,5",
     "label_warnings": "Kullanım koşulları: (a), (b), (c), (d) Göz ile temasından kaçınınız. Gözle temas halinde derhal bol su ile durulayınız. (a), (c), (d) Uygun eldiven kullanınız. Etikette belirtilecek uyarılar: (a) (i), (b), (c) Tiyoglikolat içerir. Kullanım talimatlarına uyunuz. Çocukların erişebileceği yerlerden uzak tutunuz. (a) (ii), (d) Sadece profesyonel kullanım içindir. Tiyoglikolat içerir. Kullanım talimatlarına uyunuz."
   },
+  "limits": [
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 5.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Tüy dökücüler (depilatuvarlar)",
+      "source_text": "% 5"
+    },
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 2.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "Diğer durulanan saç ürünleri",
+      "source_text": "% 2"
+    },
+    {
+      "applies_to": "eye_products",
+      "max_percent": 11.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "Yukarıda belirtilen yüzdeler tiyoglikolik asit",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "d",
+      "product_text": "Kirpik perması için kullanılan ürünler",
+      "source_text": "%11 Yukarıda belirtilen yüzdeler tiyoglikolik asit olarak hesaplanmıştır."
+    }
+  ],
+  "requirements": [
+    {
+      "type": "ph_range",
+      "value": 7.0,
+      "value_max": 9.5,
+      "subparts": [
+        "a"
+      ],
+      "source_text": "pH 7 – 9,5"
+    },
+    {
+      "type": "ph_range",
+      "value": 7.0,
+      "value_max": 9.5,
+      "subparts": [
+        "a"
+      ],
+      "source_text": "pH 7 – 9,5"
+    },
+    {
+      "type": "professional_use_only",
+      "subparts": [
+        "a"
+      ],
+      "source_text": "Profesyonel kullanım"
+    },
+    {
+      "type": "general_use",
+      "subparts": [
+        "a"
+      ],
+      "source_text": "Genel kullanım"
+    },
+    {
+      "type": "ph_range",
+      "value": 7.0,
+      "value_max": 12.7,
+      "subparts": [
+        "b"
+      ],
+      "source_text": "pH 7 – 12,7"
+    },
+    {
+      "type": "ph_range",
+      "value": 7.0,
+      "value_max": 9.5,
+      "subparts": [
+        "c"
+      ],
+      "source_text": "pH 7 – 9,5"
+    },
+    {
+      "type": "ph_range",
+      "value": 7.0,
+      "value_max": 9.5,
+      "subparts": [
+        "d"
+      ],
+      "source_text": "pH 7 – 9,5"
+    },
+    {
+      "type": "professional_use_only",
+      "subparts": [
+        "d"
+      ],
+      "source_text": "Profesyonel kullanım"
+    },
+    {
+      "type": "label_warning",
+      "text": "Kullanım koşulları",
+      "source_text": "Kullanım koşulları"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "text": "Göz ile temasından kaçınınız. Gözle temas halinde derhal bol su ile durulayınız.",
+      "source_text": "Göz ile temasından kaçınınız. Gözle temas halinde derhal bol su ile durulayınız."
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a",
+        "c",
+        "d"
+      ],
+      "text": "Uygun eldiven kullanınız. Etikette belirtilecek uyarılar:",
+      "source_text": "Uygun eldiven kullanınız. Etikette belirtilecek uyarılar:"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "b",
+        "c"
+      ],
+      "text": "Tiyoglikolat içerir. Kullanım talimatlarına uyunuz. Çocukların erişebileceği yerlerden uzak tutunuz.",
+      "source_text": "Tiyoglikolat içerir. Kullanım talimatlarına uyunuz. Çocukların erişebileceği yerlerden uzak tutunuz."
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "d"
+      ],
+      "text": "Sadece profesyonel kullanım içindir. Tiyoglikolat içerir. Kullanım talimatlarına uyunuz.",
+      "source_text": "Sadece profesyonel kullanım içindir. Tiyoglikolat içerir. Kullanım talimatlarına uyunuz."
+    }
+  ],
+  "structuring": {
+    "limits": "partial",
+    "other_conditions": "partial",
+    "label_warnings": "complete",
+    "unparsed": [
+      "g: (a) % 8 % 11",
+      "h: (a) kullanıma hazır üründe kullanıma hazır üründe",
+      "h: (b) kullanıma hazır üründe",
+      "h: (c) kullanıma hazır üründe",
+      "h: (d) kullanıma hazır üründe",
+      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

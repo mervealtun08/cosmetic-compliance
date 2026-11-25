@@ -27,6 +27,17 @@
   "raw_columns": {
     "other": "Not to be used in applications that may lead to exposure of the end-user's lungs by inhalation."
   },
+  "requirements": [
+    {
+      "type": "no_inhalation_exposure",
+      "source_text": "Not to be used in applications that may lead to exposure of the end-user's lungs by inhalation"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2017-08-24",
     "placing_prohibited_from": "2018-02-24",

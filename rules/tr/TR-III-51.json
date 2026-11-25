@@ -27,6 +27,14 @@
     "product_type_body_parts": "Durulanan saç ürünlerinde hidrojen peroksidin stabilize edilmesi için Durulanmayan saç ürünlerinde hidrojen peroksidin stabilize edilmesi için",
     "max_concentration": "%0,3 (baz olarak) %0,03 (baz olarak)"
   },
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: %0,3 (baz olarak) %0,03 (baz olarak)"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

@@ -28,6 +28,40 @@
     "max_concentration": "3 %",
     "other": "— Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation — Do not use with nitrosating agents – Maximum nitrosamine content: 50 μg/kg — Keep in nitrite-free containers"
   },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 3.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "3 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "no_nitrosating_agents",
+      "source_text": "Do not use with nitrosating agents"
+    },
+    {
+      "type": "nitrite_free_container",
+      "source_text": "Keep in nitrite-free containers"
+    },
+    {
+      "type": "max_nitrosamine_content",
+      "value": 50.0,
+      "unit": "μg/kg",
+      "source_text": "Maximum nitrosamine content: 50 μg/kg"
+    },
+    {
+      "type": "no_inhalation_exposure",
+      "source_text": "Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2020-12-03",
     "placing_prohibited_from": null,

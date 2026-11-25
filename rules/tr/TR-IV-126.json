@@ -28,6 +28,15 @@
   "raw_columns": {
     "other": "Saflık > % 97, safsızlık profili: Kül miktarı ≤ %0,15, toplam sülfür ≤ % 0,65, toplam PAH (Polisiklik aromatik hidrokarbon) ≤ 500 ppb ve benzo(a)piren ≤ 5 ppb, dibenz(a,h)antrasen ≤ 5 ppb, toplam As ≤ 3 ppm, toplam Pb ≤ 10 ppm, toplam Hg ≤ 1 ppm."
   },
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: Saflık > % 97, safsızlık profili: Kül miktarı ≤ %0,15, toplam sülfür ≤ % 0,65, toplam PAH (Polisiklik aromatik hidrokarbon) ≤ 500 ppb ve benzo(a)piren ≤ 5 ppb, dibenz(a",
+      "h: (h) antrasen ≤ 5 ppb, toplam As ≤ 3 ppm, toplam Pb ≤ 10 ppm, toplam Hg ≤ 1 ppm"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

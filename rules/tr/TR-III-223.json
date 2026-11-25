@@ -56,6 +56,43 @@
     "other": "Oksidatif koşullar altında karıştırıldıktan sonra saça uygulanan maksimum konsantrasyon % 0,68’i aşmamalıdır (sülfat olarak). — Nitroza edici madde/maddelerle kullanmayınız. —Maksimum nitrozamin içeriği 50 μg/kg —Nitrit içermeyen kaplarda saklayınız.",
     "label_warnings": "Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “ Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”"
   },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 0.68,
+      "basis": "as_equivalent",
+      "equivalent_to": "sülfat",
+      "concentration_in": "after_mixing_oxidative",
+      "product_text": "Okside edici saç boyalarında kullanılan saç boya maddeleri",
+      "source_text": "Oksidatif koşullar altında karıştırıldıktan sonra saça uygulanan maksimum konsantrasyon % 0,68’i aşmamalıdır (sülfat olarak)"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "no_nitrosating_agents",
+      "source_text": "Nitroza edici madde/maddelerle kullanmayınız"
+    },
+    {
+      "type": "nitrite_free_container",
+      "source_text": "Nitrit içermeyen kaplarda saklayınız"
+    },
+    {
+      "type": "max_nitrosamine_content",
+      "value": 50.0,
+      "unit": "μg/kg",
+      "source_text": "Maksimum nitrozamin içeriği 50 μg/kg"
+    },
+    {
+      "type": "label_warning",
+      "text": "Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “ Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”",
+      "source_text": "Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “ Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

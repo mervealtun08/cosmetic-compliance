@@ -27,6 +27,32 @@
     "other": "Profesyonel kullanım",
     "label_warnings": "Sadece profesyonel kullanım içindir. Cilt ile temasından kaçınınız. Kullanma talimatını dikkatle okuyunuz."
   },
+  "limits": [
+    {
+      "applies_to": "nail_products",
+      "max_percent": 5.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Yapay tırnak sistemleri",
+      "source_text": "% 5,0"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "professional_use_only",
+      "source_text": "Profesyonel kullanım"
+    },
+    {
+      "type": "label_warning",
+      "text": "Sadece profesyonel kullanım içindir. Cilt ile temasından kaçınınız. Kullanma talimatını dikkatle okuyunuz.",
+      "source_text": "Sadece profesyonel kullanım içindir. Cilt ile temasından kaçınınız. Kullanma talimatını dikkatle okuyunuz."
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

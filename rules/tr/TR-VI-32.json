@@ -28,6 +28,29 @@
     "max_concentration": "%3",
     "other": "-Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır. -Nitrozlaştırıcı ajanlarla kullanılmamalıdır. Maksimum nitrözamin içeriği:50 μg / kg"
   },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 3.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "%3"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "no_inhalation_exposure",
+      "source_text": "Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "partial",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: - . -Nitrozlaştırıcı ajanlarla kullanılmamalıdır. Maksimum nitrözamin içeriği:50 μg / kg"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

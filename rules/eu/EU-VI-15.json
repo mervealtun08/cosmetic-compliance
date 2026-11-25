@@ -21,6 +21,9 @@
       "all"
     ]
   },
+  "raw_columns": {
+    "max_concentration": "5 %"
+  },
   "limits": [
     {
       "applies_to": "all",
@@ -29,8 +32,10 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "5 %"
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2013-07-11",

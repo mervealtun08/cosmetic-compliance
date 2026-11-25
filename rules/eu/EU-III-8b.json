@@ -61,6 +61,35 @@
     "other": "After mixing under oxidative conditions the maximum concentration applied to eyelashes must not exceed 2 % calculated as free base For professional use only.",
     "label_warnings": "To be printed on the label: The mixing ratio. ‘For professional use only. This product can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase the risk of allergy. Eyelashes shall not be coloured if the consumer: — has a rash on the face or sensitive, irritated and damaged scalp, — has experienced any reaction after colouring hair or eyelashes, — has experienced a reaction to a temporary “black henna” tattoo in the past. Rinse eyes immediately if product comes into contact with them. Contains phenylenediamines. Wear suitable gloves.’"
   },
+  "limits": [
+    {
+      "applies_to": "eyelash_dye_products",
+      "max_percent": 2.0,
+      "basis": "as_is",
+      "concentration_in": "after_mixing_oxidative",
+      "product_text": "Products intended for colouring eyelashes",
+      "source_text": "After mixing under oxidative conditions the maximum concentration applied to eyelashes must not exceed 2 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "professional_use_only",
+      "source_text": "For professional use only"
+    },
+    {
+      "type": "label_warning",
+      "text": "To be printed on the label: The mixing ratio. ‘For professional use only. This product can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase the risk of allergy. Eyelashes shall not be coloured if the consumer: — has a rash on the face or sensitive, irritated and damaged scalp, — has experienced any reaction after colouring hair or eyelashes, — has experienced a reaction to a temporary “black henna” tattoo in the past. Rinse eyes immediately if product comes into contact with them. Contains phenylenediamines. Wear suitable gloves.’",
+      "source_text": "To be printed on the label: The mixing ratio. ‘For professional use only. This product can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase the risk of allergy. Eyelashes shall not be coloured if the consumer: — has a rash on the face or sensitive, irritated and damaged scalp, — has experienced any reaction after colouring hair or eyelashes, — has experienced a reaction to a temporary “black henna” tattoo in the past. Rinse eyes immediately if product comes into contact with them. Contains phenylenediamines. Wear suitable gloves.’"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "partial",
+    "label_warnings": "complete",
+    "unparsed": [
+      "h: calculated as free base"
+    ]
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,

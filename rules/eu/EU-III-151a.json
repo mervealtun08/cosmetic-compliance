@@ -24,6 +24,14 @@
   "raw_columns": {
     "other": "Level of free allyl alcohol in the ether shall be less than 0,1 %"
   },
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: Level of free allyl alcohol in the ether shall be less than 0,1 %"
+    ]
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,

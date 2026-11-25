@@ -26,6 +26,30 @@
     "other": "(a) 3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır.",
     "label_warnings": "3 yaş altı çocuklar için kullanılmamalıdır. İyice durulayınız."
   },
+  "requirements": [
+    {
+      "type": "not_for_children_under_age",
+      "value": 3.0,
+      "unit": "years",
+      "subparts": [
+        "a"
+      ],
+      "source_text": "3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır"
+    },
+    {
+      "type": "label_warning",
+      "text": "3 yaş altı çocuklar için kullanılmamalıdır. İyice durulayınız.",
+      "source_text": "3 yaş altı çocuklar için kullanılmamalıdır. İyice durulayınız."
+    }
+  ],
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "complete",
+    "label_warnings": "complete",
+    "unparsed": [
+      "g: %18 (borik asit olarak) %8 (borik asit olarak)"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

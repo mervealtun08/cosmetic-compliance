@@ -41,6 +41,10 @@
       "all"
     ]
   },
+  "raw_columns": {
+    "max_concentration": "6 % (as NH 3 )",
+    "label_warnings": "Above 2 %: Contains ammonia"
+  },
   "limits": [
     {
       "applies_to": "all",
@@ -50,9 +54,17 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "6 % (as NH 3 )",
-    "label_warnings": "Above 2 %: Contains ammonia"
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "Above 2 %: Contains ammonia",
+      "source_text": "Above 2 %: Contains ammonia"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2013-07-11",

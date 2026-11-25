@@ -36,6 +36,32 @@
     "other": "Not to be used in toothpaste intended for children under 3 years of age.",
     "label_warnings": "For toothpaste containing Triclosan the following labelling is obligatory: ‘ Not to be used for children under 3 years of age’."
   },
+  "limits": [
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 0.3,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Toothpastes; Hand soaps; Body soaps/Shower gels; Deodorants (non-spray); Face powders and blemish concealers; Nail products for cleaning the fingernails and toenails before the application of artificial nail systems;",
+      "source_text": "0,3 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "For toothpaste containing Triclosan the following labelling is obligatory: ‘ Not to be used for children under 3 years of age’.",
+      "source_text": "For toothpaste containing Triclosan the following labelling is obligatory: ‘ Not to be used for children under 3 years of age’."
+    }
+  ],
+  "structuring": {
+    "limits": "partial",
+    "other_conditions": "none",
+    "label_warnings": "complete",
+    "unparsed": [
+      "h: Not to be used in toothpaste intended for children under 3 years of age",
+      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
+    ]
+  },
   "dates": {
     "applies_from": "2024-04-24",
     "placing_prohibited_from": "2025-01-01",

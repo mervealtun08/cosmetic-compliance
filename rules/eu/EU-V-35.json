@@ -29,6 +29,14 @@
     "product_type_body_parts": "Rinse-off products: 1,0 % | Other products: 0,5 %",
     "max_concentration": "1,0 % | 0,5 %"
   },
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: 1,0 % 0,5 %"
+    ]
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,

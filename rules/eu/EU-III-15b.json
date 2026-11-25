@@ -28,6 +28,52 @@
     "other": "General use Professional use pH < 12,7 pH < 11",
     "label_warnings": "(a) Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children Avoid contact with eyes Can cause blindness (b) Contains alkali Keep out of reach of children Avoid contact with eyes"
   },
+  "requirements": [
+    {
+      "type": "ph_max",
+      "value": 12.7,
+      "inclusive": false,
+      "source_text": "pH < 12,7"
+    },
+    {
+      "type": "ph_max",
+      "value": 11.0,
+      "inclusive": false,
+      "source_text": "pH < 11"
+    },
+    {
+      "type": "professional_use_only",
+      "source_text": "Professional use"
+    },
+    {
+      "type": "general_use",
+      "source_text": "General use"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a"
+      ],
+      "text": "Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children Avoid contact with eyes Can cause blindness",
+      "source_text": "Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children Avoid contact with eyes Can cause blindness"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "b"
+      ],
+      "text": "Contains alkali Keep out of reach of children Avoid contact with eyes",
+      "source_text": "Contains alkali Keep out of reach of children Avoid contact with eyes"
+    }
+  ],
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "complete",
+    "label_warnings": "complete",
+    "unparsed": [
+      "g: 2 % ( 5 ) 4,5 % ( 5 )"
+    ]
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,

@@ -26,6 +26,37 @@
     "max_concentration": "% 2,0",
     "other": "— Nitroza edici madde/maddelerle kullanmayınız. — Maksimum nitrozamin içeriği 50 μg/kg — Nitrit içermeyen kaplarda saklayınız."
   },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 2.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri",
+      "source_text": "% 2,0"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "no_nitrosating_agents",
+      "source_text": "Nitroza edici madde/maddelerle kullanmayınız"
+    },
+    {
+      "type": "nitrite_free_container",
+      "source_text": "Nitrit içermeyen kaplarda saklayınız"
+    },
+    {
+      "type": "max_nitrosamine_content",
+      "value": 50.0,
+      "unit": "μg/kg",
+      "source_text": "Maksimum nitrozamin içeriği 50 μg/kg"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

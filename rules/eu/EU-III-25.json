@@ -21,6 +21,11 @@
       "deodorants_antiperspirants"
     ]
   },
+  "raw_columns": {
+    "product_type_body_parts": "Deodorants, antiperspirants and astringent lotions",
+    "max_concentration": "6 % (as % anhydrous substance)",
+    "label_warnings": "Avoid contact with eyes"
+  },
   "limits": [
     {
       "applies_to": "deodorants_antiperspirants",
@@ -30,10 +35,17 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "product_type_body_parts": "Deodorants, antiperspirants and astringent lotions",
-    "max_concentration": "6 % (as % anhydrous substance)",
-    "label_warnings": "Avoid contact with eyes"
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "Avoid contact with eyes",
+      "source_text": "Avoid contact with eyes"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2013-07-11",

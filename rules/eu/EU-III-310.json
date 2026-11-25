@@ -26,6 +26,31 @@
     "max_concentration": "2,0 % ( 29 )",
     "other": "For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product. ( 29 )"
   },
+  "limits": [
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 2.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Rinse-off anti-dandruff shampoo ( 29 )",
+      "source_text": "2,0 % ( 29 )"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "purpose_not_preservative",
+      "source_text": "For purposes other than inhibiting the development of micro-organisms in the product"
+    },
+    {
+      "type": "purpose_apparent_from_presentation",
+      "source_text": "This purpose has to be apparent from the presentation of the product"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2019-05-27",
     "placing_prohibited_from": "2019-11-27",

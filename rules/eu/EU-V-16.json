@@ -26,6 +26,36 @@
     "max_concentration": "0,007 % (of Hg) If mixed with other mercurial compounds authorised by this Regulation, the maximum concentration of Hg remains fixed at 0,007 %",
     "label_warnings": "Contains Thiomersal"
   },
+  "limits": [
+    {
+      "applies_to": "eye_products",
+      "max_percent": 0.007,
+      "basis": "as_equivalent",
+      "equivalent_to": "Hg",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Eye products",
+      "source_text": "0,007 % (of Hg) If mixed with other mercurial compounds authorised by this Regulation, the maximum concentration of Hg remains fixed at 0,007 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "group_total_max",
+      "text": "mercurial compounds",
+      "value": 0.007,
+      "unit": "%",
+      "source_text": "If mixed with other mercurial compounds authorised by this Regulation, the maximum concentration of Hg remains fixed at 0,007 %"
+    },
+    {
+      "type": "label_warning",
+      "text": "Contains Thiomersal",
+      "source_text": "Contains Thiomersal"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete"
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,

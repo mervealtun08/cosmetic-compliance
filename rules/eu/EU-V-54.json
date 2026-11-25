@@ -36,6 +36,10 @@
       "all"
     ]
   },
+  "raw_columns": {
+    "max_concentration": "0,1 % (as benzalkonium chloride)",
+    "label_warnings": "Avoid contact with eyes"
+  },
   "limits": [
     {
       "applies_to": "all",
@@ -45,9 +49,17 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "0,1 % (as benzalkonium chloride)",
-    "label_warnings": "Avoid contact with eyes"
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "Avoid contact with eyes",
+      "source_text": "Avoid contact with eyes"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2013-07-11",

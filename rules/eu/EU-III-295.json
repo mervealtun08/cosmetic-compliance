@@ -21,6 +21,10 @@
       "hair_dye_products"
     ]
   },
+  "raw_columns": {
+    "product_type_body_parts": "Hair dye substance in non-oxidative hair dye products",
+    "max_concentration": "0,5 %"
+  },
   "limits": [
     {
       "applies_to": "hair_dye_products",
@@ -29,9 +33,10 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "product_type_body_parts": "Hair dye substance in non-oxidative hair dye products",
-    "max_concentration": "0,5 %"
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2016-08-10",

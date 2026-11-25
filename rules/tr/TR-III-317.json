@@ -24,6 +24,24 @@
     "max_concentration": "%0,5",
     "other": "Metansülfonat safsızlıkları, özellikle etilmetansülfonat bulunmamalıdır."
   },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri",
+      "source_text": "%0,5"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: Metansülfonat safsızlıkları, özellikle etilmetansülfonat bulunmamalıdır"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

@@ -28,6 +28,15 @@
     "product_type_body_parts": "Ağız bakım ürünleri hariç, tüm kozmetik ürünler",
     "max_concentration": "%1,0 saf kokularda %0,4 tuvalet sularında (eau de toilette) (c) %0,03 diğer ürünlerde"
   },
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: %1,0 saf kokularda %0,4 tuvalet sularında (eau de toilette)",
+      "g: (c) %0,03 diğer ürünlerde"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

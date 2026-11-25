@@ -47,6 +47,21 @@
     "max_concentration": "% 0,007 (Civa- Hg). Bu Yönetmelikte izin verilen başka civa bileşikleriyle karıştırılırsa, maksimum civa konsantrasyonu% 0,007’de sabit olmalıdır.",
     "label_warnings": "Fenilmerkürik bileşikler içerir."
   },
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "Fenilmerkürik bileşikler içerir.",
+      "source_text": "Fenilmerkürik bileşikler içerir."
+    }
+  ],
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete",
+    "unparsed": [
+      "g: % 0,007 (Civa- Hg). Bu Yönetmelikte izin verilen başka civa bileşikleriyle karıştırılırsa, maksimum civa konsantrasyonu% 0,007’de sabit olmalıdır."
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

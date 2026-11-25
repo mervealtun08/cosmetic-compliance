@@ -21,6 +21,34 @@
     "max_concentration": "Maximum secondary amine content: 0,5 %",
     "other": "— Not to be used with nitrosating systems- Minimum purity: 99 % — Maximum secondary amine content: 0,5 % (applies to raw materials) — Maximum nitrosamine content: 50 μg/kg — Keep in nitrite-free containers"
   },
+  "requirements": [
+    {
+      "type": "nitrite_free_container",
+      "source_text": "Keep in nitrite-free containers"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "secondary amine",
+      "value": 0.5,
+      "unit": "%",
+      "source_text": "Maximum secondary amine content: 0,5 %"
+    },
+    {
+      "type": "max_nitrosamine_content",
+      "value": 50.0,
+      "unit": "μg/kg",
+      "source_text": "Maximum nitrosamine content: 50 μg/kg"
+    }
+  ],
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "partial",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: Maximum secondary amine content: 0,5 %",
+      "h: — Not to be used with nitrosating systems- Minimum purity: 99 % — (applies to raw materials) — —"
+    ]
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,

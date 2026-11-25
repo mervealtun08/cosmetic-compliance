@@ -21,6 +21,15 @@
     "max_concentration": "Dudak ürünlerinde kullanıldığında %1",
     "other": "Dudak ürünlerinde kullanıldığında yalnızca serbest asit formunda"
   },
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: Dudak ürünlerinde kullanıldığında %1",
+      "h: Dudak ürünlerinde kullanıldığında yalnızca serbest asit formunda"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

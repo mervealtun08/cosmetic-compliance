@@ -164,6 +164,16 @@ def check_semantic_consistency(rule: dict) -> tuple[list[str], list[str]]:
         applies_to = lim.get("applies_to")
         if not applies_to or applies_to in ("single_ester", "mixture_of_esters"):
             continue
+        # Alt bent sinirlari (enrich_conditions.py): genel kapsamdan dar olabilir; 'diger urunler' ve
+        # eslestirilemeyen alt bent kapsamin icinde sayilir. Somut tip, somut kapsamda yoksa yine HATA.
+        if "subpart" in lim or applies_to in ("other_products", "unmapped_scope"):
+            if applies_to in ("other_products", "unmapped_scope", "all") or "all" in ptypes \
+                    or "unmapped_scope" in ptypes or applies_to in ptypes:
+                continue
+            problems.append(
+                f"alt bent siniri kapsam disinda: limits.applies_to='{applies_to}' (alt bent "
+                f"{lim.get('subpart', '-')}) scope.product_types icinde yok ({sorted(ptypes)})")
+            continue
         if applies_to != "all" and "all" in ptypes:
             problems.append(
                 f"limit/scope celiskisi: limits.applies_to='{applies_to}' ama scope.product_types=['all']"
@@ -225,6 +235,16 @@ def main():
     schema = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
     Draft202012Validator.check_schema(schema)
     validator = Draft202012Validator(schema)
+
+    # On aciklamalar (definitions/preamble.json): urun tipi karsiliklari semadaki sozlukte olmali
+    preamble_path = Path("definitions/preamble.json")
+    if preamble_path.exists():
+        known = set(schema["$defs"]["product_type"]["enum"])
+        pre = json.loads(preamble_path.read_text(encoding="utf-8"))
+        bad = [d["key"] for d in pre.get("definitions", []) if d.get("product_type") and d["product_type"] not in known]
+        missing = [d["key"] for d in pre.get("definitions", []) if not (d.get("EU", {}).get("text") and d.get("TR", {}).get("text"))]
+        if bad or missing:
+            sys.exit(f"HATA: definitions/preamble.json tutarsiz: sozlukte olmayan urun tipi {bad}, metni eksik {missing}")
 
     files = sorted(RULES_DIR.rglob("*.json"))
     existing_ids = {f.stem for f in files}

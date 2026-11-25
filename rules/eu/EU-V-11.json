@@ -29,6 +29,31 @@
     "other": "Not to be used in aerosol dispensers (sprays)",
     "label_warnings": "Contains Chlorobutanol"
   },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "0,5 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "no_aerosol_spray",
+      "source_text": "Not to be used in aerosol dispensers (sprays)"
+    },
+    {
+      "type": "label_warning",
+      "text": "Contains Chlorobutanol",
+      "source_text": "Contains Chlorobutanol"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,

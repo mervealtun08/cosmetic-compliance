@@ -25,6 +25,14 @@
     "product_type_body_parts": "(a) Hair- product (b) Soap",
     "max_concentration": "1,5 % (as etidronic acid) 0,2 % (as etidronic acid)"
   },
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: 1,5 % (as etidronic acid) 0,2 % (as etidronic acid)"
+    ]
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,

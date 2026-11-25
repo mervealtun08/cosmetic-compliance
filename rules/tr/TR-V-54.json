@@ -95,6 +95,10 @@
       "all"
     ]
   },
+  "raw_columns": {
+    "max_concentration": "% 0,1 (Benzalkonyum klorür olarak)",
+    "label_warnings": "Göz ile temasından kaçınınız."
+  },
   "limits": [
     {
       "applies_to": "all",
@@ -104,9 +108,17 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "% 0,1 (Benzalkonyum klorür olarak)",
-    "label_warnings": "Göz ile temasından kaçınınız."
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "Göz ile temasından kaçınınız.",
+      "source_text": "Göz ile temasından kaçınınız."
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2023-11-08",

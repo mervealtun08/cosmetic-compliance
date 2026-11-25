@@ -25,6 +25,14 @@
     "product_type_body_parts": "Saç ürünleri Sabun",
     "max_concentration": "%1,5 (etidronik asit olarak) %0,2 (etidronik asit olarak)"
   },
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: %1,5 (etidronik asit olarak) %0,2 (etidronik asit olarak)"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

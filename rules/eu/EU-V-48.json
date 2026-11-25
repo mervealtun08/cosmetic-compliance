@@ -29,6 +29,30 @@
     "other": "Not to be used in aerosols (sprays)",
     "label_warnings": "Contains glutaral ( 9 )"
   },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "0,1 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "Contains glutaral ( 9 )",
+      "source_text": "Contains glutaral ( 9 )"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "none",
+    "label_warnings": "complete",
+    "unparsed": [
+      "h: Not to be used in aerosols (sprays)"
+    ]
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,

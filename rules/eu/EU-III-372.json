@@ -30,6 +30,44 @@
     "max_concentration": "(a) 10 % (b) 0,465 %",
     "other": "For (a) and (b): Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation. Only nanomaterials having the following characteristics are allowed: — [composed of] rod-shaped particles of which at least 95,8 % (in particle number) have an aspect ratio less than 3, and the remaining 4,2 % have an aspect ratio not exceeding 4,9; — the particles are not coated or surface modified"
   },
+  "limits": [
+    {
+      "applies_to": "oral_products",
+      "max_percent": 10.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Toothpaste",
+      "source_text": "10 %"
+    },
+    {
+      "applies_to": "oral_products",
+      "max_percent": 0.465,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Mouthwash",
+      "source_text": "0,465 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "no_inhalation_exposure",
+      "subparts": [
+        "a",
+        "b"
+      ],
+      "source_text": "Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "partial",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: (a,b) Only nanomaterials having the following characteristics are allowed: — [composed of] rod-shaped particles of which at least 95,8 % (in particle number) have an aspect ratio less than 3, and the remaining 4,2 % have an aspect ratio not exceeding 4,9; — the particles are not coated or surface modified"
+    ]
+  },
   "dates": {
     "applies_from": "2024-04-04",
     "placing_prohibited_from": "2025-02-01",

@@ -29,6 +29,27 @@
     "max_concentration": "%9",
     "other": "Aerosol dağıtıcılarda (spreylerde) kullanılmaz."
   },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 9.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Saç boyalarında kullanılan çözücü",
+      "source_text": "%9"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "no_aerosol_spray",
+      "source_text": "Aerosol dağıtıcılarda (spreylerde) kullanılmaz"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

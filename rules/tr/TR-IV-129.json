@@ -20,6 +20,14 @@
   "raw_columns": {
     "other": "Kromat iyonu içermemeli."
   },
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: Kromat iyonu içermemeli"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

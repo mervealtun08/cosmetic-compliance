@@ -21,6 +21,37 @@
     "max_concentration": "Maksimum sekonder amin içeriği: % 0,5",
     "other": "— Nitroza edici sistemlerle kullanmayınız. – Minimum saflık: % 99 — Maksimum sekonder amin içeriği:% 0,5 (ham madde için geçerlidir) — Maksimum nitrozamin içeriği 50 μg/kg — Nitrit içermeyen kaplarda saklayınız."
   },
+  "requirements": [
+    {
+      "type": "no_nitrosating_agents",
+      "source_text": "Nitroza edici sistemlerle kullanmayınız"
+    },
+    {
+      "type": "nitrite_free_container",
+      "source_text": "Nitrit içermeyen kaplarda saklayınız"
+    },
+    {
+      "type": "max_nitrosamine_content",
+      "value": 50.0,
+      "unit": "μg/kg",
+      "source_text": "Maksimum nitrozamin içeriği 50 μg/kg"
+    },
+    {
+      "type": "max_secondary_amine_content",
+      "value": 0.5,
+      "unit": "%",
+      "source_text": "Maksimum sekonder amin içeriği:% 0,5 (ham madde için geçerlidir)"
+    }
+  ],
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "partial",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: Maksimum sekonder amin içeriği: % 0,5",
+      "h: — . – Minimum saflık: % 99 — — —"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

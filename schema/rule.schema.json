@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "rule.schema.json",
   "title": "Kozmetik mevzuat kural kaydi",
-  "description": "v0.3 - Pilot kurallardan cikarildi (v0.1); v0.2 sablon genisletmesi; v0.3 substance.components eklendi. Her kural dosyasi bu kaliba uymalidir.",
+  "description": "v0.4 - Pilot kurallardan cikarildi (v0.1); v0.2 sablon genisletmesi; v0.3 substance.components; v0.4 limits alt bent alanlari, requirements ve structuring. Her kural dosyasi bu kaliba uymalidir.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -173,6 +173,52 @@
       }
     },
 
+    "requirements": {
+      "description": "Diger kosullar (h) ve etiket uyarilari (i) icin tipli kosullar. enrich_conditions.py uretir; source_text kaynak parcasidir.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["type", "source_text"],
+        "properties": {
+          "type": {
+            "enum": [
+              "label_warning", "ingredient_list_declaration",
+              "no_nitrosating_agents", "nitrite_free_container", "max_nitrosamine_content",
+              "max_secondary_amine_content", "max_peroxide_value", "max_free_allyl_alcohol_in_ester",
+              "ph_max", "ph_min", "ph_range", "purity_criteria_reference",
+              "no_inhalation_exposure", "no_aerosol_spray", "professional_use_only", "general_use",
+              "purpose_not_preservative", "purpose_apparent_from_presentation", "not_for_children_under_age",
+              "avoid_nitrosamine_formation", "max_impurity_content", "group_total_max"
+            ]
+          },
+          "subparts": { "type": "array", "items": { "type": "string", "pattern": "^[a-z]$" } },
+          "value": { "type": "number" },
+          "value_max": { "type": "number" },
+          "unit": { "type": "string" },
+          "inclusive": { "type": "boolean" },
+          "leave_on_above_percent": { "$ref": "#/$defs/percent" },
+          "rinse_off_above_percent": { "$ref": "#/$defs/percent" },
+          "declared_as": { "type": "string" },
+          "text": { "type": "string", "minLength": 1 },
+          "source_text": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+
+    "structuring": {
+      "description": "Kosul sutunlarinin ne kadarinin yapilandirildigi. 'partial' ise unparsed parcalari motor elle kontrole birakmalidir.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["limits", "other_conditions", "label_warnings"],
+      "properties": {
+        "limits": { "enum": ["complete", "partial", "none", "not_applicable"] },
+        "other_conditions": { "enum": ["complete", "partial", "none", "not_applicable"] },
+        "label_warnings": { "enum": ["complete", "partial", "none", "not_applicable"] },
+        "unparsed": { "type": "array", "items": { "type": "string", "minLength": 1 } }
+      }
+    },
+
     "unrepresentable_conditions": {
       "type": "array",
       "items": { "type": "string", "minLength": 1 }
@@ -302,9 +348,10 @@
       "required": ["applies_to", "max_percent", "concentration_in"],
       "properties": {
         "applies_to": {
-          "description": "Urun tipi ya da madde durumu (tek ester / karisim).",
+          "description": "Urun tipi ya da madde durumu (tek ester / karisim). other_products: ayni kuraldaki diger alt bentlere girmeyen urunler ('Other products' / 'Diğer ürünler').",
           "enum": [
             "all",
+            "other_products",
             "single_ester",
             "mixture_of_esters",
             "general",
@@ -338,8 +385,14 @@
         "max_percent": { "$ref": "#/$defs/percent" },
         "basis": { "enum": ["as_is", "as_acid", "retinol_equivalent", "as_equivalent"] },
         "equivalent_to": { "type": ["string", "null"] },
-        "concentration_in": { "enum": ["ready_for_use_preparation", "finished_product"] },
-        "original_value": { "type": "string" }
+        "concentration_in": {
+          "description": "after_mixing_oxidative: oksidatif kosullarda karistirildiktan sonra saca/kirpige uygulanan konsantrasyon.",
+          "enum": ["ready_for_use_preparation", "finished_product", "after_mixing_oxidative"]
+        },
+        "original_value": { "type": "string" },
+        "subpart": { "description": "Kaynaktaki alt bent harfi (a, b, ...).", "type": "string", "pattern": "^[a-z]$" },
+        "product_text": { "description": "Alt bendin kaynaktaki urun tipi metni.", "type": "string" },
+        "source_text": { "description": "Sinirin alindigi kaynak parcasi (enrich_conditions.py uretir).", "type": "string", "minLength": 1 }
       }
     }
   }

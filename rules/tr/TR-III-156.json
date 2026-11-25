@@ -26,6 +26,14 @@
     "product_type_body_parts": "(a) Durulanmayan ürünler (b) Durulanan ürünler",
     "max_concentration": "(a) % 0,4 kimyon yağı"
   },
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: (a) % 0,4 kimyon yağı"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

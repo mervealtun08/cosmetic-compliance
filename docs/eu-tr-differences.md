@@ -20,6 +20,8 @@
 | III-311 TPO (75980-60-8) | AB'de yasak, TR'de izinli | Ek III/311 silinmiş; Ek II 1731'de yasak (2025/877, M52) | Ek III/311'de yapay tırnak sistemlerinde %5,0, yalnız profesyonel kullanım | En önemli bulgulardan |
 | III-24 Suda çözünen çinko tuzları, III-75, VI-28 DHHB | Geçiş tarihi yalnız AB'de | 2026/909 (M54) ile değişti; uyumsuz ürün 2027-01-01'den arz, 2028-07-01'den bulundurma yasak | Bu değişiklik TR'de yok | VI-28 satırı yukarıda; geçiş tarihleri dates.md'de |
 | III-70 Citral | Metin ve tarih farklı | 2026/909 (M54) ile yeniden değişti; arz yasağı 2027-01-01, bulundurma 2028-08-01 | 2023/1545 sürümü (RG 32480); arz yasağı 2026-07-31, bulundurma 2028-07-31 | Uzmana sorulacak |
+| Ek V ön açıklaması: formaldehit salan maddeler | Etiket metni ve tarih farklı | Uyarı metni "releases formaldehyde" (formaldehit salar); uyumsuz ürün 2024-08-01'den arz, 2026-08-01'den bulundurma yasak | Uyarı metni "formaldehit içerir"; 2024-07-31 / 2026-07-31 | Uzmana sorulacak (anlam farkı: "salar" ≠ "içerir"); definitions/preamble.json |
+| III-44 | Alt bent etiketleri TR metninde yok | (a) saç ürünleri: aerosol yasağı; (b) tırnak ürünleri: pH < 4 | Etiketsiz: aerosol yasağı ve pH < 4 tüm satıra yazılmış görünüyor | TR .docx metin hatası olabilir; taranmış RG ile kontrol edilecek |
 
 ## Kaynak veri kalitesi bulguları (otomatik aktarımda yakalanan)
 

@@ -25,6 +25,21 @@
     "product_type_body_parts": "3 yaş altı çocuklar için hazırlanan toz ürünler Diğer ürünler",
     "label_warnings": "(a) Tozu çocukların burun ve ağızlarından uzak tutunuz."
   },
+  "requirements": [
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a"
+      ],
+      "text": "Tozu çocukların burun ve ağızlarından uzak tutunuz.",
+      "source_text": "Tozu çocukların burun ve ağızlarından uzak tutunuz."
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete"
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

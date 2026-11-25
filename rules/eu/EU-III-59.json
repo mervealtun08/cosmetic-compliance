@@ -25,6 +25,21 @@
     "product_type_body_parts": "(a) Powdery products intended to be used for children under 3 years of age (b) Other products",
     "label_warnings": "(a) Keep powder away from children's nose and mouth"
   },
+  "requirements": [
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a"
+      ],
+      "text": "Keep powder away from children's nose and mouth",
+      "source_text": "Keep powder away from children's nose and mouth"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete"
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,

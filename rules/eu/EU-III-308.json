@@ -32,6 +32,36 @@
     "max_concentration": "(a) 0,01 % (b) 0,1 %",
     "other": "For (a) and (b): Alpha terthienyl (terthiophen) content in the extract/oil ≤ 0,35 %. For (a): Not to be used in sunscreen products and products marketed for exposure to natural/artificial UV light. For (a) and (b): In case of combined use with Tagetes patula (entry 309), the total combined content of Tagetes in ready for use preparation shall not exceed the maximum concentration limits set out in column (g)."
   },
+  "limits": [
+    {
+      "applies_to": "leave_on_products",
+      "max_percent": 0.01,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Leave-on products",
+      "source_text": "0,01 %"
+    },
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Rinse-off products",
+      "source_text": "0,1 %"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: (a,b) Alpha terthienyl (terthiophen) content in the extract/oil ≤ 0,35 %",
+      "h: (a) Not to be used in sunscreen products and products marketed for exposure to natural/artificial UV light",
+      "h: (a,b) In case of combined use with Tagetes patula (entry 309), the total combined content of Tagetes in ready for use preparation shall not exceed the maximum concentration limits set out in column"
+    ]
+  },
   "dates": {
     "applies_from": "2018-08-01",
     "placing_prohibited_from": "2019-05-01",

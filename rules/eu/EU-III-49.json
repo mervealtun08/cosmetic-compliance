@@ -26,6 +26,31 @@
     "max_concentration": "1 %",
     "label_warnings": "Contains selenium disulphide Avoid contact with eyes or damaged skin"
   },
+  "limits": [
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 1.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Antidandruff shampoos",
+      "source_text": "1 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "Contains selenium disulphide Avoid contact with eyes or damaged skin",
+      "source_text": "Contains selenium disulphide Avoid contact with eyes or damaged skin"
+    }
+  ],
+  "structuring": {
+    "limits": "partial",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete",
+    "unparsed": [
+      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
+    ]
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,

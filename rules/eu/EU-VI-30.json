@@ -28,6 +28,26 @@
     "max_concentration": "25 % ( 3 )",
     "other": "Not to be used in applications that may lead to exposure of the end-user's lungs by inhalation."
   },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 25.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "25 % ( 3 )"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "no_inhalation_exposure",
+      "source_text": "Not to be used in applications that may lead to exposure of the end-user's lungs by inhalation"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2016-05-12",
     "placing_prohibited_from": null,

@@ -27,6 +27,26 @@
     "other": "Sadece profesyonel kullanım",
     "label_warnings": "Sadece profesyonel kullanım içindir. Deriyle temastan sakınınız. Kullanım talimatlarını dikkatlice okuyunuz."
   },
+  "requirements": [
+    {
+      "type": "professional_use_only",
+      "source_text": "profesyonel kullanım"
+    },
+    {
+      "type": "label_warning",
+      "text": "Sadece profesyonel kullanım içindir. Deriyle temastan sakınınız. Kullanım talimatlarını dikkatlice okuyunuz.",
+      "source_text": "Sadece profesyonel kullanım içindir. Deriyle temastan sakınınız. Kullanım talimatlarını dikkatlice okuyunuz."
+    }
+  ],
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "partial",
+    "label_warnings": "complete",
+    "unparsed": [
+      "g: % 0,02 (Uygulama için karıştırıldıktan sonra)",
+      "h: Sadece"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

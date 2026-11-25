@@ -30,6 +30,14 @@
     "product_type_body_parts": "(a) Leave-on products (b) Rinse-off products",
     "max_concentration": "(a) 0,4 % of Cumin oil"
   },
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: (a) 0,4 % of Cumin oil"
+    ]
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,

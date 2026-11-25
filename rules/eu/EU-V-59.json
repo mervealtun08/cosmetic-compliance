@@ -29,6 +29,15 @@
     "max_concentration": "0,2 %, corresponding to 0,0024 % of silver",
     "other": "Not to be used in oral products and eye products"
   },
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: 0,2 %, corresponding to 0,0024 % of silver",
+      "h: Not to be used in oral products and eye products"
+    ]
+  },
   "dates": {
     "applies_from": "2014-08-29",
     "placing_prohibited_from": null,

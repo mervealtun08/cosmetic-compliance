@@ -22,6 +22,19 @@
   "raw_columns": {
     "other": "Peroksit değeri 10 mmol /L’den az (15)"
   },
+  "requirements": [
+    {
+      "type": "max_peroxide_value",
+      "value": 10.0,
+      "unit": "mmol/L",
+      "source_text": "Peroksit değeri 10 mmol /L’den az"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

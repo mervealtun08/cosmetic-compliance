@@ -21,6 +21,11 @@
       "nail_products"
     ]
   },
+  "raw_columns": {
+    "product_type_body_parts": "Tırnak ürünleri",
+    "max_concentration": "% 25",
+    "label_warnings": "Çocukların ulaşabilecekleri yerlerden uzak tutunuz. Sadece yetişkinler tarafından kullanılabilir."
+  },
   "limits": [
     {
       "applies_to": "nail_products",
@@ -29,10 +34,17 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "product_type_body_parts": "Tırnak ürünleri",
-    "max_concentration": "% 25",
-    "label_warnings": "Çocukların ulaşabilecekleri yerlerden uzak tutunuz. Sadece yetişkinler tarafından kullanılabilir."
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "Çocukların ulaşabilecekleri yerlerden uzak tutunuz. Sadece yetişkinler tarafından kullanılabilir.",
+      "source_text": "Çocukların ulaşabilecekleri yerlerden uzak tutunuz. Sadece yetişkinler tarafından kullanılabilir."
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2023-11-08",

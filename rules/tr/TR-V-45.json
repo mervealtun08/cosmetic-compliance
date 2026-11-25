@@ -25,6 +25,28 @@
     "max_concentration": "% 0,1",
     "other": "pH > 6"
   },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "% 0,1"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "ph_min",
+      "value": 6.0,
+      "inclusive": false,
+      "source_text": "pH > 6"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

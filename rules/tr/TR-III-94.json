@@ -27,6 +27,25 @@
     "other": "Profesyonel kullanım",
     "label_warnings": "Sadece profesyonel kullanım içindir. Cilt ile temasından kaçınınız. Kullanma talimatını dikkatlice okuyunuz."
   },
+  "requirements": [
+    {
+      "type": "professional_use_only",
+      "source_text": "Profesyonel kullanım"
+    },
+    {
+      "type": "label_warning",
+      "text": "Sadece profesyonel kullanım içindir. Cilt ile temasından kaçınınız. Kullanma talimatını dikkatlice okuyunuz.",
+      "source_text": "Sadece profesyonel kullanım içindir. Cilt ile temasından kaçınınız. Kullanma talimatını dikkatlice okuyunuz."
+    }
+  ],
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "complete",
+    "label_warnings": "complete",
+    "unparsed": [
+      "g: %0,7 (kullanım için karıştırıldıktan sonra)"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

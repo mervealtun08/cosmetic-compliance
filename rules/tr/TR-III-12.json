@@ -30,6 +30,65 @@
     "other": "(e) Sadece diş hekimlerine satılabilir. Her kullanım periyodunun ilk kullanımında diş hekimleri tarafından uygulanır veya diş hekimlerinin uygun görmesi durumunda ilk kullanım ve daha sonra gerekli kullanım süresini tamamlamak için tüketicinin kullanımına sunulabilir. 18 yaşın altındaki kişilerin kullanımına uygun değildir. (f) Sadece profesyonel kullanım içindir.",
     "label_warnings": "(a) ve (f) için: Uygun eldiven kullanınız. (a) (b) (c) ve (e) için: Hidrojen peroksit İçerir. Gözle temasından kaçınınız. Ürünün gözle teması halinde derhal durulayınız. (e) Mevcut veya açığa çıkan H2O2 konsantrasyonu yüzde ile gösterilir. 18 yaşın altındaki kişilerin kullanımına uygun değildir. Sadece diş hekimlerine satılabilir. Her kullanım periyodunun ilk kullanımında diş hekimleri tarafından uygulanır veya diş hekimlerinin uygun görmesi durumunda ilk kullanım ve daha sonra gerekli kullanım süresini tamamlamak için tüketicinin kullanımına sunulabilir. (f) Aşağıdakiler etikette belirtilmelidir: “Sadece profesyonel kullanım içindir.” Gözle temasından kaçınınız. Ürünün gözle teması halinde derhal durulayınız. Hidrojen peroksit içerir.”"
   },
+  "requirements": [
+    {
+      "type": "professional_use_only",
+      "subparts": [
+        "f"
+      ],
+      "source_text": "Sadece profesyonel kullanım içindir"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a",
+        "f"
+      ],
+      "text": "Uygun eldiven kullanınız.",
+      "source_text": "Uygun eldiven kullanınız."
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a",
+        "b",
+        "c",
+        "e"
+      ],
+      "text": "Hidrojen peroksit İçerir. Gözle temasından kaçınınız. Ürünün gözle teması halinde derhal durulayınız.",
+      "source_text": "Hidrojen peroksit İçerir. Gözle temasından kaçınınız. Ürünün gözle teması halinde derhal durulayınız."
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "e"
+      ],
+      "text": "Mevcut veya açığa çıkan H2O2 konsantrasyonu yüzde ile gösterilir. 18 yaşın altındaki kişilerin kullanımına uygun değildir. Sadece diş hekimlerine satılabilir. Her kullanım periyodunun ilk kullanımında diş hekimleri tarafından uygulanır veya diş hekimlerinin uygun görmesi durumunda ilk kullanım ve daha sonra gerekli kullanım süresini tamamlamak için tüketicinin kullanımına sunulabilir.",
+      "source_text": "Mevcut veya açığa çıkan H2O2 konsantrasyonu yüzde ile gösterilir. 18 yaşın altındaki kişilerin kullanımına uygun değildir. Sadece diş hekimlerine satılabilir. Her kullanım periyodunun ilk kullanımında diş hekimleri tarafından uygulanır veya diş hekimlerinin uygun görmesi durumunda ilk kullanım ve daha sonra gerekli kullanım süresini tamamlamak için tüketicinin kullanımına sunulabilir."
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "f"
+      ],
+      "text": "Aşağıdakiler etikette belirtilmelidir: “Sadece profesyonel kullanım içindir.” Gözle temasından kaçınınız. Ürünün gözle teması halinde derhal durulayınız. Hidrojen peroksit içerir.”",
+      "source_text": "Aşağıdakiler etikette belirtilmelidir: “Sadece profesyonel kullanım içindir.” Gözle temasından kaçınınız. Ürünün gözle teması halinde derhal durulayınız. Hidrojen peroksit içerir.”"
+    }
+  ],
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "partial",
+    "label_warnings": "complete",
+    "unparsed": [
+      "g: (a) % 12 H2O2 (40 volüm), mevcut veya açığa çıkan",
+      "g: (b) % 4 H2O2, mevcut veya açığa çıkan",
+      "g: (c) % 2 H2O2, mevcut veya açığa çıkan",
+      "g: (d) ≤ % 0,1 H2O2, mevcut veya açığa çıkan",
+      "g: (e) > % 0,1 ≤ % 6 H2O2, mevcut veya açığa çıkan",
+      "g: (f) % 2 H2O2, mevcut veya açığa çıkan",
+      "h: (e) Sadece diş hekimlerine satılabilir. Her kullanım periyodunun ilk kullanımında diş hekimleri tarafından uygulanır veya diş hekimlerinin uygun görmesi durumunda ilk kullanım ve daha sonra gerekli kullanım süresini tamamlamak için tüketicinin kullanımına sunulabilir. 18 yaşın altındaki kişilerin kullanımına uygun değildir"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,
