@@ -18,12 +18,12 @@
   },
   "scope": {
     "product_types": [
-      "hair_products"
+      "hair_dye_products"
     ]
   },
   "limits": [
     {
-      "applies_to": "hair_products",
+      "applies_to": "hair_dye_products",
       "max_percent": 0.5,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation"

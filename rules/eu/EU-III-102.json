@@ -24,7 +24,7 @@
     ]
   },
   "raw_columns": {
-    "product_type_body_parts": "Fine fragrance Eau de toilette Fragrance cream Other leave-on products and oral products Rinse-off products ▼M1",
+    "product_type_body_parts": "Fine fragrance Eau de toilette Fragrance cream Other leave-on products and oral products Rinse-off products",
     "max_concentration": "0,01 % 0,004 % 0,002 % 0,0002 % 0,001 %"
   },
   "dates": {
@@ -37,7 +37,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex III, reference number 102",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "102 | 1,2-Dimethoxy-4-(2-propenyl)-benzene | Methyl eugenol | 93-15-2 | 202-223-0 | Fine fragrance Eau de toilette Fragrance cream Other leave-on products and oral products Rinse-off products ▼M1 | 0,01 % 0,004 % 0,002 % 0,0002 % 0,001 % |  | "
+    "verbatim": "102 | 1,2-Dimethoxy-4-(2-propenyl)-benzene | Methyl eugenol | 93-15-2 | 202-223-0 | Fine fragrance Eau de toilette Fragrance cream Other leave-on products and oral products Rinse-off products | 0,01 % 0,004 % 0,002 % 0,0002 % 0,001 % |  | "
   },
   "status": "draft",
   "verified_by": null,

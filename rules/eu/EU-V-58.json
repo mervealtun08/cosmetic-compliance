@@ -22,12 +22,11 @@
     ],
     "excluded_product_types": [
       "inhalation_exposure_products",
-      "lip_products",
-      "oral_products"
+      "lip_products"
     ]
   },
   "raw_columns": {
-    "product_type_body_parts": "(a) Mouthwashes: (a) 0,15 % | (b) Other products: (b) 0,4 % | ▼M6: ",
+    "product_type_body_parts": "(a) Mouthwashes: (a) 0,15 % | (b) Other products: (b) 0,4 %",
     "max_concentration": "(a) 0,15 % | (b) 0,4 %",
     "other": "(a) Not to be used in preparations for children under 10 years of age (b) Not to be used in lip products, oral products (other than mouthwashes), and spray products",
     "label_warnings": "(a) Not to be used for children under 10 years of age"
@@ -42,10 +41,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex V, reference number 58",
     "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
-    "verbatim": "58 | Ethyl-N-alpha-dodecanoyl-L-arginate hydrochloride ( 14 ) | Ethyl Lauroyl Arginate HCl | 60372-77-2 | 434-630-6 | (a) Mouthwashes: (a) 0,15 % | (b) Other products: (b) 0,4 % | ▼M6:  | (a) 0,15 % | (b) 0,4 % | (a) Not to be used in preparations for children under 10 years of age (b) Not to be used in lip products, oral products (other than mouthwashes), and spray products | (a) Not to be used for children under 10 years of age"
+    "verbatim": "58 | Ethyl-N-alpha-dodecanoyl-L-arginate hydrochloride ( 14 ) | Ethyl Lauroyl Arginate HCl | 60372-77-2 | 434-630-6 | (a) Mouthwashes: (a) 0,15 % | (b) Other products: (b) 0,4 % | (a) 0,15 % | (b) 0,4 % | (a) Not to be used in preparations for children under 10 years of age (b) Not to be used in lip products, oral products (other than mouthwashes), and spray products | (a) Not to be used for children under 10 years of age"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): '(a) Mouthwashes: (a) 0,15 % | (b) Other products: (b) 0,4 % '; sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: kategori hem izinli hem haric alt bolumlerde: oral_products (elle kontrol); cok bolumlu kapsam ('diger urunler' dahil): alt bolumler elle yapilandirilacak; sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
 }

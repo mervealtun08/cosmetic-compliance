@@ -18,14 +18,15 @@
   },
   "scope": {
     "product_types": [
-      "lip_products",
-      "oral_products",
       "rinse_off_products",
       "leave_on_products",
-      "body_products"
+      "deodorants_antiperspirants"
     ],
     "excluded_product_types": [
-      "children_under_3_products"
+      "oral_products",
+      "lip_products",
+      "children_under_3_products",
+      "body_products"
     ]
   },
   "raw_columns": {

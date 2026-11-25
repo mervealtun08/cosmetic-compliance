@@ -21,6 +21,7 @@
       "oral_products",
       "rinse_off_products",
       "leave_on_products",
+      "deodorants_antiperspirants",
       "face_products",
       "body_products",
       "hair_products"
@@ -30,7 +31,7 @@
     ]
   },
   "raw_columns": {
-    "product_type_body_parts": "(a) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) (b) Rinse-off skin and hair products (except shower gel/bath products) (c) Shower gel/bath products (d) Leave-on skin and hair products (non-spray/non-aerosol) (except body lotion) (e) Leave-on hair products (spray/aerosol) (f) Body lotion (g) Face make-up and make-up remover products (h) Oral products (i) Deodorant products (spray/aerosol) ▼B",
+    "product_type_body_parts": "(a) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) (b) Rinse-off skin and hair products (except shower gel/bath products) (c) Shower gel/bath products (d) Leave-on skin and hair products (non-spray/non-aerosol) (except body lotion) (e) Leave-on hair products (spray/aerosol) (f) Body lotion (g) Face make-up and make-up remover products (h) Oral products (i) Deodorant products (spray/aerosol)",
     "max_concentration": "(a) 4 % (b) 0,5 % (c) 1,3 % (d) 0,5 % (e) 0,5 % (f) 0,7 % (g) 0,2 % (h) 0,004 % (i) 0,91 %",
     "other": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
   },
@@ -44,10 +45,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex III, reference number 75",
     "introduced_by": "Commission Regulation (EU) 2026/909 (M54)",
-    "verbatim": "75 | 2-hydroxybenzoic acid phenylmethyl ester ( 46 ) | Benzyl Salicylate | 118-58-1 | 204-262-9 | (a) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) (b) Rinse-off skin and hair products (except shower gel/bath products) (c) Shower gel/bath products (d) Leave-on skin and hair products (non-spray/non-aerosol) (except body lotion) (e) Leave-on hair products (spray/aerosol) (f) Body lotion (g) Face make-up and make-up remover products (h) Oral products (i) Deodorant products (spray/aerosol) ▼B | (a) 4 % (b) 0,5 % (c) 1,3 % (d) 0,5 % (e) 0,5 % (f) 0,7 % (g) 0,2 % (h) 0,004 % (i) 0,91 % | The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. | "
+    "verbatim": "75 | 2-hydroxybenzoic acid phenylmethyl ester ( 46 ) | Benzyl Salicylate | 118-58-1 | 204-262-9 | (a) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) (b) Rinse-off skin and hair products (except shower gel/bath products) (c) Shower gel/bath products (d) Leave-on skin and hair products (non-spray/non-aerosol) (except body lotion) (e) Leave-on hair products (spray/aerosol) (f) Body lotion (g) Face make-up and make-up remover products (h) Oral products (i) Deodorant products (spray/aerosol) | (a) 4 % (b) 0,5 % (c) 1,3 % (d) 0,5 % (e) 0,5 % (f) 0,7 % (g) 0,2 % (h) 0,004 % (i) 0,91 % | The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: kategori hem izinli hem haric alt bolumlerde: body_products (elle kontrol); sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
 }

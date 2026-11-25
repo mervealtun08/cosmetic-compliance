@@ -14,8 +14,7 @@
   },
   "scope": {
     "product_types": [
-      "hair_dye_products",
-      "hair_products"
+      "hair_dye_products"
     ]
   },
   "dates": {

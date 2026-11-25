@@ -18,10 +18,11 @@
   },
   "scope": {
     "product_types": [
-      "oral_products"
+      "all"
     ],
     "excluded_product_types": [
-      "mucous_membrane_products"
+      "mucous_membrane_products",
+      "oral_products"
     ]
   },
   "raw_columns": {

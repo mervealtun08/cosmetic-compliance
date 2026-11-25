@@ -16,6 +16,12 @@
 
 EU-II-80, EU-II-116, EU-II-354, EU-II-392, EU-II-415, EU-II-451, EU-II-615, EU-II-616, EU-II-672, EU-II-673, EU-II-698, EU-II-701, EU-II-703, EU-II-704, EU-II-710, EU-II-743, EU-II-1033, EU-II-1063, EU-II-1110, EU-II-1129, EU-II-1130, EU-II-1170, EU-II-1171, EU-II-1182, EU-II-1192
 
+## Konsolide metinde numarası hiç görünmeyen girişler
+
+Konsolide metinde numara yazılmadan silinmiş (yalnızca ▼M ————— işareti kalmış) satırlar. Dosya üretilmedi.
+
+EU-II-382, EU-II-1398, EU-II-1399, EU-II-1427, EU-II-1669
+
 ## Elle kontrol edilecek satırlar
 
 | Kural | Madde | Neden |

@@ -17,6 +17,9 @@ import sys
 import warnings
 from pathlib import Path
 
+from rule_protection import is_protected
+from source_text import strip_markers
+
 try:
     import docx
     from bs4 import BeautifulSoup, XMLParsedAsHTMLWarning
@@ -207,14 +210,50 @@ def simple_limit(f, g, h, scope):
     return None
 
 
+REDIRECT_RE = re.compile(r"^\s*(see\s+\d+[a-z]?|\d+[a-z]?\s*[’']\s*\w*\s+bakınız)\s*\.?\s*$", re.I)
+TRAILING_CAS_RE = re.compile(r"\s+(\d{2,7}\s*-\s*\d{2}\s*-\s*\d)\s*$")
+BARE_NUMBER_RE = re.compile(r"^\s*\d+(?:[.,]\d+)?\s*$")
+
+
+def fix_merged_inci_cas(a, b, c, d, ecol, f, g, h, i):
+    """
+    TR .docx'te bazı satırlarda INCI ve CAS aynı hücrede ("HC Red No 17 1449471-67-3"),
+    bu yüzden sonraki tüm sütunlar bir sola kayar (ör. TR-III-298, TR-III-305).
+    Bu durumda CAS'ı INCI'den ayırıp sütunları bir sağa kaydırır. Kayan h hücresi
+    yalnızca bir sayıysa (ör. "50"), bölünmüş "μg/kg" ifadesinin içine geri yerleştirilir.
+    """
+    m = TRAILING_CAS_RE.search(c)
+    if not m or CAS_RE.search(d):
+        return a, b, c, d, ecol, f, g, h, i, False
+    new_c = c[:m.start()].strip()
+    new_d = m.group(1)
+    new_ecol, new_f, new_g = d, ecol, f
+    new_h, new_i = g, i
+    if h:
+        if BARE_NUMBER_RE.match(h) and "μg/kg" in new_h:
+            new_h = new_h.replace(": μg/kg", f": {h.strip()} μg/kg", 1)
+            if h.strip() not in new_h:
+                new_h = f"{new_h} {h}"
+        else:
+            new_h = f"{new_h} {h}".strip()
+    return a, b, new_c, new_d, new_ecol, new_f, new_g, new_h, new_i, True
+
+
 def build(jur, e, names):
     rows = e["rows"]
-    a, b, c, d, ecol, f, g, h, i = (column(rows, k) for k in range(9))
+    a, b, c, d, ecol, f, g, h, i = (strip_markers(column(rows, k)) for k in range(9))
     if re.match(r"^Moved or deleted", b, re.I) or (jur == "TR" and MULGA_RE.search(e["ref_raw"])):
         return None, ["kaldirilmis"]
     if not (b or c or d):
         return None, ["bos"]
+    if not (c or d or f or g) and REDIRECT_RE.match(b):
+        # "See 226" / "226'ya bakınız": başka satıra yönlendirme, kural değil
+        return None, ["yonlendirme"]
     flags = []
+    if jur == "TR":
+        a, b, c, d, ecol, f, g, h, i, shifted = fix_merged_inci_cas(a, b, c, d, ecol, f, g, h, i)
+        if shifted:
+            flags.append("Word'de INCI ve CAS ayni hucredeydi; sutunlar yeniden hizalandi")
     if jur == "EU":
         src, ident, loc = EU_SOURCE.name, "CELEX 02009R1223-20260518", f"Annex III, reference number {e['ref']}"
         if e["marker"] == "B":
@@ -301,7 +340,7 @@ def run(jur, entries, names):
         path = out_dir / f"{rule['rule_id']}.json"
         if path.exists():
             manual = json.loads(path.read_text(encoding="utf-8"))
-            if "Otomatik aktarım" not in manual.get("notes", ""):
+            if is_protected(manual):
                 kept += 1
                 comparisons.append((rule["rule_id"], compare(manual, rule)))
                 continue
@@ -312,7 +351,7 @@ def run(jur, entries, names):
     report.parent.mkdir(parents=True, exist_ok=True)
     lines = [f"# {jur} Ek III otomatik aktarım raporu (Katman 1)", "", f"- Program: {VERSION}",
              f"- Okunan referans numarası: **{len(entries)}**",
-             f"- Kaldırılmış/boş (dosya üretilmedi): **{len(skipped)}** {', '.join(skipped)}",
+             f"- Kaldırılmış/boş/yönlendirme (dosya üretilmedi): **{len(skipped)}** {', '.join(skipped)}",
              f"- Yazılan dosya: **{written}**  |  Sınırı sayıya çevrilen: **{structured}**",
              f"- Korunan (elle yazılmış): **{kept}**", "",
              "Koşulları yapılandırılmamış her kural notes alanında ELLE KONTROL ile işaretli; "

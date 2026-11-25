@@ -20,7 +20,8 @@
   "scope": {
     "product_types": [
       "rinse_off_products",
-      "leave_on_products"
+      "leave_on_products",
+      "deodorants_antiperspirants"
     ],
     "excluded_product_types": [
       "inhalation_exposure_products"

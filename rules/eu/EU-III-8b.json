@@ -22,7 +22,7 @@
   },
   "scope": {
     "product_types": [
-      "unmapped_scope"
+      "eyelash_dye_products"
     ]
   },
   "raw_columns": {
@@ -45,5 +45,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'Products intended for colouring eyelashes'; urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
 }

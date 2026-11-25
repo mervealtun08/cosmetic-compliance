@@ -13,6 +13,8 @@ import re
 import sys
 from pathlib import Path
 
+from rule_protection import is_protected
+
 try:
     import pdfplumber
 except ImportError:
@@ -223,7 +225,7 @@ def main():
             continue
         if path.exists():
             manual = json.loads(path.read_text(encoding="utf-8"))
-            if "Otomatik aktarım" not in manual.get("notes", ""):
+            if is_protected(manual):
                 kept += 1
                 comparisons.append((rule["rule_id"], compare(manual, rule)))
                 continue
@@ -248,8 +250,15 @@ def main():
             lines.append("- Elle yazılmış Ek II kuralı bulunamadı.")
         else:
             lines.append(f"- {rid}: " + ("AYNI ✅" if not diffs else "FARK ❗ " + " | ".join(diffs)))
+    seen_nums = {int(m.group(1)) for e in entries
+                 for m in [re.match(r"(\d+)", str(e.get("ref", "")))] if m}
+    gaps = [f"EU-II-{n}" for n in range(1, max(seen_nums) + 1) if n not in seen_nums] if seen_nums else []
     lines += ["", "## Kaldırılmış girişler (dosya üretilmedi)", "",
               ", ".join(deleted_list) or "-", "",
+              "## Konsolide metinde numarası hiç görünmeyen girişler", "",
+              "Konsolide metinde numara yazılmadan silinmiş (yalnızca ▼M ————— işareti kalmış) satırlar. "
+              "Dosya üretilmedi.", "",
+              ", ".join(gaps) or "-", "",
               "## Elle kontrol edilecek satırlar", "",
               "| Kural | Madde | Neden |", "|---|---|---|"]
     for rid, name, flags in flagged:
@@ -263,7 +272,7 @@ def main():
     print(f"Korunan (elle yazilmis)  : {kept}")
     print(f"Elle kontrol listesinde  : {len(flagged)}")
     for rid, diffs in comparisons:
-        print(f"Karsilastirma {rid}: " + ("AYNI" if not d else "FARK -> " + " | ".join(diffs)))
+        print(f"Karsilastirma {rid}: " + ("AYNI" if not diffs else "FARK -> " + " | ".join(diffs)))
     print(f"Rapor: {REPORT}")
 
 

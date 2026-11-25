@@ -2,82 +2,211 @@
 AB ve TR kozmetik mevzuatı tablolarındaki ürün tipi / uygulama bölgesi (f veya g)
 ve diğer koşullar (h veya i) sütunlarından tutarlı `scope` sözlüğü üretir.
 
-Temel kural:
+v0.3 ilkeleri:
 - Ürün tipi sütunu doluysa ancak ifade kapalı sözlükte eşleşmiyorsa ASLA ["all"] atanmaz;
   ["unmapped_scope"] atanır ve kural ELLE KONTROL listesine düşürülür.
+- Olumlu (izinli) kapsam YALNIZCA ürün tipi sütunundan (f/g) çıkarılır. Diğer koşullar
+  sütunu (h/i) yalnızca dışlama (kullanılmamalıdır / not to be used in) üretir.
+- İngilizcede dışlanan ürün anahtar kelimeden SONRA gelir
+  ("with the exception of X", "except X", "other than X", "excluding X", "not to be used in X").
+- Türkçede dışlanan ürün anahtar kelimeden ÖNCE gelir
+  ("X hariç", "X dışında", "X'te kullanılmamalıdır").
+- "All cosmetic products / Tüm kozmetik ürünler" ve yalnızca dışlama içeren sütunlar
+  ["all"] + excluded_product_types olarak yazılır.
+- Çok bölümlü kapsamda "Other products / Diğer ürünler" varsa birleşik kapsam her şeyi
+  içerir ama alt bölümler ayrı yapılandırılmadığı için ["unmapped_scope"] atanır.
+- Ek II'de kapsam yalnızca "when used (as a substance) in X" / "X ... kullanıldığında"
+  bağlamından çıkarılır; madde adındaki diğer istisnalar ürün dışlaması değildir.
 """
 import re
 
-NEGATIVE_PATTERNS = [
-    (
-        re.compile(
-            r"(not to be used in applications that may lead to exposure of the end-user[’']?s lungs by inhalation"
-            r"|inhalation|solunum yoluyla|akciğerlere maruziyet|aerosol|spray|sprey)",
-            re.I,
-        ),
-        "inhalation_exposure_products",
-    ),
-    (
-        re.compile(r"(mucous membrane|mukoz membran)", re.I),
-        "mucous_membrane_products",
-    ),
-    (
-        re.compile(
-            r"(not to be used in|do not use in|kullanılmaz|hariç|dışında)[^.;]*\b(eye|eyes|göz)\b",
-            re.I,
-        ),
-        "eye_products",
-    ),
-    (
-        re.compile(
-            r"(not to be used in|do not use in|kullanılmaz|hariç|dışında)[^.;]*\b(lip|lips|dudak)\b",
-            re.I,
-        ),
-        "lip_products",
-    ),
-    (
-        re.compile(
-            r"(not to be used in|do not use in|kullanılmaz|hariç|dışında)[^.;]*\b(oral|mouth|ağız)\b",
-            re.I,
-        ),
-        "oral_products",
-    ),
-    (
-        re.compile(
-            r"(not to be used in|do not use in|kullanılmaz|hariç|dışında)[^.;]*\b(nail|nails|tırnak)\b",
-            re.I,
-        ),
-        "nail_products",
-    ),
-    (
-        re.compile(r"(children under 3|3 yaş altı|3 yaşın altındaki)", re.I),
-        "children_under_3_products",
-    ),
-]
-
-POSITIVE_PATTERNS = [
-    (re.compile(r"\b(hair and eyelash dye|saç ve kirpik boya)\b", re.I), "hair_dye_products"),
-    (re.compile(r"\b(eyelash|kirpik)\b", re.I), "eyelash_dye_products"),
-    (re.compile(r"\b(hair dye|hair dyes|saç boya|saç boyası)\b", re.I), "hair_dye_products"),
-    (re.compile(r"\b(lip|lips|dudak)\b", re.I), "lip_products"),
-    (re.compile(r"\b(eye|eyes|göz)\b", re.I), "eye_products"),
-    (re.compile(r"\b(oral|mouth|tooth|toothpaste|mouthwash|ağız|diş)\b", re.I), "oral_products"),
-    (re.compile(r"\b(nail|nails|tırnak)\b", re.I), "nail_products"),
-    (re.compile(r"\b(rinse[- ]off|durulanan)\b", re.I), "rinse_off_products"),
-    (re.compile(r"\b(leave[- ]on|durulanmayan)\b", re.I), "leave_on_products"),
-    (re.compile(r"\b(sunscreen|sun protection|güneş koruyucu|güneşten koruyucu)\b", re.I), "sunscreen_products"),
-    (re.compile(r"\b(face|facial|yüz)\b", re.I), "face_products"),
-    (re.compile(r"\b(hand|hands|el)\b", re.I), "hand_products"),
-    (re.compile(r"\b(foot|feet|ayak)\b", re.I), "foot_products"),
-    (re.compile(r"\b(body|vücut)\b", re.I), "body_products"),
-    (re.compile(r"\b(hair|saç)\b", re.I), "hair_products"),
-]
-
-NEGATION_STRIP_RE = re.compile(
-    r"(not to be used in[^.;]*|do not use in[^.;]*|mucous membrane[^.;]*|"
-    r"mukoz membran[^.;]*|kullanılmaz[^.;]*|hariç[^.;]*|dışında[^.;]*)",
+# ---------------------------------------------------------------------------
+# Ürün kategorisi kalıpları (saç/kirpik boyası genel saçtan önce aranır)
+# ---------------------------------------------------------------------------
+HAIR_DYE_RE = re.compile(
+    r"(hair[- ]and[- ]eyelash[- ]dye\w*|hair dye\w*|hair colou?r\w*|"
+    r"saç ve kirpik boya\w*|saç boya\w*|saç boyama\w*)",
     re.I,
 )
+EYELASH_DYE_RE = re.compile(r"(eyelash dye\w*|colou?ring (?:the )?eyelashes|kirpik\w* boya\w*|hair[- ]and[- ]eyelash|saç ve kirpik)", re.I)
+
+CATEGORY_PATTERNS = [
+    (re.compile(r"\b(lips?|lipsticks?|lip salves?|dudak\w*|ruj\w*)\b", re.I), "lip_products"),
+    (re.compile(r"\b(eyes?|eyelash\w*|eye shadows?|mascaras?|eyeliners?|göz\w*|kirpik\w*|rimel\w*)\b", re.I), "eye_products"),
+    # re.I altında Türkçe "ı" ile "i" eşleşir ("dışında" ~ "diş"); bu yüzden "diş" yalnızca ürün bağlamında
+    (re.compile(r"\b(oral|mouth\w*|tooth\w*|teeth|dental|ağız\w*|diş macun\w*|diş beyazlat\w*|dişler\w*|diş ürün\w*)\b", re.I), "oral_products"),
+    (re.compile(r"\b(nails?|tırnak\w*)\b", re.I), "nail_products"),
+    (re.compile(r"\b(rinse[- ]off|durulanan|durulanabilen)\b", re.I), "rinse_off_products"),
+    (re.compile(r"\b(leave[- ]on|durulanmayan)\b", re.I), "leave_on_products"),
+    (re.compile(r"\b(sunscreen\w*|sun protection|güneş\w* koruyucu\w*|güneş\w* koruma\w*)\b", re.I), "sunscreen_products"),
+    (re.compile(r"\b(deodorants?|anti-?perspirants?|deodorant\w*|terlemeyi önleyici\w*|ter önleyici\w*)\b", re.I), "deodorants_antiperspirants"),
+    (re.compile(r"\b(face|facial|yüz)\b", re.I), "face_products"),
+    # "el" Türkçede "el yapımı" gibi ifadelerde de geçer; yalnızca ürün bağlamında eşleştir
+    (re.compile(r"\b(hands?|el ürün\w*|el sabun\w*|el krem\w*|eller\w*)\b", re.I), "hand_products"),
+    (re.compile(r"\b(foot|feet|ayak(?! tırnak)\w*)\b", re.I), "foot_products"),
+    (re.compile(r"\b(body|vücut\w*)\b", re.I), "body_products"),
+    (re.compile(r"\b(hair|saç\w*)\b", re.I), "hair_products"),
+]
+
+CHILDREN_RE = re.compile(
+    r"(children under (3|three)|children below (3|three)|3 yaş(ın)? alt\w*|üç yaş(ın)? alt\w*)", re.I
+)
+INHALATION_RE = re.compile(r"(inhalation|lungs|solunum|akciğer\w*|aerosol\w*|spray\w*|sprey\w*)", re.I)
+MUCOUS_RE = re.compile(r"(mucu?ous membranes?|mukoz membran\w*)", re.I)
+
+# "children under 3 ... toothpaste" gibi nitelikli dışlamalar tüm kategoriyi dışlamaz
+QUALIFIED_CHILD_RE = re.compile(r"(children (?:under|below) \w+|\w+ yaş(?:ın)? alt\w*|nappy area|bez bölge\w*)", re.I)
+ITEM_SPLIT_RE = re.compile(r",| and | ve | veya | or ", re.I)
+
+ALL_RE = re.compile(r"(all cosmetic products|all products|tüm kozmetik ürünler|bütün kozmetik ürünler)", re.I)
+OTHER_RE = re.compile(
+    r"\b(other (cosmetic |non-spray cosmetic )?products|diğer (kozmetik )?ürünler|sprey olmayan diğer)\b", re.I
+)
+INCLUDING_SPRAY_RE = re.compile(r"(including[^.;|]*spray|sprey\w*[^.;|]*dahil)", re.I)
+NON_SPRAY_RE = re.compile(r"(non[- ]spray|sprey olmayan)", re.I)
+
+# ---------------------------------------------------------------------------
+# Dışlama kalıpları
+# ---------------------------------------------------------------------------
+# İngilizce: anahtar kelimeden SONRA gelen ifade dışlanır
+EN_EXCL_RE = re.compile(
+    r"(with the exception of|except for\b|except\b|other than\b|excluding\b|"
+    r"not to be used (?:in|on|for)\b|do not use (?:in|on|for)\b|no use in\b|shall not be used (?:in|on|for)\b)\s*",
+    re.I,
+)
+# "except for normal content in the natural essences" ürün dışlaması değildir
+EN_NOT_PRODUCT_EXCL_RE = re.compile(r"^(normal content|the normal content|natural)", re.I)
+
+# Türkçe: anahtar kelimeden ÖNCE gelen ifade dışlanır
+TR_EXCL_RE = re.compile(
+    r"(hariç|haricinde|dışında\w*|kullanılma-?malıdır|kullanılmamalı|kullanılmaz|kullanmayınız)",
+    re.I,
+)
+
+# Bölüm sınırları: noktalama, boru, parantez ve (a)/(b) işaretleri
+# Parantez yalnızca anahtar kelime parantez içindeyse sınır sayılır (bkz. _exclusion_spans)
+BOUNDARY_RE = re.compile(r"[.;:|]|\(\s*[a-z]\s*\)|\b[a-z]\)|—")
+PAREN_BOUNDARY_RE = re.compile(r"[.;:|()]|\b[a-z]\)|—")
+
+# Ek II: "when used (as a substance) in X" / "X ... kullanıldığında"
+# PDF metninde alt simge sayıları araya girebilir ("when 32 used"); virgülden sonra
+# "including ... eyelash dye products" gibi devamlar da bağlama dahildir
+EN_WHEN_USED_RE = re.compile(r"when\s+(?:\d+\s+)*used\s+(?:as a substance\s+)?(?:in|as)\s+([^.;]*)", re.I)
+TR_WHEN_USED_RE = re.compile(r"([^.;,]*?)\s*kullanıldığında", re.I)
+
+
+def _categories(text: str) -> list[str]:
+    """Metindeki ürün kategorilerini sözlük sırasıyla döndürür."""
+    found: list[str] = []
+    # Satır sonu tiresi ("Durulanma- yan", "Deo-dorants") için birleştirilmiş biçimi de ekle
+    joined = re.sub(r"(\w)-\s*(\w)", r"\1\2", text)
+    rest = text if joined == text else f"{text} | {joined}"
+    if HAIR_DYE_RE.search(rest):
+        found.append("hair_dye_products")
+        # Saç boyası ifadesini sil ki genel "saç/hair" ayrıca eşleşmesin
+        rest = HAIR_DYE_RE.sub(" ", rest)
+    if EYELASH_DYE_RE.search(rest) or EYELASH_DYE_RE.search(text):
+        if "eyelash_dye_products" not in found:
+            found.append("eyelash_dye_products")
+        # Kirpik boyası ifadesini sil ki ayrıca "göz ürünü" sayılmasın
+        rest = EYELASH_DYE_RE.sub(" ", rest)
+    for rx, tag in CATEGORY_PATTERNS:
+        if rx.search(rest) and tag not in found:
+            found.append(tag)
+    return found
+
+
+def _special_excl_tags(span: str) -> list[str]:
+    tags: list[str] = []
+    if INHALATION_RE.search(span) and not NON_SPRAY_RE.search(span):
+        tags.append("inhalation_exposure_products")
+    if MUCOUS_RE.search(span):
+        tags.append("mucous_membrane_products")
+    if CHILDREN_RE.search(span):
+        tags.append("children_under_3_products")
+    return tags
+
+
+def _inside_parens(text: str, pos: int) -> bool:
+    """pos konumu açık bir parantezin içinde mi? ((a)/(b) işaretleri dengeli olduğu için etkilemez)"""
+    return text.count("(", 0, pos) > text.count(")", 0, pos)
+
+
+def _segment_after(text: str, start: int) -> int:
+    rx = PAREN_BOUNDARY_RE if _inside_parens(text, start) else BOUNDARY_RE
+    m = rx.search(text, start)
+    return m.start() if m else len(text)
+
+
+def _segment_before(text: str, end: int) -> int:
+    rx = PAREN_BOUNDARY_RE if _inside_parens(text, end) else BOUNDARY_RE
+    last = 0
+    for m in rx.finditer(text, 0, end):
+        last = m.end()
+    return last
+
+
+def _exclusion_spans(text: str) -> list[tuple[int, int]]:
+    """Dışlanan ifadelerin (başlangıç, bitiş) aralıklarını döndürür."""
+    spans: list[tuple[int, int]] = []
+    for m in EN_EXCL_RE.finditer(text):
+        end = _segment_after(text, m.end())
+        if EN_NOT_PRODUCT_EXCL_RE.match(text[m.end():end].strip()):
+            continue
+        spans.append((m.start(), end))
+    for m in TR_EXCL_RE.finditer(text):
+        start = _segment_before(text, m.start())
+        spans.append((start, m.end()))
+    return spans
+
+
+def _split(text: str) -> tuple[str, list[str]]:
+    """Metni dışlanan parçalar ve geri kalan (olumlu) metin olarak ayırır."""
+    spans = sorted(_exclusion_spans(text))
+    excluded_parts = [text[a:b] for a, b in spans]
+    residue, pos = [], 0
+    for a, b in spans:
+        if a > pos:
+            residue.append(text[pos:a])
+        pos = max(pos, b)
+    residue.append(text[pos:])
+    return " ".join(residue), excluded_parts
+
+
+def _excluded_tags(parts: list[str]) -> list[str]:
+    tags: list[str] = []
+    for part in parts:
+        # Nitelik yalnızca bulunduğu alt öğeyi etkiler:
+        # "products for children under 3, in oral products and ... on the lips"
+        cats: list[str] = []
+        for item in ITEM_SPLIT_RE.split(part):
+            if not QUALIFIED_CHILD_RE.search(item):
+                cats += _categories(item)
+        for t in _special_excl_tags(part) + cats:
+            if t not in tags:
+                tags.append(t)
+    return tags
+
+
+def _is_only_filler(residue: str) -> bool:
+    """Olumlu metinde ürün kategorisi dışında anlamlı bir şey kalmadı mı?"""
+    cleaned = ALL_RE.sub(" ", residue)
+    cleaned = re.sub(r"\b[a-z]\)|[\W\d_]+", " ", cleaned, flags=re.I)
+    return cleaned.strip() == ""
+
+
+def _parse_annex_ii(name: str) -> tuple[dict, list[str]]:
+    text = name or ""
+    contexts = [m.group(1) for m in EN_WHEN_USED_RE.finditer(text)]
+    contexts += [m.group(1) for m in TR_WHEN_USED_RE.finditer(text)]
+    included: list[str] = []
+    for ctx in contexts:
+        for t in _categories(ctx):
+            if t not in included:
+                included.append(t)
+    if included:
+        return {"product_types": included}, []
+    return {"product_types": ["all"]}, []
 
 
 def parse_scope(product_col: str, other_col: str = "", is_annex_ii: bool = False) -> tuple[dict, list[str]]:
@@ -85,6 +214,9 @@ def parse_scope(product_col: str, other_col: str = "", is_annex_ii: bool = False
     product_col (Ek III/V/VI'da f, Ek IV'te g, Ek II'de madde adı) ve other_col (h/i)
     metinlerinden tutarlı bir `scope` sözlüğü ve uyarı bayrakları üretir.
     """
+    if is_annex_ii:
+        return _parse_annex_ii(product_col)
+
     flags: list[str] = []
     p_clean = (product_col or "").strip()
     o_clean = (other_col or "").strip()
@@ -92,35 +224,44 @@ def parse_scope(product_col: str, other_col: str = "", is_annex_ii: bool = False
     if not p_clean and not o_clean:
         return {"product_types": ["all"]}, flags
 
-    combined = f"{p_clean} {o_clean}".strip()
+    p_residue, p_excl_parts = _split(p_clean)
+    _, o_excl_parts = _split(o_clean)
 
-    excluded: list[str] = []
-    for rx, tag in NEGATIVE_PATTERNS:
-        if rx.search(combined) and tag not in excluded:
-            excluded.append(tag)
+    included = _categories(p_residue)
+    excluded = _excluded_tags(p_excl_parts + o_excl_parts)
 
-    # Olumsuz ifadeleri çıkardıktan sonra pozitif ürün kategorisi ara
-    pos_source = NEGATION_STRIP_RE.sub(" ", combined)
-    included: list[str] = []
-    for rx, tag in POSITIVE_PATTERNS:
-        if rx.search(pos_source) and tag not in included and tag not in excluded:
-            included.append(tag)
+    # Ürün tipi sütununda "non-spray" -> sprey ürünler dışlanır
+    if NON_SPRAY_RE.search(p_clean) and "inhalation_exposure_products" not in excluded:
+        excluded.append("inhalation_exposure_products")
 
-    # Saç ve kirpik boyası birlikte geçiyorsa ikisini de ekle
-    if re.search(r"(hair and eyelash|saç ve kirpik)", pos_source, re.I):
-        for tag in ("hair_dye_products", "eyelash_dye_products"):
-            if tag not in included and tag not in excluded:
-                included.append(tag)
+    # Bir bölümde sprey dışlanıp başka bölümde "sprey dahil" deniyorsa genel dışlama yapılmaz
+    if "inhalation_exposure_products" in excluded and INCLUDING_SPRAY_RE.search(p_clean):
+        excluded.remove("inhalation_exposure_products")
+        flags.append("kismi sprey kosulu: bir bolumde sprey haric, digerinde dahil (elle kontrol)")
+
+    # Bir kategori hem olumlu hem dışlanmışsa (farklı alt bölümler) genel dışlama yapılmaz
+    both = [t for t in excluded if t in included]
+    if both:
+        excluded = [t for t in excluded if t not in both]
+        flags.append(f"kategori hem izinli hem haric alt bolumlerde: {', '.join(both)} (elle kontrol)")
+
+    has_other = bool(OTHER_RE.search(p_residue))
+    has_all = bool(ALL_RE.search(p_residue))
 
     scope: dict = {}
-    if included:
+    if not p_clean or has_all:
+        scope["product_types"] = ["all"]
+    elif has_other and included:
+        scope["product_types"] = ["unmapped_scope"]
+        flags.append("cok bolumlu kapsam ('diger urunler' dahil): alt bolumler elle yapilandirilacak")
+    elif included:
         scope["product_types"] = included
-    elif p_clean and not is_annex_ii:
-        # Ürün tipi sütunu (f/g) dolu ama kalıp tanınmadıysa ASLA 'all' yazma!
+    elif excluded and _is_only_filler(p_residue):
+        # Ürün tipi sütunu yalnızca dışlama içeriyor: "Not to be used in eye products"
+        scope["product_types"] = ["all"]
+    else:
         scope["product_types"] = ["unmapped_scope"]
         flags.append(f"urun tipi eslestirilemedi ('all' atanmadi): '{p_clean[:60]}'")
-    else:
-        scope["product_types"] = ["all"]
 
     if excluded:
         scope["excluded_product_types"] = excluded

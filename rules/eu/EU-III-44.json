@@ -26,7 +26,7 @@
     ]
   },
   "raw_columns": {
-    "product_type_body_parts": "(a) Hair- products (b) Nail- products ▼M49",
+    "product_type_body_parts": "(a) Hair- products (b) Nail- products",
     "max_concentration": "(a) 2 % (b) 2 %",
     "other": "(a) Not to be used in aerosol dispensers (sprays) (b) pH < 4",
     "label_warnings": "Contains Dimethylol ethylene thiourea"
@@ -41,7 +41,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex III, reference number 44",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "44 | 1,3-Bis (hydroxymethyl)imidazolidine-2-thione | Dimethylol ethylene thiourea | 15534-95-9 | 239-579-1 | (a) Hair- products (b) Nail- products ▼M49 | (a) 2 % (b) 2 % | (a) Not to be used in aerosol dispensers (sprays) (b) pH < 4 | Contains Dimethylol ethylene thiourea"
+    "verbatim": "44 | 1,3-Bis (hydroxymethyl)imidazolidine-2-thione | Dimethylol ethylene thiourea | 15534-95-9 | 239-579-1 | (a) Hair- products (b) Nail- products | (a) 2 % (b) 2 % | (a) Not to be used in aerosol dispensers (sprays) (b) pH < 4 | Contains Dimethylol ethylene thiourea"
   },
   "status": "draft",
   "verified_by": null,

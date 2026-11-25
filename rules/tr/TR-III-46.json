@@ -18,9 +18,7 @@
   },
   "scope": {
     "product_types": [
-      "oral_products",
-      "rinse_off_products",
-      "leave_on_products"
+      "oral_products"
     ]
   },
   "raw_columns": {

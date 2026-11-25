@@ -23,7 +23,7 @@
     ]
   },
   "raw_columns": {
-    "product_type_body_parts": "(a) Leave-on products (b) Rinse-off products ▼M3",
+    "product_type_body_parts": "(a) Leave-on products (b) Rinse-off products",
     "max_concentration": "(a) 3,0 % (b) 4,0 %"
   },
   "dates": {
@@ -36,7 +36,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex III, reference number 257",
     "introduced_by": "Commission Regulation (EU) No 483/2013 (M2)",
-    "verbatim": "257 | Polidocanol | Laureth-9 | 3055-99-0 | 221-284-4 | (a) Leave-on products (b) Rinse-off products ▼M3 | (a) 3,0 % (b) 4,0 % |  | "
+    "verbatim": "257 | Polidocanol | Laureth-9 | 3055-99-0 | 221-284-4 | (a) Leave-on products (b) Rinse-off products | (a) 3,0 % (b) 4,0 % |  | "
   },
   "status": "draft",
   "verified_by": null,

@@ -18,14 +18,16 @@
   },
   "scope": {
     "product_types": [
+      "oral_products",
       "nail_products",
+      "deodorants_antiperspirants",
       "face_products",
       "hand_products",
       "body_products"
     ],
     "excluded_product_types": [
-      "inhalation_exposure_products",
-      "children_under_3_products"
+      "children_under_3_products",
+      "inhalation_exposure_products"
     ]
   },
   "raw_columns": {

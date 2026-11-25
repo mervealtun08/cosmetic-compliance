@@ -18,12 +18,13 @@
   },
   "scope": {
     "product_types": [
-      "lip_products",
-      "eye_products",
-      "oral_products"
+      "all"
     ],
     "excluded_product_types": [
-      "children_under_3_products"
+      "children_under_3_products",
+      "oral_products",
+      "eye_products",
+      "lip_products"
     ]
   },
   "raw_columns": {

@@ -28,7 +28,10 @@
   },
   "scope": {
     "product_types": [
-      "leave_on_products"
+      "all"
+    ],
+    "excluded_product_types": [
+      "children_under_3_products"
     ]
   },
   "raw_columns": {

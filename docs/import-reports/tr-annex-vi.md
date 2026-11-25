@@ -4,7 +4,7 @@
 - Kaynak: `tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx` (EK VI, İzin Verilen UV Filtrelerin Listesi)
 - Okunan referans numarası: **34**
 - Atlanan (mülga/boş): **0** 
-- Yazılan dosya: **33**  |  Sınırı sayıya çevrilen: **22**
+- Yazılan dosya: **33**  |  Sınırı sayıya çevrilen: **23**
 - Elle yazılmış olduğu için korunan: **1**
 - Elle kontrol listesinde: **11**
 
@@ -16,8 +16,8 @@
 
 | Kural | Madde | Neden |
 |---|---|---|
-| TR-VI-3 | Benzoik asit, 2-hidroksi-, 3,3,5- trimetilsiklohekzil ester/… | urun tipi eslestirilemedi ('all' atanmadi): 'İtici sprey ürünleri hariç yüz ürünleri'; sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f) |
-| TR-VI-4 | 2-Hidroksi-4- metoksibenzofenon/ Oksibenzon | urun tipi eslestirilemedi ('all' atanmadi): '(a)İtici ve pompalı sprey ürünler hariç yüz, el ve dudak ürü'; sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i) |
+| TR-VI-3 | Benzoik asit, 2-hidroksi-, 3,3,5- trimetilsiklohekzil ester/… | urun tipi kosulu var (f) |
+| TR-VI-4 | 2-Hidroksi-4- metoksibenzofenon/ Oksibenzon | kismi sprey kosulu: bir bolumde sprey haric, digerinde dahil (elle kontrol); cok bolumlu kapsam ('diger urunler' dahil): alt bolumler elle yapilandirilacak; sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i) |
 | TR-VI-10 | 2-Siyano-3,3-difenil akrilic asit, 2- etilhekzil ester/Oktok… | urun tipi eslestirilemedi ('all' atanmadi): 'İtici sprey ürünleri Diğer ürünler'; sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f) |
 | TR-VI-23a | 2,2′-Metilen- bis(6-(2H-benzotriazol-2-il)-4-(1,1,3,3- tetra… | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h) |
 | TR-VI-27 | Titanyum dioksit | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h) |

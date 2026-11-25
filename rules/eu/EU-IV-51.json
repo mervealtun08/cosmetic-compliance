@@ -14,7 +14,7 @@
   },
   "scope": {
     "product_types": [
-      "unmapped_scope"
+      "all"
     ],
     "excluded_product_types": [
       "mucous_membrane_products"
@@ -39,5 +39,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'Not to be used in products applied on mucous membranes'; diger kosul var (i)."
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). ELLE KONTROL: diger kosul var (i)."
 }

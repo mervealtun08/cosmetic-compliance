@@ -18,6 +18,9 @@
   },
   "scope": {
     "product_types": [
+      "all"
+    ],
+    "excluded_product_types": [
       "oral_products"
     ]
   },

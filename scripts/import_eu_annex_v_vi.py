@@ -16,6 +16,9 @@ import sys
 import warnings
 from pathlib import Path
 
+from rule_protection import is_protected
+from source_text import strip_markers
+
 try:
     from bs4 import BeautifulSoup, XMLParsedAsHTMLWarning
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
@@ -175,6 +178,7 @@ def build_rule(annex, e, amendment_names):
     else:
         f, g = " ".join(joined(sub, 5)), " ".join(joined(sub, 6))
     h, i = " ".join(joined(sub, 7)), " ".join(joined(sub, 8))
+    b, c, d, ecol, f, g, h, i = (strip_markers(x) for x in (b, c, d, ecol, f, g, h, i))
     cas, ec = numbers(CAS_RE, d), numbers(EC_RE, ecol)
     flags = []
 
@@ -288,7 +292,7 @@ def main():
             path = OUT_DIR / f"{rule['rule_id']}.json"
             if path.exists():
                 manual = json.loads(path.read_text(encoding="utf-8"))
-                if "Otomatik aktarım" not in manual.get("notes", ""):
+                if is_protected(manual):
                     kept += 1
                     comparisons.append((rule["rule_id"], compare(manual, rule)))
                     continue

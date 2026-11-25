@@ -18,14 +18,12 @@
   },
   "scope": {
     "product_types": [
-      "oral_products",
-      "rinse_off_products",
-      "body_products",
-      "hair_products"
+      "unmapped_scope"
     ],
     "excluded_product_types": [
-      "eye_products",
-      "children_under_3_products"
+      "children_under_3_products",
+      "inhalation_exposure_products",
+      "oral_products"
     ]
   },
   "raw_columns": {
@@ -49,6 +47,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: kategori hem izinli hem haric alt bolumlerde: body_products, eye_products, lip_products, deodorants_antiperspirants (elle kontrol); cok bolumlu kapsam ('diger urunler' dahil): alt bolumler elle yapilandirilacak; sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
   "eu_counterpart": "EU-III-98"
 }

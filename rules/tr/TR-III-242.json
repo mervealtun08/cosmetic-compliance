@@ -23,9 +23,8 @@
   },
   "scope": {
     "product_types": [
-      "eyelash_dye_products",
       "hair_dye_products",
-      "hair_products"
+      "eyelash_dye_products"
     ]
   },
   "raw_columns": {

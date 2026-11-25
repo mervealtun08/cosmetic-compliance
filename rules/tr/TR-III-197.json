@@ -18,10 +18,7 @@
   },
   "scope": {
     "product_types": [
-      "unmapped_scope"
-    ],
-    "excluded_product_types": [
-      "inhalation_exposure_products"
+      "deodorants_antiperspirants"
     ]
   },
   "raw_columns": {
@@ -44,6 +41,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'Sabun Kepek önleyici şampuanlar Sprey formunda olmayan deodo'; sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h).",
   "eu_counterpart": "EU-III-197"
 }

@@ -18,6 +18,7 @@
   },
   "scope": {
     "product_types": [
+      "eye_products",
       "oral_products",
       "nail_products",
       "hair_products"

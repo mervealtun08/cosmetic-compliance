@@ -14,7 +14,7 @@
   },
   "scope": {
     "product_types": [
-      "lip_products"
+      "all"
     ]
   },
   "raw_columns": {

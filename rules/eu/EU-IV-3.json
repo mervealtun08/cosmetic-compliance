@@ -14,7 +14,7 @@
   },
   "scope": {
     "product_types": [
-      "unmapped_scope"
+      "all"
     ],
     "excluded_product_types": [
       "eye_products"
@@ -38,5 +38,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'Not to be used in eye products'."
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2)."
 }

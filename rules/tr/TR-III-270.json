@@ -18,8 +18,7 @@
   },
   "scope": {
     "product_types": [
-      "hair_dye_products",
-      "hair_products"
+      "hair_dye_products"
     ]
   },
   "raw_columns": {
@@ -38,7 +37,7 @@
     "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
     "location": "Ek III, referans numarası 270",
     "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
-    "verbatim": "270 | Floresin, 2',4',5',7'- tetrabromo- 4,5,6,7- tetrakloro-, disodyumtuzu(CI 45410) | Acid Red 92   | 18472- 87-2 | 242-355- 6 | (a) Okside edici saç boyalarında kullanılan saç boya maddeleri (b) Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri | (b) % 0,4 | (a) Oksidatif koşullar altında karıştırıldıktan sonra saça uygulanan maksimum konsantrasyon % 2,0’ı aşmamalıdır. | (a) Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “ Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”"
+    "verbatim": "270 | Floresin, 2',4',5',7'- tetrabromo- 4,5,6,7- tetrakloro-, disodyumtuzu(CI 45410) | Acid Red 92 | 18472- 87-2 | 242-355- 6 | (a) Okside edici saç boyalarında kullanılan saç boya maddeleri (b) Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri | (b) % 0,4 | (a) Oksidatif koşullar altında karıştırıldıktan sonra saça uygulanan maksimum konsantrasyon % 2,0’ı aşmamalıdır. | (a) Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “ Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”"
   },
   "status": "draft",
   "verified_by": null,

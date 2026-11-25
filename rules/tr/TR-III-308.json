@@ -21,12 +21,15 @@
     "product_types": [
       "rinse_off_products",
       "leave_on_products"
+    ],
+    "excluded_product_types": [
+      "sunscreen_products"
     ]
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Durulanmayan ürünler (b) Durulanan ürünler",
     "max_concentration": "(a) %0,01 (b) % 0,1",
-    "other": "(a) ve (b) için : Ekstredeki/yağdaki alfa terthienyl (tertiyofen) miktarı ≤ % 0,35. (a) için: Güneşten koruma ürünlerinde ve kullandıktan sonra doğal/yapay UV ışığına maruz kalınması amaçlanan ürünlerde kullanılmamalıdır. (a) ve (b) için: 309 numaralı satırda yer alan Tagetes patula ile kombine olarak kullanılması halinde, Tagetes’in kullanıma hazır üründeki toplam miktarı (g) sütununda belirtilen maksimum konsantrasyon düzeylerini geçmemelidir."
+    "other": "(a) ve (b) için: Ekstredeki/yağdaki alfa terthienyl (tertiyofen) miktarı ≤ % 0,35. (a) için: Güneşten koruma ürünlerinde ve kullandıktan sonra doğal/yapay UV ışığına maruz kalınması amaçlanan ürünlerde kullanılmamalıdır. (a) ve (b) için: 309 numaralı satırda yer alan Tagetes patula ile kombine olarak kullanılması halinde, Tagetes’in kullanıma hazır üründeki toplam miktarı (g) sütununda belirtilen maksimum konsantrasyon düzeylerini geçmemelidir."
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -38,7 +41,7 @@
     "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
     "location": "Ek III, referans numarası 308",
     "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
-    "verbatim": "308 | Tagetes minuta çiçek ekstresi yağ | Tagetes minuta flower extract flower oil | 91770- 75-1; 75-1/ 8016-84- 0 | 294-862- 7; 7 | (a) Durulanmayan ürünler (b) Durulanan ürünler | (a) %0,01 (b) % 0,1 | (a) ve (b) için : Ekstredeki/yağdaki alfa terthienyl (tertiyofen) miktarı ≤ % 0,35. (a) için: Güneşten koruma ürünlerinde ve kullandıktan sonra doğal/yapay UV ışığına maruz kalınması amaçlanan ürünlerde kullanılmamalıdır. (a) ve (b) için: 309 numaralı satırda yer alan Tagetes patula ile kombine olarak kullanılması halinde, Tagetes’in kullanıma hazır üründeki toplam miktarı (g) sütununda belirtilen maksimum konsantrasyon düzeylerini geçmemelidir. | "
+    "verbatim": "308 | Tagetes minuta çiçek ekstresi yağ | Tagetes minuta flower extract flower oil | 91770- 75-1; 75-1/ 8016-84- 0 | 294-862- 7; 7 | (a) Durulanmayan ürünler (b) Durulanan ürünler | (a) %0,01 (b) % 0,1 | (a) ve (b) için: Ekstredeki/yağdaki alfa terthienyl (tertiyofen) miktarı ≤ % 0,35. (a) için: Güneşten koruma ürünlerinde ve kullandıktan sonra doğal/yapay UV ışığına maruz kalınması amaçlanan ürünlerde kullanılmamalıdır. (a) ve (b) için: 309 numaralı satırda yer alan Tagetes patula ile kombine olarak kullanılması halinde, Tagetes’in kullanıma hazır üründeki toplam miktarı (g) sütununda belirtilen maksimum konsantrasyon düzeylerini geçmemelidir. | "
   },
   "status": "draft",
   "verified_by": null,

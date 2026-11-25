@@ -18,6 +18,7 @@
   },
   "scope": {
     "product_types": [
+      "rinse_off_products",
       "hair_products"
     ]
   },

@@ -18,7 +18,8 @@
   },
   "scope": {
     "product_types": [
-      "rinse_off_products"
+      "rinse_off_products",
+      "leave_on_products"
     ]
   },
   "raw_columns": {

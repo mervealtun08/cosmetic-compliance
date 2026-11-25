@@ -18,9 +18,18 @@
   },
   "scope": {
     "product_types": [
-      "unmapped_scope"
+      "deodorants_antiperspirants"
     ]
   },
+  "limits": [
+    {
+      "applies_to": "deodorants_antiperspirants",
+      "max_percent": 6.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "% anhydrous substance",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
   "raw_columns": {
     "product_type_body_parts": "Deodorants, antiperspirants and astringent lotions",
     "max_concentration": "6 % (as % anhydrous substance)",
@@ -41,5 +50,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'Deodorants, antiperspirants and astringent lotions'; sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi kosulu var (f); etiket uyarisi var (i)."
 }

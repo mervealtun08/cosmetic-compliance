@@ -20,9 +20,9 @@
     "product_types": [
       "oral_products",
       "nail_products",
+      "deodorants_antiperspirants",
       "face_products",
       "hand_products",
-      "foot_products",
       "body_products"
     ],
     "excluded_product_types": [

@@ -17,6 +17,8 @@ import re
 import sys
 from pathlib import Path
 
+from rule_protection import is_protected
+
 try:
     import docx
 except ImportError:
@@ -246,7 +248,7 @@ def main():
             path = OUT_DIR / f"{rule['rule_id']}.json"
             if path.exists():
                 manual = json.loads(path.read_text(encoding="utf-8"))
-                if "Otomatik aktarım" not in manual.get("notes", ""):
+                if is_protected(manual):
                     kept += 1
                     comparisons.append((rule["rule_id"], compare(manual, rule)))
                     continue

@@ -14,7 +14,7 @@
   },
   "scope": {
     "product_types": [
-      "hand_products"
+      "all"
     ]
   },
   "dates": {

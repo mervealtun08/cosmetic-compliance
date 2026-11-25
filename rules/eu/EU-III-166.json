@@ -18,11 +18,11 @@
   },
   "scope": {
     "product_types": [
-      "oral_products"
+      "unmapped_scope"
     ]
   },
   "raw_columns": {
-    "product_type_body_parts": "(a) Oral products (b) Other products ▼M49 ————— ▼M1",
+    "product_type_body_parts": "(a) Oral products (b) Other products",
     "max_concentration": "(b) 0,002 %"
   },
   "dates": {
@@ -35,10 +35,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex III, reference number 166",
     "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
-    "verbatim": "166 | trans-2-hexenal | trans-2-hexenal | 6728-26-3 | 229-778-1 | (a) Oral products (b) Other products ▼M49 ————— ▼M1 | (b) 0,002 % |  | "
+    "verbatim": "166 | trans-2-hexenal | trans-2-hexenal | 6728-26-3 | 229-778-1 | (a) Oral products (b) Other products | (b) 0,002 % |  | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: cok bolumlu kapsam ('diger urunler' dahil): alt bolumler elle yapilandirilacak; sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
 }

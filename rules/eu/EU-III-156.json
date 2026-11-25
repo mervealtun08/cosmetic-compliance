@@ -23,7 +23,7 @@
     ]
   },
   "raw_columns": {
-    "product_type_body_parts": "(a) Leave-on products (b) Rinse-off products ▼C13",
+    "product_type_body_parts": "(a) Leave-on products (b) Rinse-off products",
     "max_concentration": "(a) 0,4 % of Cumin oil"
   },
   "dates": {
@@ -36,7 +36,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex III, reference number 156",
     "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
-    "verbatim": "156 | Cuminum cyminum oil and extract | Cuminum Cyminum Fruit Oil; Cuminum Cyminum Fruit Extract; Cuminum Cyminum Seed Oil; Cuminum Cyminum Seed Extract; Cuminum Cyminum Seed Powder | 84775-51-9 | 283-881-6 | (a) Leave-on products (b) Rinse-off products ▼C13 | (a) 0,4 % of Cumin oil |  | "
+    "verbatim": "156 | Cuminum cyminum oil and extract | Cuminum Cyminum Fruit Oil; Cuminum Cyminum Fruit Extract; Cuminum Cyminum Seed Oil; Cuminum Cyminum Seed Extract; Cuminum Cyminum Seed Powder | 84775-51-9 | 283-881-6 | (a) Leave-on products (b) Rinse-off products | (a) 0,4 % of Cumin oil |  | "
   },
   "status": "draft",
   "verified_by": null,

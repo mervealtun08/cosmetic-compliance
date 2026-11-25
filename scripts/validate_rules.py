@@ -40,10 +40,45 @@ SCOPE_HINTS = {
 }
 
 INHALATION_RE = re.compile(r"inhalation|lungs by inhalation|solunum|akciğer|spray|aerosol", re.I)
-SUBGROUP_EXCLUSION_RE = re.compile(r"children under three|3 yaş altı|nappy area|bebek bezi", re.I)
+SUBGROUP_EXCLUSION_RE = re.compile(r"children under (?:three|\d+)|\d+ yaş altı|üç yaşın alt|yaşın altındaki|nappy area|bebek bezi|bez bölge", re.I)
 FOOTNOTE_RESIDUE_RE = re.compile(r"\(\s*\d{1,2}\s*\)")
 BROKEN_INCI_TOKENS = {"bromide", "chloride", "saccharinate", "sodium", "potassium", "acid", "salts", "ester"}
 NON_PRODUCT_APPLIES_TO = {"all", "single_ester", "mixture_of_esters"}
+
+ALL_PRODUCTS_RE = re.compile(r"all cosmetic products|all products|tüm kozmetik ürünler|bütün kozmetik ürünler", re.I)
+PERCENT_ONLY_RE = re.compile(r"^\s*(%\s*\d+(?:[.,]\d+)?|\d+(?:[.,]\d+)?\s*%)\s*$")
+NUMBER_ONLY_RE = re.compile(r"^\s*\d+(?:[.,]\d+)?\s*$")
+MARKER_RESIDUE_RE = re.compile(r"▼|—{3,}")
+# Dislama ifadeleri. Ingilizcede urun anahtar kelimeden SONRA, Turkcede ONCE gelir.
+EN_NEG_RE = re.compile(r"(with the exception of|except for\b|except\b|other than\b|excluding\b|not to be used (?:in|on|for)\b)([^.;:|()]*)", re.I)
+TR_NEG_RE = re.compile(r"([^.;:|()]*?)(hariç|haricinde|dışında\w*|kullanılma-?malıdır|kullanılmamalı|kullanılmaz)", re.I)
+
+
+def _hint_categories(text):
+    low = text.lower()
+    return {cat for cat, kws in SCOPE_HINTS.items()
+            if any(re.search(rf"\b{re.escape(kw)}", low) for kw in kws)}
+
+
+def inverted_scope_categories(product_txt, other_txt):
+    """
+    Kaynakta dislama ifadesi icinde gecen, ama urun tipi sutununun dislama disindaki
+    kisminda gecmeyen kategoriler. Bunlar scope.product_types icinde olmamalidir.
+    """
+    suspects = set()
+    residue = product_txt
+    for txt in (product_txt, other_txt):
+        for m in EN_NEG_RE.finditer(txt):
+            if re.match(r"\s*(the )?(normal content|natural)", m.group(2), re.I):
+                continue
+            suspects |= _hint_categories(m.group(2))
+            if txt is product_txt:
+                residue = residue.replace(m.group(0), " ")
+        for m in TR_NEG_RE.finditer(txt):
+            suspects |= _hint_categories(m.group(1))
+            if txt is product_txt:
+                residue = residue.replace(m.group(0), " ")
+    return suspects - _hint_categories(residue)
 
 
 def cas_checksum_ok(cas):
@@ -84,15 +119,34 @@ def check_semantic_consistency(rule: dict) -> tuple[list[str], list[str]]:
     other_txt = raw.get("other", "").strip()
 
     # 1) Ham urun tipi sutunu doluyken scope ['all'] olamaz
-    if "all" in ptypes and raw_pt:
+    #    (istisna: "All cosmetic products ..." / "Tum kozmetik urunler" ya da sutun yalnizca dislama iceriyorsa)
+    if "all" in ptypes and raw_pt and not (excluded or ALL_PRODUCTS_RE.search(raw_pt)):
         problems.append(
             f"kapsam celiskisi: scope.product_types=['all'] ama product_type_body_parts dolu ('{raw_pt[:50]}')"
         )
 
+    # 1b) Ters kapsam supheliligi: dislama ifadesindeki urun kategorisi izinli kapsamda yaziyor
+    for cat in inverted_scope_categories(raw_pt, other_txt):
+        if cat in ptypes:
+            problems.append(
+                f"ters kapsam suphesi: '{cat}' kaynakta dislanmis (haric/kullanilmamalidir/except) "
+                f"ama scope.product_types icinde"
+            )
+
+    # 1c) Sutun kaymasi: urun tipi sutununda yuzde degeri ya da yalnizca sayidan olusan hucre
+    if raw_pt and PERCENT_ONLY_RE.match(raw_pt):
+        problems.append(f"sutun kaymasi suphesi: product_type_body_parts yalnizca deger iceriyor ('{raw_pt}')")
+    for key, val in raw.items():
+        if key != "max_concentration" and NUMBER_ONLY_RE.match(val):
+            problems.append(f"sutun kaymasi suphesi: raw_columns.{key} yalnizca sayi ('{val}')")
+
     # 2) scope=['all'] iken alt metinde spesifik urun tipi gecerken dislanmamissa uyar
+    #    h sutunundaki olumlu ifadeler (ör. alerjen etiket esikleri "leave-on %0,001 / rinse-off %0,01")
+    #    kapsam degil kosuldur; h'den yalnizca dislama cumleleri kontrol edilir.
     if "all" in ptypes:
         has_subgroup_excl = bool(SUBGROUP_EXCLUSION_RE.search(other_txt)) or bool(rule.get("unrepresentable_conditions"))
-        blob = f"{raw_pt} {'' if has_subgroup_excl else other_txt}".lower()
+        neg_other = " ".join(m.group(0) for rx in (EN_NEG_RE, TR_NEG_RE) for m in rx.finditer(other_txt))
+        blob = f"{raw_pt} {'' if has_subgroup_excl else neg_other}".lower()
         for cat, kws in SCOPE_HINTS.items():
             if cat in excluded:
                 continue
@@ -136,6 +190,18 @@ def check_semantic_consistency(rule: dict) -> tuple[list[str], list[str]]:
     for inci in sub.get("inci") or []:
         if inci.strip().lower() in BROKEN_INCI_TOKENS:
             problems.append(f"bozuk bolunmus INCI parcasi tespit edildi: '{inci}'")
+
+    # 7) EUR-Lex degisiklik isareti (▼B, ▼M49, —————) kalintisi
+    texts = [("substance.name", sub.get("name", ""))]
+    texts += [("substance.inci", x) for x in sub.get("inci") or []]
+    texts += [(f"raw_columns.{k}", v) for k, v in raw.items()]
+    for where, txt in texts:
+        if MARKER_RESIDUE_RE.search(txt or ""):
+            problems.append(f"degisiklik isareti kalintisi (▼/—————): {where}")
+
+    # 8) CAS ve EC sayilari esit degilse hiza kaybolmus olabilir (yalniz bilgi)
+    if rule.get("annex") != "II" and sub.get("cas") and sub.get("ec") and len(sub["cas"]) != len(sub["ec"]):
+        notes.append(f"CAS ({len(sub['cas'])}) ve EC ({len(sub['ec'])}) sayilari esit degil; CAS-EC eslesmesi elle kontrol edilmeli")
 
     return problems, notes
 

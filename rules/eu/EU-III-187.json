@@ -18,8 +18,7 @@
   },
   "scope": {
     "product_types": [
-      "hair_dye_products",
-      "hair_products"
+      "hair_dye_products"
     ],
     "excluded_product_types": [
       "inhalation_exposure_products"

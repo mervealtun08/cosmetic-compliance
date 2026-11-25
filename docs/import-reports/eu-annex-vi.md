@@ -17,7 +17,7 @@
 | Kural | Madde | Neden |
 |---|---|---|
 | EU-VI-3 | Benzoic acid, 2- hydroxy-, 3,3,5- trimethylcyclohexyl ester/… | urun tipi kosulu var (f) |
-| EU-VI-4 | 2-Hydroxy-4-methoxy-benzophenone/Oxybenzone | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i) |
+| EU-VI-4 | 2-Hydroxy-4-methoxy-benzophenone/Oxybenzone | kismi sprey kosulu: bir bolumde sprey haric, digerinde dahil (elle kontrol); cok bolumlu kapsam ('diger urunler' dahil): alt bolumler elle yapilandirilacak; sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i) |
 | EU-VI-10 | 2-Cyano-3,3-diphenyl acrylic acid, 2- ethylhexyl ester/Octoc… | urun tipi eslestirilemedi ('all' atanmadi): 'a) Propellant spray products b) Other products'; sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f) |
 | EU-VI-23a | 2,2′-Methylene- bis(6-(2H-benzotriazol-2-yl)-4-(1,1,3,3-tetr… | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h) |
 | EU-VI-27 | Titanium dioxide | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h) |

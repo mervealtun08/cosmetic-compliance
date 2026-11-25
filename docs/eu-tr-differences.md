@@ -16,12 +16,16 @@
 | V-61 Gümüş çinko zeolit | AB'de izinli, TR'de yok | Yeni izinli koruyucu (2026/909, M54) | Ek V'te yok | Teyit edilecek |
 | VI-18 4-Metilbenziliden kafur | AB'de yasak, TR'de izinli | Ek VI'dan çıkarıldı, Ek II 1730'da yasak (2024/996, M51) | Ek VI'da %4'e kadar izinli UV filtresi | En önemli bulgu |
 | VI-28 DHHB | Koşul farklı | DnHexP safsızlığı ≤ 10 ppm (2026/909, M54) | Safsızlık sınırı yok | Uzmana sorulacak |
+| III-1a Borik asit, boratlar | AB'de yasak, TR'de izinli | Ek III/1a silinmiş; borik asit (10043-35-3) Ek II 1395'te yasak (2019/831, M32) | Ek III/1a'da talk %5, ağız bakım %0,1, diğer %3 (borik asit olarak) sınırlarıyla izinli | En önemli bulgulardan; Ek II 1394–1397 eksikliğiyle birlikte değerlendirilmeli |
+| III-311 TPO (75980-60-8) | AB'de yasak, TR'de izinli | Ek III/311 silinmiş; Ek II 1731'de yasak (2025/877, M52) | Ek III/311'de yapay tırnak sistemlerinde %5,0, yalnız profesyonel kullanım | En önemli bulgulardan |
 
 ## Kaynak veri kalitesi bulguları (otomatik aktarımda yakalanan)
 
 | Kural | Sorun | AB'de | TR'de | Not |
 |---|---|---|---|---|
 | II-1137 İzobutil nitrit | CAS kontrol hanesi hatalı | 542-56-2 (hatalı) | 542-56-3 (doğru) | Hata AB konsolide metninde |
+| III-157 Rose ketone | CAS kontrol hanesi hatalı | 23726-92-3 (doğru) | 23726-92-2 (hatalı) | Hata TR konsolide eklerinde |
+| III-298, III-305 | Word'de INCI ve CAS aynı hücrede, sütunlar kaymış | - | Var | import_annex_iii.py ile otomatik hizalanıyor (2026-11-25) |
 | II-1712 Fluopikolit | CAS ve EC sütunları yer değiştirmiş | Var | Var | TR, AB'den aynen devralmış |
 | II-331, 725, 736, 740, 755, 760, 761, 762, 1019, 1020, 1021, 1084, 1091, 1103, 1198 | EC sütununda CLP indeks numarası | Var | Var | TR, AB'den aynen devralmış |
 | II-1368, 1369 | TR metninde "saç boyalarında" ifadesi düşmüş | Saç boyasında yasak | "...N32kullanıldığında" | TR .docx aktarım hatası olabilir, taranmış RG ile kontrol edilecek |

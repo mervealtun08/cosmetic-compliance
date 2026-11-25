@@ -13,7 +13,7 @@
       "laurtrimonium bromide",
       "laurtrimonium chloride",
       "steartrimonium bromide",
-      "steartrimonium chloride ▼B"
+      "steartrimonium chloride"
     ],
     "cas": [
       "17301-53-0",
@@ -60,7 +60,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex V, reference number 44",
     "introduced_by": "Commission Regulation (EU) No 866/2014 (M6)",
-    "verbatim": "44 | Alkyl (C 12-22 ) trimethyl ammonium bromide and chloride | Behentrimonium chloride ( 15 ) , cetrimonium bromide, cetrimonium chloride ( 16 ) , laurtrimonium bromide, laurtrimonium chloride, steartrimonium bromide, steartrimonium chloride ( 16 ) ▼B | 17301-53-0, 57-09-0, 112-02-7, 1119-94-4, 112-00-5, 1120-02-1, 112-03-8 | 241-327-0, 200-311-3, 203-928-6, 214-290-3, 203-927-0, 214-294-5, 203-929-1 |  | 0,1 % |  | "
+    "verbatim": "44 | Alkyl (C 12-22 ) trimethyl ammonium bromide and chloride | Behentrimonium chloride ( 15 ) , cetrimonium bromide, cetrimonium chloride ( 16 ) , laurtrimonium bromide, laurtrimonium chloride, steartrimonium bromide, steartrimonium chloride ( 16 ) | 17301-53-0, 57-09-0, 112-02-7, 1119-94-4, 112-00-5, 1120-02-1, 112-03-8 | 241-327-0, 200-311-3, 203-928-6, 214-290-3, 203-927-0, 214-294-5, 203-929-1 |  | 0,1 % |  | "
   },
   "status": "draft",
   "verified_by": null,

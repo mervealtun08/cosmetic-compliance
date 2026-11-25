@@ -406,7 +406,7 @@
 | TR-II-1210 | Ekstrakt kalıntıları (kömür), kreozot yağı asidi, yıkama yağı ekstrakt… | sinir degeri |
 | TR-II-1211 | Kreozot yağı, düşük kaynama sıcaklığı distilatı, yıkama yağı, a/a cins… | sinir degeri |
 | TR-II-1241 | Disperse Red 15, Disperse Violet 1’de safsızlık olarak bulunduğu durum… | istisna/kosul |
-| TR-II-1291 | (8-[(4-Amino-2-nitrofenil)azo]-7-hidroksi-2-naftil)trimetilamonyum ve … | istisna/kosul; kullanim baglami |
+| TR-II-1291 | (8-[(4-Amino-2-nitrofenil)azo]-7-hidroksi-2-naftil)trimetilamonyum ve … | istisna/kosul |
 | TR-II-1339 | 1,4-Dihidroksibenzen (Hidrokinon), Ek III 14 üncü satır hariç olmak üz… | istisna/kosul |
 | TR-II-1368 | Disodyum [29H,31H-ftalosiyanindisülfonato(4-)- N29,N30,N31,N32]kuprat(… | kullanim baglami |
 | TR-II-1369 | Polikloro bakır fitalosiyanin (Pigment Green 7; CI 74260) N29,N30,N31,… | kullanim baglami |

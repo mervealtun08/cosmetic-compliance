@@ -21,10 +21,10 @@
       "all"
     ],
     "excluded_product_types": [
-      "eye_products",
-      "lip_products",
+      "children_under_3_products",
       "oral_products",
-      "children_under_3_products"
+      "eye_products",
+      "lip_products"
     ]
   },
   "raw_columns": {

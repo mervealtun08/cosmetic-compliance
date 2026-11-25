@@ -21,8 +21,8 @@
       "all"
     ],
     "excluded_product_types": [
-      "eye_products",
-      "oral_products"
+      "oral_products",
+      "eye_products"
     ]
   },
   "raw_columns": {

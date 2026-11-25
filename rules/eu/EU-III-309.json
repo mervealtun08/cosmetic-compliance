@@ -21,10 +21,13 @@
     "product_types": [
       "rinse_off_products",
       "leave_on_products"
+    ],
+    "excluded_product_types": [
+      "sunscreen_products"
     ]
   },
   "raw_columns": {
-    "product_type_body_parts": "(a) Leave-on products (b) Rinse-off products ▼M31",
+    "product_type_body_parts": "(a) Leave-on products (b) Rinse-off products",
     "max_concentration": "(a) 0,01 % (b) 0,1 %",
     "other": "For (a) and (b): Alpha terthienyl (terthiophen) content in the extract/oil ≤ 0,35 %. For (a): Not to be used in sunscreen products and products marketed for exposure to natural/artificial UV light. For (a) and (b): In case of combined use with Tagetes minuta (entry 308), the total combined content of Tagetes in ready for use preparation shall not exceed the maximum concentration limits set out in column (g)."
   },
@@ -38,7 +41,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex III, reference number 309",
     "introduced_by": "Commission Regulation (EU) 2017/2228 (M25)",
-    "verbatim": "309 | Tagetes patula flower extract ( 26 ) Tagetes patula flower oil ( 27 ) | Tagetes patula flower extract Tagetes patula flower oil | 91722-29-1; 91722-29-1/8016-84-0 | 294-431-3; 294-431-3/- | (a) Leave-on products (b) Rinse-off products ▼M31 | (a) 0,01 % (b) 0,1 % | For (a) and (b): Alpha terthienyl (terthiophen) content in the extract/oil ≤ 0,35 %. For (a): Not to be used in sunscreen products and products marketed for exposure to natural/artificial UV light. For (a) and (b): In case of combined use with Tagetes minuta (entry 308), the total combined content of Tagetes in ready for use preparation shall not exceed the maximum concentration limits set out in column (g). | "
+    "verbatim": "309 | Tagetes patula flower extract ( 26 ) Tagetes patula flower oil ( 27 ) | Tagetes patula flower extract Tagetes patula flower oil | 91722-29-1; 91722-29-1/8016-84-0 | 294-431-3; 294-431-3/- | (a) Leave-on products (b) Rinse-off products | (a) 0,01 % (b) 0,1 % | For (a) and (b): Alpha terthienyl (terthiophen) content in the extract/oil ≤ 0,35 %. For (a): Not to be used in sunscreen products and products marketed for exposure to natural/artificial UV light. For (a) and (b): In case of combined use with Tagetes minuta (entry 308), the total combined content of Tagetes in ready for use preparation shall not exceed the maximum concentration limits set out in column (g). | "
   },
   "status": "draft",
   "verified_by": null,

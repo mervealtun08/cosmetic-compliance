@@ -16,6 +16,9 @@ import sys
 import warnings
 from pathlib import Path
 
+from rule_protection import is_protected
+from source_text import strip_markers
+
 try:
     import docx
     from bs4 import BeautifulSoup, XMLParsedAsHTMLWarning
@@ -132,7 +135,7 @@ def merge(rows):
 # ---------- kural uretme ----------
 
 def build(jur, e, names=None):
-    a, b, c, d, ecol, f, g, h, i, j = (" ".join(x) for x in e["cols"])
+    a, b, c, d, ecol, f, g, h, i, j = (strip_markers(" ".join(x)) for x in e["cols"])
     if re.match(r"^(Moved or deleted|Mülga)", b, re.I) or not (b or c):
         return None, ["kaldirilmis/bos"]
     flags = []
@@ -232,7 +235,7 @@ def run(jur, entries, names=None):
         path = out_dir / f"{rule['rule_id']}.json"
         if path.exists():
             manual = json.loads(path.read_text(encoding="utf-8"))
-            if "Otomatik aktarım" not in manual.get("notes", ""):
+            if is_protected(manual):
                 kept += 1
                 comparisons.append((rule["rule_id"], compare(manual, rule)))
                 continue

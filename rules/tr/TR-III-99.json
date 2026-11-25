@@ -14,6 +14,7 @@
   },
   "scope": {
     "product_types": [
+      "hair_dye_products",
       "face_products",
       "hair_products"
     ]

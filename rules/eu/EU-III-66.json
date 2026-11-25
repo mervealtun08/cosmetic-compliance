@@ -14,8 +14,7 @@
   },
   "scope": {
     "product_types": [
-      "leave_on_products",
-      "body_products"
+      "unmapped_scope"
     ]
   },
   "raw_columns": {
@@ -37,5 +36,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi kosulu var (f); diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: cok bolumlu kapsam ('diger urunler' dahil): alt bolumler elle yapilandirilacak; urun tipi kosulu var (f); diger kosul var (h)."
 }
