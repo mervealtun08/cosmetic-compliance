@@ -10,6 +10,7 @@ rules/ klasorundeki tum kural dosyalarini kontrol eder.
    - scope.product_types=["all"] iken alt sutunlarda spesifik urun kategorisi celiskisi var mi?
    - limits[].applies_to ile scope.product_types birbiriyle uyumlu mu?
    - f sutununda "(non-)oxidative / okside edici (olmayan)" varken saç boyasi alt tipi kapsamda ve sinirda var mi?
+   - (BILGI) kapsam ["all"] ama sinirlar urun tipine ozel: motor scope ve limits'i birlikte okumali
    - raw_columns.other icinde inhalasyon/sprey yasagi varken kor limit uretilmis mi?
    - Word satir kirilmasindan bolunmus tek kelimelik INCI parcasi veya dipnot artigi var mi?
 
@@ -230,6 +231,15 @@ def check_semantic_consistency(rule: dict) -> tuple[list[str], list[str]]:
                     and subtype not in lim.get("applies_to_all_of", []):
                 problems.append(f"limits[{i}] saç boyası alt tipi eksik: product_text '{ptext[:60]}' ama "
                                 f"applies_to='{lim.get('applies_to')}' ('{subtype}' bekleniyordu)")
+
+    # 4c) Degismez (2026-12-02): kapsam ["all"] ama sinirlar urun tipine ozel (or. III-297: alt bentler limits'te).
+    #     Gecerli sekil, ama motor izin sorusunu scope VE limits[].applies_to'yu birlikte okuyarak yanitlamali.
+    #     single_ester / mixture_of_esters urun tipi degil (maddenin hali), sayilmaz (V-12).
+    if scope.get("product_types") == ["all"]:
+        specific = sorted({lim.get("applies_to") for lim in rule.get("limits", [])} - NON_PRODUCT_APPLIES_TO - {None})
+        if specific:
+            notes.append(f"kapsam genel ama sinirlar urun tipine ozel ({', '.join(specific)}); "
+                         f"motor scope ve limits[].applies_to alanlarinin ikisini de okumali")
 
     # 5) h (other) sutununda inhalasyon/sprey yasagi varken kor limit uretilmisse hata ver
     #    Alt bende ozgu yasak (requirements icinde subparts ile) da gecerli kayittir (or. III-44 yalniz (a)).

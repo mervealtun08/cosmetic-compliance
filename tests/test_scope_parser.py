@@ -360,5 +360,49 @@ class TestOxidativeHairDye(unittest.TestCase):
         self.assertNotIn("hair_dye_products", ex(s))
 
 
+class TestExcludedParentGuard(unittest.TestCase):
+    """
+    "Hariç tutulan üst tipin alt tipi izinliyse üst tip genel kapsamdan dışlanmaz" (scope_parser._covers).
+    Mevcut 4639 kuralın hiçbiri bu yolu tetiklemiyor; girdiler sentetiktir. Koruma yalnız alt -> üst yönünde
+    çalışmalı: kardeş alt tip ya da ters yön (üst tip izinli, alt tip hariç) dışlamayı düşürmemeli.
+    """
+
+    # --- uçtan uca (parse_scope, gerçek hiyerarşi dosyası) ---
+    def test_included_subtype_keeps_parent_out_of_exclusions(self):
+        s, flags = parse_scope("Non-oxidative hair dye products; leave-on products excluding hair dye products")
+        self.assertIn("non_oxidative_hair_dye_products", pt(s))
+        self.assertNotIn("hair_dye_products", ex(s))
+        self.assertTrue(any("hair_dye_products" in f for f in flags))  # elle kontrol bayrağı
+
+    def test_parent_excluded_when_no_subtype_included(self):
+        s, _ = parse_scope("Leave-on products excluding hair dye products")
+        self.assertEqual(pt(s), ["leave_on_products"])
+        self.assertEqual(ex(s), ["hair_dye_products"])
+
+    def test_sibling_subtype_does_not_cover(self):
+        # okside edici olmayan izinli, okside edici hariç -> okside edici dışlanmaya devam eder
+        s, _ = parse_scope("Non-oxidative hair dye products; rinse-off products other than oxidative hair dye products")
+        self.assertIn("oxidative_hair_dye_products", ex(s))
+
+    def test_included_parent_does_not_cover_excluded_child(self):
+        # ters yön: üst tip izinli, alt tip hariç -> alt tip dışlanmaya devam eder (meşru daraltma)
+        s, _ = parse_scope("Hair dye products other than oxidative hair dye products")
+        self.assertEqual(pt(s), ["hair_dye_products"])
+        self.assertEqual(ex(s), ["oxidative_hair_dye_products"])
+
+    # --- birim (_covers, sentetik hiyerarşi; definitions dosyasına bağlı değil) ---
+    def test_covers_with_synthetic_hierarchy(self):
+        from unittest import mock
+        import scope_parser
+        fake = {"child_a": ["parent", "grandparent"], "child_b": ["parent", "grandparent"]}
+        with mock.patch.object(scope_parser, "_parents", lambda: fake):
+            self.assertTrue(scope_parser._covers("parent", ["child_a"]))        # alt tip izinli -> üst kapsanır
+            self.assertTrue(scope_parser._covers("grandparent", ["child_a"]))   # dolaylı üst de kapsanır
+            self.assertTrue(scope_parser._covers("child_a", ["child_a"]))       # aynı tip
+            self.assertFalse(scope_parser._covers("parent", ["other"]))         # alt tip izinli değil
+            self.assertFalse(scope_parser._covers("child_b", ["child_a"]))      # kardeş kapsamaz
+            self.assertFalse(scope_parser._covers("child_a", ["parent"]))       # ters yön kapsamaz
+
+
 if __name__ == "__main__":
     unittest.main()
