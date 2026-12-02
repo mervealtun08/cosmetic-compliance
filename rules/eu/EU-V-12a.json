@@ -114,6 +114,8 @@
       "type": "group_total_max",
       "text": "sum of the individual concentrations of the substances of this entry",
       "value": 0.14,
+      "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "%",
       "source_text": "0,14 % (as acid) for the sum of the individual concentrations 0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0,14 %",
       "related_entries": [
@@ -125,6 +127,8 @@
       "type": "group_total_max",
       "text": "mixtures of substances of entries 12 and 12a",
       "value": 0.8,
+      "operator": "<=",
+      "operator_source": "column_g_header",
       "unit": "%",
       "related_entries": [
         "V-12",
@@ -137,6 +141,8 @@
     {
       "type": "not_for_children_under_age",
       "value": 3.0,
+      "operator": "<",
+      "operator_source": "condition_text",
       "unit": "years",
       "product_types": [
         "leave_on_products"

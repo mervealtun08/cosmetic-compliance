@@ -41,6 +41,8 @@
       "type": "max_impurity_content",
       "text": "Impurity of Disperse Red 15 in Disperse Violet 1 for hair dye formulations should be",
       "value": 1.0,
+      "operator": "<",
+      "operator_source": "condition_text",
       "unit": "%",
       "inclusive": false,
       "source_text": "Impurity of Disperse Red 15 in Disperse Violet 1 for hair dye formulations should be < 1 %"

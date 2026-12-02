@@ -26,6 +26,7 @@ from pathlib import Path
 from bs4 import BeautifulSoup, XMLParsedAsHTMLWarning
 
 from amendments import CONSOLIDATED_HTML
+from rule_protection import Guard
 
 warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
@@ -142,8 +143,9 @@ def main():
                 per_entry[(t["marker"], e)] = p
     footnotes = consolidated_footnotes()
 
-    stats = {"filled": 0, "unchanged": 0, "footnote": 0, "per_entry": 0}
+    stats = {"filled": 0, "unchanged": 0, "footnote": 0, "per_entry": 0, "blocked": 0}
     conflicts, missing, inline = [], [], []
+    guard = Guard("enrich_dates.py")  # korunan dosya: null tarih doldurma engellenir ve raporlanir
     by_marker = {}
     for path in sorted(RULES.glob("EU-*.json")):
         text = path.read_text(encoding="utf-8")
@@ -195,9 +197,10 @@ def main():
         if changed and PENDING_NOTE in rule.get("notes", ""):
             rule["notes"] = rule["notes"].replace(
                 PENDING_NOTE, f" Tarihler: {'; '.join(basis)} (sources/eu_amendment_dates.json).")
-        if changed:
+        if changed and guard.write(path, json.loads(text), rule, patch_text(text, rule)):
             stats["filled"] += 1
-            path.write_text(patch_text(text, rule), encoding="utf-8")
+        elif changed:
+            stats["blocked"] += 1  # korunan dosya: yazma engellendi (rapor: protected-additions.md)
         else:
             stats["unchanged"] += 1
 
@@ -240,8 +243,9 @@ def main():
     lines += ["", "## Satır içinde 'As from' tarihi olan kurallar (elle kontrol)", "",
               "Bu tarihler sütun metninin içinde (ör. 'As from 3 September 2017: 0,5 %'); dates alanına aktarılmadı.", ""]
     lines += [f"- {r}: {', '.join(d)}" for r, d in inline] or ["Yok."]
-    tr_lines = enrich_tr()
+    tr_lines = enrich_tr(guard)
     REPORT.write_text("\n".join(lines + tr_lines) + "\n", encoding="utf-8")
+    guard.finish()
     print(f"guncellenen {stats['filled']}, degismeyen {stats['unchanged']}, cakisma {len(conflicts)}, "
           f"bos applies_from {len(still_null)} -> {REPORT}")
 
@@ -299,7 +303,7 @@ def tr_footnotes():
     return out
 
 
-def enrich_tr():
+def enrich_tr(guard):
     notes = tr_footnotes()
     filled, conflicts, used = [], [], {}
     for path in sorted(TR_RULES.glob("TR-*.json")):
@@ -325,8 +329,7 @@ def enrich_tr():
                 changed = True
             elif rule["dates"][field] != value:
                 conflicts.append((rule["rule_id"], field, rule["dates"][field], value))
-        if changed:
-            path.write_text(patch_text(text, rule), encoding="utf-8")
+        if changed and guard.write(path, json.loads(text), rule, patch_text(text, rule)):
             filled.append(rule["rule_id"])
     lines = ["", "# TR kuralları: geçiş tarihleri (Word dipnotları)", "",
              "TR'de applies_from içe aktarıcıda üretilir (asıl metin 2023-11-08; RG 32480 satırları 2024-03-05, "

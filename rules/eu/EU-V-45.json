@@ -38,6 +38,8 @@
     {
       "type": "ph_min",
       "value": 6.0,
+      "operator": ">",
+      "operator_source": "condition_text",
       "inclusive": false,
       "source_text": "pH > 6"
     }

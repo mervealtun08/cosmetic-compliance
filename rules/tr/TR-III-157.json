@@ -139,6 +139,8 @@
       ],
       "text": "dipnot (16)",
       "value": 0.02,
+      "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "%",
       "related_entries": [
         "III-157",

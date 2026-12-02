@@ -78,6 +78,8 @@
       "type": "max_impurity_content",
       "text": "Alpha terthienyl (terthiophen)",
       "value": 0.35,
+      "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "%",
       "subparts": [
         "a",

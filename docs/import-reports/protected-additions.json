@@ -1,0 +1,42 @@
+[
+  {
+    "date": "2026-12-02",
+    "rule_id": "EU-V-56",
+    "file": "rules/eu/EU-V-56.json",
+    "path": "requirements[1].operator",
+    "value": "<",
+    "schema_version": "v1.0",
+    "script": "enrich_conditions.py (commit 3f54c39; defter sonradan acildi, geriye donuk kayit)",
+    "protection": "status=auto_checked"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "EU-V-56",
+    "file": "rules/eu/EU-V-56.json",
+    "path": "requirements[4].operator",
+    "value": "<",
+    "schema_version": "v1.0",
+    "script": "enrich_conditions.py (commit 3f54c39; defter sonradan acildi, geriye donuk kayit)",
+    "protection": "status=auto_checked"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "EU-V-56",
+    "file": "rules/eu/EU-V-56.json",
+    "path": "requirements[1].operator_source",
+    "value": "condition_text",
+    "schema_version": "v1.1",
+    "script": "enrich_conditions.py",
+    "protection": "status=auto_checked"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "EU-V-56",
+    "file": "rules/eu/EU-V-56.json",
+    "path": "requirements[4].operator_source",
+    "value": "condition_text",
+    "schema_version": "v1.1",
+    "script": "enrich_conditions.py",
+    "protection": "status=auto_checked"
+  }
+]

@@ -103,6 +103,8 @@
       ],
       "text": "cetrimonium chloride and steartrimonium chloride",
       "value": 2.5,
+      "operator": "<=",
+      "operator_source": "column_g_header",
       "unit": "%",
       "source_text": "2,5 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride",
       "related_entries": [
@@ -116,6 +118,8 @@
       ],
       "text": "cetrimonium chloride and steartrimonium chloride",
       "value": 1.0,
+      "operator": "<=",
+      "operator_source": "column_g_header",
       "unit": "%",
       "source_text": "1,0 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride",
       "related_entries": [
@@ -129,6 +133,8 @@
       ],
       "text": "cetrimonium chloride and steartrimonium chloride",
       "value": 0.5,
+      "operator": "<=",
+      "operator_source": "column_g_header",
       "unit": "%",
       "source_text": "0,5 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride",
       "related_entries": [

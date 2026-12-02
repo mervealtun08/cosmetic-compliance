@@ -39,6 +39,8 @@
       "type": "max_impurity_content",
       "text": "3,3',4,4'-Tetrakloroazobenzen",
       "value": 1.0,
+      "operator": "<",
+      "operator_source": "condition_text",
       "unit": "ppm",
       "inclusive": false,
       "source_text": "3,3',4,4'- Tetrakloroazobenzen <1 ppm"
@@ -47,6 +49,8 @@
       "type": "max_impurity_content",
       "text": "3,3',4,4'-Tetrakloroazoksibenzen",
       "value": 1.0,
+      "operator": "<",
+      "operator_source": "condition_text",
       "unit": "ppm",
       "inclusive": false,
       "source_text": "3,3',4,4'-Tetrak loroazoksibenzen <1 ppm"

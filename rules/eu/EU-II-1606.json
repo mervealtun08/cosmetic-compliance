@@ -22,6 +22,8 @@
       "type": "prohibited_if_content_above",
       "text": "releasable formaldehyde (theoretical, in the mixture as placed on the market)",
       "value": 0.1,
+      "operator": ">=",
+      "operator_source": "condition_text",
       "unit": "%",
       "inclusive": true,
       "source_text": "if the maximum theoretical concentration of releasable formaldehyde, irrespective of the source, in the mixture as placed on the market is ≥ 0,1 % w/w"

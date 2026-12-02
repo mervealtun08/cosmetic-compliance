@@ -41,6 +41,8 @@
       "type": "max_impurity_content",
       "text": "3,3',4,4'-Tetrachloroazobenzene",
       "value": 1.0,
+      "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "ppm",
       "source_text": "3,3',4,4'-Tetrachloroazobenzene ≤ 1 ppm"
     },
@@ -48,6 +50,8 @@
       "type": "max_impurity_content",
       "text": "3,3',4,4'-Tetrachloroazoxybenzene",
       "value": 1.0,
+      "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "ppm",
       "source_text": "3,3',4,4'-Tetrachloroazoxybenzene ≤ 1 ppm"
     },

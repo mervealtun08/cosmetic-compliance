@@ -42,6 +42,8 @@
       "type": "group_total_max",
       "text": "stronsiyum ürünleri",
       "value": 3.5,
+      "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "%",
       "source_text": "İzin verilen diğer stronsiyum ürünleri ile karıştırıldığında toplam stronsiyum içeriği % 3,5’i aşmamalıdır",
       "related_entries": [

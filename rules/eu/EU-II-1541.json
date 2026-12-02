@@ -546,6 +546,8 @@
       "type": "prohibited_if_content_above",
       "text": "benzene",
       "value": 0.1,
+      "operator": ">=",
+      "operator_source": "condition_text",
       "unit": "%",
       "inclusive": true,
       "source_text": "if they contain ≥ 0,1 % w/w benzene"
@@ -554,6 +556,8 @@
       "type": "prohibited_if_content_above",
       "text": "benzo[a]pyrene",
       "value": 0.005,
+      "operator": ">=",
+      "operator_source": "condition_text",
       "unit": "%",
       "inclusive": true,
       "source_text": "if they contain ≥ 0,005 % w/w benzo[a]pyrene"

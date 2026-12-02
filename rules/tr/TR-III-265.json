@@ -41,6 +41,8 @@
       "type": "max_impurity_content",
       "text": "Saç boya formülasyonlarında, Disperse Red 15’in Disperse Violet 1 içindeki safsızlığı",
       "value": 1.0,
+      "operator": "<",
+      "operator_source": "condition_text",
       "unit": "%",
       "inclusive": false,
       "source_text": "Saç boya formülasyonlarında, Disperse Red 15’in Disperse Violet 1 içindeki safsızlığı < % 1 (a/a) olmalıdır"

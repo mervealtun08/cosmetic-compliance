@@ -51,6 +51,8 @@
     {
       "type": "not_for_children_under_age",
       "value": 10.0,
+      "operator": "<",
+      "operator_source": "condition_text",
       "unit": "years",
       "subparts": [
         "a"

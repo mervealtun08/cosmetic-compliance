@@ -42,6 +42,8 @@
       "type": "group_total_max",
       "text": "mercurial compounds",
       "value": 0.007,
+      "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "%",
       "source_text": "If mixed with other mercurial compounds authorised by this Regulation, the maximum concentration of Hg remains fixed at 0,007 %",
       "related_entries": [

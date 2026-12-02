@@ -11,6 +11,8 @@ import json
 import re
 from pathlib import Path
 
+from rule_protection import Guard
+
 EU_DIR, TR_DIR = Path("rules/eu"), Path("rules/tr")
 REPORT = Path("docs/import-reports/eu-tr-annex-ii-comparison.md")
 
@@ -32,6 +34,7 @@ def main():
     eu, tr = load(EU_DIR, "EU"), load(TR_DIR, "TR")
     only_eu, only_tr, cas_diff, ec_diff, scope_diff, other_substance = [], [], [], [], [], []
     linked, same = 0, 0
+    guard = Guard("compare_annex_ii.py")
 
     for entry in sorted(set(eu) | set(tr), key=sort_key):
         if entry not in tr:
@@ -62,9 +65,10 @@ def main():
             same += 1
 
         if "Otomatik aktarım" in t.get("notes", "") and t.get("eu_counterpart") != e["rule_id"]:
+            old = json.loads(tr_path.read_text(encoding="utf-8"))
             t["eu_counterpart"] = e["rule_id"]
-            tr_path.write_text(json.dumps(t, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-            linked += 1
+            if guard.write(tr_path, old, t, json.dumps(t, indent=2, ensure_ascii=False) + "\n"):
+                linked += 1
 
     def short(text, n=70):
         return (text[:n] + "…") if len(text) > n else text
@@ -101,6 +105,7 @@ def main():
                  f"{short(t['substance']['name'], 50)} ({', '.join(t['substance']['cas'])}) |")
     REPORT.parent.mkdir(parents=True, exist_ok=True)
     REPORT.write_text("\n".join(L) + "\n", encoding="utf-8")
+    guard.finish()
 
     print(f"AB Ek II: {len(eu)}  |  TR Ek II: {len(tr)}")
     print(f"Ayni                  : {same}")

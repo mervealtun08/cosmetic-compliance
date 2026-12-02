@@ -81,6 +81,8 @@
       ],
       "text": "setrimonyum klorür ve steartrimonyum klorürün",
       "value": 2.5,
+      "operator": "<=",
+      "operator_source": "column_g_header",
       "unit": "%",
       "source_text": "Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 2,5",
       "related_entries": [
@@ -94,6 +96,8 @@
       ],
       "text": "setrimonyum klorür ve steartrimonyum klorürün",
       "value": 1.0,
+      "operator": "<=",
+      "operator_source": "column_g_header",
       "unit": "%",
       "source_text": "Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 1,0",
       "related_entries": [
@@ -107,6 +111,8 @@
       ],
       "text": "setrimonyum klorür ve steartrimonyum klorürün",
       "value": 0.5,
+      "operator": "<=",
+      "operator_source": "column_g_header",
       "unit": "%",
       "source_text": "Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 0,5",
       "related_entries": [

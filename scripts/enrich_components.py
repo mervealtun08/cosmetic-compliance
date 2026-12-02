@@ -29,6 +29,7 @@ import docx
 from bs4 import BeautifulSoup, XMLParsedAsHTMLWarning
 
 from amendments import CONSOLIDATED_HTML
+from rule_protection import Guard
 
 warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
@@ -442,6 +443,7 @@ def main():
     sources = {"EU": eu_rows(), "TR": tr_rows()}
     written, single, review, manual, inci_split = [], 0, [], [], []
     eu_inci, eu_comps = {}, {}
+    guard = Guard("enrich_components.py")
     for path in sorted(Path("rules").glob("*/*.json")):  # once eu/, sonra tr/ (TR, AB bolmesini kullanir)
         text = path.read_text(encoding="utf-8")
         rule = json.loads(text)
@@ -480,8 +482,8 @@ def main():
         if new != rule and not canonical:
             manual.append((rule["rule_id"], new["substance"]))
             continue
-        if new != rule:
-            path.write_text(json.dumps(new, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        if new != rule and guard.write(path, json.loads(text), new,
+                                       json.dumps(new, ensure_ascii=False, indent=2) + "\n"):
             written.append(rule["rule_id"])
 
     total = sum(1 for p in Path("rules").glob("*/*.json")
@@ -514,6 +516,7 @@ def main():
     if not manual:
         lines.append("Yok.")
     REPORT.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    guard.finish()
     print(f"components: toplam {total}, degisen {len(written)}, tek {single}, elle kontrol {len(review)}, "
           f"elle bicimli {len(manual)}, inci bolunen {len(inci_split)} -> {REPORT}")
 

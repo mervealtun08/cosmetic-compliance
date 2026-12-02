@@ -50,6 +50,8 @@
       "type": "ph_range",
       "value": 6.0,
       "value_max": 9.5,
+      "operator": "between",
+      "operator_source": "condition_text",
       "source_text": "kullanıma hazır üründe pH 6 – 9,5"
     },
     {

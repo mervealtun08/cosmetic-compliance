@@ -24,6 +24,8 @@
       "type": "prohibited_if_content_above",
       "text": "benzo[a]piren",
       "value": 0.005,
+      "operator": ">",
+      "operator_source": "condition_text",
       "unit": "%",
       "inclusive": false,
       "source_text": "% 0,005’ten fazla benzo[a]piren"

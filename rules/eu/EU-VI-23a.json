@@ -42,6 +42,8 @@
     {
       "type": "min_purity",
       "value": 98.5,
+      "operator": ">=",
+      "operator_source": "condition_text",
       "unit": "%",
       "source_text": "Purity ≥ 98,5 %"
     },
@@ -53,6 +55,8 @@
       "type": "group_total_max",
       "text": "dipnot (5)",
       "value": 10.0,
+      "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "%",
       "related_entries": [
         "VI-23",

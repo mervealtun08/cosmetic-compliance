@@ -42,6 +42,8 @@
       "type": "group_total_max",
       "text": "strontium compounds",
       "value": 3.5,
+      "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "%",
       "source_text": "When mixed with other permitted strontium compounds the total strontium content must not exceed 3,5 %",
       "related_entries": [
