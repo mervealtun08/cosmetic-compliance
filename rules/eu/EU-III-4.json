@@ -57,8 +57,9 @@
   "requirements": [
     {
       "type": "label_warning",
-      "text": "Above 2 %: Contains ammonia",
-      "source_text": "Above 2 %: Contains ammonia"
+      "text": "Contains ammonia",
+      "source_text": "Above 2 %: Contains ammonia",
+      "above_percent": 2.0
     }
   ],
   "structuring": {
@@ -81,5 +82,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta."
 }

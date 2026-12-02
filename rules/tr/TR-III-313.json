@@ -29,7 +29,7 @@
   "requirements": [
     {
       "type": "professional_use_only",
-      "source_text": "profesyonel kullanım"
+      "source_text": "Yalnızca profesyonel kullanım"
     },
     {
       "type": "label_warning",
@@ -39,11 +39,8 @@
   ],
   "structuring": {
     "limits": "not_applicable",
-    "other_conditions": "partial",
-    "label_warnings": "complete",
-    "unparsed": [
-      "h: Yalnızca"
-    ]
+    "other_conditions": "complete",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -60,6 +57,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-313"
 }

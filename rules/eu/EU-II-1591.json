@@ -5,7 +5,7 @@
   "entry": "1591",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Metosulam (ISO); N-(2,6-dichloro-3-methylphenyl)-5,7-dimethoxy[1,2,4]triazolo[1,5- a]pyrimidine-2-sulfonamide",
+    "name": "Metosulam (ISO); N-(2,6-dichloro-3-methylphenyl)-5,7-dimethoxy[1,2,4]triazolo[1,5-a]pyrimidine-2-sulfonamide",
     "inci": null,
     "cas": [
       "139528-85-1"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1591 (PDF s. 129)",
     "introduced_by": "Commission Regulation (EU) 2019/831 (M32)",
-    "verbatim": "1591 | Metosulam (ISO); N-(2,6-dichloro-3-methylphenyl)-5,7-dimethoxy[1,2,4]triazolo[1,5- a]pyrimidine-2-sulfonamide | 139528-85-1 | 604-145-6"
+    "verbatim": "1591 | Metosulam (ISO); N-(2,6-dichloro-3-methylphenyl)-5,7-dimethoxy[1,2,4]triazolo[1,5-a]pyrimidine-2-sulfonamide | 139528-85-1 | 604-145-6"
   },
   "status": "draft",
   "verified_by": null,

@@ -20,6 +20,7 @@ Calistirma:  py scripts/enrich_components.py
 """
 import json
 import re
+from docx_text import cell_text, paragraph_text
 import sys
 import warnings
 from pathlib import Path
@@ -76,7 +77,22 @@ def inci_tokens(parts):
     for part in parts or []:
         for x in part.split(";"):
             x = clean_name(x) if x.strip() else None
-            if x and x not in out:
+            if not x:
+                continue
+            x = re.sub(r"^(?:and|ve)\s+", "", x, flags=re.I)  # "and Hydroxypropyl-..." (EU-III-384)
+            # Ayni paragrafta iki ad: "Indigofera tinctoria leaf Indigofera tinctoria leaf powder" (EU-III-320)
+            mrep = re.match(r"^((\S+ \S+)\b.*?)\s+(\2\b.*)$", x)
+            if mrep and not x.startswith("("):
+                first, second = mrep.group(1).strip(), mrep.group(3).strip()
+                for y in (first, second):
+                    if y not in out:
+                        out.append(y)
+                continue
+            if x.startswith("(") and out:
+                # parantezli es anlamli onceki adin devamidir: "cis-Rose ketone 2" + "(cis-beta-Damascone)"
+                out[-1] = f"{out[-1]} {x}"
+                continue
+            if x not in out:
                 out.append(x)
     return out
 
@@ -194,14 +210,33 @@ def row_components(name, inci, cas, ec):
 
 # ---------- kaynak okuyucular ----------
 
-def eu_rows():
-    """{(annex, ref): [(name_parts, inci_parts|None, cas_parts, ec_parts), ...]}"""
+def tight_text(el):
+    """Satir ici etiketleri bosluksuz birlestirir; yalniz ust simge (<sup>) oncesine bosluk koyar.
+    'C<sub>10-13</sub>' -> 'C10-13'; '0<sup>2,6</sup>' -> '0 2,6' (von Baeyer gosterimi okunur kalir)."""
+    out = []
+    for node in el.descendants:
+        if isinstance(node, str) and not getattr(node, "name", None):
+            text = str(node)
+            par = node.parent
+            is_sup = par is not None and (par.name == "sup" or "superscript" in (par.get("class") or []))
+            if is_sup and out and not out[-1].endswith(" "):
+                text = " " + text
+            out.append(text)
+    return "".join(out)
+
+
+def eu_grid():
+    """
+    {(annex, ref): [{"cells": [sutun metni, ...], "parts": [[<p> paragraflari], ...]}, ...]}
+    Konsolide HTML ek tablolari; rowspan hucreleri asagi tasinir, ▼ isaret satirlari atlanir.
+    enrich_components ve build_review (kaynaktan yeniden okuma) ortak kullanir.
+    """
     soup = BeautifulSoup(Path(CONSOLIDATED_HTML).read_text(encoding="utf-8"), "lxml")
     heads = {a: soup.find(string=re.compile(rf"^\s*ANNEX {a}\s*$")) for a in EU_LAYOUT}
     order = ["II", "III", "IV", "V", "VI"]
     out = {}
     for idx, annex in enumerate(order):
-        ncols, ni, ii, ci, ei = EU_LAYOUT[annex]
+        ncols = EU_LAYOUT[annex][0]
         stop = heads[order[idx + 1]] if idx + 1 < len(order) else None
         stop_tables = set(id(t) for t in stop.find_all_next("table")) if stop else set()
         tables = [t for t in heads[annex].find_all_next("table")
@@ -213,18 +248,18 @@ def eu_rows():
                 tds = tr.find_all(["td", "th"])
                 if not tds:
                     continue
-                first = clean(tds[0].get_text(" ", strip=True))
                 if len(tds) == 1 and (not carry or MARKER_ONLY_RE.match(tds[0].get_text(" ", strip=True))):
                     for col in list(carry):
                         carry[col][0] -= 1
                         if carry[col][0] == 0:
                             del carry[col]
                     continue
-                row, parts, it = [], [], iter(tds)
+                row, parts, tight, it = [], [], [], iter(tds)
                 for col in range(ncols):
                     if col in carry:
                         row.append(carry[col][1])
                         parts.append(carry[col][2])
+                        tight.append(carry[col][3])
                         carry[col][0] -= 1
                         if carry[col][0] == 0:
                             del carry[col]
@@ -233,39 +268,58 @@ def eu_rows():
                     if td is None:
                         row.append("")
                         parts.append([])
+                        tight.append("")
                         continue
                     t = clean(td.get_text(" ", strip=True))
                     ps = [clean(x.get_text(" ", strip=True)) for x in td.find_all("p")] or [t]
                     ps = [x for x in ps if x]
+                    # "tight": satir ici etiketler (<i>, <sub>) bosluksuz; yalniz paragraflar bosluklu
+                    # ("S-metolachlor", "C10-13" -- get_text(" ") "S -metolachlor" yapiyordu)
+                    tt = " ".join(clean(tight_text(x)) for x in td.find_all("p")) or clean(tight_text(td))
                     span = int(td.get("rowspan", 1))
                     if span > 1:
-                        carry[col] = [span - 1, t, ps]
+                        carry[col] = [span - 1, t, ps, tt]
                     row.append(t)
                     parts.append(ps)
+                    tight.append(tt)
                 m = re.fullmatch(r"(\d+[a-z]?)", row[0])
                 if m:
                     current = (annex, m.group(1))
                     out.setdefault(current, [])
                 elif row[0] or current is None:
                     continue
-                out[current].append(([row[ni]], parts[ii] if ii is not None else None, [row[ci]], [row[ei]]))
+                out[current].append({"cells": row, "parts": parts, "tight": tight})
     return out
 
 
-def tr_rows():
+def eu_rows():
+    """{(annex, ref): [(name_parts, inci_parts|None, cas_parts, ec_parts), ...]}"""
+    out = {}
+    for key, rows in eu_grid().items():
+        _, ni, ii, ci, ei = EU_LAYOUT[key[0]]
+        out[key] = [([r["cells"][ni]], r["parts"][ii] if ii is not None else None, [r["cells"][ci]], [r["cells"][ei]])
+                    for r in rows]
+    return out
+
+
+def tr_grid():
+    """
+    {(annex, ref): [{"cells": [[paragraflar], ...], "loc": (tablo_no, satir_no)}, ...]}
+    TR Word ek tablolari; Word otomatik numaralandirmasi (docx_text) dahil.
+    """
     document = docx.Document(str(TR_DOCX))
     out = {}
     for annex, tables in TR_TABLES.items():
-        ncols, ni, ii, ci, ei = TR_LAYOUT[annex]
+        ncols = TR_LAYOUT[annex][0]
         current = None
         for t in tables:
-            for row in document.tables[t].rows:
+            for ri, row in enumerate(document.tables[t].rows):
                 cells, prev = [], None
                 for c in row.cells:
                     if c._tc is prev:
                         continue
                     prev = c._tc
-                    cells.append([clean(p.text) for p in c.paragraphs if clean(p.text)])
+                    cells.append([clean(paragraph_text(p)) for p in c.paragraphs if clean(paragraph_text(p))])
                 if annex == "III" and len(cells) == 10:
                     cells = cells[:2] + [cells[2] + cells[3]] + cells[4:]
                 if annex == "II" and len(cells) > 4:
@@ -279,8 +333,20 @@ def tr_rows():
                     out.setdefault(current, [])
                 elif ref_txt or current is None:
                     continue
-                inci = [" ".join(cells[ii])] if ii is not None and cells[ii] else ([] if ii is not None else None)
-                out[current].append((cells[ni], inci, cells[ci], cells[ei]))
+                out[current].append({"cells": cells, "loc": (t, ri)})
+    return out
+
+
+def tr_rows():
+    out = {}
+    for key, rows in tr_grid().items():
+        _, ni, ii, ci, ei = TR_LAYOUT[key[0]]
+        lst = []
+        for r in rows:
+            cells = r["cells"]
+            inci = [" ".join(cells[ii])] if ii is not None and cells[ii] else ([] if ii is not None else None)
+            lst.append((cells[ni], inci, cells[ci], cells[ei]))
+        out[key] = lst
     return out
 
 
@@ -290,12 +356,43 @@ def build(rows, wrap_merge=False):
     comps = []
     for name, inci, cas, ec in normalize_rows(rows, wrap_merge):
         idx = by_index(name, cas, ec)
-        comps.extend(idx if idx is not None else row_components(name, inci, cas, ec))
+        if idx is not None:
+            comps.extend(idx)  # [n] dizinli: ad/CAS/EC eslesmesi kaynakta acik
+            continue
+        row = row_components(name, inci, cas, ec)
+        indexed = len(set(INDEX_RE.findall(cas)) | set(INDEX_RE.findall(ec))) == 1  # ad [n] dizininden (TR-II-1151)
+        if wrap_merge and not indexed:
+            # TR Word: ad satir sonunda kelime ortasindan bolunebiliyor (TR-V-39 "Methylchloroisothiazo" / "linone")
+            for c in row:
+                c.pop("name", None)
+            row = [c for c in row if c.get("cas") or c.get("ec") or c.get("inci")]
+        comps.extend(row)
+    return comps
+
+
+def tr_inci_from_eu(comps, eu_comps):
+    """TR bilesen INCI'si yalniz AB karsiliginin ayni CAS'taki INCI'siyle harf harf ayniysa tutulur (AB yazimiyla)."""
+    by_cas = {}
+    for c in eu_comps or []:
+        for cas in c.get("cas", []):
+            if c.get("inci"):
+                by_cas[cas] = c["inci"]
+    for c in comps:
+        inci = c.pop("inci", None)
+        if not inci:
+            continue
+        for cas in c.get("cas", []):
+            eu = by_cas.get(cas)
+            if eu and squash(eu) == squash(inci):
+                c["inci"] = eu
+                break
     return comps
 
 
 def squash(s):
-    return re.sub(r"[\s;,]", "", s or "").lower()
+    """Icerik karsilastirmasi: bosluk, ';', ',', tire ve ayri duran 'and'/'ve' baglaclari yok sayilir."""
+    s = re.sub(r"(?:^|\s)\(?(?:and|ve)\)?(?=\s)", " ", s or "", flags=re.I)  # "(and)" de baglactir (EU-V-39)
+    return re.sub(r"[\s;,\-‐]", "", s).lower()
 
 
 def apply(rule, comps):
@@ -316,17 +413,25 @@ def apply(rule, comps):
         if len(vals) == 1:  # tum bilesenlerde ayni -> giris duzeyindeki bilgiyle ayni, tekrar etme
             for c in comps:
                 c.pop(key, None)
+    comps = [c for c in comps if c.get("cas") or c.get("ec") or c.get("inci") or c.get("name")]
+    if len(comps) < 2:
+        return None, "tek"
     ns["components"] = [{k: c[k] for k in ("name", "inci", "cas", "ec") if k in c} for c in comps]
     return new, "yazildi"
 
 
-def split_inci(rule, candidates):
-    """Duz inci'yi, icerigi degistirmeden (harf dizisi ayni) daha ayrintili bir listeyle degistirir."""
+def split_inci(rule, candidates, allow_same_length=False):
+    """
+    Duz inci'yi, icerigi degistirmeden (harf dizisi ayni) daha ayrintili bir listeyle degistirir.
+    allow_same_length (TR, aday AB listesi): ayni eleman sayisinda da AB yazimi kullanilir; TR'deki satir sonu
+    bosluk/tireleri ('Methoxypropylami no', 'Hydroxyethy-laminoanisole') boylece temizlenir.
+    """
     current = rule["substance"].get("inci")
     if not current:
         return rule
     for cand in candidates:
-        if cand and len(cand) > len(current) and squash(" ".join(cand)) == squash(" ".join(current)):
+        longer = len(cand or []) > len(current) or (allow_same_length and cand and cand != current)
+        if cand and longer and squash(" ".join(cand)) == squash(" ".join(current)):
             new = json.loads(json.dumps(rule))
             new["substance"]["inci"] = cand
             return new
@@ -336,7 +441,7 @@ def split_inci(rule, candidates):
 def main():
     sources = {"EU": eu_rows(), "TR": tr_rows()}
     written, single, review, manual, inci_split = [], 0, [], [], []
-    eu_inci = {}
+    eu_inci, eu_comps = {}, {}
     for path in sorted(Path("rules").glob("*/*.json")):  # once eu/, sonra tr/ (TR, AB bolmesini kullanir)
         text = path.read_text(encoding="utf-8")
         rule = json.loads(text)
@@ -346,7 +451,10 @@ def main():
         new["substance"].pop("components", None)
 
         if rows and (len(s["cas"]) > 1 or len(s["ec"]) > 1):
-            withc, status = apply(new, build(rows, wrap_merge=rule["jurisdiction"] == "TR"))
+            comps = build(rows, wrap_merge=rule["jurisdiction"] == "TR")
+            if rule["jurisdiction"] == "TR":
+                comps = tr_inci_from_eu(comps, eu_comps.get(rule.get("eu_counterpart")))
+            withc, status = apply(new, comps)
             if status == "tek":
                 single += 1
             elif withc is None:
@@ -361,11 +469,12 @@ def main():
         if rows and rule["jurisdiction"] == "EU":  # TR: Word kaydirmasi guvenilmez, yalniz AB listesi
             candidates.append(inci_tokens([x for r in normalize_rows(rows) for x in (r[1] or [])]))
         before = new["substance"].get("inci")
-        new = split_inci(new, candidates)
+        new = split_inci(new, candidates, allow_same_length=rule["jurisdiction"] == "TR")
         if new["substance"].get("inci") != before:
             inci_split.append(rule["rule_id"])
         if rule["jurisdiction"] == "EU":
             eu_inci[rule["rule_id"]] = new["substance"].get("inci")
+            eu_comps[rule["rule_id"]] = new["substance"].get("components")
 
         canonical = json.dumps(rule, ensure_ascii=False, indent=2) + "\n" == text
         if new != rule and not canonical:

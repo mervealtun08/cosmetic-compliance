@@ -33,6 +33,15 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
+  "requirements": [
+    {
+      "type": "mutually_exclusive_with",
+      "related_entries": [
+        "V-39"
+      ],
+      "source_text": "Methylisothiazolinone is also regulated in entry 39 of Annex V in a mixture with methylchloroisothiazolinone. The two entries are mutually exclusive: the use of the mixture of Methylchloroisothiazolinone (and) Methylisothiazolinone is incompatible with the use of Methylisothiazolinone alone in the same product."
+    }
+  ],
   "structuring": {
     "limits": "complete",
     "other_conditions": "not_applicable",
@@ -53,5 +62,17 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M22 (sources/eu_amendment_dates.json). ELLE KONTROL: urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M22 (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "18",
+      "text": "Methylisothiazolinone is also regulated in entry 39 of Annex V in a mixture with methylchloroisothiazolinone. The two entries are mutually exclusive: the use of the mixture of Methylchloroisothiazolinone (and) Methylisothiazolinone is incompatible with the use of Methylisothiazolinone alone in the same product.",
+      "column": "row",
+      "kind": "mutually_exclusive",
+      "related_entries": [
+        "V-39"
+      ],
+      "effect": "applied"
+    }
+  ]
 }

@@ -7,7 +7,7 @@
   "substance": {
     "name": "Allil 2-metilbut oksiasetat",
     "inci": [
-      "Allyl 2-methylbut oxyacetate"
+      "Allyl 2-methylbutoxyacetate"
     ],
     "cas": [
       "67634-01-9"
@@ -52,6 +52,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-148"
 }

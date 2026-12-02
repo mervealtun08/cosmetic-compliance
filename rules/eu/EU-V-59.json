@@ -29,13 +29,22 @@
     "max_concentration": "0,2 %, corresponding to 0,0024 % of silver",
     "other": "Not to be used in oral products and eye products"
   },
+  "requirements": [
+    {
+      "type": "excluded_product_types",
+      "product_types": [
+        "oral_products",
+        "eye_products"
+      ],
+      "source_text": "Not to be used in oral products and eye products"
+    }
+  ],
   "structuring": {
     "limits": "none",
-    "other_conditions": "none",
+    "other_conditions": "complete",
     "label_warnings": "not_applicable",
     "unparsed": [
-      "g: 0,2 %, corresponding to 0,0024 % of silver",
-      "h: Not to be used in oral products and eye products"
+      "g: 0,2 %, corresponding to 0,0024 % of silver"
     ]
   },
   "dates": {
@@ -53,5 +62,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M6 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M6 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik)."
 }

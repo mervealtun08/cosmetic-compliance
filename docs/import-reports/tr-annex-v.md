@@ -31,7 +31,7 @@
 | TR-V-25 | 5-Kloro-2-(2,4- diklorofenoksi) fenol | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f) |
 | TR-V-28 | Polihekzametilen biguanid hidroklorür | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h) |
 | TR-V-32 | 1-(4-Klorofenoksi)-1-(imidazol-1il)-3,3-dimetilbutan-2-on | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f) |
-| TR-V-35 | 1-Hidroksi-4-metil-6-(2,4,4- trimetil pentil) 2-piridon ve o… | cok bolumlu kapsam ('diger urunler' dahil): alt bolumler elle yapilandirilacak; sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f) |
+| TR-V-35 | 1-Hidroksi-4-metil-6-(2,4,4- trimetil pentil) 2-piridon ve o… | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f) |
 | TR-V-39 | 5-Kloro2-metil-izotiyazol-3(2H)-on ve 2- metilizotiyazol-3(2… | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f) |
 | TR-V-43 | 1-Fenoksipropan-2- ol | urun tipi kosulu var (f) |
 | TR-V-45 | 4,4-Dimetil-1,3- oksazolidin | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h) |
@@ -44,5 +44,5 @@
 | TR-V-55 | Metanol, (fenilmetoksi-) | urun tipi kosulu var (f) |
 | TR-V-56 | 3-İyodo-2- propinilbutilkarbamat | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i) |
 | TR-V-57 | 2-Metil-2H-izotiyazol-3-on | urun tipi kosulu var (f) |
-| TR-V-58 | Etil-N-alfa-dodekanoil-L-arjinat hidroklorür | kategori hem izinli hem haric alt bolumlerde: oral_products (elle kontrol); cok bolumlu kapsam ('diger urunler' dahil): alt bolumler elle yapilandirilacak; sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i) |
+| TR-V-58 | Etil-N-alfa-dodekanoil-L-arjinat hidroklorür | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i) |
 | TR-V-59 | 1,2,3-Propantrikarboksilik asit, 2- hidroksi-, monohidrat ve… | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h) |

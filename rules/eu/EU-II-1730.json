@@ -5,7 +5,7 @@
   "entry": "1730",
   "rule_type": "prohibition",
   "substance": {
-    "name": "3-(4'-methylbenzylidene)-camphor ( ); [INCI: 4-Methylbenzylidene Camphor]",
+    "name": "3-(4'-methylbenzylidene)-camphor ( 12); [INCI: 4-Methylbenzylidene Camphor]",
     "inci": null,
     "cas": [
       "36861-47-9",
@@ -46,10 +46,19 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1730 (PDF s. 137)",
     "introduced_by": "Commission Regulation (EU) 2024/996 (M51)",
-    "verbatim": "1730 | 3-(4'-methylbenzylidene)-camphor ( ); [INCI: 4-Methylbenzylidene Camphor] | 36861-47-9/ 38102-62-4 | 253-242-6/-"
+    "verbatim": "1730 | 3-(4'-methylbenzylidene)-camphor ( 12); [INCI: 4-Methylbenzylidene Camphor] | 36861-47-9/ 38102-62-4 | 253-242-6/-"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M51; dipnot (12) (sources/eu_amendment_dates.json)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M51; dipnot (12) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "12",
+      "text": "From 1 May 2025 products containing that substance shall not be placed on the Union market. From 1 May 2026 cosmetic products containing that substance shall not be made available on the Union market.",
+      "column": "name",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

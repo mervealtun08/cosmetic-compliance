@@ -21,7 +21,6 @@
     ],
     "components": [
       {
-        "name": "Fenol, 2-metoksi-4-(1-propenil)",
         "cas": [
           "97-54-1"
         ],
@@ -30,7 +29,6 @@
         ]
       },
       {
-        "name": "(E)-2-metoksi-4-(prop-1-enil)fenol; (trans-Isoöjenol)",
         "cas": [
           "5932-68-3"
         ],
@@ -39,7 +37,6 @@
         ]
       },
       {
-        "name": "(Z)-2-metoksi-4-(prop-1-enil)fenol; (cis-Isoöjenol)",
         "cas": [
           "5912-86-7"
         ],
@@ -51,7 +48,7 @@
   },
   "scope": {
     "product_types": [
-      "unmapped_scope"
+      "all"
     ]
   },
   "raw_columns": {
@@ -102,6 +99,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: cok bolumlu kapsam ('diger urunler' dahil): alt bolumler elle yapilandirilacak; sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-73"
 }

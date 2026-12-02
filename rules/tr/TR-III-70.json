@@ -23,7 +23,6 @@
     ],
     "components": [
       {
-        "name": "3,7-Dimetil-2,6-oktadienal",
         "inci": "Citral",
         "cas": [
           "5392-40-5"
@@ -33,7 +32,6 @@
         ]
       },
       {
-        "name": "(E)-3,7-dimetilokta-2,6-dienal",
         "inci": "Geranial",
         "cas": [
           "141-27-5"
@@ -43,7 +41,6 @@
         ]
       },
       {
-        "name": "(Z)-3,7-dimetilokta-2,6-dienal",
         "inci": "Neral",
         "cas": [
           "106-26-3"
@@ -60,7 +57,7 @@
     ]
   },
   "raw_columns": {
-    "other": "Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Citral’olarak belirtilmiş olmalıdır."
+    "other": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Citral’olarak belirtilmiş olmalıdır."
   },
   "requirements": [
     {
@@ -68,7 +65,7 @@
       "declared_as": "Citral",
       "leave_on_above_percent": 0.001,
       "rinse_off_above_percent": 0.01,
-      "source_text": "Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Citral’olarak belirtilmiş olmalıdır."
+      "source_text": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Citral’olarak belirtilmiş olmalıdır."
     }
   ],
   "structuring": {
@@ -86,11 +83,20 @@
     "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
     "location": "Ek III, referans numarası 70",
     "introduced_by": "RG 05.03.2024/32480 (Değişik satır)",
-    "verbatim": "70 (Değişik satır:RG-5/3/2024-32480) | 3,7-Dimetil-2,6-oktadienal (E)-3,7-dimetilokta-2,6-dienal (37) (Z)-3,7-dimetilokta-2,6-dienal (37) | Citral Geranial Neral | 5392-40-5 141-27-5 106-26-3 | 226-394-6 205-476-5 203-379-2 |  |  | Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Citral’olarak belirtilmiş olmalıdır. | "
+    "verbatim": "70 (Değişik satır:RG-5/3/2024-32480) | 3,7-Dimetil-2,6-oktadienal (E)-3,7-dimetilokta-2,6-dienal (37) (Z)-3,7-dimetilokta-2,6-dienal (37) | Citral Geranial Neral | 5392-40-5 141-27-5 106-26-3 | 226-394-6 205-476-5 203-379-2 |  |  | Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Citral’olarak belirtilmiş olmalıdır. | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
-  "eu_counterpart": "EU-III-70"
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-70",
+  "footnotes": [
+    {
+      "no": "37",
+      "text": "31 Temmuz 2026 tarihinden itibaren, bu maddeyi içeren ve belirtilen koşullara uygun olmayan ürünler piyasaya arz edilemez. 31 Temmuz 2028 tarihinden itibaren bu maddeyi içeren ve belirtilen koşullara uygun olmayan maddeler piyasada bulundurulamaz.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

@@ -15,6 +15,7 @@
   "scope": {
     "product_types": [
       "hair_dye_products",
+      "self_tanning_products",
       "face_products",
       "hair_products"
     ]
@@ -46,7 +47,7 @@
       "source_text": "6,7 % (as free SO 2 )"
     },
     {
-      "applies_to": "face_products",
+      "applies_to": "unmapped_scope",
       "max_percent": 0.45,
       "basis": "as_equivalent",
       "equivalent_to": "free SO 2",
@@ -56,7 +57,7 @@
       "source_text": "0,45 % (as free SO 2 )"
     },
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "self_tanning_products",
       "max_percent": 0.4,
       "basis": "as_equivalent",
       "equivalent_to": "free SO 2",
@@ -99,5 +100,17 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f).",
+  "footnotes": [
+    {
+      "no": "11",
+      "text": "For use as a preservative, see Annex V, No 9.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "V-9"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

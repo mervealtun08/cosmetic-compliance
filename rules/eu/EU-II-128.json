@@ -5,7 +5,7 @@
   "entry": "128",
   "rule_type": "prohibition",
   "substance": {
-    "name": "2-Diethylaminoethyl 3-hydroxy-4- phenylbenzoate and its salts",
+    "name": "2-Diethylaminoethyl 3-hydroxy-4-phenylbenzoate and its salts",
     "inci": null,
     "cas": [
       "3572-52-9"
@@ -31,7 +31,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 128 (PDF s. 39)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "128 | 2-Diethylaminoethyl 3-hydroxy-4- phenylbenzoate and its salts | 3572-52-9 | 222-686-2"
+    "verbatim": "128 | 2-Diethylaminoethyl 3-hydroxy-4-phenylbenzoate and its salts | 3572-52-9 | 222-686-2"
   },
   "status": "draft",
   "verified_by": null,

@@ -53,5 +53,18 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). Tarihler: M24 (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul var (i)."
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). Tarihler: M24 (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "2",
+      "text": "For use as a UV-filter, see Annex VI, No 30 and No 30a.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "VI-30",
+        "VI-30a"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

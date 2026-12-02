@@ -5,7 +5,7 @@
   "entry": "4",
   "rule_type": "restriction",
   "substance": {
-    "name": "2-Hidroksi-4- metoksibenzofenon/ Oksibenzon",
+    "name": "2-Hidroksi-4-metoksibenzofenon/ Oksibenzon",
     "inci": [
       "Benzophenone-3"
     ],
@@ -18,7 +18,7 @@
   },
   "scope": {
     "product_types": [
-      "unmapped_scope"
+      "all"
     ]
   },
   "raw_columns": {
@@ -64,7 +64,11 @@
         "b"
       ],
       "text": "Benzofenon-3 içerir.(1)",
-      "source_text": "Benzofenon-3 içerir.(1)"
+      "source_text": "Benzofenon-3 içerir.(1)",
+      "exempt_if": {
+        "max_percent": 0.5,
+        "purpose": "product_protection_only"
+      }
     }
   ],
   "structuring": {
@@ -80,8 +84,8 @@
   },
   "dates": {
     "applies_from": "2023-11-08",
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "placing_prohibited_from": "2023-01-28",
+    "availability_prohibited_from": "2023-07-28"
   },
   "source": {
     "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
@@ -93,6 +97,22 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2). ELLE KONTROL: kismi sprey kosulu: bir bolumde sprey haric, digerinde dahil (elle kontrol); cok bolumlu kapsam ('diger urunler' dahil): alt bolumler elle yapilandirilacak; sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
-  "eu_counterpart": "EU-VI-4"
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2). ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f); diger kosul var (h).",
+  "eu_counterpart": "EU-VI-4",
+  "footnotes": [
+    {
+      "no": "1",
+      "text": "Sadece ürünü koruma amaçlı kullanıldığında ve konsantrasyon % 0,5 veya daha az ise gerekli değildir.",
+      "column": "label_warnings",
+      "kind": "label_exemption",
+      "effect": "applied"
+    },
+    {
+      "no": "6",
+      "text": "28 Ocak 2023 tarihinden itibaren bu maddeyi içeren ve belirtilen koşullara uygun olmayan ürünler piyasaya arz edilemez. 28 Temmuz 2023 tarihinden itibaren bu maddeyi içeren ve belirtilen koşullara uygun olmayan maddeler piyasada bulundurulamaz.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

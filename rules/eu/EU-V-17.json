@@ -20,6 +20,7 @@
     ],
     "components": [
       {
+        "inci": "Phenyl Mercuric Acetate,",
         "cas": [
           "62-38-4"
         ],
@@ -28,6 +29,7 @@
         ]
       },
       {
+        "inci": "Phenyl Mercuric Benzoate",
         "cas": [
           "94-43-9"
         ],
@@ -64,7 +66,13 @@
       "text": "mercurial compounds",
       "value": 0.007,
       "unit": "%",
-      "source_text": "If mixed with other mercurial compounds authorised by this Regulation, the maximum concentration of Hg remains fixed at 0,007 %"
+      "source_text": "If mixed with other mercurial compounds authorised by this Regulation, the maximum concentration of Hg remains fixed at 0,007 %",
+      "related_entries": [
+        "V-16",
+        "V-17"
+      ],
+      "basis": "as_equivalent",
+      "equivalent_to": "Hg"
     },
     {
       "type": "label_warning",
@@ -92,5 +100,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2)."
 }

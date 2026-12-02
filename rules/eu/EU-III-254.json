@@ -53,5 +53,14 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json). ELLE KONTROL: urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "17",
+      "text": "The free base and salts of this hair colouring ingredient, unless prohibited under Annex II, are permitted for use.",
+      "column": "row",
+      "kind": "salts_permitted",
+      "effect": "informative"
+    }
+  ]
 }

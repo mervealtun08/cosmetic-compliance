@@ -38,6 +38,20 @@
   ],
   "requirements": [
     {
+      "type": "max_impurity_content",
+      "text": "3,3',4,4'-Tetrachloroazobenzene",
+      "value": 1.0,
+      "unit": "ppm",
+      "source_text": "3,3',4,4'-Tetrachloroazobenzene ≤ 1 ppm"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "3,3',4,4'-Tetrachloroazoxybenzene",
+      "value": 1.0,
+      "unit": "ppm",
+      "source_text": "3,3',4,4'-Tetrachloroazoxybenzene ≤ 1 ppm"
+    },
+    {
       "type": "purpose_not_preservative",
       "source_text": "For purposes other than inhibiting the development of micro-organisms in the product"
     },
@@ -48,11 +62,8 @@
   ],
   "structuring": {
     "limits": "complete",
-    "other_conditions": "partial",
-    "label_warnings": "not_applicable",
-    "unparsed": [
-      "h: Purity criteria: 3,3',4,4'-Tetrachloroazobenzene ≤ 1 ppm 3,3',4,4'-Tetrachloroazoxybenzene ≤ 1 ppm"
-    ]
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2013-07-11",
@@ -69,5 +80,17 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "footnotes": [
+    {
+      "no": "12",
+      "text": "For use as a preservative, see AnnexV, No 23.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "V-23"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

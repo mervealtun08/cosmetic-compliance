@@ -120,7 +120,12 @@ def check_semantic_consistency(rule: dict) -> tuple[list[str], list[str]]:
 
     # 1) Ham urun tipi sutunu doluyken scope ['all'] olamaz
     #    (istisna: "All cosmetic products ..." / "Tum kozmetik urunler" ya da sutun yalnizca dislama iceriyorsa)
-    if "all" in ptypes and raw_pt and not (excluded or ALL_PRODUCTS_RE.search(raw_pt)):
+    # 2026-11-26: "(a) X (b) Diger urunler" bentleri birlikte tum urunleri kapsar; "Rust inhibitor" islev ifadesidir
+    subparted_all = bool(
+        re.search(r"other (?:cosmetic |non-spray cosmetic )?products|diğer (?:kozmetik )?ürünler", raw_pt, re.I))
+    function_only = bool(re.fullmatch(r"\s*(?:rust inhibitor|anti-?corrosive agent|korozyon önleyici|pas önleyici|pas giderici)\s*",
+                                      raw_pt, re.I))
+    if "all" in ptypes and raw_pt and not (excluded or ALL_PRODUCTS_RE.search(raw_pt) or subparted_all or function_only):
         problems.append(
             f"kapsam celiskisi: scope.product_types=['all'] ama product_type_body_parts dolu ('{raw_pt[:50]}')"
         )
@@ -146,9 +151,14 @@ def check_semantic_consistency(rule: dict) -> tuple[list[str], list[str]]:
     if "all" in ptypes:
         has_subgroup_excl = bool(SUBGROUP_EXCLUSION_RE.search(other_txt)) or bool(rule.get("unrepresentable_conditions"))
         neg_other = " ".join(m.group(0) for rx in (EN_NEG_RE, TR_NEG_RE) for m in rx.finditer(other_txt))
-        blob = f"{raw_pt} {'' if has_subgroup_excl else neg_other}".lower()
+        blob = f"{'' if (subparted_all or function_only) else raw_pt} {'' if has_subgroup_excl else neg_other}".lower()
+        if "mouthwash" in excluded:  # yalniz agiz gargarasi haric: kelimenin kendisi celiski degil (EU-V-23)
+            blob = re.sub(r"mouthwash\w*|ağız (?:çalkalama|gargara)\w*", " ", blob)
+        # Bende ozgu dislamalar requirements'ta kayitliysa genel kapsam celiskisi sayilmaz
+        req_excl = {t for q in rule.get("requirements", []) if q.get("type") == "excluded_product_types"
+                    for t in q.get("product_types", [])}
         for cat, kws in SCOPE_HINTS.items():
-            if cat in excluded:
+            if cat in excluded or cat in req_excl:
                 continue
             if any(re.search(rf"\b{re.escape(kw)}\b", blob) for kw in kws):
                 problems.append(
@@ -164,9 +174,14 @@ def check_semantic_consistency(rule: dict) -> tuple[list[str], list[str]]:
         applies_to = lim.get("applies_to")
         if not applies_to or applies_to in ("single_ester", "mixture_of_esters"):
             continue
+        if applies_to == "intersection":  # v0.6: kesisimin her tipi kapsamda olmali
+            outside = [t for t in lim.get("applies_to_all_of", []) if t not in ptypes]
+            if outside and not ({"all", "unmapped_scope"} & ptypes):
+                problems.append(f"kesisim siniri kapsam disinda: applies_to_all_of {outside} scope.product_types icinde yok")
+            continue
         # Alt bent sinirlari (enrich_conditions.py): genel kapsamdan dar olabilir; 'diger urunler' ve
         # eslestirilemeyen alt bent kapsamin icinde sayilir. Somut tip, somut kapsamda yoksa yine HATA.
-        if "subpart" in lim or applies_to in ("other_products", "unmapped_scope"):
+        if "subpart" in lim or applies_to in ("other_products", "unmapped_scope") or (subparted_all and "all" in ptypes):
             if applies_to in ("other_products", "unmapped_scope", "all") or "all" in ptypes \
                     or "unmapped_scope" in ptypes or applies_to in ptypes:
                 continue
@@ -188,7 +203,13 @@ def check_semantic_consistency(rule: dict) -> tuple[list[str], list[str]]:
             )
 
     # 5) h (other) sutununda inhalasyon/sprey yasagi varken kor limit uretilmisse hata ver
-    if INHALATION_RE.search(other_txt) and "inhalation_exposure_products" not in excluded and rule.get("limits"):
+    #    Alt bende ozgu yasak (requirements icinde subparts ile) da gecerli kayittir (or. III-44 yalniz (a)).
+    inhal_req = any(q.get("type") in ("no_inhalation_exposure", "no_aerosol_spray")
+                    or (q.get("type") == "excluded_product_types"
+                        and "inhalation_exposure_products" in q.get("product_types", []))
+                    for q in rule.get("requirements", []))
+    if INHALATION_RE.search(other_txt) and "inhalation_exposure_products" not in excluded and rule.get("limits") \
+            and not inhal_req:
         problems.append(
             "eksik kisit: raw_columns.other icinde inhalasyon/sprey yasagi var ama limits tanimlanmis ve scope kisitlanmamis"
         )
@@ -245,6 +266,13 @@ def main():
         missing = [d["key"] for d in pre.get("definitions", []) if not (d.get("EU", {}).get("text") and d.get("TR", {}).get("text"))]
         if bad or missing:
             sys.exit(f"HATA: definitions/preamble.json tutarsiz: sozlukte olmayan urun tipi {bad}, metni eksik {missing}")
+    hier_path = Path("definitions/product_type_hierarchy.json")
+    if hier_path.exists():
+        known = set(schema["$defs"]["product_type"]["enum"])
+        hier = json.loads(hier_path.read_text(encoding="utf-8"))["parents"]
+        bad = sorted({x for k, vs in hier.items() for x in [k, *vs] if x not in known})
+        if bad:
+            sys.exit(f"HATA: definitions/product_type_hierarchy.json sozlukte olmayan tip: {bad}")
 
     files = sorted(RULES_DIR.rglob("*.json"))
     existing_ids = {f.stem for f in files}
@@ -281,6 +309,26 @@ def main():
         for field, ref in references(rule):
             if ref not in existing_ids:
                 notes.append(f"{field} -> {ref} dosyasi henuz yok")
+
+        # v0.7: ek madde atiflari (grup uyeleri, dipnot atiflari) ayni yargi alaninda var olmali
+        entry_refs = [(f"requirements[{i}]", e) for i, q in enumerate(rule.get("requirements", []))
+                      for e in q.get("related_entries", [])]
+        entry_refs += [(f"footnotes[{i}]", e) for i, n in enumerate(rule.get("footnotes", []))
+                       for e in n.get("related_entries", [])]
+        for where, e in entry_refs:
+            if f"{jur}-{e}" not in existing_ids:
+                problems.append(f"{where}.related_entries: {jur}-{e} kural dosyasi yok")
+        for i, lim in enumerate(rule.get("limits", [])):
+            if lim.get("applies_to") in lim.get("except_product_types", []):
+                problems.append(f"limits[{i}]: except_product_types kendi applies_to tipini ({lim['applies_to']}) iceriyor")
+        for i, q in enumerate(rule.get("requirements", [])):
+            cr = q.get("concentration_range")
+            if cr and cr["min_percent"] > cr["max_percent"]:
+                problems.append(f"requirements[{i}].concentration_range: min > max")
+        for i, n in enumerate(rule.get("footnotes", [])):
+            if n.get("effect") == "unstructured" and not any(
+                    f"dipnot ({n['no']})" in u for u in rule.get("structuring", {}).get("unparsed", [])):
+                problems.append(f"footnotes[{i}]: islenemeyen dipnot ({n['no']}) structuring.unparsed'da yok")
 
         # 3) Anlamsal kapsam / limit / INCI tutarlilik kontrolleri
         sem_problems, sem_notes = check_semantic_consistency(rule)

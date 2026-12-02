@@ -33,5 +33,14 @@
   "verified_by": null,
   "verified_date": null,
   "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
-  "eu_counterpart": "EU-II-293"
+  "eu_counterpart": "EU-II-293",
+  "footnotes": [
+    {
+      "no": "1",
+      "text": "24/03/2000 tarihli 23999 sayılı resmi gazete’de yayımlanan Radyasyon Güvenliği Yönetmeliği",
+      "column": "row",
+      "kind": "informative",
+      "effect": "informative"
+    }
+  ]
 }

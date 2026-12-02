@@ -5,7 +5,7 @@
   "entry": "1758",
   "rule_type": "prohibition",
   "substance": {
-    "name": "7-oxabicyclo[4.1.0]hept-3-ylmethyl 7-oxabicyclo [4.1.0]heptane-3-carboxylate",
+    "name": "7-oxabicyclo[4.1.0]hept-3-ylmethyl 7-oxabicyclo[4.1.0]heptane-3-carboxylate",
     "inci": null,
     "cas": [
       "2386-87-0"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1758 (PDF s. 138)",
     "introduced_by": "Commission Regulation (EU) 2026/78 (M53)",
-    "verbatim": "1758 | 7-oxabicyclo[4.1.0]hept-3-ylmethyl 7-oxabicyclo [4.1.0]heptane-3-carboxylate | 2386-87-0 | 219-207-4"
+    "verbatim": "1758 | 7-oxabicyclo[4.1.0]hept-3-ylmethyl 7-oxabicyclo[4.1.0]heptane-3-carboxylate | 2386-87-0 | 219-207-4"
   },
   "status": "draft",
   "verified_by": null,

@@ -18,7 +18,7 @@
   },
   "scope": {
     "product_types": [
-      "unmapped_scope"
+      "all"
     ],
     "excluded_product_types": [
       "eye_products",
@@ -51,7 +51,10 @@
       "source_text": "5 %"
     },
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "rinse_off_products",
+      "except_product_types": [
+        "hair_dye_products"
+      ],
       "max_percent": 10.0,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
@@ -69,7 +72,25 @@
       "source_text": "2,6 %"
     },
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "fine_fragrance",
+      "max_percent": 2.6,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "e",
+      "product_text": "The following spray products: fine fragrances, hair sprays, antiperspirants and deodorants",
+      "source_text": "2,6 %"
+    },
+    {
+      "applies_to": "deodorants_antiperspirants",
+      "max_percent": 2.6,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "e",
+      "product_text": "The following spray products: fine fragrances, hair sprays, antiperspirants and deodorants",
+      "source_text": "2,6 %"
+    },
+    {
+      "applies_to": "hair_products",
       "max_percent": 2.6,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
@@ -78,12 +99,42 @@
       "source_text": "2,6 %"
     }
   ],
+  "requirements": [
+    {
+      "type": "max_impurity_content",
+      "text": "The level of ethylene glycol impurity in Ethoxydiglycol must be",
+      "value": 0.1,
+      "unit": "%",
+      "subparts": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "source_text": "The level of ethylene glycol impurity in Ethoxydiglycol must be ≤ 0,1 %"
+    },
+    {
+      "type": "excluded_product_types",
+      "product_types": [
+        "eye_products",
+        "oral_products"
+      ],
+      "subparts": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e"
+      ],
+      "source_text": "Not to be used in eye products and oral products"
+    }
+  ],
   "structuring": {
     "limits": "partial",
-    "other_conditions": "none",
+    "other_conditions": "complete",
     "label_warnings": "not_applicable",
     "unparsed": [
-      "h: (e) The level of ethylene glycol impurity in Ethoxydiglycol must be ≤ 0,1 %. Not to be used in eye products and oral products",
       "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
     ]
   },
@@ -102,5 +153,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M11 (sources/eu_amendment_dates.json). ELLE KONTROL: kategori hem izinli hem haric alt bolumlerde: hair_dye_products (elle kontrol); cok bolumlu kapsam ('diger urunler' dahil): alt bolumler elle yapilandirilacak; sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M11 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f)."
 }

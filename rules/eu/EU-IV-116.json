@@ -27,13 +27,16 @@
   "raw_columns": {
     "other": "Purity criteria as set out in Commission Directive 95/45/EC (E 140, E 141)"
   },
+  "requirements": [
+    {
+      "type": "purity_criteria_reference",
+      "source_text": "Purity criteria as set out in Commission Directive 95/45/EC (E 140, E 141)"
+    }
+  ],
   "structuring": {
     "limits": "not_applicable",
-    "other_conditions": "none",
-    "label_warnings": "not_applicable",
-    "unparsed": [
-      "h: Purity criteria as set out in Commission Directive 95/45/EC (E 140, E 141)"
-    ]
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2013-07-11",
@@ -50,5 +53,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). ELLE KONTROL: diger kosul var (i)."
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2)."
 }

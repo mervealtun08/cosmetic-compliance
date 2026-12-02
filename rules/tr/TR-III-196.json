@@ -79,6 +79,25 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); diger kosul var (h).",
-  "eu_counterpart": "EU-III-196"
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-196",
+  "footnotes": [
+    {
+      "no": "38",
+      "text": "Bu maddeyi içeren ve kısıtlamalara uymayan kozmetik ürünler, 15 Ağustos 2023 tarihinde geçerli olan kısıtlamalara uymak kaydıyla 31 Temmuz 2026 tarihinden itibaren piyasaya arz edilemez. 31 Temmuz 2028 tarihinden itibaren bu maddeyi içeren ve belirtilen koşullara uymayan maddeler piyasada bulundurulamaz.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    },
+    {
+      "no": "39",
+      "text": "Verbena essential oils (Lippia citriodora Kunth.) ve türevleri için, bknz. Ek II, No 450.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "II-450"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

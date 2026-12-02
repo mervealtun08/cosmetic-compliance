@@ -5,7 +5,7 @@
   "entry": "335",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Ergocalciferol (INN) and cholecalciferol (vitamins D and D ) 2 3",
+    "name": "Ergocalciferol (INN) and cholecalciferol (vitamins D2 and D3)",
     "inci": null,
     "cas": [
       "50-14-6",
@@ -49,7 +49,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 335 (PDF s. 48)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "335 | Ergocalciferol (INN) and cholecalciferol (vitamins D and D ) 2 3 | 50-14-6/67- 97-0 | 200-014-9/ 200-673-2"
+    "verbatim": "335 | Ergocalciferol (INN) and cholecalciferol (vitamins D2 and D3) | 50-14-6/67- 97-0 | 200-014-9/ 200-673-2"
   },
   "status": "draft",
   "verified_by": null,

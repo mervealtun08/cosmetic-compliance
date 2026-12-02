@@ -5,7 +5,7 @@
   "entry": "295",
   "rule_type": "restriction",
   "substance": {
-    "name": "4-Amino-5-hidroksi-3-(4-nitrofenilazo)- 6-(fenilazo)-2,7- naftalendis ülfonik asit, disodyum tuzu",
+    "name": "4-Amino-5-hidroksi-3-(4-nitrofenilazo)-6-(fenilazo)-2,7-naftalendis ülfonik asit, disodyum tuzu",
     "inci": [
       "Acid Black 1"
     ],
@@ -53,6 +53,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-295"
 }

@@ -65,20 +65,22 @@
     {
       "applies_to": "hair_dye_products",
       "max_percent": 2.0,
-      "basis": "as_is",
+      "basis": "as_equivalent",
+      "equivalent_to": "free base",
       "concentration_in": "after_mixing_oxidative",
       "subpart": "a",
       "product_text": "Hair dye substance in oxidative hair dye products",
-      "source_text": "After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 2 %"
+      "source_text": "After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 2 % calculated as free base"
     },
     {
       "applies_to": "hair_dye_products",
       "max_percent": 2.0,
-      "basis": "as_is",
+      "basis": "as_equivalent",
+      "equivalent_to": "free base",
       "concentration_in": "after_mixing_oxidative",
       "subpart": "b",
       "product_text": "Hair dye substance in oxidative hair dye products",
-      "source_text": "After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 2 %"
+      "source_text": "After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 2 % calculated as free base"
     }
   ],
   "requirements": [
@@ -115,11 +117,8 @@
   ],
   "structuring": {
     "limits": "not_applicable",
-    "other_conditions": "partial",
-    "label_warnings": "complete",
-    "unparsed": [
-      "h: (a,b) calculated as free base"
-    ]
+    "other_conditions": "complete",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2013-07-11",
@@ -136,5 +135,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json). ELLE KONTROL: urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json)."
 }

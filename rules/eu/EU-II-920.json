@@ -5,7 +5,7 @@
   "entry": "920",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Residues (petroleum), hydrogenated steam- cracked naphtha",
+    "name": "Residues (petroleum), hydrogenated steam-cracked naphtha",
     "inci": null,
     "cas": [
       "92062-00-5"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 920 (PDF s. 83)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "920 | Residues (petroleum), hydrogenated steam- cracked naphtha | 92062-00-5 | 295-514-7"
+    "verbatim": "920 | Residues (petroleum), hydrogenated steam-cracked naphtha | 92062-00-5 | 295-514-7"
   },
   "status": "draft",
   "verified_by": null,

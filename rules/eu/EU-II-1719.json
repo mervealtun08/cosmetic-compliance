@@ -5,7 +5,7 @@
   "entry": "1719",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Pentapotassium 2,2’,2’’,2’’’,2’’’’-(ethane-1,2- diylnitrilo)pentaacetate",
+    "name": "Pentapotassium 2,2’,2’’,2’’’,2’’’’-(ethane-1,2-diylnitrilo)pentaacetate",
     "inci": null,
     "cas": [
       "7216-95-7"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1719 (PDF s. 136)",
     "introduced_by": "Commission Regulation (EU) 2023/1490 (M48)",
-    "verbatim": "1719 | Pentapotassium 2,2’,2’’,2’’’,2’’’’-(ethane-1,2- diylnitrilo)pentaacetate | 7216-95-7 | 404-290-3"
+    "verbatim": "1719 | Pentapotassium 2,2’,2’’,2’’’,2’’’’-(ethane-1,2-diylnitrilo)pentaacetate | 7216-95-7 | 404-290-3"
   },
   "status": "draft",
   "verified_by": null,

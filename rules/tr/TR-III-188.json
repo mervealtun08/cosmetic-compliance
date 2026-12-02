@@ -25,7 +25,7 @@
     ]
   },
   "raw_columns": {
-    "product_type_body_parts": "Okside edici saç boyalarında kullanılan çözücü Okside edici olmayan saç boyalarında kullanılan çözücü",
+    "product_type_body_parts": "(a) Okside edici saç boyalarında kullanılan çözücü (b) Okside edici olmayan saç boyalarında kullanılan çözücü",
     "max_concentration": "(a)% 4,0 (b) %2,0",
     "other": "(a) (b) Aerosol dağıtıcılarda (spreylerde) kullanılmaz."
   },
@@ -36,7 +36,7 @@
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
       "subpart": "a",
-      "product_text": "Okside edici saç boyalarında kullanılan çözücü Okside edici olmayan saç boyalarında kullanılan çözücü",
+      "product_text": "Okside edici saç boyalarında kullanılan çözücü",
       "source_text": "% 4,0"
     },
     {
@@ -45,7 +45,7 @@
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
       "subpart": "b",
-      "product_text": "Okside edici saç boyalarında kullanılan çözücü Okside edici olmayan saç boyalarında kullanılan çözücü",
+      "product_text": "Okside edici olmayan saç boyalarında kullanılan çözücü",
       "source_text": "%2,0"
     }
   ],
@@ -74,11 +74,11 @@
     "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
     "location": "Ek III, referans numarası 188",
     "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
-    "verbatim": "188 | Etilen glikol monobutil eter (EGBE) | Butoxyethanol | 111-76-2 | 203-905- 0 | Okside edici saç boyalarında kullanılan çözücü Okside edici olmayan saç boyalarında kullanılan çözücü | (a)% 4,0 (b) %2,0 | (a) (b) Aerosol dağıtıcılarda (spreylerde) kullanılmaz. | "
+    "verbatim": "188 | Etilen glikol monobutil eter (EGBE) | Butoxyethanol | 111-76-2 | 203-905- 0 | (a) Okside edici saç boyalarında kullanılan çözücü (b) Okside edici olmayan saç boyalarında kullanılan çözücü | (a)% 4,0 (b) %2,0 | (a) (b) Aerosol dağıtıcılarda (spreylerde) kullanılmaz. | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-188"
 }

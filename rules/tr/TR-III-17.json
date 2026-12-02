@@ -18,7 +18,7 @@
   },
   "scope": {
     "product_types": [
-      "unmapped_scope"
+      "all"
     ]
   },
   "raw_columns": {
@@ -28,7 +28,7 @@
   },
   "limits": [
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "all",
       "max_percent": 0.2,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
@@ -36,14 +36,21 @@
       "source_text": "%0,2"
     }
   ],
+  "requirements": [
+    {
+      "type": "permitted_use_purpose",
+      "text": "Korozyon önleyici",
+      "source_text": "Korozyon önleyici"
+    },
+    {
+      "type": "no_nitrosating_agents",
+      "source_text": "Sekonder ve/veya tersiyer aminlerle ya da nitrozamin oluşturabilecek diğer maddelerle kullanılmamalıdır"
+    }
+  ],
   "structuring": {
-    "limits": "partial",
-    "other_conditions": "none",
-    "label_warnings": "not_applicable",
-    "unparsed": [
-      "h: Sekonder ve/veya tersiyer aminlerle ya da nitrozamin oluşturabilecek diğer maddelerle kullanılmamalıdır",
-      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
-    ]
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -60,6 +67,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'Korozyon önleyici'; sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-17"
 }

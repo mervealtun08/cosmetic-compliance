@@ -5,7 +5,7 @@
   "entry": "260",
   "rule_type": "restriction",
   "substance": {
-    "name": "1-(4’- Aminofenilazo)-2- metil-4-(bis-2- hidroksietil) aminobenzen",
+    "name": "1-(4’-Aminofenilazo)-2-metil-4-(bis-2-hidroksietil) aminobenzen",
     "inci": [
       "HC Yellow No 7"
     ],
@@ -53,6 +53,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-260"
 }

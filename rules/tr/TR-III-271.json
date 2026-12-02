@@ -5,14 +5,12 @@
   "entry": "271",
   "rule_type": "restriction",
   "substance": {
-    "name": "Dağıtıcı madde (lignosülfat) içinde ,  ve ’ün karışımı:  9,10-Antrasen dion-1,4-bis[(2- Hidroksie til)amino]  9,10-Antrasen dion-1-[(2- Hidroksie til)amino]-4-[(3- Hidroksipropil)amino ]  9,10-antrasen dion-1,4-bis[(3- hidroksipro pil)amino",
+    "name": "Dağıtıcı madde (lignosülfat) içinde ,  ve ’ün karışımı:  9,10-Antrasen dion-1,4-bis[(2-Hidroksie til)amino]  9,10-Antrasen dion-1-[(2-Hidroksie til)amino]-4-[(3-Hidroksipropil)amino ]  9,10-antrasen dion-1,4-bis[(3-hidroksipro pil)amino",
     "inci": [
-      "Disperse Blue 377 is a mixture of three dyes:  1",
-      "4-bis[(2-hydroxye-thyl)amino]anthra -9",
-      "10-quinone  1-[(2-hydroxyethyl)ami no]-4-[(3-hydroxypropyl)a mino]anthra-9",
-      "10-quinone  1",
-      "4-bis[(3-mino]anthra-9",
-      "10-quinone"
+      "Disperse Blue 377 is a mixture of three dyes:",
+      "1,4-bis[(2-hydroxyethyl)amino]anthra-9,10-quinone",
+      "1-[(2-hydroxyethyl)amino]-4-[(3-hydroxypropyl)amino]anthra-9,10-quinone",
+      "1,4-bis[(3-hydroxypropyl)amino]anthra-9,10-quinone"
     ],
     "cas": [
       "4471-41-4",
@@ -26,14 +24,6 @@
     ],
     "components": [
       {
-        "name": "Dağıtıcı madde (lignosülfat) içinde , ve ’ün karışımı:",
-        "inci": "Disperse Blue 377 is a mixture of three dyes:",
-        "cas": [],
-        "ec": []
-      },
-      {
-        "name": "9,10-Antrasen dion-1,4-bis[(2-",
-        "inci": "1,4-bis[(2- hydroxye-",
         "cas": [
           "4471-41-4",
           "67674-26-4",
@@ -47,8 +37,6 @@
         ]
       },
       {
-        "name": "Hidroksie til)amino]",
-        "inci": "thyl)amino]anthra",
         "cas": [
           "4471-41-4",
           "67674-26-4",
@@ -57,7 +45,6 @@
         "ec": []
       },
       {
-        "inci": "-9,10-quinone",
         "cas": [
           "4471-41-4",
           "67674-26-4",
@@ -66,8 +53,6 @@
         "ec": []
       },
       {
-        "name": "9,10-Antrasen dion-1-[(2- Hidroksie",
-        "inci": "1-[(2- hydroxyethyl)ami",
         "cas": [
           "4471-41-4",
           "67674-26-4",
@@ -78,8 +63,6 @@
         ]
       },
       {
-        "name": "til)amino]-4-[(3-",
-        "inci": "no]-4-[(3-",
         "cas": [
           "4471-41-4",
           "67674-26-4",
@@ -88,8 +71,6 @@
         "ec": []
       },
       {
-        "name": "Hidroksipropil)amino",
-        "inci": "hydroxypropyl)a",
         "cas": [
           "4471-41-4",
           "67674-26-4",
@@ -98,8 +79,6 @@
         "ec": []
       },
       {
-        "name": "]",
-        "inci": "mino]anthra-",
         "cas": [
           "4471-41-4",
           "67674-26-4",
@@ -108,7 +87,6 @@
         "ec": []
       },
       {
-        "inci": "9,10-quinone",
         "cas": [
           "4471-41-4",
           "67674-26-4",
@@ -117,7 +95,6 @@
         "ec": []
       },
       {
-        "inci": "1,4-bis[(3-",
         "cas": [
           "4471-41-4",
           "67674-26-4",
@@ -126,7 +103,6 @@
         "ec": []
       },
       {
-        "inci": "hydroxypropyl)a",
         "cas": [
           "4471-41-4",
           "67674-26-4",
@@ -135,8 +111,6 @@
         "ec": []
       },
       {
-        "name": "9,10-antrasen dion-1,4-bis[(3-",
-        "inci": "mino]anthra- 9,10-quinone",
         "cas": [
           "4471-41-4",
           "67674-26-4",
@@ -147,7 +121,6 @@
         ]
       },
       {
-        "name": "hidroksipro",
         "cas": [
           "4471-41-4",
           "67674-26-4",
@@ -156,7 +129,6 @@
         "ec": []
       },
       {
-        "name": "pil)amino",
         "cas": [
           "4471-41-4",
           "67674-26-4",
@@ -198,11 +170,11 @@
     "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
     "location": "Ek III, referans numarası 271",
     "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
-    "verbatim": "271 | Dağıtıcı madde (lignosülfat) içinde (1), (2) ve (3)’ün karışımı: (1) 9,10-Antrasen dion-1,4-bis[(2- Hidroksie til)amino] (2) 9,10-Antrasen dion-1-[(2- Hidroksie til)amino]-4-[(3- Hidroksipropil)amino ] (3) 9,10-antrasen dion-1,4-bis[(3- hidroksipro pil)amino | Disperse Blue 377 is a mixture of three dyes: (1) 1,4-bis[(2- hydroxye- thyl)amino]anthra -9,10-quinone (2) 1-[(2- hydroxyethyl)ami no]-4-[(3- hydroxypropyl)a mino]anthra- 9,10-quinone (3) 1,4-bis[(3- mino]anthra- 9,10-quinone | (1) 4471- 41- 4 (2) 67674- 26-4 (3) 67701- 36-4 | (1) 224- 743- 7 (2) 266- 865- 3 (3) 266- 954- 7 | Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri | % 2,0 |  | "
+    "verbatim": "271 | Dağıtıcı madde (lignosülfat) içinde (1), (2) ve (3)’ün karışımı: (1) 9,10-Antrasen dion-1,4-bis[(2- Hidroksie til)amino] (2) 9,10-Antrasen dion-1-[(2- Hidroksie til)amino]-4-[(3- Hidroksipropil)amino ] (3) 9,10-antrasen dion-1,4-bis[(3- hidroksipro pil)amino | Disperse Blue 377 is a mixture of three dyes: (1) 1,4-bis[(2- hydroxye- thyl)amino]anthra -9,10-quinone (2) 1-[(2- hydroxyethyl)ami no]-4-[(3- hydroxypropyl)a mino]anthra- 9,10-quinone (3) 1,4-bis[(3- hydroxypropyl)a mino]anthra- 9,10-quinone | (1) 4471- 41- 4 (2) 67674- 26-4 (3) 67701- 36-4 | (1) 224- 743- 7 (2) 266- 865- 3 (3) 266- 954- 7 | Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri | % 2,0 |  | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-271"
 }

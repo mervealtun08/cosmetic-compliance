@@ -27,6 +27,18 @@
     "other": "(b) pH < 12,7 (c) pH < 11",
     "label_warnings": "(a) Alkali içerir. Gözle temasından kaçınınız. Çocukların erişebileceği yerlerden uzak tutunuz. Körlüğe neden olabilir. (b)Alkali içerir. Çocukların erişebileceği yerlerden uzak tutunuz. Gözle temasından kaçınınız."
   },
+  "limits": [
+    {
+      "applies_to": "hair_products",
+      "max_percent": 7.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "kalsiyum hidroksit",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "İki bileşen içeren saç düzleştiriciler: kalsiyum hidroksit ve guanidin tuzu",
+      "source_text": "%7 (kalsiyum hidroksit cinsinden)"
+    }
+  ],
   "requirements": [
     {
       "type": "ph_max",
@@ -64,12 +76,9 @@
     }
   ],
   "structuring": {
-    "limits": "none",
+    "limits": "complete",
     "other_conditions": "complete",
-    "label_warnings": "complete",
-    "unparsed": [
-      "g: (a) %7 (kalsiyum hidroksit cinsinden)"
-    ]
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -86,6 +95,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-15c"
 }

@@ -21,7 +21,7 @@
       "all"
     ],
     "excluded_product_types": [
-      "oral_products"
+      "mouthwash"
     ]
   },
   "raw_columns": {
@@ -42,18 +42,41 @@
   ],
   "requirements": [
     {
+      "type": "not_for_children_under_age",
+      "value": 6.0,
+      "unit": "years",
+      "product_types": [
+        "toothpaste"
+      ],
+      "source_text": "Not to be used in toothpaste intended for children under 6 years of age"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "3,3',4,4'-Tetrachloroazobenzene",
+      "value": 1.0,
+      "unit": "ppm",
+      "source_text": "3,3',4,4'-Tetrachloroazobenzene ≤ 1 ppm"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "3,3',4,4'-Tetrachloroazoxybenzene",
+      "value": 1.0,
+      "unit": "ppm",
+      "source_text": "3,3',4,4'-Tetrachloroazoxybenzene ≤ 1 ppm"
+    },
+    {
       "type": "label_warning",
-      "text": "For toothpaste containing Triclocarban the following labelling is obligatory: ‘ Not to be used for children under 6 years of age’.",
-      "source_text": "For toothpaste containing Triclocarban the following labelling is obligatory: ‘ Not to be used for children under 6 years of age’."
+      "text": "Not to be used for children under 6 years of age",
+      "source_text": "For toothpaste containing Triclocarban the following labelling is obligatory: ‘ Not to be used for children under 6 years of age’.",
+      "product_types": [
+        "toothpaste"
+      ]
     }
   ],
   "structuring": {
     "limits": "complete",
-    "other_conditions": "none",
-    "label_warnings": "complete",
-    "unparsed": [
-      "h: Purity criteria: 3,3',4,4'-Tetrachloroazobenzene ≤ 1 ppm 3,3',4,4'-Tetrachloroazoxybenzene ≤ 1 ppm Not to be used in toothpaste intended for children under 6 years of age"
-    ]
+    "other_conditions": "complete",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2024-04-24",
@@ -70,5 +93,24 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M51; dipnot (22) (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M51; dipnot (22) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "6",
+      "text": "For use other than as a preservative, see Annex III, No. 100.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-100"
+      ],
+      "effect": "informative"
+    },
+    {
+      "no": "22",
+      "text": "Cosmetic products containing that substance that do not comply with the conditions may, provided that they comply with the conditions applicable on 23 April 2024, be placed on the Union market until 31 December 2024 and, if they have already been placed on the market before that date, continue to be made available on the Union market until 31 October 2025.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

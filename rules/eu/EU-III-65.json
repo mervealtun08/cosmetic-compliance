@@ -95,7 +95,16 @@
   },
   "limits": [
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "rinse_off_products",
+      "max_percent": 3.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "benzalkonium chloride",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Rinse-off hair (head) products",
+      "source_text": "3 % (as benzalkonium chloride)"
+    },
+    {
+      "applies_to": "hair_products",
       "max_percent": 3.0,
       "basis": "as_equivalent",
       "equivalent_to": "benzalkonium chloride",
@@ -120,12 +129,11 @@
     }
   ],
   "structuring": {
-    "limits": "partial",
+    "limits": "complete",
     "other_conditions": "partial",
     "label_warnings": "complete",
     "unparsed": [
-      "h: In the final products the concentrations of benzalkonium chloride, bromide and saccharinate with an alkyl chain of C 14 , or less must not exceed 0,1 % (as benzalkonium chloride)",
-      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
+      "h: In the final products the concentrations of benzalkonium chloride, bromide and saccharinate with an alkyl chain of C 14 , or less must not exceed 0,1 % (as benzalkonium chloride)"
     ]
   },
   "dates": {
@@ -143,5 +151,17 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "footnotes": [
+    {
+      "no": "8",
+      "text": "For use as a preservative, see Annex V, No. 54.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "V-54"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

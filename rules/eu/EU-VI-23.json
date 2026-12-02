@@ -32,6 +32,20 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
+  "requirements": [
+    {
+      "type": "group_total_max",
+      "text": "dipnot (5)",
+      "value": 10.0,
+      "unit": "%",
+      "related_entries": [
+        "VI-23",
+        "VI-23a"
+      ],
+      "basis": "as_is",
+      "source_text": "In case of combined use of Methylene Bis-Benzotriazolyl Tetramethylbutylphenol and Methylene Bis-Benzotriazolyl Tetramethylbutylphenol (nano), the sum shall not exceed the limit given in column g."
+    }
+  ],
   "structuring": {
     "limits": "complete",
     "other_conditions": "not_applicable",
@@ -52,5 +66,18 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M26 (sources/eu_amendment_dates.json)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M26 (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "5",
+      "text": "In case of combined use of Methylene Bis-Benzotriazolyl Tetramethylbutylphenol and Methylene Bis-Benzotriazolyl Tetramethylbutylphenol (nano), the sum shall not exceed the limit given in column g.",
+      "column": "max_concentration",
+      "kind": "combined_use_sum",
+      "related_entries": [
+        "VI-23",
+        "VI-23a"
+      ],
+      "effect": "applied"
+    }
+  ]
 }

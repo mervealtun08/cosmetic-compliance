@@ -135,5 +135,27 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M6 (sources/eu_amendment_dates.json)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M6 (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "15",
+      "text": "For use other than as a preservative, see Annex III, No 287.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-287"
+      ],
+      "effect": "informative"
+    },
+    {
+      "no": "16",
+      "text": "For use other than as a preservative, see Annex III, No 286.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-286"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

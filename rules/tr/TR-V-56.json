@@ -5,7 +5,7 @@
   "entry": "56",
   "rule_type": "restriction",
   "substance": {
-    "name": "3-İyodo-2- propinilbutilkarbamat",
+    "name": "3-İyodo-2-propinilbutilkarbamat",
     "inci": [
       "Iodopropynyl butylcarbamate"
     ],
@@ -24,16 +24,14 @@
     ],
     "excluded_product_types": [
       "oral_products",
-      "lip_products",
-      "children_under_3_products",
-      "body_products"
+      "lip_products"
     ]
   },
   "raw_columns": {
     "product_type_body_parts": "(a)Durulanan ürünler (b) Durulanmayan ürünler (c)Deodorantlar/ ter önleyici etkili ürünler",
     "max_concentration": "(a) % 0,02 (b) % 0,01 (c) % 0,0075",
-    "other": "Ağız bakım ürünleri ve dudak ürünlerinde kullanılmamalıdır. Banyo ürünleri, duş jelleri ve şampuan hariç olmak üzere, 3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır. Vücut losyonu ve vücut kreminde kullanılmamalıdır.( 13) (b) ve (c) 3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır.",
-    "label_warnings": "3 yaş altı çocuklarda kullanılmamalıdır. ( 11) ve (c) 3 yaş altı çocuklarda kullanılmamalıdır. ( 12)"
+    "other": "Ağız bakım ürünleri ve dudak ürünlerinde kullanılmamalıdır. (a) Banyo ürünleri, duş jelleri ve şampuan hariç olmak üzere, 3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır. (b) Vücut losyonu ve vücut kreminde kullanılmamalıdır.( 13) (b) ve (c) 3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır.",
+    "label_warnings": "(a) 3 yaş altı çocuklarda kullanılmamalıdır. ( 11) (b) ve (c) 3 yaş altı çocuklarda kullanılmamalıdır. ( 12)"
   },
   "limits": [
     {
@@ -66,10 +64,44 @@
   ],
   "requirements": [
     {
+      "type": "excluded_product_types",
+      "product_types": [
+        "oral_products",
+        "lip_products"
+      ],
+      "source_text": "Ağız bakım ürünleri ve dudak ürünlerinde kullanılmamalıdır"
+    },
+    {
       "type": "not_for_children_under_age",
       "value": 3.0,
       "unit": "years",
-      "source_text": "3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır"
+      "except_product_types": [
+        "bath_shower_products",
+        "shampoo"
+      ],
+      "subparts": [
+        "a"
+      ],
+      "source_text": "Banyo ürünleri, duş jelleri ve şampuan hariç olmak üzere, 3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır"
+    },
+    {
+      "type": "excluded_product_types",
+      "product_types": [
+        "body_lotion",
+        "body_cream"
+      ],
+      "subparts": [
+        "b"
+      ],
+      "source_text": "Vücut losyonu ve vücut kreminde kullanılmamalıdır"
+    },
+    {
+      "type": "excluded_product_types",
+      "subparts": [
+        "b"
+      ],
+      "body_area": "large_body_area",
+      "source_text": "Vücudun büyük bir kısmına uygulanması amaçlanan ürünlerle ilgilidir."
     },
     {
       "type": "not_for_children_under_age",
@@ -83,25 +115,34 @@
     },
     {
       "type": "label_warning",
-      "text": "3 yaş altı çocuklarda kullanılmamalıdır. ( 11) ve",
-      "source_text": "3 yaş altı çocuklarda kullanılmamalıdır. ( 11) ve"
+      "subparts": [
+        "a"
+      ],
+      "text": "3 yaş altı çocuklarda kullanılmamalıdır.",
+      "source_text": "3 yaş altı çocuklarda kullanılmamalıdır. ( 11)",
+      "children_under_age": 3.0,
+      "children_relation": "may_be_used_by",
+      "except_product_types": [
+        "bath_shower_products",
+        "shampoo"
+      ]
     },
     {
       "type": "label_warning",
       "subparts": [
+        "b",
         "c"
       ],
-      "text": "3 yaş altı çocuklarda kullanılmamalıdır. ( 12)",
-      "source_text": "3 yaş altı çocuklarda kullanılmamalıdır. ( 12)"
+      "text": "3 yaş altı çocuklarda kullanılmamalıdır.",
+      "source_text": "3 yaş altı çocuklarda kullanılmamalıdır. ( 12)",
+      "children_under_age": 3.0,
+      "children_relation": "may_be_used_by"
     }
   ],
   "structuring": {
     "limits": "complete",
-    "other_conditions": "partial",
-    "label_warnings": "complete",
-    "unparsed": [
-      "h: Ağız bakım ürünleri ve dudak ürünlerinde kullanılmamalıdır. Banyo ürünleri, duş jelleri ve şampuan hariç olmak üzere, . Vücut losyonu ve vücut kreminde kullanılmamalıdır.( 13)"
-    ]
+    "other_conditions": "complete",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -113,11 +154,34 @@
     "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
     "location": "Ek V, referans numarası 56",
     "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
-    "verbatim": "56 | 3-İyodo-2- propinilbutilkarbamat | Iodopropynyl butylcarbamate | 55406-53-6 | 259-627-5 | (a)Durulanan ürünler (b) Durulanmayan ürünler (c)Deodorantlar/ ter önleyici etkili ürünler | (a) % 0,02 (b) % 0,01 (c) % 0,0075 | Ağız bakım ürünleri ve dudak ürünlerinde kullanılmamalıdır. Banyo ürünleri, duş jelleri ve şampuan hariç olmak üzere, 3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır. Vücut losyonu ve vücut kreminde kullanılmamalıdır.( 13) (b) ve (c) 3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır. | 3 yaş altı çocuklarda kullanılmamalıdır. ( 11) ve (c) 3 yaş altı çocuklarda kullanılmamalıdır. ( 12)"
+    "verbatim": "56 | 3-İyodo-2- propinilbutilkarbamat | Iodopropynyl butylcarbamate | 55406-53-6 | 259-627-5 | (a)Durulanan ürünler (b) Durulanmayan ürünler (c)Deodorantlar/ ter önleyici etkili ürünler | (a) % 0,02 (b) % 0,01 (c) % 0,0075 | Ağız bakım ürünleri ve dudak ürünlerinde kullanılmamalıdır. (a) Banyo ürünleri, duş jelleri ve şampuan hariç olmak üzere, 3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır. (b) Vücut losyonu ve vücut kreminde kullanılmamalıdır.( 13) (b) ve (c) 3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır. | (a) 3 yaş altı çocuklarda kullanılmamalıdır. ( 11) (b) ve (c) 3 yaş altı çocuklarda kullanılmamalıdır. ( 12)"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2). ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
-  "eu_counterpart": "EU-V-56"
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
+  "eu_counterpart": "EU-V-56",
+  "footnotes": [
+    {
+      "no": "11",
+      "text": "Yalnızca 3 yaşından küçük çocuklar için kullanılabilecek banyo ürünleri / duş jelleri ve şampuan dışındaki ürünler için.",
+      "column": "label_warnings",
+      "kind": "children_products_only",
+      "effect": "applied"
+    },
+    {
+      "no": "12",
+      "text": "Yalnızca 3 yaşın altındaki çocuklar için kullanılabilecek ürünler için.",
+      "column": "label_warnings",
+      "kind": "children_products_only",
+      "effect": "applied"
+    },
+    {
+      "no": "13",
+      "text": "Vücudun büyük bir kısmına uygulanması amaçlanan ürünlerle ilgilidir.",
+      "column": "other",
+      "kind": "large_body_area",
+      "effect": "applied"
+    }
+  ]
 }

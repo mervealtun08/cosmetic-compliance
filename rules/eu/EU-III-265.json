@@ -36,13 +36,20 @@
       "source_text": "0,5 %"
     }
   ],
+  "requirements": [
+    {
+      "type": "max_impurity_content",
+      "text": "Impurity of Disperse Red 15 in Disperse Violet 1 for hair dye formulations should be",
+      "value": 1.0,
+      "unit": "%",
+      "inclusive": false,
+      "source_text": "Impurity of Disperse Red 15 in Disperse Violet 1 for hair dye formulations should be < 1 %"
+    }
+  ],
   "structuring": {
     "limits": "complete",
-    "other_conditions": "none",
-    "label_warnings": "not_applicable",
-    "unparsed": [
-      "h: Impurity of Disperse Red 15 in Disperse Violet 1 for hair dye formulations should be < 1 % (w/w)"
-    ]
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2014-07-01",
@@ -59,5 +66,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M4; maddeye özgü hüküm (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M4; maddeye özgü hüküm (sources/eu_amendment_dates.json)."
 }

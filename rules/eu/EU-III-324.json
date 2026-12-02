@@ -18,6 +18,8 @@
   },
   "scope": {
     "product_types": [
+      "mouthwash",
+      "body_lotion",
       "lip_products",
       "eye_products",
       "oral_products",
@@ -26,11 +28,7 @@
       "deodorants_antiperspirants",
       "face_products",
       "hand_products",
-      "body_products",
       "hair_products"
-    ],
-    "excluded_product_types": [
-      "inhalation_exposure_products"
     ]
   },
   "raw_columns": {
@@ -85,7 +83,7 @@
       "source_text": "0,003 %"
     },
     {
-      "applies_to": "body_products",
+      "applies_to": "body_lotion",
       "max_percent": 0.04,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
@@ -139,7 +137,7 @@
       "source_text": "2,52 %"
     },
     {
-      "applies_to": "oral_products",
+      "applies_to": "mouthwash",
       "max_percent": 0.1,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
@@ -148,7 +146,7 @@
       "source_text": "0,1 %"
     },
     {
-      "applies_to": "oral_products",
+      "applies_to": "mouthwash",
       "max_percent": 0.6,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
@@ -168,28 +166,26 @@
   ],
   "requirements": [
     {
-      "type": "not_for_children_under_age",
-      "value": 6.0,
-      "unit": "years",
-      "source_text": "Not to be used in preparations for children under 6 years of age"
-    },
-    {
       "type": "ingredient_list_declaration",
       "leave_on_above_percent": 0.001,
       "rinse_off_above_percent": 0.01,
-      "subparts": [
-        "k"
-      ],
       "source_text": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+    },
+    {
+      "type": "not_for_children_under_age",
+      "value": 6.0,
+      "unit": "years",
+      "except_product_types": [
+        "toothpaste"
+      ],
+      "source_text": "Not to be used in preparations for children under 6 years of age, with the exception of (k) ‘Toothpaste’"
     }
   ],
   "structuring": {
     "limits": "partial",
-    "other_conditions": "partial",
+    "other_conditions": "complete",
     "label_warnings": "not_applicable",
     "unparsed": [
-      "h: with the exception of",
-      "h: (k) ‘Toothpaste’",
       "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
     ]
   },
@@ -208,5 +204,14 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M49; dipnot (38) (sources/eu_amendment_dates.json). ELLE KONTROL: kategori hem izinli hem haric alt bolumlerde: face_products, body_products, deodorants_antiperspirants, lip_products, eye_products, hand_products (elle kontrol); sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M49; dipnot (38) (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f).",
+  "footnotes": [
+    {
+      "no": "38",
+      "text": "Cosmetic products containing that substance that do not comply with the restrictions may, provided that they comply with the restrictions applicable on 15 August 2023, be placed on the Union market until 31 July 2026 and made available on the Union market until 31 July 2028.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

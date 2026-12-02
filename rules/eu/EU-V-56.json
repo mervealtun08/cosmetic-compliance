@@ -24,47 +24,119 @@
     ],
     "excluded_product_types": [
       "lip_products",
-      "oral_products",
-      "body_lotion",
-      "children_under_3_products"
+      "oral_products"
     ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Rinse-off products (b) Leave-on products (c) Deo-dorants/anti-perspirants",
+    "max_concentration": "(a) 0,02 % (b) 0,01 %, (c) 0,0075 %",
+    "other": "Not to be used in oral and lip products (a) Not to be used in products for children under 3 years of age, except in bath products/shower gels and shampoo (b) Not to be used in body lotion and body cream ( 13 ) (b) and (c) Not to be used in products for children under 3 years of age",
+    "label_warnings": "(a) Not to be used for children under 3 years of age ( 11 ) (b) and (c) Not to be used for children under 3 years of age ( 12 )"
   },
   "limits": [
     {
       "applies_to": "rinse_off_products",
       "max_percent": 0.02,
       "concentration_in": "ready_for_use_preparation",
-      "original_value": "(a) 0,02 %"
+      "original_value": "(a) 0,02 %",
+      "subpart": "a"
     },
     {
       "applies_to": "leave_on_products",
       "max_percent": 0.01,
       "concentration_in": "ready_for_use_preparation",
-      "original_value": "(b) 0,01 %"
+      "original_value": "(b) 0,01 %",
+      "subpart": "b"
     },
     {
       "applies_to": "deodorants_antiperspirants",
       "max_percent": 0.0075,
       "concentration_in": "ready_for_use_preparation",
-      "original_value": "(c) 0,0075 %"
+      "original_value": "(c) 0,0075 %",
+      "subpart": "c"
     }
   ],
-  "warnings": [
+  "requirements": [
     {
+      "type": "excluded_product_types",
+      "product_types": [
+        "oral_products",
+        "lip_products"
+      ],
+      "source_text": "Not to be used in oral and lip products"
+    },
+    {
+      "type": "not_for_children_under_age",
+      "value": 3.0,
+      "unit": "years",
+      "except_product_types": [
+        "bath_shower_products",
+        "shampoo"
+      ],
+      "subparts": [
+        "a"
+      ],
+      "source_text": "Not to be used in products for children under 3 years of age, except in bath products/shower gels and shampoo"
+    },
+    {
+      "type": "excluded_product_types",
+      "product_types": [
+        "body_lotion",
+        "body_cream"
+      ],
+      "subparts": [
+        "b"
+      ],
+      "source_text": "Not to be used in body lotion and body cream ( 13 )"
+    },
+    {
+      "type": "excluded_product_types",
+      "subparts": [
+        "b"
+      ],
+      "body_area": "large_body_area",
+      "source_text": "Concerns any products aimed to be applied on a large part of the body."
+    },
+    {
+      "type": "not_for_children_under_age",
+      "value": 3.0,
+      "unit": "years",
+      "subparts": [
+        "b",
+        "c"
+      ],
+      "source_text": "Not to be used in products for children under 3 years of age"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a"
+      ],
       "text": "Not to be used for children under 3 years of age",
-      "required_when": "(a) rinse-off products (except bath products/shower gels and shampoo), (b) leave-on products, and (c) deodorants/anti-perspirants"
+      "source_text": "Not to be used for children under 3 years of age ( 11 )",
+      "children_under_age": 3.0,
+      "children_relation": "may_be_used_by",
+      "except_product_types": [
+        "bath_shower_products",
+        "shampoo"
+      ]
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "b",
+        "c"
+      ],
+      "text": "Not to be used for children under 3 years of age",
+      "source_text": "Not to be used for children under 3 years of age ( 12 )",
+      "children_under_age": 3.0,
+      "children_relation": "may_be_used_by"
     }
   ],
-  "unrepresentable_conditions": [
-    "(a) Not to be used in products for children under 3 years of age, except in bath products/shower gels and shampoo",
-    "(b) Not to be used in body lotion and body cream",
-    "(b) and (c) Not to be used in products for children under 3 years of age"
-  ],
-  "raw_columns": {
-    "product_type_body_parts": "(a) Rinse-off products (b) Leave-on products (c) Deo-dorants/anti-perspirants",
-    "max_concentration": "(a) 0,02 % (b) 0,01 %, (c) 0,0075 %",
-    "other": "Not to be used in oral and lip products (a) Not to be used in products for children under 3 years of age, except in bath products/shower gels and shampoo (b) Not to be used in body lotion and body cream ( 13 ) (b) and (c) Not to be used in products for children under 3 years of age",
-    "label_warnings": "(a) Not to be used for children under 3 years of age ( 11 ) (b) and (c) Not to be used for children under 3 years of age ( 12 )"
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2013-07-11",
@@ -81,5 +153,28 @@
   "status": "auto_checked",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım sonrası (a)/(b)/(c) limitleri ve deodorant kategorisi yapılandırıldı."
+  "notes": "Otomatik aktarım sonrası (a)/(b)/(c) limitleri ve deodorant kategorisi yapılandırıldı. 2026-11-26: elle doğrulama bulgusu üzerine bende özgü '3 yaş altı' ve 'vücut losyonu' dışlamaları genel kapsamdan çıkarılıp requirements'a alt bentleriyle yazıldı. 2026-11-26 (2. yeniden kontrol bulgusu, şema v0.6): (a) bendinin 3 yaş altı yasağı istisnasıyla (except_product_types: bath_shower_products, shampoo) ve (b) bendinde vücut kremi (body_cream) yapılandırıldı. 2026-11-27 (3. yeniden kontrol bulgusu): yapılandırılmış koşulları yineleyen unrepresentable_conditions ve warnings kaldırıldı; dosya kanonik biçime alındı, koşullar ve dipnotlar (11, 12, 13) enrich_conditions.py tarafından üretiliyor (limits elle).",
+  "footnotes": [
+    {
+      "no": "11",
+      "text": "Solely for products, other than bath products/shower gels and shampoo, which might be used for children under 3 years of age.",
+      "column": "label_warnings",
+      "kind": "children_products_only",
+      "effect": "applied"
+    },
+    {
+      "no": "12",
+      "text": "Solely for products which might be used for children under 3 years of age.",
+      "column": "label_warnings",
+      "kind": "children_products_only",
+      "effect": "applied"
+    },
+    {
+      "no": "13",
+      "text": "Concerns any products aimed to be applied on a large part of the body.",
+      "column": "other",
+      "kind": "large_body_area",
+      "effect": "applied"
+    }
+  ]
 }

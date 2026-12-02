@@ -53,5 +53,24 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M47; dipnot (35) (sources/eu_amendment_dates.json). ELLE KONTROL: urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M47; dipnot (35) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "35",
+      "text": "From 1 July 2023 non-oxidative hair dye products containing that substance and not complying with the restrictions shall not be placed on the Union market. From 1 January 2024 non-oxidative hair dye products containing that substance and not complying with the restrictions shall not be made available on the Union market.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    },
+    {
+      "no": "36",
+      "text": "For use as a colorant, see Annex IV, entry No 82.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "IV-82"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

@@ -30,7 +30,16 @@
   },
   "limits": [
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "rinse_off_products",
+      "max_percent": 4.5,
+      "basis": "as_equivalent",
+      "equivalent_to": "stronsiyum",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Durulanan saç ürünleri",
+      "source_text": "%4,5 (stronsiyum olarak)"
+    },
+    {
+      "applies_to": "hair_products",
       "max_percent": 4.5,
       "basis": "as_equivalent",
       "equivalent_to": "stronsiyum",
@@ -51,12 +60,11 @@
     }
   ],
   "structuring": {
-    "limits": "partial",
+    "limits": "complete",
     "other_conditions": "partial",
     "label_warnings": "complete",
     "unparsed": [
-      "h: Tüm ürünler hidrojen peroksit açığa çıkarma gerekliliklerini karşılamalıdır",
-      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
+      "h: Tüm ürünler hidrojen peroksit açığa çıkarma gerekliliklerini karşılamalıdır"
     ]
   },
   "dates": {
@@ -74,6 +82,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
   "eu_counterpart": "EU-III-64"
 }

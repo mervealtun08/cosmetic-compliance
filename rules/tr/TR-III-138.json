@@ -5,9 +5,9 @@
   "entry": "138",
   "rule_type": "restriction",
   "substance": {
-    "name": "Allil sikloheksilpro pionat; 2-Propenil 3- Siklohekzanpro panoat",
+    "name": "Allil sikloheksilpro pionat; 2-Propenil 3-Siklohekzanpro panoat",
     "inci": [
-      "Allyl cyclo-Hexylpropionate"
+      "Allyl cyclohexylpropionate"
     ],
     "cas": [
       "2705-87-5"
@@ -52,6 +52,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-138"
 }

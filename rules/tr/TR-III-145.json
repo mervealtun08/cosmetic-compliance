@@ -5,9 +5,9 @@
   "entry": "145",
   "rule_type": "restriction",
   "substance": {
-    "name": "Allil 3,5,5- trimetilhekzanoat",
+    "name": "Allil 3,5,5-trimetilhekzanoat",
     "inci": [
-      "Allyl 3,5,5-trimethylhexanoat e"
+      "Allyl 3,5,5-trimethylhexanoate"
     ],
     "cas": [
       "71500-37-3"
@@ -52,6 +52,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-145"
 }

@@ -77,5 +77,14 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M37; dipnot (31) (sources/eu_amendment_dates.json). ELLE KONTROL: urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M37; dipnot (31) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "31",
+      "text": "From 3 June 2021 products containing that substance and not complying with those conditions shall not be placed on the Union market. From 3 September 2021 products containing that substance and not complying with those conditions shall not be made available on the Union market.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

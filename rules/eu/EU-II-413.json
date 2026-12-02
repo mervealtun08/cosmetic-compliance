@@ -5,7 +5,7 @@
   "entry": "413",
   "rule_type": "prohibition",
   "substance": {
-    "name": "2-Methyl-m-phenylenediamine (Toluene-2,6- diamine)",
+    "name": "2-Methyl-m-phenylenediamine (Toluene-2,6-diamine)",
     "inci": null,
     "cas": [
       "823-40-5"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 413 (PDF s. 51)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "413 | 2-Methyl-m-phenylenediamine (Toluene-2,6- diamine) | 823-40-5 | 212-513-9"
+    "verbatim": "413 | 2-Methyl-m-phenylenediamine (Toluene-2,6-diamine) | 823-40-5 | 212-513-9"
   },
   "status": "draft",
   "verified_by": null,

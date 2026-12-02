@@ -37,7 +37,6 @@
     ],
     "components": [
       {
-        "name": "Rosa damascena çiçek yağ/ekstre",
         "inci": "Rosa Damascena Flower Oil",
         "cas": [
           "8007-01-0"
@@ -45,7 +44,6 @@
         "ec": []
       },
       {
-        "name": "Rosa damascena çiçek yağ/ekstre",
         "inci": "Rosa Damascena Flower Extract",
         "cas": [
           "90106-38-0"
@@ -55,7 +53,6 @@
         ]
       },
       {
-        "name": "Rosa alba çiçek yağ/ekstre",
         "inci": "Rosa Alba Flower Oil Rosa Alba Flower Extract",
         "cas": [
           "93334-48-6"
@@ -65,7 +62,6 @@
         ]
       },
       {
-        "name": "Rosa canina çiçek yağ",
         "inci": "Rosa Canina Flower Oil",
         "cas": [
           "84696-47-9"
@@ -75,7 +71,6 @@
         ]
       },
       {
-        "name": "Rosa centifolia yağ/ekstre",
         "inci": "Rosa Centifolia Flower Oil Rosa Centifolia Flower Extract",
         "cas": [
           "84604-12-6"
@@ -85,7 +80,6 @@
         ]
       },
       {
-        "name": "Rosa gallica çiçek yağ",
         "inci": "Rosa Gallica Flower Oil",
         "cas": [
           "84604-13-7"
@@ -95,7 +89,6 @@
         ]
       },
       {
-        "name": "Rosa moschata çiçek yağ; Rosa rugosa çiçek yağ",
         "inci": "Rosa Moschata Flower Oil Rosa Rugosa Flower Oil",
         "cas": [
           "92347-25-6"
@@ -112,7 +105,7 @@
     ]
   },
   "raw_columns": {
-    "other": "Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Rose Flower Oil/Extract’ olarak belirtilmiş olmalıdır."
+    "other": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Rose Flower Oil/Extract’ olarak belirtilmiş olmalıdır."
   },
   "requirements": [
     {
@@ -120,7 +113,7 @@
       "declared_as": "Rose Flower Oil/Extract",
       "leave_on_above_percent": 0.001,
       "rinse_off_above_percent": 0.01,
-      "source_text": "Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Rose Flower Oil/Extract’ olarak belirtilmiş olmalıdır."
+      "source_text": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Rose Flower Oil/Extract’ olarak belirtilmiş olmalıdır."
     }
   ],
   "structuring": {
@@ -138,11 +131,20 @@
     "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
     "location": "Ek III, referans numarası 366",
     "introduced_by": "RG 05.03.2024/32480 (Ek satır)",
-    "verbatim": "366 (Ek satır:RG-5/3/2024-32480) | Rosa damascena çiçek yağ/ekstre; Rosa alba çiçek yağ/ekstre; Rosa canina çiçek yağ; Rosa centifolia yağ/ekstre; Rosa gallica çiçek yağ; Rosa moschata çiçek yağ; Rosa rugosa çiçek yağ (40) | Rosa Damascena Flower Oil; Rosa Damascena Flower Extract Rosa Alba Flower Oil; Rosa Alba Flower Extract Rosa Canina Flower Oil Rosa Centifolia Flower Oil; Rosa Centifolia Flower Extract Rosa Gallica Flower Oil Rosa Moschata Flower Oil Rosa Rugosa Flower Oil | 8007-01-0/ 90106-38-0/ 93334-48-6 84696-47-9 84604-12-6 84604-13-7 - 92347-25-6 | -/ 290-260-3 297-122-1 283-652-0 283-289-8 283-290-3 - 296-213-3 |  |  | Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Rose Flower Oil/Extract’ olarak belirtilmiş olmalıdır. | "
+    "verbatim": "366 (Ek satır:RG-5/3/2024-32480) | Rosa damascena çiçek yağ/ekstre; Rosa alba çiçek yağ/ekstre; Rosa canina çiçek yağ; Rosa centifolia yağ/ekstre; Rosa gallica çiçek yağ; Rosa moschata çiçek yağ; Rosa rugosa çiçek yağ (40) | Rosa Damascena Flower Oil; Rosa Damascena Flower Extract Rosa Alba Flower Oil; Rosa Alba Flower Extract Rosa Canina Flower Oil Rosa Centifolia Flower Oil; Rosa Centifolia Flower Extract Rosa Gallica Flower Oil Rosa Moschata Flower Oil Rosa Rugosa Flower Oil | 8007-01-0/ 90106-38-0/ 93334-48-6 84696-47-9 84604-12-6 84604-13-7 - 92347-25-6 | -/ 290-260-3 297-122-1 283-652-0 283-289-8 283-290-3 - 296-213-3 |  |  | Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Rose Flower Oil/Extract’ olarak belirtilmiş olmalıdır. | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
-  "eu_counterpart": "EU-III-366"
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-366",
+  "footnotes": [
+    {
+      "no": "40",
+      "text": "31 Temmuz 2026 tarihinden itibaren, bu maddeyi içeren ve belirtilen koşullara uygun olmayan ürünler piyasaya arz edilemez. 31 Temmuz 2028 tarihinden itibaren bu maddeyi içeren ve belirtilen koşullara uygun olmayan maddeler piyasada bulundurulamaz.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

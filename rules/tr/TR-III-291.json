@@ -5,7 +5,7 @@
   "entry": "291",
   "rule_type": "restriction",
   "substance": {
-    "name": "Sodyum, 4-[(9,10- dihidro-4-hidroksi-9,10-diokso-1- antril)amino]to luen-3-sülfonat",
+    "name": "Sodyum, 4-[(9,10-dihidro-4-hidroksi-9,10-diokso-1-antril)amino]to luen-3-sülfonat",
     "inci": [
       "Acid Violet 43"
     ],
@@ -53,6 +53,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-291"
 }

@@ -5,7 +5,7 @@
   "entry": "1523",
   "rule_type": "prohibition",
   "substance": {
-    "name": "3-Amino-9-ethyl carbazole; 9-ethylcarbazol-3- ylamine",
+    "name": "3-Amino-9-ethyl carbazole; 9-ethylcarbazol-3-ylamine",
     "inci": null,
     "cas": [
       "132-32-1"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1523 (PDF s. 119)",
     "introduced_by": "Commission Regulation (EU) 2019/831 (M32)",
-    "verbatim": "1523 | 3-Amino-9-ethyl carbazole; 9-ethylcarbazol-3- ylamine | 132-32-1 | 205-057-7"
+    "verbatim": "1523 | 3-Amino-9-ethyl carbazole; 9-ethylcarbazol-3-ylamine | 132-32-1 | 205-057-7"
   },
   "status": "draft",
   "verified_by": null,

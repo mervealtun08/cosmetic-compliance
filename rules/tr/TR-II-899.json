@@ -19,6 +19,17 @@
       "all"
     ]
   },
+  "requirements": [
+    {
+      "type": "exception_known_refining_history_non_carcinogen",
+      "source_text": "tüm rafine edilme geçmişi bilinen ve ürünün üretilldiği maddelerin karsinojen olmadığının gösterildiği durumlar hariç"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "label_warnings": "not_applicable",
+    "other_conditions": "complete"
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

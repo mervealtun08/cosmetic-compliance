@@ -5,9 +5,9 @@
   "entry": "51",
   "rule_type": "restriction",
   "substance": {
-    "name": "Bis(8- hidroksikinolinyum) sülfat",
+    "name": "Bis(8-hidroksikinolinyum) sülfat",
     "inci": [
-      "Oxyquinoline sulphate"
+      "Oxyqui-noline sulphate"
     ],
     "cas": [
       "134-31-6"
@@ -27,13 +27,38 @@
     "product_type_body_parts": "Durulanan saç ürünlerinde hidrojen peroksidin stabilize edilmesi için Durulanmayan saç ürünlerinde hidrojen peroksidin stabilize edilmesi için",
     "max_concentration": "%0,3 (baz olarak) %0,03 (baz olarak)"
   },
+  "limits": [
+    {
+      "applies_to": "intersection",
+      "applies_to_all_of": [
+        "rinse_off_products",
+        "hair_products"
+      ],
+      "max_percent": 0.3,
+      "basis": "as_equivalent",
+      "equivalent_to": "baz",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Durulanan saç ürünlerinde hidrojen peroksidin stabilize edilmesi için",
+      "source_text": "%0,3 (baz olarak)"
+    },
+    {
+      "applies_to": "intersection",
+      "applies_to_all_of": [
+        "leave_on_products",
+        "hair_products"
+      ],
+      "max_percent": 0.03,
+      "basis": "as_equivalent",
+      "equivalent_to": "baz",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Durulanmayan saç ürünlerinde hidrojen peroksidin stabilize edilmesi için",
+      "source_text": "%0,03 (baz olarak)"
+    }
+  ],
   "structuring": {
-    "limits": "none",
+    "limits": "complete",
     "other_conditions": "not_applicable",
-    "label_warnings": "not_applicable",
-    "unparsed": [
-      "g: %0,3 (baz olarak) %0,03 (baz olarak)"
-    ]
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -50,6 +75,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-51"
 }

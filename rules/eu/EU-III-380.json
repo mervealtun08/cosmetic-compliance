@@ -18,6 +18,7 @@
   },
   "scope": {
     "product_types": [
+      "mouthwash",
       "lip_products",
       "oral_products",
       "rinse_off_products",
@@ -74,7 +75,7 @@
       "source_text": "0,001 %"
     },
     {
-      "applies_to": "oral_products",
+      "applies_to": "mouthwash",
       "max_percent": 0.001,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
@@ -83,7 +84,43 @@
       "source_text": "0,001 %"
     },
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "lip_products",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "f",
+      "product_text": "Shower gel/bath products, hand wash, shampoo, hair conditioner, body, face and hand (skin) care products, lipstick/lip balm and fragrance products intended for children below 3 years of age",
+      "source_text": "0,1 %"
+    },
+    {
+      "applies_to": "face_products",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "f",
+      "product_text": "Shower gel/bath products, hand wash, shampoo, hair conditioner, body, face and hand (skin) care products, lipstick/lip balm and fragrance products intended for children below 3 years of age",
+      "source_text": "0,1 %"
+    },
+    {
+      "applies_to": "hand_products",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "f",
+      "product_text": "Shower gel/bath products, hand wash, shampoo, hair conditioner, body, face and hand (skin) care products, lipstick/lip balm and fragrance products intended for children below 3 years of age",
+      "source_text": "0,1 %"
+    },
+    {
+      "applies_to": "body_products",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "f",
+      "product_text": "Shower gel/bath products, hand wash, shampoo, hair conditioner, body, face and hand (skin) care products, lipstick/lip balm and fragrance products intended for children below 3 years of age",
+      "source_text": "0,1 %"
+    },
+    {
+      "applies_to": "hair_products",
       "max_percent": 0.1,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
@@ -105,8 +142,7 @@
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
     "unparsed": [
-      "h: with the exception of",
-      "h: (d) ‘Toothpaste’ and",
+      "h: with the exception of (d) ‘Toothpaste’ and",
       "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
     ]
   },
@@ -125,5 +161,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M53 (sources/eu_amendment_dates.json). ELLE KONTROL: kategori hem izinli hem haric alt bolumlerde: hand_products, hair_products, body_products, face_products, lip_products (elle kontrol); sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M53 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f); diger kosul kismen yapilandirildi (structuring.unparsed)."
 }

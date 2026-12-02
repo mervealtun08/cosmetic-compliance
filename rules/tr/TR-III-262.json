@@ -5,7 +5,7 @@
   "entry": "262",
   "rule_type": "restriction",
   "substance": {
-    "name": "Benzenaminyum, 3- [(4,5-dihidro-3- metil-5-okso-1- fenil-1H-pirazol-4-il)azo]- N,N,N-tri metil-, klorür",
+    "name": "Benzenaminyum, 3-[(4,5-dihidro-3-metil-5-okso-1-fenil-1H-pirazol-4-il)azo]-N,N,N-tri metil-, klorür",
     "inci": [
       "Basic Yellow 57"
     ],
@@ -53,6 +53,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-262"
 }

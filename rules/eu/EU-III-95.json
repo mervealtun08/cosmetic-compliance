@@ -27,6 +27,16 @@
     "other": "Professional use",
     "label_warnings": "For professional use only Avoid skin contact Read directions for use carefully"
   },
+  "limits": [
+    {
+      "applies_to": "nail_products",
+      "max_percent": 0.02,
+      "basis": "as_is",
+      "concentration_in": "after_mixing_for_use",
+      "product_text": "Artificial nail systems",
+      "source_text": "0,02 % (after mixing for use)"
+    }
+  ],
   "requirements": [
     {
       "type": "professional_use_only",
@@ -39,12 +49,9 @@
     }
   ],
   "structuring": {
-    "limits": "none",
+    "limits": "complete",
     "other_conditions": "complete",
-    "label_warnings": "complete",
-    "unparsed": [
-      "g: 0,02 % (after mixing for use)"
-    ]
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2013-07-11",
@@ -61,5 +68,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta."
 }

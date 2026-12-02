@@ -5,7 +5,7 @@
   "entry": "1644",
   "rule_type": "prohibition",
   "substance": {
-    "name": "2-[(4-Amino-2-nitrophenyl)-amino]-benzoic acid ( 10 ) when used as a substance in hair and eyelash dye products",
+    "name": "2-[(4-Amino-2-nitrophenyl)-amino]-benzoic acid ( 10) when used as a substance in hair and eyelash dye products",
     "inci": null,
     "cas": [
       "117907-43-4"
@@ -30,10 +30,19 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1644 (PDF s. 132)",
     "introduced_by": "Commission Regulation (EU) 2020/1683 (M38)",
-    "verbatim": "1644 | 2-[(4-Amino-2-nitrophenyl)-amino]-benzoic acid ( 10 ) when used as a substance in hair and eyelash dye products | 117907-43-4 | 411-260-3"
+    "verbatim": "1644 | 2-[(4-Amino-2-nitrophenyl)-amino]-benzoic acid ( 10) when used as a substance in hair and eyelash dye products | 117907-43-4 | 411-260-3"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M38; dipnot (10) (sources/eu_amendment_dates.json)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M38; dipnot (10) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "10",
+      "text": "From 3 September 2021 hair and eyelash dye products containing those substances shall not be placed on the Union market. From 3 June 2022 hair and eyelash dye products containing those substances shall not be made available on the Union market.",
+      "column": "name",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

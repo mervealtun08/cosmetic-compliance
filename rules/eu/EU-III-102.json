@@ -18,6 +18,9 @@
   },
   "scope": {
     "product_types": [
+      "fine_fragrance",
+      "eau_de_toilette",
+      "fragrance_cream",
       "oral_products",
       "rinse_off_products",
       "leave_on_products"
@@ -27,13 +30,60 @@
     "product_type_body_parts": "Fine fragrance Eau de toilette Fragrance cream Other leave-on products and oral products Rinse-off products",
     "max_concentration": "0,01 % 0,004 % 0,002 % 0,0002 % 0,001 %"
   },
+  "limits": [
+    {
+      "applies_to": "fine_fragrance",
+      "max_percent": 0.01,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Fine fragrance",
+      "source_text": "0,01 %"
+    },
+    {
+      "applies_to": "eau_de_toilette",
+      "max_percent": 0.004,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Eau de toilette",
+      "source_text": "0,004 %"
+    },
+    {
+      "applies_to": "fragrance_cream",
+      "max_percent": 0.002,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Fragrance cream",
+      "source_text": "0,002 %"
+    },
+    {
+      "applies_to": "oral_products",
+      "max_percent": 0.0002,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Other leave-on products and oral products",
+      "source_text": "0,0002 %"
+    },
+    {
+      "applies_to": "leave_on_products",
+      "max_percent": 0.0002,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Other leave-on products and oral products",
+      "source_text": "0,0002 %"
+    },
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 0.001,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Rinse-off products",
+      "source_text": "0,001 %"
+    }
+  ],
   "structuring": {
-    "limits": "none",
+    "limits": "complete",
     "other_conditions": "not_applicable",
-    "label_warnings": "not_applicable",
-    "unparsed": [
-      "g: 0,01 % 0,004 % 0,002 % 0,0002 % 0,001 %"
-    ]
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2013-07-11",
@@ -50,5 +100,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta."
 }

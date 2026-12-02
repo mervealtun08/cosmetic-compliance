@@ -5,7 +5,7 @@
   "entry": "617",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Creosote oil, acenaphthene fraction, acenaphthene-free, if it contains > 0,005 % w/w benzo[a] pyrene",
+    "name": "Creosote oil, acenaphthene fraction, acenaphthene-free, if it contains > 0,005 % w/w benzo[a]pyrene",
     "inci": null,
     "cas": [
       "90640-85-0"
@@ -19,6 +19,21 @@
       "all"
     ]
   },
+  "requirements": [
+    {
+      "type": "prohibited_if_content_above",
+      "text": "benzo[a]pyrene",
+      "value": 0.005,
+      "unit": "%",
+      "inclusive": false,
+      "source_text": "if it contains > 0,005 % w/w benzo[a]pyrene"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "label_warnings": "not_applicable",
+    "other_conditions": "complete"
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,
@@ -29,7 +44,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 617 (PDF s. 64)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "617 | Creosote oil, acenaphthene fraction, acenaphthene-free, if it contains > 0,005 % w/w benzo[a] pyrene | 90640-85-0 | 292-606-9"
+    "verbatim": "617 | Creosote oil, acenaphthene fraction, acenaphthene-free, if it contains > 0,005 % w/w benzo[a]pyrene | 90640-85-0 | 292-606-9"
   },
   "status": "draft",
   "verified_by": null,

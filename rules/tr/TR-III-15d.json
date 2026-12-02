@@ -30,10 +30,11 @@
     {
       "applies_to": "unmapped_scope",
       "max_percent": 1.5,
-      "basis": "as_is",
+      "basis": "as_equivalent",
       "concentration_in": "ready_for_use_preparation",
       "product_text": "Nasır yumuşatıcı /aşındırıcı",
-      "source_text": "% 1,5 ( 4)"
+      "source_text": "% 1,5 ( 4)",
+      "equivalent_to": "sodyum hidroksit"
     }
   ],
   "requirements": [
@@ -41,6 +42,20 @@
       "type": "label_warning",
       "text": "Alkali içerir. Gözle temasından kaçınınız. Çocukların erişebileceği yerlerden uzak tutunuz. Kullanma talimatını dikkatle okuyunuz.",
       "source_text": "Alkali içerir. Gözle temasından kaçınınız. Çocukların erişebileceği yerlerden uzak tutunuz. Kullanma talimatını dikkatle okuyunuz."
+    },
+    {
+      "type": "group_total_max",
+      "text": "dipnot (4)",
+      "value": 1.5,
+      "unit": "%",
+      "related_entries": [
+        "III-15a",
+        "III-15b",
+        "III-15d"
+      ],
+      "basis": "as_equivalent",
+      "equivalent_to": "sodyum hidroksit",
+      "source_text": "Sodyum, potasyum veya lityum hidroksit miktarı sodyum hidroksit ağırlığı cinsinden ifade edilmiştir. Karışım halinde, toplamları g sütununda verilen sınırı geçmemelidir."
     }
   ],
   "structuring": {
@@ -66,6 +81,30 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'Nasır yumuşatıcı /aşındırıcı'; sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); etiket uyarisi var (i).",
-  "eu_counterpart": "EU-III-15d"
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'Nasır yumuşatıcı /aşındırıcı'; sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f).",
+  "eu_counterpart": "EU-III-15d",
+  "footnotes": [
+    {
+      "no": "4",
+      "text": "Sodyum, potasyum veya lityum hidroksit miktarı sodyum hidroksit ağırlığı cinsinden ifade edilmiştir. Karışım halinde, toplamları g sütununda verilen sınırı geçmemelidir.",
+      "column": "max_concentration",
+      "kind": "hydroxide_basis",
+      "related_entries": [
+        "III-15a",
+        "III-15b",
+        "III-15d"
+      ],
+      "effect": "applied"
+    },
+    {
+      "no": "21",
+      "text": "Potasyum hidroksitin diğer kullanımları için EK III, No 15a’ya bakınız.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-15a"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

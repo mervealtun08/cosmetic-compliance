@@ -86,5 +86,24 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M31; maddeye özgü hüküm; dipnot (21) (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M31; maddeye özgü hüküm; dipnot (21) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "20",
+      "text": "For use other than as a preservative, see Annex III, entry 310.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-310"
+      ],
+      "effect": "informative"
+    },
+    {
+      "no": "21",
+      "text": "From 27 November 2019 cosmetic products containing 1-(4-Chlorophenoxy)-1-(imidazol-1-yl)-3,3-dimethylbutan-2-one and not complying with those conditions shall not be placed on the Union market. From 27 February 2020 cosmetic products containing 1-(4-Chlorophenoxy)-1-(imidazol-1-yl)-3,3-dimethylbutan-2-one and not complying with those conditions shall not be made available on the Union market.",
+      "column": "max_concentration",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

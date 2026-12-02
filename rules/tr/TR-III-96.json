@@ -5,7 +5,7 @@
   "entry": "96",
   "rule_type": "restriction",
   "substance": {
-    "name": "5-tert-Butil-2,4,6- trinitro-m-ksilen",
+    "name": "5-tert-Butil-2,4,6-trinitro-m-ksilen",
     "inci": [
       "Musk xylene"
     ],
@@ -28,14 +28,39 @@
     "product_type_body_parts": "Ağız bakım ürünleri hariç, tüm kozmetik ürünler",
     "max_concentration": "%1,0 saf kokularda %0,4 tuvalet sularında (eau de toilette) (c) %0,03 diğer ürünlerde"
   },
+  "limits": [
+    {
+      "applies_to": "fine_fragrance",
+      "max_percent": 1.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "saf kokularda",
+      "source_text": "%1,0 saf kokularda"
+    },
+    {
+      "applies_to": "eau_de_toilette",
+      "max_percent": 0.4,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "tuvalet sularında (eau de toilette)",
+      "source_text": "%0,4 tuvalet sularında (eau de toilette)"
+    },
+    {
+      "applies_to": "other_products",
+      "max_percent": 0.03,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "diğer ürünlerde",
+      "source_text": "%0,03 diğer ürünlerde"
+    }
+  ],
   "structuring": {
-    "limits": "none",
+    "limits": "complete",
     "other_conditions": "not_applicable",
-    "label_warnings": "not_applicable",
-    "unparsed": [
-      "g: %1,0 saf kokularda %0,4 tuvalet sularında (eau de toilette)",
-      "g: (c) %0,03 diğer ürünlerde"
-    ]
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -52,6 +77,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-96"
 }

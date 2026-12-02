@@ -21,7 +21,6 @@
 | III-24 Suda çözünen çinko tuzları, III-75, VI-28 DHHB | Geçiş tarihi yalnız AB'de | 2026/909 (M54) ile değişti; uyumsuz ürün 2027-01-01'den arz, 2028-07-01'den bulundurma yasak | Bu değişiklik TR'de yok | VI-28 satırı yukarıda; geçiş tarihleri dates.md'de |
 | III-70 Citral | Metin ve tarih farklı | 2026/909 (M54) ile yeniden değişti; arz yasağı 2027-01-01, bulundurma 2028-08-01 | 2023/1545 sürümü (RG 32480); arz yasağı 2026-07-31, bulundurma 2028-07-31 | Uzmana sorulacak |
 | Ek V ön açıklaması: formaldehit salan maddeler | Etiket metni ve tarih farklı | Uyarı metni "releases formaldehyde" (formaldehit salar); uyumsuz ürün 2024-08-01'den arz, 2026-08-01'den bulundurma yasak | Uyarı metni "formaldehit içerir"; 2024-07-31 / 2026-07-31 | Uzmana sorulacak (anlam farkı: "salar" ≠ "içerir"); definitions/preamble.json |
-| III-44 | Alt bent etiketleri TR metninde yok | (a) saç ürünleri: aerosol yasağı; (b) tırnak ürünleri: pH < 4 | Etiketsiz: aerosol yasağı ve pH < 4 tüm satıra yazılmış görünüyor | TR .docx metin hatası olabilir; taranmış RG ile kontrol edilecek |
 
 ## Kaynak veri kalitesi bulguları (otomatik aktarımda yakalanan)
 
@@ -32,10 +31,20 @@
 | III-298, III-305 | Word'de INCI ve CAS aynı hücrede, sütunlar kaymış | - | Var | import_annex_iii.py ile otomatik hizalanıyor (2026-11-25) |
 | III-306 Yer fıstığı yağı | İçe aktarıcı CAS/EC kaybetmişti | - | Word'de 61789-57-9 ve 277-298-6 var, kuralda yoktu | import_annex_iii.py düzeltildi (2026-11-25), kural yeniden üretildi |
 | III-157 Rose ketone 4 | INCI yazımı farklı | Rose ketone 4 (Damascenone) | Rose ketone 4 (Damascone) | TR metin hatası olabilir; taranmış RG ile kontrol edilecek |
+| AB Ek II madde adları (~100) | PDF okumasında alt simge rakamlar kaymış | "Alkanes, C , monochloro 10-13"; EU-II-1047'ye komşu satırın rakamları yapışmış | - | Adlar konsolide HTML'den alınarak düzeltildi (2026-11-26) |
+| III-306 Yer fıstığı yağı | TR INCI yazımı | Peanutamide MEA | Peanutamid MEA, "Sodium Peanutamphoacet ate" | TR metin hatası; TR INCI listesi bu yüzden AB yazımıyla bölünemedi |
 | II-1712 Fluopikolit | CAS ve EC sütunları yer değiştirmiş | Var | Var | TR, AB'den aynen devralmış |
 | II-331, 725, 736, 740, 755, 760, 761, 762, 1019, 1020, 1021, 1084, 1091, 1103, 1198 | EC sütununda CLP indeks numarası | Var | Var | TR, AB'den aynen devralmış |
 | II-1368, 1369 | TR metninde "saç boyalarında" ifadesi düşmüş | Saç boyasında yasak | "...N32kullanıldığında" | TR .docx aktarım hatası olabilir, taranmış RG ile kontrol edilecek |
 | II-1114, 1122, 1133 | Word tablosunda bozuk hücre düzeni | - | Var | Yalnızca TR .docx |
+| III-21 Kinin | TR Word hücresi "(b) %0,2 (kinin" ile bitiyor | (b) 0,2 % (as quinine base) | Esas ifadesi eksik | (b) sınırı TR'de yapılandırılamadı (check_symmetry KNOWN) |
+| III-96 | TR metninde (a), (b) etiketleri yok | (a) … (b) … (c) | "%1,0 saf kokularda %0,4 tuvalet sularında (c) …" | Sonraki etiket (c) olduğu için parçalar (a), (b) sayıldı |
+| III-88 | TR hücresinde cümle iki kez yazılmış | - | "Peroksit değeri 20 mmol/L’den az (15)" yinelenmiş | Yinelenen koşul bir kez yazılır |
+| III-222 | AB metninde birim yazım hatası | "50 μg m/kg" | 50 μg/kg | μg/kg olarak okundu |
+| V-7 | AB metninde kapanmayan parantez | "(a) 0,2 % (as phenol" | - | "(as phenol)" olarak okundu |
+| III-2a, III-15a | İç içe (i)/(ii) bentleri | III-15a'da (b)(i)/(ii) etiketleri g sütununda kayıp | III-2a'da (i)/(ii) etiketsiz | İki dilde de elle yapılandırılmalı (check_symmetry KNOWN) |
+| V-23 Triklokarban | TR Word hücresinde kelime içi satır sonu | 3,3',4,4'-Tetrachloroazoxybenzene < 1 ppm | "3,3',4,4'-Tetrak loroazoksibenzen <1 ppm" | Yapılandırılmış metinde birleştirildi (definitions/text_fixes.json); kaynak alanları aynen |
+| V-39 / V-57, III-15a/15d | Dipnot numaraları ve konumları iki metinde farklı olabilir | AB dipnotu satır bağlantısıyla | TR dipnotu satırdaki "(N)" işaretiyle | Her dil kendi dipnot listesinden okunur; anlam karşılaştırması check_symmetry ile |
 | IV-59 | TR metninde "Mukoz membrana" ifadesi düşmüş | Mukoz membranda kullanılmaz | "uygulanan ürünlerde kullanılmamalıdır." | TR .docx aktarım hatası olabilir, taranmış RG ile kontrol edilecek |
 
 ## Geri çekilen bulgular
@@ -44,3 +53,4 @@
 |---|---|---|---|
 | V-3 Salisilik asit | TR'de ağız/solunum yasağı ve tuzlarda şampuan istisnası yok | Word satırının yalnızca ilk alt satırı okunmuştu; tam satırda hepsi var | 2026-11-24 |
 | VI-27a TiO2 nano | TR i sütunu (etiket uyarısı) boş | Aynı neden; TR i sütununda dudak uyarısı var | 2026-11-24 |
+| III-44 | TR metninde (a)/(b) alt bent etiketleri yok; aerosol yasağı ve pH < 4 tüm satıra uygulanmış | Etiketler TR Word dosyasında Word otomatik numaralandırması olarak duruyor; betik bunları okumuyordu (kullanıcı elle doğrulamada buldu). scripts/docx_text.py ile düzeltildi; TR metni AB ile aynı | 2026-11-25 |

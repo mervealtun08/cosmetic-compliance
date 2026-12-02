@@ -40,18 +40,23 @@
   ],
   "requirements": [
     {
+      "type": "excluded_product_types",
+      "product_types": [
+        "inhalation_exposure_products"
+      ],
+      "source_text": "Not to be used in aerosols (sprays)"
+    },
+    {
       "type": "label_warning",
-      "text": "Contains glutaral ( 9 )",
-      "source_text": "Contains glutaral ( 9 )"
+      "text": "Contains glutaral",
+      "source_text": "Contains glutaral ( 9 )",
+      "above_percent": 0.05
     }
   ],
   "structuring": {
     "limits": "complete",
-    "other_conditions": "none",
-    "label_warnings": "complete",
-    "unparsed": [
-      "h: Not to be used in aerosols (sprays)"
-    ]
+    "other_conditions": "complete",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2013-07-11",
@@ -68,5 +73,14 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2).",
+  "footnotes": [
+    {
+      "no": "9",
+      "text": "Only if the concentration exceeds 0,05 %.",
+      "column": "label_warnings",
+      "kind": "label_threshold",
+      "effect": "applied"
+    }
+  ]
 }

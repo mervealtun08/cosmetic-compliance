@@ -126,8 +126,29 @@ def join_name(tokens):
     return re.sub(r"\s+", " ", text).strip()
 
 
+def html_names():
+    """Ayni surumun konsolide HTML'inden Ek II madde adlari {ref: ad}.
+    PDF'te alt simge rakamlar yerinden kayiyor ("Alkanes, C , monochloro 10-13"; EU-II-1047'ye komsu
+    satirin rakamlari yapisiyor); HTML'de dogru sirada."""
+    from enrich_components import eu_grid
+    out = {}
+    for (annex, ref), rows in eu_grid().items():
+        if annex == "II":
+            out[ref] = re.sub(r"\s+", " ", " ".join(r["tight"][1] for r in rows if r["tight"][1])).strip()
+    return out
+
+
+HTML_NAMES = {}
+NAME_DIFFS = []
+
+
 def build_rule(e, amendments):
     name = join_name(e["name"])
+    html = HTML_NAMES.get(e["ref"])
+    if html:
+        if re.sub(r"[^a-z]", "", html.lower()) != re.sub(r"[^a-z]", "", name.lower()):
+            NAME_DIFFS.append((e["ref"], name, html))
+        name = html
     cas_raw = " ".join(e["cas"])
     ec_raw = " ".join(e["ec"])
     cas = [re.sub(r"\s+", "", c) for c in CAS_RE.findall(cas_raw)]
@@ -214,6 +235,7 @@ def main():
     with pdfplumber.open(str(SOURCE)) as pdf:
         amendments = amendment_names(pdf)
         entries = read_entries(pdf)
+    HTML_NAMES.update(html_names())
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     REPORT.parent.mkdir(parents=True, exist_ok=True)
 
@@ -265,6 +287,10 @@ def main():
     for rid, name, flags in flagged:
         short = (name[:70] + "…") if len(name) > 70 else name
         lines.append(f"| {rid} | {short.replace('|', '/')} | {'; '.join(flags).replace('|', '/')} |")
+    lines += ["", "## Madde adı HTML'den alındı: PDF ile harf düzeyinde farklı olanlar", "",
+              "Madde adları aynı sürümün konsolide HTML'inden alınır (PDF'te alt simge rakamlar kayıyor). "
+              "Aşağıdakilerde PDF metni harf düzeyinde de farklıydı (ör. komşu satırdan kaymış metin).", ""]
+    lines += [f"- EU-II-{ref}: PDF “{pdf[:90]}” → HTML “{html[:90]}”" for ref, pdf, html in NAME_DIFFS] or ["Yok."]
     REPORT.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
     print(f"Okunan referans numarasi : {len(entries)}")

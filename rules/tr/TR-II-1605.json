@@ -5,7 +5,7 @@
   "entry": "1605",
   "rule_type": "prohibition",
   "substance": {
-    "name": "N,N′-Metilendimorfolin; N,N′-metilenbismorfolin; [N,N′- Metilenbismorfolin’den salınan formaldehit]; [MBM] Piyasaya sürülen karışımdaki salınabilir formaldehitin maksimum teorik konsantrasyonu, kaynağa bakılmaksızın, a/a cinsinden % 0.1’e eşit ve fazla ise",
+    "name": "N,N′-Metilendimorfolin; N,N′-metilenbismorfolin; [N,N′-Metilenbismorfolin’den salınan formaldehit]; [MBM] Piyasaya sürülen karışımdaki salınabilir formaldehitin maksimum teorik konsantrasyonu, kaynağa bakılmaksızın, a/a cinsinden % 0.1’e eşit ve fazla ise",
     "inci": null,
     "cas": [
       "5625-90-1"
@@ -18,6 +18,21 @@
     "product_types": [
       "all"
     ]
+  },
+  "requirements": [
+    {
+      "type": "prohibited_if_content_above",
+      "text": "salınabilir formaldehit (teorik, piyasaya sürülen karışımda)",
+      "value": 0.1,
+      "unit": "%",
+      "inclusive": true,
+      "source_text": "salınabilir formaldehitin maksimum teorik konsantrasyonu, kaynağa bakılmaksızın, a/a cinsinden % 0.1’e eşit ve fazla ise"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "label_warnings": "not_applicable",
+    "other_conditions": "complete"
   },
   "dates": {
     "applies_from": "2023-11-08",

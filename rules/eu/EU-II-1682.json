@@ -5,7 +5,7 @@
   "entry": "1682",
   "rule_type": "prohibition",
   "substance": {
-    "name": "6,6'-di-tert-butyl-2,2'-methylenedi-p-cresol; [DBMC]",
+    "name": "6,6'-di-tert-butyl-2,2'-methylenedi-p-cresol;[DBMC]",
     "inci": null,
     "cas": [
       "119-47-1"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1682 (PDF s. 134)",
     "introduced_by": "Commission Regulation (EU) 2022/1531 (M46)",
-    "verbatim": "1682 | 6,6'-di-tert-butyl-2,2'-methylenedi-p-cresol; [DBMC] | 119-47-1 | 204-327-1"
+    "verbatim": "1682 | 6,6'-di-tert-butyl-2,2'-methylenedi-p-cresol;[DBMC] | 119-47-1 | 204-327-1"
   },
   "status": "draft",
   "verified_by": null,

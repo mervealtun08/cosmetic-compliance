@@ -75,5 +75,14 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M25; dipnot (23) (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M25; dipnot (23) (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul var (h).",
+  "footnotes": [
+    {
+      "no": "23",
+      "text": "From 25 September 2018 cosmetic products containing hydrolyzed wheat proteins and not complying with that restriction shall not be placed on the Union market. From 25 December 2018 cosmetic products containing hydrolyzed wheat proteins and not complying with that restriction shall not be made available on the Union market.",
+      "column": "other",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

@@ -5,7 +5,7 @@
   "entry": "887",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Hydrocarbons, C , hydrotreated paraffinic, 12-20 distn. lights, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
+    "name": "Hydrocarbons, C12-20, hydrotreated paraffinic, distn. lights, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
     "inci": null,
     "cas": [
       "97675-86-0"
@@ -19,6 +19,17 @@
       "all"
     ]
   },
+  "requirements": [
+    {
+      "type": "exception_known_refining_history_non_carcinogen",
+      "source_text": "except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "label_warnings": "not_applicable",
+    "other_conditions": "complete"
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,
@@ -29,7 +40,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 887 (PDF s. 80)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "887 | Hydrocarbons, C , hydrotreated paraffinic, 12-20 distn. lights, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen | 97675-86-0 | 307-660-1"
+    "verbatim": "887 | Hydrocarbons, C12-20, hydrotreated paraffinic, distn. lights, except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen | 97675-86-0 | 307-660-1"
   },
   "status": "draft",
   "verified_by": null,

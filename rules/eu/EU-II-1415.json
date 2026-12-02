@@ -5,7 +5,7 @@
   "entry": "1415",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Potassium titanium oxide (K Ti O ) 2 6 13",
+    "name": "Potassium titanium oxide (K2Ti6O13)",
     "inci": null,
     "cas": [
       "12056-51-8"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1415 (PDF s. 111)",
     "introduced_by": "Commission Regulation (EU) 2019/831 (M32)",
-    "verbatim": "1415 | Potassium titanium oxide (K Ti O ) 2 6 13 | 12056-51-8 | 432-240-0"
+    "verbatim": "1415 | Potassium titanium oxide (K2Ti6O13) | 12056-51-8 | 432-240-0"
   },
   "status": "draft",
   "verified_by": null,

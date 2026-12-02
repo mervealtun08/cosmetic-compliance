@@ -5,9 +5,9 @@
   "entry": "54",
   "rule_type": "restriction",
   "substance": {
-    "name": "1-Fenoksipropan-2- ol",
+    "name": "1-Fenoksipropan-2-ol",
     "inci": [
-      "Phenoxyiso propanol"
+      "Phenoxyisopropanol"
     ],
     "cas": [
       "770-35-4"
@@ -69,6 +69,18 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h).",
-  "eu_counterpart": "EU-III-54"
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-54",
+  "footnotes": [
+    {
+      "no": "7",
+      "text": "Koruyucu olarak kullanım için Ek V, 43 üncü satıra bakınız.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "V-43"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

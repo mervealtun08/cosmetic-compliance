@@ -5,7 +5,7 @@
   "entry": "159",
   "rule_type": "restriction",
   "substance": {
-    "name": "trans-Rose keton5 ; (E)-1-(2,4,4- Trimetil-2- siklohekzen-1-il)-2- buten1-on (İzodamascon)",
+    "name": "trans-Rose keton5 ; (E)-1-(2,4,4-Trimetil-2-siklohekzen-1-il)-2-buten1-on (İzodamascon)",
     "inci": [
       "trans-Rose ketone-5"
     ],
@@ -32,6 +32,21 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
+  "requirements": [
+    {
+      "type": "group_total_max",
+      "text": "dipnot (16)",
+      "value": 0.02,
+      "unit": "%",
+      "related_entries": [
+        "III-157",
+        "III-159",
+        "III-164"
+      ],
+      "basis": "as_is",
+      "source_text": "Bu maddeler kombine olarak kullanıldığında, toplamları “Kullanıma hazır ürünlerdeki maksimum konsantrasyon” olarak verilen limitleri geçmemelidir."
+    }
+  ],
   "structuring": {
     "limits": "complete",
     "other_conditions": "not_applicable",
@@ -53,5 +68,19 @@
   "verified_by": null,
   "verified_date": null,
   "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
-  "eu_counterpart": "EU-III-159"
+  "eu_counterpart": "EU-III-159",
+  "footnotes": [
+    {
+      "no": "16",
+      "text": "Bu maddeler kombine olarak kullanıldığında, toplamları “Kullanıma hazır ürünlerdeki maksimum konsantrasyon” olarak verilen limitleri geçmemelidir.",
+      "column": "row",
+      "kind": "combined_use_sum",
+      "related_entries": [
+        "III-157",
+        "III-159",
+        "III-164"
+      ],
+      "effect": "applied"
+    }
+  ]
 }

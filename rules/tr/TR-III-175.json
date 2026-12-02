@@ -18,7 +18,7 @@
   },
   "scope": {
     "product_types": [
-      "unmapped_scope"
+      "all"
     ]
   },
   "raw_columns": {
@@ -68,6 +68,15 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: cok bolumlu kapsam ('diger urunler' dahil): alt bolumler elle yapilandirilacak; sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h).",
-  "eu_counterpart": "EU-III-175"
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-175",
+  "footnotes": [
+    {
+      "no": "38",
+      "text": "Bu maddeyi içeren ve kısıtlamalara uymayan kozmetik ürünler, 15 Ağustos 2023 tarihinde geçerli olan kısıtlamalara uymak kaydıyla 31 Temmuz 2026 tarihinden itibaren piyasaya arz edilemez. 31 Temmuz 2028 tarihinden itibaren bu maddeyi içeren ve belirtilen koşullara uymayan maddeler piyasada bulundurulamaz.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

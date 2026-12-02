@@ -5,7 +5,7 @@
   "entry": "386",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Colouring agent CI 42640 ([4-[[4-(Dimethylamino)phenyl][4-[ethyl(3-sulphonatobenzyl) amino]phenyl]methylene]cyclohexa-2,5-dien-1- ylidene](ethyl)(3-sulphonatobenzyl)ammonium, sodium salt)",
+    "name": "Colouring agent CI 42640 ([4-[[4-(Dimethylamino)phenyl][4-[ethyl(3-sulphonatobenzyl)amino]phenyl]methylene]cyclohexa-2,5-dien-1-ylidene](ethyl)(3-sulphonatobenzyl)ammonium, sodium salt)",
     "inci": null,
     "cas": [
       "1694-09-3"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 386 (PDF s. 50)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "386 | Colouring agent CI 42640 ([4-[[4-(Dimethylamino)phenyl][4-[ethyl(3-sulphonatobenzyl) amino]phenyl]methylene]cyclohexa-2,5-dien-1- ylidene](ethyl)(3-sulphonatobenzyl)ammonium, sodium salt) | 1694-09-3 | 216-901-9"
+    "verbatim": "386 | Colouring agent CI 42640 ([4-[[4-(Dimethylamino)phenyl][4-[ethyl(3-sulphonatobenzyl)amino]phenyl]methylene]cyclohexa-2,5-dien-1-ylidene](ethyl)(3-sulphonatobenzyl)ammonium, sodium salt) | 1694-09-3 | 216-901-9"
   },
   "status": "draft",
   "verified_by": null,

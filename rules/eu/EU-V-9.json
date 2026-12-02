@@ -140,5 +140,17 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2).",
+  "footnotes": [
+    {
+      "no": "5",
+      "text": "For use other than as a preservative, see Annex III, No. 99.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-99"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

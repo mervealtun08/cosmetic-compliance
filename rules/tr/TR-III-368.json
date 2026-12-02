@@ -22,14 +22,14 @@
     ]
   },
   "raw_columns": {
-    "other": "Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır."
+    "other": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır."
   },
   "requirements": [
     {
       "type": "ingredient_list_declaration",
       "leave_on_above_percent": 0.001,
       "rinse_off_above_percent": 0.01,
-      "source_text": "Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır."
+      "source_text": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır."
     }
   ],
   "structuring": {
@@ -47,11 +47,20 @@
     "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
     "location": "Ek III, referans numarası 368",
     "introduced_by": "RG 05.03.2024/32480 (Ek satır)",
-    "verbatim": "368 (Ek satır:RG-5/3/2024-32480) | Fenol, 2-metoksi-4-(2-propenil)-, asetat (40) | Eugenyl Acetate | 93-28-7 | 202-235-6 |  |  | Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır. | "
+    "verbatim": "368 (Ek satır:RG-5/3/2024-32480) | Fenol, 2-metoksi-4-(2-propenil)-, asetat (40) | Eugenyl Acetate | 93-28-7 | 202-235-6 |  |  | Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır. | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
-  "eu_counterpart": "EU-III-368"
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-368",
+  "footnotes": [
+    {
+      "no": "40",
+      "text": "31 Temmuz 2026 tarihinden itibaren, bu maddeyi içeren ve belirtilen koşullara uygun olmayan ürünler piyasaya arz edilemez. 31 Temmuz 2028 tarihinden itibaren bu maddeyi içeren ve belirtilen koşullara uygun olmayan maddeler piyasada bulundurulamaz.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

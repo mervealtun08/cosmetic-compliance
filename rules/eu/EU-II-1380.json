@@ -5,7 +5,7 @@
   "entry": "1380",
   "rule_type": "prohibition",
   "substance": {
-    "name": "3- and 4-(4-Hydroxy-4-methylpentyl) cyclohex- 3-ene-1-carbaldehyde (HICC) ( 6 )",
+    "name": "3- and 4-(4-Hydroxy-4-methylpentyl) cyclohex-3-ene-1-carbaldehyde (HICC) ( 6)",
     "inci": null,
     "cas": [
       "51414-25-6",
@@ -49,10 +49,19 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1380 (PDF s. 108)",
     "introduced_by": "Commission Regulation (EU) 2017/1410 (M23)",
-    "verbatim": "1380 | 3- and 4-(4-Hydroxy-4-methylpentyl) cyclohex- 3-ene-1-carbaldehyde (HICC) ( 6 ) | 51414-25-6/ 31906-04-4/ | 257-187-9/ 250-863-4/"
+    "verbatim": "1380 | 3- and 4-(4-Hydroxy-4-methylpentyl) cyclohex-3-ene-1-carbaldehyde (HICC) ( 6) | 51414-25-6/ 31906-04-4/ | 257-187-9/ 250-863-4/"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M23; dipnot (6) (sources/eu_amendment_dates.json)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M23; dipnot (6) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "6",
+      "text": "From 23 August 2019 cosmetic products containing that substance shall not be placed on the Union market. From 23 August 2021 cosmetic products containing that substance shall not be made available on the Union market.",
+      "column": "name",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

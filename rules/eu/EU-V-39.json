@@ -39,6 +39,15 @@
       "source_text": "0,0015 % (of a mixture in the ratio 3:1 of 5-chloro-2-methylisothiazol 3(2H)-one and 2-methylisothiazol-3 (2H)-one)"
     }
   ],
+  "requirements": [
+    {
+      "type": "mutually_exclusive_with",
+      "related_entries": [
+        "V-57"
+      ],
+      "source_text": "Methylisothiazolinone is also regulated in entry 57. The two entries are mutually exclusive: the use of the mixture of Methylchloroisothiazolinone (and) Methylisothiazolinone is incompatible with the use of Methylisothiazolinone alone in the same product."
+    }
+  ],
   "structuring": {
     "limits": "complete",
     "other_conditions": "not_applicable",
@@ -59,5 +68,17 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M7 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M7 (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "17",
+      "text": "Methylisothiazolinone is also regulated in entry 57. The two entries are mutually exclusive: the use of the mixture of Methylchloroisothiazolinone (and) Methylisothiazolinone is incompatible with the use of Methylisothiazolinone alone in the same product.",
+      "column": "row",
+      "kind": "mutually_exclusive",
+      "related_entries": [
+        "V-57"
+      ],
+      "effect": "applied"
+    }
+  ]
 }

@@ -7,9 +7,8 @@
   "substance": {
     "name": "2,4-Diaminophenoxyethanol, its hydrochloride and its sulphate",
     "inci": [
-      "2",
-      "4-Diaminophenoxyethanol HCl 2",
-      "4-Diaminophenoxyethanol sulfate"
+      "2,4-Diaminophenoxyethanol HCl",
+      "2,4-Diaminophenoxyethanol sulfate"
     ],
     "cas": [
       "70643-19-5",
@@ -123,5 +122,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M4 (sources/eu_amendment_dates.json). ELLE KONTROL: urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M4 (sources/eu_amendment_dates.json)."
 }

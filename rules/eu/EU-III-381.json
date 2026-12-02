@@ -14,6 +14,7 @@
   },
   "scope": {
     "product_types": [
+      "soap",
       "lip_products",
       "eye_products",
       "oral_products",
@@ -89,7 +90,7 @@
       "source_text": "0,89 % (as Al)"
     },
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "soap",
       "max_percent": 4.0,
       "basis": "as_equivalent",
       "equivalent_to": "AI",
@@ -99,7 +100,11 @@
       "source_text": "4 % (As AI)"
     },
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "intersection",
+      "applies_to_all_of": [
+        "rinse_off_products",
+        "hair_products"
+      ],
       "max_percent": 7.14,
       "basis": "as_equivalent",
       "equivalent_to": "Al",
@@ -109,7 +114,11 @@
       "source_text": "7,14 % (as Al)"
     },
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "intersection",
+      "applies_to_all_of": [
+        "leave_on_products",
+        "hair_products"
+      ],
       "max_percent": 0.15,
       "basis": "as_equivalent",
       "equivalent_to": "Al",
@@ -119,7 +128,11 @@
       "source_text": "0,15 % (as Al)"
     },
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "intersection",
+      "applies_to_all_of": [
+        "leave_on_products",
+        "hair_products"
+      ],
       "max_percent": 6.7,
       "basis": "as_equivalent",
       "equivalent_to": "Al",
@@ -171,6 +184,14 @@
   ],
   "requirements": [
     {
+      "type": "excluded_product_types",
+      "product_types": [
+        "inhalation_exposure_products",
+        "sunscreen_products"
+      ],
+      "source_text": "Not to be used in sunscreen products that may lead to exposure of the end user’s lungs by inhalation"
+    },
+    {
       "type": "label_warning",
       "text": "For (r): Keep powder away from children’s nose and mouth",
       "source_text": "For (r): Keep powder away from children’s nose and mouth"
@@ -178,11 +199,11 @@
   ],
   "structuring": {
     "limits": "partial",
-    "other_conditions": "none",
+    "other_conditions": "partial",
     "label_warnings": "complete",
     "unparsed": [
       "g: (n) 3,13 % (As Al) (o) 10,59 % (as Al) (p) 0,86 % (as Al) (q) 3,81 % (as Al) (r) 2,0 % (as Al)",
-      "h: For (q): Not to be used in sunscreen products that may lead to exposure of the end user’s lungs by inhalation",
+      "h: For (q):",
       "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
     ]
   },
@@ -201,5 +222,14 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M54; dipnot (46) (sources/eu_amendment_dates.json). ELLE KONTROL: kategori hem izinli hem haric alt bolumlerde: lip_products, eye_products, nail_products, deodorants_antiperspirants, leave_on_products, face_products, hand_products (elle kontrol); sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M54; dipnot (46) (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f); diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "footnotes": [
+    {
+      "no": "46",
+      "text": "From 1 January 2027 cosmetic products containing these substances and not complying with the restrictions shall not be placed on the Union market. From 1 July 2028 cosmetic products containing these substances and not complying with the restrictions shall not be made available on the Union market.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

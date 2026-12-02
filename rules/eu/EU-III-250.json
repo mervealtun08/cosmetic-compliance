@@ -7,7 +7,8 @@
   "substance": {
     "name": "1-Amino-2-nitro-4-(2’,3’-dihydroxypropyl)amino-5-chlorobenzene + 1,4-bis-(2’,3’-dihydroxypropyl)amino-2-nitro-5-chlorobenzene",
     "inci": [
-      "HC Red No 10 + HC Red No 11"
+      "HC Red No 10 +",
+      "HC Red No 11"
     ],
     "cas": [
       "95576-89-9",
@@ -102,5 +103,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M3 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M3 (sources/eu_amendment_dates.json)."
 }

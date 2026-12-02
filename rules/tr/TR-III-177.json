@@ -18,31 +18,28 @@
   },
   "scope": {
     "product_types": [
-      "unmapped_scope"
+      "all"
     ]
   },
   "raw_columns": {
-    "product_type_body_parts": "Ağız bakım ürünleri Diğer ürünler",
+    "product_type_body_parts": "(a) Ağız bakım ürünleri (b) Diğer ürünler",
     "max_concentration": "(b) % 0,06"
   },
   "limits": [
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "other_products",
       "max_percent": 0.06,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
       "subpart": "b",
-      "product_text": "Ağız bakım ürünleri Diğer ürünler",
+      "product_text": "Diğer ürünler",
       "source_text": "% 0,06"
     }
   ],
   "structuring": {
-    "limits": "partial",
+    "limits": "complete",
     "other_conditions": "not_applicable",
-    "label_warnings": "not_applicable",
-    "unparsed": [
-      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
-    ]
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -54,11 +51,11 @@
     "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
     "location": "Ek III, referans numarası 177",
     "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
-    "verbatim": "177 | 2-Heksiliden siklo pentanon | 2-Hexylidene cyclopentanone | 17373- 89-6 | 241-411- 7 | Ağız bakım ürünleri Diğer ürünler | (b) % 0,06 |  | "
+    "verbatim": "177 | 2-Heksiliden siklo pentanon | 2-Hexylidene cyclopentanone | 17373- 89-6 | 241-411- 7 | (a) Ağız bakım ürünleri (b) Diğer ürünler | (b) % 0,06 |  | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: cok bolumlu kapsam ('diger urunler' dahil): alt bolumler elle yapilandirilacak; sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-177"
 }

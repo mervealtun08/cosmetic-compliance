@@ -5,7 +5,7 @@
   "entry": "192",
   "rule_type": "restriction",
   "substance": {
-    "name": "Trisodyum 1-(1- naftilazo)-2- hidroksinaftalen4′,6,8 -trisülfonat ve aluminyum lake  ; (CI 16255)",
+    "name": "Trisodyum 1-(1-naftilazo)-2-hidroksinaftalen4′,6,8 -trisülfonat ve aluminyum lake  ; (CI 16255)",
     "inci": [
       "Acid Red 18",
       "Acid Red 18 Aluminum Lake"
@@ -20,8 +20,6 @@
     ],
     "components": [
       {
-        "name": "Trisodyum 1-(1- naftilazo)-2- hidroksinaftalen4′,6,8",
-        "inci": "Acid Red 18 Acid Red 18 Aluminum Lake Acid Red 18 Acid Red 18 Aluminum Lake",
         "cas": [
           "2611-82-7",
           "12227-64-4"
@@ -36,8 +34,6 @@
         ]
       },
       {
-        "name": "-trisülfonat ve",
-        "inci": "Acid Red 18 Acid Red 18 Aluminum Lake",
         "cas": [],
         "ec": [
           "220-036-2",
@@ -45,8 +41,6 @@
         ]
       },
       {
-        "name": "aluminyum lake",
-        "inci": "Acid Red 18 Acid Red 18 Aluminum Lake",
         "cas": [],
         "ec": [
           "220-036-2",
@@ -54,8 +48,6 @@
         ]
       },
       {
-        "name": "(CI 16255)",
-        "inci": "Acid Red 18 Acid Red 18 Aluminum Lake",
         "cas": [],
         "ec": [
           "220-036-2",
@@ -101,6 +93,15 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi kosulu var (f).",
-  "eu_counterpart": "EU-III-192"
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-192",
+  "footnotes": [
+    {
+      "no": "17",
+      "text": "Ek II’de bir kısıtlama olmadıkça, bu saç renklendirici bileşenin serbest baz ve tuzlarının kullanımına izin verilir.",
+      "column": "row",
+      "kind": "salts_permitted",
+      "effect": "informative"
+    }
+  ]
 }

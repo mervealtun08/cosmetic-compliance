@@ -57,8 +57,9 @@
   "requirements": [
     {
       "type": "label_warning",
-      "text": "%2’nin üzerindeki konsantrasyonlar için: Amonyak içerir.",
-      "source_text": "%2’nin üzerindeki konsantrasyonlar için: Amonyak içerir."
+      "text": "Amonyak içerir.",
+      "source_text": "%2’nin üzerindeki konsantrasyonlar için: Amonyak içerir.",
+      "above_percent": 2.0
     }
   ],
   "structuring": {
@@ -81,6 +82,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: etiket uyarisi var (i).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-4"
 }

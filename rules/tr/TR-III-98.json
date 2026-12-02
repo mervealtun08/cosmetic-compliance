@@ -5,7 +5,7 @@
   "entry": "98",
   "rule_type": "restriction",
   "substance": {
-    "name": "Benzoik asit, 2- hidroksi",
+    "name": "Benzoik asit, 2-hidroksi",
     "inci": [
       "Salicylic acid"
     ],
@@ -18,7 +18,7 @@
   },
   "scope": {
     "product_types": [
-      "unmapped_scope"
+      "all"
     ],
     "excluded_product_types": [
       "children_under_3_products",
@@ -34,7 +34,11 @@
   },
   "limits": [
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "intersection",
+      "applies_to_all_of": [
+        "rinse_off_products",
+        "hair_products"
+      ],
       "max_percent": 3.0,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
@@ -52,7 +56,34 @@
       "source_text": "%2,0"
     },
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "body_lotion",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "Vücut losyonu, göz farı, rimel, göz kalemi, ruj ve roll-on deodorant",
+      "source_text": "%0,5"
+    },
+    {
+      "applies_to": "lip_products",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "Vücut losyonu, göz farı, rimel, göz kalemi, ruj ve roll-on deodorant",
+      "source_text": "%0,5"
+    },
+    {
+      "applies_to": "eye_products",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "Vücut losyonu, göz farı, rimel, göz kalemi, ruj ve roll-on deodorant",
+      "source_text": "%0,5"
+    },
+    {
+      "applies_to": "deodorants_antiperspirants",
       "max_percent": 0.5,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
@@ -92,14 +123,28 @@
       "source_text": "Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır"
     },
     {
+      "type": "excluded_product_types",
+      "product_types": [
+        "oral_products"
+      ],
+      "subparts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "source_text": "Ağız bakım ürünlerinde kullanılmamalıdır"
+    },
+    {
       "type": "label_warning",
       "subparts": [
         "a",
         "b",
         "c"
       ],
-      "text": "3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır (10)",
-      "source_text": "3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır (10)"
+      "text": "3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır",
+      "source_text": "3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır (10)",
+      "children_under_age": 3.0,
+      "children_relation": "may_be_used_by"
     }
   ],
   "structuring": {
@@ -107,7 +152,7 @@
     "other_conditions": "partial",
     "label_warnings": "complete",
     "unparsed": [
-      "h: (a,b,c) Nihai kullanıcının solunum yolu ile akciğerlerinin maruziyetine neden olabilecek uygulamalarda kullanılmamalıdır. Ağız bakım ürünlerinde kullanılmamalıdır. . . Bu seviyeler her çeşit salisilik asit kullanımı için geçerlidir",
+      "h: (a,b,c) Nihai kullanıcının solunum yolu ile akciğerlerinin maruziyetine neden olabilecek uygulamalarda kullanılmamalıdır. . . . Bu seviyeler her çeşit salisilik asit kullanımı için geçerlidir",
       "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
     ]
   },
@@ -126,6 +171,25 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: kategori hem izinli hem haric alt bolumlerde: body_products, eye_products, lip_products, deodorants_antiperspirants (elle kontrol); cok bolumlu kapsam ('diger urunler' dahil): alt bolumler elle yapilandirilacak; sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
-  "eu_counterpart": "EU-III-98"
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f); diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "eu_counterpart": "EU-III-98",
+  "footnotes": [
+    {
+      "no": "9",
+      "text": "Koruyucu olarak kullanımı için Ek V, 3 üncü satıra bakınız.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "V-3"
+      ],
+      "effect": "informative"
+    },
+    {
+      "no": "10",
+      "text": "Yalnızca 3 yaş altı çocukların kullanabileceği ürünler için",
+      "column": "label_warnings",
+      "kind": "children_products_only",
+      "effect": "applied"
+    }
+  ]
 }

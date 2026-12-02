@@ -5,7 +5,7 @@
   "entry": "1617",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Pinoxaden (ISO); 8-(2,6-diethyl-4-methylphenyl)-7-oxo-1,2,4,5-tetrahydro-7 H-pyrazolo [1,2-d][1,4,5]oxadiazepin-9-yl 2,2-dimethylpropanoate",
+    "name": "Pinoxaden (ISO); 8-(2,6-diethyl-4-methylphenyl)-7-oxo-1,2,4,5-tetrahydro-7H-pyrazolo[1,2-d][1,4,5]oxadiazepin-9-yl 2,2-dimethylpropanoate",
     "inci": null,
     "cas": [
       "243973-20-8"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1617 (PDF s. 130)",
     "introduced_by": "Commission Regulation (EU) 2019/1966 (M36), düzeltme C6 (OJ L 324, 13.12.2019, p. 80)",
-    "verbatim": "1617 | Pinoxaden (ISO); 8-(2,6-diethyl-4-methylphenyl)-7-oxo-1,2,4,5-tetrahydro-7 H-pyrazolo [1,2-d][1,4,5]oxadiazepin-9-yl 2,2-dimethylpropanoate | 243973-20-8 | 635-361-9"
+    "verbatim": "1617 | Pinoxaden (ISO); 8-(2,6-diethyl-4-methylphenyl)-7-oxo-1,2,4,5-tetrahydro-7H-pyrazolo[1,2-d][1,4,5]oxadiazepin-9-yl 2,2-dimethylpropanoate | 243973-20-8 | 635-361-9"
   },
   "status": "draft",
   "verified_by": null,

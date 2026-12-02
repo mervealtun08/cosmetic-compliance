@@ -29,7 +29,6 @@
     ],
     "components": [
       {
-        "name": "Benzalkonyum klorür, bromür ve sakkarinat",
         "inci": "Benzalkonium bromide",
         "cas": [
           "91080-29-4"
@@ -39,7 +38,6 @@
         ]
       },
       {
-        "name": "Benzalkonyum klorür, bromür ve sakkarinat",
         "cas": [
           "63449-41-2"
         ],
@@ -48,7 +46,6 @@
         ]
       },
       {
-        "name": "Benzalkonyum klorür, bromür ve sakkarinat",
         "cas": [
           "68391-01-5"
         ],
@@ -57,7 +54,6 @@
         ]
       },
       {
-        "name": "Benzalkonyum klorür, bromür ve sakkarinat",
         "cas": [
           "68424-85-1"
         ],
@@ -66,7 +62,6 @@
         ]
       },
       {
-        "name": "Benzalkonyum klorür, bromür ve sakkarinat",
         "cas": [
           "85409-22-9"
         ],
@@ -99,7 +94,16 @@
   },
   "limits": [
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "rinse_off_products",
+      "max_percent": 3.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "benzalkonyum klorür",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Durulanan saç (kafa) ürünleri",
+      "source_text": "%3 (benzalkonyum klorür olarak)"
+    },
+    {
+      "applies_to": "hair_products",
       "max_percent": 3.0,
       "basis": "as_equivalent",
       "equivalent_to": "benzalkonyum klorür",
@@ -124,12 +128,11 @@
     }
   ],
   "structuring": {
-    "limits": "partial",
+    "limits": "complete",
     "other_conditions": "partial",
     "label_warnings": "complete",
     "unparsed": [
-      "h: Bitmiş üründe C14 veya daha az uzunlukta alkil zinciri olan benzalkonyum klorür, bromür ve sakkarinat konsantrasyonları % 0,1’i geçmemelidir (benzalkonyum klorür olarak)",
-      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
+      "h: Bitmiş üründe C14 veya daha az uzunlukta alkil zinciri olan benzalkonyum klorür, bromür ve sakkarinat konsantrasyonları % 0,1’i geçmemelidir (benzalkonyum klorür olarak)"
     ]
   },
   "dates": {
@@ -147,6 +150,18 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
-  "eu_counterpart": "EU-III-65"
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "eu_counterpart": "EU-III-65",
+  "footnotes": [
+    {
+      "no": "8",
+      "text": "Koruyucu olarak kullanımı için Ek V, 54 üncü satıra bakınız.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "V-54"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

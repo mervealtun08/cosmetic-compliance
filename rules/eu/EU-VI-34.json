@@ -40,8 +40,26 @@
   ],
   "requirements": [
     {
+      "type": "min_purity",
+      "value": 97.0,
+      "unit": "%",
+      "source_text": "Purity ≥ 97 %"
+    },
+    {
       "type": "no_inhalation_exposure",
       "source_text": "Not to be used in applications that may lead to exposure of the end user’s lungs by inhalation"
+    },
+    {
+      "type": "group_total_max",
+      "text": "dipnot (9)",
+      "value": 10.0,
+      "unit": "%",
+      "related_entries": [
+        "VI-33",
+        "VI-34"
+      ],
+      "basis": "as_is",
+      "source_text": "In case of combined use of Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine and Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine (nano), the sum shall not exceed 10 %."
     }
   ],
   "structuring": {
@@ -49,7 +67,7 @@
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
     "unparsed": [
-      "h: Only nanomaterials having the following characteristics are allowed: — Purity ≥ 97 % — Median particle size D50 (50 % of the number below this diameter): ≥ 50 nm of number size distribution"
+      "h: Only nanomaterials having the following characteristics are allowed: — — Median particle size D50 (50 % of the number below this diameter): ≥ 50 nm of number size distribution"
     ]
   },
   "dates": {
@@ -67,5 +85,18 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M47 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M47 (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "footnotes": [
+    {
+      "no": "9",
+      "text": "In case of combined use of Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine and Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine (nano), the sum shall not exceed 10 %.",
+      "column": "max_concentration",
+      "kind": "combined_use_sum",
+      "related_entries": [
+        "VI-33",
+        "VI-34"
+      ],
+      "effect": "applied"
+    }
+  ]
 }

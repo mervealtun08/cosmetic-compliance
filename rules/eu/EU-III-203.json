@@ -49,20 +49,62 @@
     {
       "applies_to": "hair_dye_products",
       "max_percent": 0.68,
-      "basis": "as_is",
+      "basis": "as_equivalent",
+      "equivalent_to": "free base",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Hair dye substance in non-oxidative hair dye products",
+      "source_text": "0,68 % as free base (1,0 % as dihydrochloride)"
+    },
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 1.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "dihydrochloride",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Hair dye substance in non-oxidative hair dye products",
+      "source_text": "0,68 % as free base (1,0 % as dihydrochloride)"
+    },
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 0.68,
+      "basis": "as_equivalent",
+      "equivalent_to": "free base",
       "concentration_in": "after_mixing_oxidative",
       "subpart": "a",
       "product_text": "Hair dye substance in oxidative hair dye products",
-      "source_text": "After mixing under oxidative conditions the maximum concentration applied to hair or eyelashes must not exceed 0,68 %"
+      "source_text": "After mixing under oxidative conditions the maximum concentration applied to hair or eyelashes must not exceed 0,68 % calculated as free base (1,0 % as dihydrochloride)"
+    },
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 1.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "dihydrochloride",
+      "concentration_in": "after_mixing_oxidative",
+      "subpart": "a",
+      "product_text": "Hair dye substance in oxidative hair dye products",
+      "source_text": "After mixing under oxidative conditions the maximum concentration applied to hair or eyelashes must not exceed 0,68 % calculated as free base (1,0 % as dihydrochloride)"
     },
     {
       "applies_to": "eyelash_dye_products",
       "max_percent": 0.68,
-      "basis": "as_is",
+      "basis": "as_equivalent",
+      "equivalent_to": "free base",
       "concentration_in": "after_mixing_oxidative",
       "subpart": "c",
       "product_text": "Products intended for colouring eyelashes",
-      "source_text": "After mixing under oxidative conditions the maximum concentration applied to hair or eyelashes must not exceed 0,68 %"
+      "source_text": "After mixing under oxidative conditions the maximum concentration applied to hair or eyelashes must not exceed 0,68 % calculated as free base (1,0 % as dihydrochloride)"
+    },
+    {
+      "applies_to": "eyelash_dye_products",
+      "max_percent": 1.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "dihydrochloride",
+      "concentration_in": "after_mixing_oxidative",
+      "subpart": "c",
+      "product_text": "Products intended for colouring eyelashes",
+      "source_text": "After mixing under oxidative conditions the maximum concentration applied to hair or eyelashes must not exceed 0,68 % calculated as free base (1,0 % as dihydrochloride)"
     }
   ],
   "requirements": [
@@ -128,13 +170,9 @@
     }
   ],
   "structuring": {
-    "limits": "none",
-    "other_conditions": "partial",
-    "label_warnings": "complete",
-    "unparsed": [
-      "g: (b) 0,68 % as free base (1,0 % as dihydrochloride)",
-      "h: (a,c) calculated as free base (1,0 % as dihydrochloride)"
-    ]
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2013-07-11",
@@ -151,5 +189,14 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M4 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M4 (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "17",
+      "text": "The free base and salts of this hair colouring ingredient, unless prohibited under Annex II, are permitted for use.",
+      "column": "row",
+      "kind": "salts_permitted",
+      "effect": "informative"
+    }
+  ]
 }

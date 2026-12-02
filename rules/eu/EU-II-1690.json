@@ -5,7 +5,7 @@
   "entry": "1690",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Dimethomorph (ISO); (E,Z)-4-(3-(4-chlorophenyl)-3-(3,4-dimethoxyphenyl)acryloyl) morpholine",
+    "name": "Dimethomorph (ISO); (E,Z)-4-(3-(4-chlorophenyl)-3-(3,4-dimethoxyphenyl)acryloyl)morpholine",
     "inci": null,
     "cas": [
       "110488-70-5"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1690 (PDF s. 134)",
     "introduced_by": "Commission Regulation (EU) 2022/1531 (M46)",
-    "verbatim": "1690 | Dimethomorph (ISO); (E,Z)-4-(3-(4-chlorophenyl)-3-(3,4-dimethoxyphenyl)acryloyl) morpholine | 110488-70-5 | 404-200-2"
+    "verbatim": "1690 | Dimethomorph (ISO); (E,Z)-4-(3-(4-chlorophenyl)-3-(3,4-dimethoxyphenyl)acryloyl)morpholine | 110488-70-5 | 404-200-2"
   },
   "status": "draft",
   "verified_by": null,

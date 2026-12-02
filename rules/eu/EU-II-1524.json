@@ -5,7 +5,7 @@
   "entry": "1524",
   "rule_type": "prohibition",
   "substance": {
-    "name": "(6R-trans)-1-((7-Ammonio-2-carboxylato-8-oxo- 5-thia-1-azabicyclo-[4.2.0]oct-2-en-3-yl)methyl) pyridinium iodide",
+    "name": "(6R-trans)-1-((7-Ammonio-2-carboxylato-8-oxo-5-thia-1-azabicyclo-[4.2.0]oct-2-en-3-yl)methyl)pyridinium iodide",
     "inci": null,
     "cas": [
       "100988-63-4"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1524 (PDF s. 119)",
     "introduced_by": "Commission Regulation (EU) 2019/831 (M32)",
-    "verbatim": "1524 | (6R-trans)-1-((7-Ammonio-2-carboxylato-8-oxo- 5-thia-1-azabicyclo-[4.2.0]oct-2-en-3-yl)methyl) pyridinium iodide | 100988-63-4 | 423-260-0"
+    "verbatim": "1524 | (6R-trans)-1-((7-Ammonio-2-carboxylato-8-oxo-5-thia-1-azabicyclo-[4.2.0]oct-2-en-3-yl)methyl)pyridinium iodide | 100988-63-4 | 423-260-0"
   },
   "status": "draft",
   "verified_by": null,

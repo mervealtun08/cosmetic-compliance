@@ -30,10 +30,11 @@
     {
       "applies_to": "unmapped_scope",
       "max_percent": 1.5,
-      "basis": "as_is",
+      "basis": "as_equivalent",
       "concentration_in": "ready_for_use_preparation",
       "product_text": "Callosity softener/remover",
-      "source_text": "1,5 % ( 4 )"
+      "source_text": "1,5 % ( 4 )",
+      "equivalent_to": "sodium hydroxide"
     }
   ],
   "requirements": [
@@ -41,6 +42,20 @@
       "type": "label_warning",
       "text": "Contains alkali Avoid contact with eyes Keep out of reach of children Read directions for use carefully",
       "source_text": "Contains alkali Avoid contact with eyes Keep out of reach of children Read directions for use carefully"
+    },
+    {
+      "type": "group_total_max",
+      "text": "dipnot (4)",
+      "value": 1.5,
+      "unit": "%",
+      "related_entries": [
+        "III-15a",
+        "III-15b",
+        "III-15d"
+      ],
+      "basis": "as_equivalent",
+      "equivalent_to": "sodium hydroxide",
+      "source_text": "The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g."
     }
   ],
   "structuring": {
@@ -66,5 +81,29 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M13 (sources/eu_amendment_dates.json). ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'Callosity softener/remover'; sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M13 (sources/eu_amendment_dates.json). ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'Callosity softener/remover'; sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f).",
+  "footnotes": [
+    {
+      "no": "4",
+      "text": "The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.",
+      "column": "max_concentration",
+      "kind": "hydroxide_basis",
+      "related_entries": [
+        "III-15a",
+        "III-15b",
+        "III-15d"
+      ],
+      "effect": "applied"
+    },
+    {
+      "no": "21",
+      "text": "For other uses of potassium hydroxide, see Annex III, No 15a.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-15a"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

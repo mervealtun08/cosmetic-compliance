@@ -103,7 +103,7 @@
     "other_conditions": "none",
     "label_warnings": "not_applicable",
     "unparsed": [
-      "h: (e) stabilised with 1 % alpha- tocopherol (applies to raw materials)",
+      "h: (a,b,c,d,e) stabilised with 1 % alpha- tocopherol (applies to raw materials)",
       "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
     ]
   },
@@ -122,5 +122,14 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M54; dipnot (46) (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M54; dipnot (46) (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f); diger kosul var (h).",
+  "footnotes": [
+    {
+      "no": "46",
+      "text": "From 1 January 2027 cosmetic products containing these substances and not complying with the restrictions shall not be placed on the Union market. From 1 July 2028 cosmetic products containing these substances and not complying with the restrictions shall not be made available on the Union market.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

@@ -18,6 +18,7 @@ Rapor:       docs/import-reports/dates.md
 """
 import json
 import re
+from docx_text import cell_text, paragraph_text
 import warnings
 from datetime import date, timedelta
 from pathlib import Path
@@ -287,7 +288,7 @@ def tr_footnotes():
     for el in document.element.body.iterchildren():
         if not el.tag.endswith("}p"):
             continue
-        t = Paragraph(el, document).text.strip()
+        t = paragraph_text(Paragraph(el, document)).strip()
         m = TR_HEAD_RE.match(t)
         if m:
             annex = m.group(1).upper()

@@ -5,7 +5,7 @@
   "entry": "1153",
   "rule_type": "prohibition",
   "substance": {
-    "name": "1,2-Benzenedicarboxylic acid, di-C , branched 7-11 and linear alkyl esters",
+    "name": "1,2-Benzenedicarboxylic acid, di-C7-11, branched and linear alkyl esters",
     "inci": null,
     "cas": [
       "68515-42-4"
@@ -31,7 +31,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1153 (PDF s. 93)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "1153 | 1,2-Benzenedicarboxylic acid, di-C , branched 7-11 and linear alkyl esters | 68515-42-4 | 271-084-6"
+    "verbatim": "1153 | 1,2-Benzenedicarboxylic acid, di-C7-11, branched and linear alkyl esters | 68515-42-4 | 271-084-6"
   },
   "status": "draft",
   "verified_by": null,

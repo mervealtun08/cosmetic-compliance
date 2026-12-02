@@ -5,7 +5,7 @@
   "entry": "1767",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Triphenyl Phosphate ( 13 )",
+    "name": "Triphenyl Phosphate ( 13)",
     "inci": null,
     "cas": [
       "115-86-6"
@@ -29,10 +29,19 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1767 (PDF s. 139)",
     "introduced_by": "Commission Regulation (EU) 2026/909 (M54)",
-    "verbatim": "1767 | Triphenyl Phosphate ( 13 ) | 115-86-6 | 204-112-2"
+    "verbatim": "1767 | Triphenyl Phosphate ( 13) | 115-86-6 | 204-112-2"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M54; dipnot (13) (sources/eu_amendment_dates.json)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M54; dipnot (13) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "13",
+      "text": "From 1 January 2027 cosmetic products containing Triphenyl Phosphate and not complying with the restrictions shall not be placed on the Union market. From 1 July 2028 cosmetic products containing Triphenyl Phosphate and not complying with the restrictions shall not be made available on the Union market.",
+      "column": "name",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

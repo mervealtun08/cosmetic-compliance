@@ -5,7 +5,7 @@
   "entry": "99",
   "rule_type": "permitted_with_conditions",
   "substance": {
-    "name": "Disodyum 5,5'-(2-(1,3-dihidro- 3-okso-2H-indazol-2-iliden)- 1,2-dihidro-3H-indol-3- on)disülfonat",
+    "name": "Disodyum 5,5'-(2-(1,3-dihidro- 3-okso-2H-indazol-2-iliden)-1,2-dihidro-3H-indol-3-on)disülfonat",
     "inci": null,
     "cas": [],
     "ec": [
@@ -48,6 +48,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). ELLE KONTROL: diger kosul var (i).",
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2).",
   "eu_counterpart": "EU-IV-99"
 }

@@ -5,7 +5,7 @@
   "entry": "1679",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Imiprothrin (ISO); reaction mass of: [2,4- dioxo- (2-propyn-1-yl) imidazolidin-3-yl] methyl(1R)- cis-chrysanthemate; [2,4-dioxo-(2-propyn-1-yl) imidazolidin-3-yl] methyl(1R)-trans-chrysanthemate",
+    "name": "Imiprothrin (ISO); reaction mass of: [2,4-dioxo-(2-propyn-1-yl) imidazolidin-3-yl] methyl(1R)-cis-chrysanthemate; [2,4-dioxo-(2-propyn-1-yl) imidazolidin-3-yl] methyl(1R)-trans-chrysanthemate",
     "inci": null,
     "cas": [
       "72963-72-5"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1679 (PDF s. 134)",
     "introduced_by": "Commission Regulation (EU) 2021/1902 (M42)",
-    "verbatim": "1679 | Imiprothrin (ISO); reaction mass of: [2,4- dioxo- (2-propyn-1-yl) imidazolidin-3-yl] methyl(1R)- cis-chrysanthemate; [2,4-dioxo-(2-propyn-1-yl) imidazolidin-3-yl] methyl(1R)-trans-chrysanthemate | 72963-72-5 | 428-790-6"
+    "verbatim": "1679 | Imiprothrin (ISO); reaction mass of: [2,4- dioxo-(2-propyn-1-yl) imidazolidin-3-yl] methyl(1R)-cis-chrysanthemate; [2,4-dioxo-(2-propyn-1-yl) imidazolidin-3-yl] methyl(1R)-trans-chrysanthemate | 72963-72-5 | 428-790-6"
   },
   "status": "draft",
   "verified_by": null,

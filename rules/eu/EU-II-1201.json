@@ -5,7 +5,7 @@
   "entry": "1201",
   "rule_type": "prohibition",
   "substance": {
-    "name": "N-[2-(3-Acetyl-5-nitrothiophen-2-ylazo)-5- diethylaminophenyl]acetamide",
+    "name": "N-[2-(3-Acetyl-5-nitrothiophen-2-ylazo)-5-diethylaminophenyl]acetamide",
     "inci": null,
     "cas": [],
     "ec": [
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1201 (PDF s. 96)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "1201 | N-[2-(3-Acetyl-5-nitrothiophen-2-ylazo)-5- diethylaminophenyl]acetamide |  | 416-860-9"
+    "verbatim": "1201 | N-[2-(3-Acetyl-5-nitrothiophen-2-ylazo)-5-diethylaminophenyl]acetamide |  | 416-860-9"
   },
   "status": "draft",
   "verified_by": null,

@@ -18,7 +18,8 @@
   },
   "scope": {
     "product_types": [
-      "hair_dye_products"
+      "hair_dye_products",
+      "self_tanning_products"
     ]
   },
   "raw_columns": {
@@ -36,7 +37,7 @@
       "source_text": "6,25 %"
     },
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "self_tanning_products",
       "max_percent": 10.0,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
@@ -46,12 +47,9 @@
     }
   ],
   "structuring": {
-    "limits": "partial",
+    "limits": "complete",
     "other_conditions": "not_applicable",
-    "label_warnings": "not_applicable",
-    "unparsed": [
-      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
-    ]
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2021-07-26",
@@ -68,5 +66,14 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M41; dipnot (32) (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M41; dipnot (32) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "32",
+      "text": "From 26 January 2022 hair dye and self-tanning products containing that substance and not complying with the restrictions shall not be placed on the Union market. From 22 April 2022 hair dye and self-tanning products containing that substance and not complying with the restrictions shall not be made available on the Union market.",
+      "column": "product_type_body_parts",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

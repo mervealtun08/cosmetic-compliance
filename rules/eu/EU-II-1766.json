@@ -5,7 +5,7 @@
   "entry": "1766",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Pyraclostrobin (ISO); methyl N-(2-{[1-(4- chlorophenyl)-1H-pyrazol-3-yl]oxymethyl} phenyl) N-methoxy carbamate",
+    "name": "Pyraclostrobin (ISO); methyl N-(2-{[1-(4-chlorophenyl)-1H-pyrazol-3-yl]oxymethyl}phenyl) N-methoxy carbamate",
     "inci": null,
     "cas": [
       "175013-18-0"
@@ -27,7 +27,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1766 (PDF s. 139)",
     "introduced_by": "Commission Regulation (EU) 2026/78 (M53)",
-    "verbatim": "1766 | Pyraclostrobin (ISO); methyl N-(2-{[1-(4- chlorophenyl)-1H-pyrazol-3-yl]oxymethyl} phenyl) N-methoxy carbamate | 175013-18-0 | —"
+    "verbatim": "1766 | Pyraclostrobin (ISO); methyl N-(2-{[1-(4-chlorophenyl)-1H-pyrazol-3-yl]oxymethyl}phenyl) N-methoxy carbamate | 175013-18-0 | —"
   },
   "status": "draft",
   "verified_by": null,

@@ -23,6 +23,12 @@
   },
   "requirements": [
     {
+      "type": "max_secondary_amine_content",
+      "value": 0.5,
+      "unit": "%",
+      "source_text": "Maksimum sekonder amin içeriği: % 0,5"
+    },
+    {
       "type": "no_nitrosating_agents",
       "source_text": "Nitroza edici sistemlerle kullanmayınız"
     },
@@ -31,26 +37,29 @@
       "source_text": "Nitrit içermeyen kaplarda saklayınız"
     },
     {
+      "type": "max_secondary_amine_content",
+      "value": 0.5,
+      "unit": "%",
+      "applies_to_raw_materials": true,
+      "source_text": "Maksimum sekonder amin içeriği:% 0,5 (ham madde için geçerlidir)"
+    },
+    {
       "type": "max_nitrosamine_content",
       "value": 50.0,
       "unit": "μg/kg",
       "source_text": "Maksimum nitrozamin içeriği 50 μg/kg"
     },
     {
-      "type": "max_secondary_amine_content",
-      "value": 0.5,
+      "type": "min_purity",
+      "value": 99.0,
       "unit": "%",
-      "source_text": "Maksimum sekonder amin içeriği:% 0,5 (ham madde için geçerlidir)"
+      "source_text": "Minimum saflık: % 99"
     }
   ],
   "structuring": {
-    "limits": "none",
-    "other_conditions": "partial",
-    "label_warnings": "not_applicable",
-    "unparsed": [
-      "g: Maksimum sekonder amin içeriği: % 0,5",
-      "h: — . – Minimum saflık: % 99 — — —"
-    ]
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -67,6 +76,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); diger kosul var (h).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-61"
 }

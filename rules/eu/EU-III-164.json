@@ -32,6 +32,21 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
+  "requirements": [
+    {
+      "type": "group_total_max",
+      "text": "dipnot (16)",
+      "value": 0.02,
+      "unit": "%",
+      "related_entries": [
+        "III-157",
+        "III-159",
+        "III-164"
+      ],
+      "basis": "as_is",
+      "source_text": "The sum of those substances used in combination should not exceed the limits given as ‘Maximum concentration in ready for use preparation’."
+    }
+  ],
   "structuring": {
     "limits": "complete",
     "other_conditions": "not_applicable",
@@ -52,5 +67,19 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "16",
+      "text": "The sum of those substances used in combination should not exceed the limits given as ‘Maximum concentration in ready for use preparation’.",
+      "column": "row",
+      "kind": "combined_use_sum",
+      "related_entries": [
+        "III-157",
+        "III-159",
+        "III-164"
+      ],
+      "effect": "applied"
+    }
+  ]
 }

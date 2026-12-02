@@ -5,7 +5,7 @@
   "entry": "1592",
   "rule_type": "prohibition",
   "substance": {
-    "name": "2-Methyl-1-(4-methylthiophenyl)-2-morpholino- propan 1-one",
+    "name": "2-Methyl-1-(4-methylthiophenyl)-2-morpholino-propan 1-one",
     "inci": null,
     "cas": [
       "71868-10-5"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1592 (PDF s. 129)",
     "introduced_by": "Commission Regulation (EU) 2019/831 (M32)",
-    "verbatim": "1592 | 2-Methyl-1-(4-methylthiophenyl)-2-morpholino- propan 1-one | 71868-10-5 | 400-600-6"
+    "verbatim": "1592 | 2-Methyl-1-(4-methylthiophenyl)-2-morpholino-propan 1-one | 71868-10-5 | 400-600-6"
   },
   "status": "draft",
   "verified_by": null,

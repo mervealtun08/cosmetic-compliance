@@ -5,9 +5,9 @@
   "entry": "316",
   "rule_type": "restriction",
   "substance": {
-    "name": "1-(3-((4- Aminofenil)amino)pr opil)-3-metil-1H- imidazol-3-ium klorür hidroklorür",
+    "name": "1-(3-((4-Aminofenil)amino)pr opil)-3-metil-1H- imidazol-3-ium klorür hidroklorür",
     "inci": [
-      "Methylimidazoliu mpropyl p-phenylenediamine HCl"
+      "Methylimidazoliumpropyl p-phenylenediamine HCl"
     ],
     "cas": [
       "220158-86-1"
@@ -22,32 +22,30 @@
   "raw_columns": {
     "product_type_body_parts": "Okside edici saç boyalarında kullanılan saç boya maddeleri",
     "other": "Oksidatif koşullar altında karıştırıldığında saça uygulanan maksimum konsantrasyon %2’yi aşmamalıdır (serbest baz olarak hesaplandığında).",
-    "label_warnings": "Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”"
+    "label_warnings": "Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”"
   },
   "limits": [
     {
       "applies_to": "hair_dye_products",
       "max_percent": 2.0,
-      "basis": "as_is",
+      "basis": "as_equivalent",
+      "equivalent_to": "serbest baz",
       "concentration_in": "after_mixing_oxidative",
       "product_text": "Okside edici saç boyalarında kullanılan saç boya maddeleri",
-      "source_text": "Oksidatif koşullar altında karıştırıldığında saça uygulanan maksimum konsantrasyon %2’yi aşmamalıdır"
+      "source_text": "Oksidatif koşullar altında karıştırıldığında saça uygulanan maksimum konsantrasyon %2’yi aşmamalıdır (serbest baz olarak hesaplandığında)"
     }
   ],
   "requirements": [
     {
       "type": "label_warning",
-      "text": "Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”",
-      "source_text": "Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”"
+      "text": "Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”",
+      "source_text": "Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”"
     }
   ],
   "structuring": {
     "limits": "not_applicable",
-    "other_conditions": "partial",
-    "label_warnings": "complete",
-    "unparsed": [
-      "h: (serbest baz olarak hesaplandığında)"
-    ]
+    "other_conditions": "complete",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -59,11 +57,11 @@
     "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
     "location": "Ek III, referans numarası 316",
     "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
-    "verbatim": "316 | 1-(3-((4- Aminofenil)amino)pr opil)-3-metil-1H- imidazol-3-ium klorür hidroklorür | Methylimidazoliu mpropyl p- phenylenediamine HCl | 220158- 86-1 |  | Okside edici saç boyalarında kullanılan saç boya maddeleri |  | Oksidatif koşullar altında karıştırıldığında saça uygulanan maksimum konsantrasyon %2’yi aşmamalıdır (serbest baz olarak hesaplandığında). | Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”"
+    "verbatim": "316 | 1-(3-((4- Aminofenil)amino)pr opil)-3-metil-1H- imidazol-3-ium klorür hidroklorür | Methylimidazoliu mpropyl p- phenylenediamine HCl | 220158- 86-1 |  | Okside edici saç boyalarında kullanılan saç boya maddeleri |  | Oksidatif koşullar altında karıştırıldığında saça uygulanan maksimum konsantrasyon %2’yi aşmamalıdır (serbest baz olarak hesaplandığında). | Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-316"
 }

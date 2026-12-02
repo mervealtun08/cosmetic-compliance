@@ -20,9 +20,6 @@
     "product_types": [
       "rinse_off_products",
       "leave_on_products"
-    ],
-    "excluded_product_types": [
-      "sunscreen_products"
     ]
   },
   "raw_columns": {
@@ -52,22 +49,46 @@
   ],
   "requirements": [
     {
+      "type": "excluded_product_types",
+      "product_types": [
+        "sunscreen_products"
+      ],
+      "subparts": [
+        "a"
+      ],
+      "source_text": "Güneşten koruyucu ürünlerde ve doğal veya yapay UV ışığına maruz kalmak üzere pazarlanan ürünlerde kullanılmamalıdır"
+    },
+    {
       "type": "no_nitrosating_agents",
       "subparts": [
         "a",
         "b"
       ],
       "source_text": "Nitroza edici madde/maddelerle kullanmayınız"
+    },
+    {
+      "type": "nitrite_free_container",
+      "subparts": [
+        "a",
+        "b"
+      ],
+      "source_text": "Nitrit içermeyen kaplarda saklanmalıdır"
+    },
+    {
+      "type": "max_nitrosamine_content",
+      "value": 50.0,
+      "unit": "μg/kg",
+      "subparts": [
+        "a",
+        "b"
+      ],
+      "source_text": "Maksimum nitrözamin içeriği: 50 μg / kg"
     }
   ],
   "structuring": {
     "limits": "complete",
-    "other_conditions": "partial",
-    "label_warnings": "not_applicable",
-    "unparsed": [
-      "h: (a) Güneşten koruyucu ürünlerde ve doğal veya yapay UV ışığına maruz kalmak üzere pazarlanan ürünlerde kullanılmamalıdır",
-      "h: (a,b) - . -Maksimum nitrözamin içeriği: 50 μg / kg -Nitrit içermeyen kaplarda saklanmalıdır"
-    ]
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -84,6 +105,15 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h).",
-  "eu_counterpart": "EU-III-323"
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-323",
+  "footnotes": [
+    {
+      "no": "33",
+      "text": "21 Ağustos 2022 tarihinden itibaren, bu maddeyi içeren ve belirtilen koşullara uygun olmayan ürünler piyasaya arz edilemez. 21 Kasım 2022 tarihinden itibaren bu maddeyi içeren ve belirtilen koşullara uygun olmayan maddeler piyasada bulundurulamaz.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

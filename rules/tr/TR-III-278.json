@@ -5,7 +5,7 @@
   "entry": "278",
   "rule_type": "restriction",
   "substance": {
-    "name": "4-((4-Amino-3- metilfenil)(4- imino-3-metil-2,5- siklohekzadien-1- iliden)metil)-2- metilfenilamin monohidroklorür (CI 42520)",
+    "name": "4-((4-Amino-3-metilfenil)(4-imino-3-metil-2,5-siklohekzadien-1-iliden)metil)-2-metilfenilamin monohidroklorür (CI 42520)",
     "inci": [
       "Basic Violet 2"
     ],
@@ -77,6 +77,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-278"
 }

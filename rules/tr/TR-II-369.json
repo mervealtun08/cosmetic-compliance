@@ -35,5 +35,14 @@
   "verified_by": null,
   "verified_date": null,
   "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
-  "eu_counterpart": "EU-II-369"
+  "eu_counterpart": "EU-II-369",
+  "footnotes": [
+    {
+      "no": "2",
+      "text": "Değiştirilmiş INNM-adı.",
+      "column": "row",
+      "kind": "informative",
+      "effect": "informative"
+    }
+  ]
 }

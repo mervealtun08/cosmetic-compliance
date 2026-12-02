@@ -5,7 +5,7 @@
   "entry": "1614",
   "rule_type": "prohibition",
   "substance": {
-    "name": "2-Benzyl-2-dimethylamino-4 ′- morpholinobutyrophenone",
+    "name": "2-Benzyl-2-dimethylamino-4′-morpholinobutyrophenone",
     "inci": null,
     "cas": [
       "119313-12-1"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1614 (PDF s. 130)",
     "introduced_by": "Commission Regulation (EU) 2019/1966 (M36), düzeltme C6 (OJ L 324, 13.12.2019, p. 80)",
-    "verbatim": "1614 | 2-Benzyl-2-dimethylamino-4 ′- morpholinobutyrophenone | 119313-12-1 | 404-360-3"
+    "verbatim": "1614 | 2-Benzyl-2-dimethylamino-4′- morpholinobutyrophenone | 119313-12-1 | 404-360-3"
   },
   "status": "draft",
   "verified_by": null,

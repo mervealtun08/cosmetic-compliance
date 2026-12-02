@@ -1,0 +1,452 @@
+{
+  "seed": 2026,
+  "quotas": {
+    "EU-II": 10,
+    "TR-II": 10,
+    "EU-III": 15,
+    "TR-III": 15,
+    "EU-IV": 4,
+    "TR-IV": 4,
+    "EU-V": 4,
+    "TR-V": 4,
+    "EU-VI": 4,
+    "TR-VI": 4
+  },
+  "rules": [
+    {
+      "rule_id": "EU-II-1226",
+      "stratum": "EU Ek II",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-II-16",
+      "stratum": "EU Ek II",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-II-347",
+      "stratum": "EU Ek II",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-II-365",
+      "stratum": "EU Ek II",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-II-62",
+      "stratum": "EU Ek II",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-II-1197",
+      "stratum": "EU Ek II",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-II-1420",
+      "stratum": "EU Ek II",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-II-532",
+      "stratum": "EU Ek II",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-II-570",
+      "stratum": "EU Ek II",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-II-45",
+      "stratum": "EU Ek II",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-II-238",
+      "stratum": "TR Ek II",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-II-921",
+      "stratum": "TR Ek II",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-II-522",
+      "stratum": "TR Ek II",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-II-477",
+      "stratum": "TR Ek II",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-II-824",
+      "stratum": "TR Ek II",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-II-909",
+      "stratum": "TR Ek II",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-II-894",
+      "stratum": "TR Ek II",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-II-369",
+      "stratum": "TR Ek II",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-II-862",
+      "stratum": "TR Ek II",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-II-902",
+      "stratum": "TR Ek II",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-III-384",
+      "stratum": "EU Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-III-316",
+      "stratum": "EU Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-III-224",
+      "stratum": "EU Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-III-102",
+      "stratum": "EU Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-III-49",
+      "stratum": "EU Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-III-143",
+      "stratum": "EU Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-III-157",
+      "stratum": "EU Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-III-247",
+      "stratum": "EU Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-III-151a",
+      "stratum": "EU Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-III-320",
+      "stratum": "EU Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-III-107",
+      "stratum": "EU Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-III-86",
+      "stratum": "EU Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-III-34",
+      "stratum": "EU Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-III-82",
+      "stratum": "EU Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-III-259",
+      "stratum": "EU Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-III-209",
+      "stratum": "TR Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-III-296",
+      "stratum": "TR Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-III-228",
+      "stratum": "TR Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-III-273",
+      "stratum": "TR Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-III-277",
+      "stratum": "TR Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-III-286",
+      "stratum": "TR Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-III-347",
+      "stratum": "TR Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-III-73",
+      "stratum": "TR Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-III-141",
+      "stratum": "TR Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-III-27",
+      "stratum": "TR Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-III-147",
+      "stratum": "TR Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-III-368",
+      "stratum": "TR Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-III-359",
+      "stratum": "TR Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-III-247",
+      "stratum": "TR Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-III-245",
+      "stratum": "TR Ek III",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-IV-66",
+      "stratum": "EU Ek IV",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-IV-130",
+      "stratum": "EU Ek IV",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-IV-93",
+      "stratum": "EU Ek IV",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-IV-31",
+      "stratum": "EU Ek IV",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-IV-104",
+      "stratum": "TR Ek IV",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-IV-45",
+      "stratum": "TR Ek IV",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-IV-44",
+      "stratum": "TR Ek IV",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-IV-67",
+      "stratum": "TR Ek IV",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-V-34",
+      "stratum": "EU Ek V",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-V-14",
+      "stratum": "EU Ek V",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-V-32",
+      "stratum": "EU Ek V",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-V-46",
+      "stratum": "EU Ek V",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-V-44",
+      "stratum": "TR Ek V",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-V-39",
+      "stratum": "TR Ek V",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-V-16",
+      "stratum": "TR Ek V",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-V-34",
+      "stratum": "TR Ek V",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-VI-9",
+      "stratum": "EU Ek VI",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-VI-8",
+      "stratum": "EU Ek VI",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-VI-32",
+      "stratum": "EU Ek VI",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-VI-26",
+      "stratum": "EU Ek VI",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-VI-32",
+      "stratum": "TR Ek VI",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-VI-6",
+      "stratum": "TR Ek VI",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-VI-8",
+      "stratum": "TR Ek VI",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-VI-9",
+      "stratum": "TR Ek VI",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-III-50",
+      "stratum": "kısmi yapılandırılmış",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-III-17",
+      "stratum": "kısmi yapılandırılmış",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-III-197",
+      "stratum": "kısmi yapılandırılmış",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-III-375",
+      "stratum": "kısmi yapılandırılmış",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-III-322",
+      "stratum": "kısmi yapılandırılmış",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-III-44",
+      "stratum": "önceden düzeltilmiş (regresyon)",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-III-306",
+      "stratum": "önceden düzeltilmiş (regresyon)",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "TR-III-298",
+      "stratum": "önceden düzeltilmiş (regresyon)",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-V-23",
+      "stratum": "önceden düzeltilmiş (regresyon)",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-V-12a",
+      "stratum": "elle eklenmiş alanlı",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-III-328",
+      "stratum": "elle eklenmiş alanlı",
+      "source_read_difference": true
+    },
+    {
+      "rule_id": "EU-V-56",
+      "stratum": "elle eklenmiş alanlı",
+      "source_read_difference": false
+    },
+    {
+      "rule_id": "EU-IV-49",
+      "stratum": "elle eklenmiş alanlı",
+      "source_read_difference": false
+    }
+  ]
+}

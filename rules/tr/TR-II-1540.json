@@ -29,7 +29,6 @@
     "matching": "manual_review",
     "components": [
       {
-        "name": "Damıtma ve / veya diğer işleme yöntemleri kullanılarak üretilen petrol, kömür, katran ve doğal gaz ve bunların türevleri, a/a cinsinden % 0,005’e",
         "cas": [
           "90640-85-0"
         ],
@@ -38,7 +37,6 @@
         ]
       },
       {
-        "name": "Damıtma ve / veya diğer işleme yöntemleri kullanılarak üretilen petrol, kömür, katran ve doğal gaz ve bunların türevleri, a/a cinsinden % 0,005’e",
         "cas": [
           "92061-93-3"
         ],
@@ -47,7 +45,6 @@
         ]
       },
       {
-        "name": "eşit ve fazla benzo[a]piren içerirse",
         "cas": [
           "90640-84-9"
         ],
@@ -56,7 +53,6 @@
         ]
       },
       {
-        "name": "eşit ve fazla benzo[a]piren içerirse",
         "cas": [
           "61789-28-4"
         ],
@@ -65,7 +61,6 @@
         ]
       },
       {
-        "name": "eşit ve fazla benzo[a]piren içerirse",
         "cas": [
           "70321-79-8"
         ],
@@ -74,7 +69,6 @@
         ]
       },
       {
-        "name": "eşit ve fazla benzo[a]piren içerirse",
         "cas": [
           "122384-77-4"
         ],
@@ -83,7 +77,6 @@
         ]
       },
       {
-        "name": "eşit ve fazla benzo[a]piren içerirse",
         "cas": [
           "70321-80-1"
         ],
@@ -97,6 +90,21 @@
     "product_types": [
       "all"
     ]
+  },
+  "requirements": [
+    {
+      "type": "prohibited_if_content_above",
+      "text": "benzo[a]piren",
+      "value": 0.005,
+      "unit": "%",
+      "inclusive": true,
+      "source_text": "% 0,005’e eşit ve fazla benzo[a]piren"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "label_warnings": "not_applicable",
+    "other_conditions": "complete"
   },
   "dates": {
     "applies_from": "2023-11-08",

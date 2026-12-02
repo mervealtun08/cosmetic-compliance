@@ -5,7 +5,7 @@
   "entry": "10",
   "rule_type": "restriction",
   "substance": {
-    "name": "2-Cyano-3,3-diphenyl acrylic acid, 2- ethylhexyl ester/Octocrylene",
+    "name": "2-Cyano-3,3-diphenyl acrylic acid, 2-ethylhexyl ester/Octocrylene",
     "inci": [
       "Octocrylene"
     ],
@@ -47,10 +47,11 @@
   ],
   "structuring": {
     "limits": "partial",
-    "other_conditions": "not_applicable",
+    "other_conditions": "none",
     "label_warnings": "not_applicable",
     "unparsed": [
-      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
+      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)",
+      "dipnot (7): Benzophenone as an impurity and/or degradation product of Octocrylene shall be kept at trace level."
     ]
   },
   "dates": {
@@ -68,5 +69,21 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M44; dipnot (6) (sources/eu_amendment_dates.json). ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'a) Propellant spray products b) Other products'; sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M44; dipnot (6) (sources/eu_amendment_dates.json). ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'a) Propellant spray products b) Other products'; sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f).",
+  "footnotes": [
+    {
+      "no": "6",
+      "text": "However, cosmetic products containing that substance and complying with the restrictions set out in Regulation (EC) No 1223/2009 as applicable on 27 July 2022 may be placed on the Union market until 28 January 2023 and be made available on the Union market until 28 July 2023.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    },
+    {
+      "no": "7",
+      "text": "Benzophenone as an impurity and/or degradation product of Octocrylene shall be kept at trace level.",
+      "column": "row",
+      "kind": "unrecognized",
+      "effect": "unstructured"
+    }
+  ]
 }

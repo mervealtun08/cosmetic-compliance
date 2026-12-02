@@ -18,6 +18,7 @@
   },
   "scope": {
     "product_types": [
+      "mouthwash",
       "oral_products"
     ]
   },
@@ -36,7 +37,7 @@
       "source_text": "0,05 %"
     },
     {
-      "applies_to": "oral_products",
+      "applies_to": "mouthwash",
       "max_percent": 0.05,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
@@ -65,5 +66,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M53 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M53 (sources/eu_amendment_dates.json)."
 }

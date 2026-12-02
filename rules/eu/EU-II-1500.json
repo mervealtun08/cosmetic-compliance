@@ -5,7 +5,7 @@
   "entry": "1500",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Triammonium 4-[4-[7-(4-carboxylatoanilino)-1- hydroxy-3-sulfonato-2-naphthylazo]-2,5-dimethoxyphenylazo]benzoate",
+    "name": "Triammonium 4-[4-[7-(4-carboxylatoanilino)-1-hydroxy-3-sulfonato-2-naphthylazo]-2,5-dimethoxyphenylazo]benzoate",
     "inci": null,
     "cas": [
       "221354-37-6"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1500 (PDF s. 118)",
     "introduced_by": "Commission Regulation (EU) 2019/831 (M32)",
-    "verbatim": "1500 | Triammonium 4-[4-[7-(4-carboxylatoanilino)-1- hydroxy-3-sulfonato-2-naphthylazo]-2,5-dimethoxyphenylazo]benzoate | 221354-37-6 | 432-270-4"
+    "verbatim": "1500 | Triammonium 4-[4-[7-(4-carboxylatoanilino)-1-hydroxy-3-sulfonato-2-naphthylazo]-2,5-dimethoxyphenylazo]benzoate | 221354-37-6 | 432-270-4"
   },
   "status": "draft",
   "verified_by": null,

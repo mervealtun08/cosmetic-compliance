@@ -32,6 +32,11 @@ class Subparts(unittest.TestCase):
         self.assertEqual(len(out), 1)
         self.assertIn("point (g)", out[0][1])
 
+    def test_subpart_ranges(self):
+        # III-297: "(a) to (e)" / TR "(a) dan (e) ye" tum bentleri kapsar; III-382: "(a) – (e)"
+        for t in ("(a) to (e): X", "(a) dan (e) ye: X", "(a) – (e) X"):
+            self.assertEqual(E.split_subparts(t), [(["a", "b", "c", "d", "e"], "X")], t)
+
     def test_nested_roman_not_split(self):
         out = E.split_subparts("(a) (i) 8 % (ii) 11 % (b) 5 %")
         self.assertEqual(out, [(["a"], "(i) 8 % (ii) 11 %"), (["b"], "5 %")])
@@ -144,6 +149,34 @@ class OtherConditions(unittest.TestCase):
     def test_nested_roman_in_h_left_for_review(self):
         _, st = E.enrich(rule("(a) Hair waving", h="(a) (i) General use ready for use pH 7 to 9,5 (ii) Professional use"))
         self.assertEqual(st["other_conditions"], "none")
+
+
+class SubpartExclusions(unittest.TestCase):
+    def test_tr_iii_44_and_eu_v_58(self):
+        new, st = E.enrich(rule("(a) Saç ürünleri (b) Tırnak ürünleri", "(a) % 2 (b) % 2",
+                                "(a) Aerosol dağıtıcılarda (spreylerde) kullanılmamalıdır. (b) pH < 4", jur="TR",
+                                scope=["hair_products", "nail_products"]))
+        self.assertEqual([(l["subpart"], l["applies_to"], l["max_percent"]) for l in new["limits"]],
+                         [("a", "hair_products", 2.0), ("b", "nail_products", 2.0)])
+        req = {q["type"]: q.get("subparts") for q in new["requirements"]}
+        self.assertEqual(req, {"no_aerosol_spray": ["a"], "ph_max": ["b"]})
+        new, _ = E.enrich(rule("(a) Mouthwashes (b) Other products", "(a) 0,15 % (b) 0,4 %",
+                               "(b) Not to be used in lip products, oral products (other than mouthwashes), and spray products"))
+        q = [x for x in new["requirements"] if x["type"] == "excluded_product_types"][0]
+        self.assertEqual(q["subparts"], ["b"])
+        self.assertIn("lip_products", q["product_types"])
+
+
+class NarrowedExclusion(unittest.TestCase):
+    def test_nappy_area_not_generalised(self):
+        # EU-V-12a: bebek bezi bolgesi kosulu "3 yas alti urunler"e genellestirilmemeli (dogrulama sayfasinda bulundu)
+        new, st = E.enrich(rule(h="Not to be used in leave-on products designed for application on the nappy area "
+                                  "of children under three years of age."))
+        self.assertFalse([q for q in new.get("requirements", []) if q["type"] == "excluded_product_types"])
+        # v0.6: daraltma kaybolmadan yapilandirilir (yalniz durulanmayan urunler, bez bolgesi, 3 yas alti)
+        q = [q for q in new["requirements"] if q["type"] == "not_for_children_under_age"][0]
+        self.assertEqual((q["value"], q["product_types"], q["body_area"]), (3.0, ["leave_on_products"], "nappy_area"))
+        self.assertEqual(st["other_conditions"], "complete")
 
 
 class LabelWarnings(unittest.TestCase):

@@ -5,7 +5,7 @@
   "entry": "23",
   "rule_type": "restriction",
   "substance": {
-    "name": "1-(4-Klorofenil)-3-(3,4- diklorofenil) üre",
+    "name": "1-(4-Klorofenil)-3-(3,4-diklorofenil) üre",
     "inci": [
       "Triclocarban"
     ],
@@ -34,13 +34,28 @@
       "source_text": "% 0,2"
     }
   ],
+  "requirements": [
+    {
+      "type": "max_impurity_content",
+      "text": "3,3',4,4'-Tetrakloroazobenzen",
+      "value": 1.0,
+      "unit": "ppm",
+      "inclusive": false,
+      "source_text": "3,3',4,4'- Tetrakloroazobenzen <1 ppm"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "3,3',4,4'-Tetrakloroazoksibenzen",
+      "value": 1.0,
+      "unit": "ppm",
+      "inclusive": false,
+      "source_text": "3,3',4,4'-Tetrak loroazoksibenzen <1 ppm"
+    }
+  ],
   "structuring": {
     "limits": "complete",
-    "other_conditions": "none",
-    "label_warnings": "not_applicable",
-    "unparsed": [
-      "h: Saflık kriteri: 3,3',4,4'- Tetrakloroazobenzen <1 ppm 3,3',4,4'-Tetrak loroazoksibenzen <1 ppm"
-    ]
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -57,6 +72,18 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2). ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h).",
-  "eu_counterpart": "EU-V-23"
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
+  "eu_counterpart": "EU-V-23",
+  "footnotes": [
+    {
+      "no": "6",
+      "text": "Koruyucu dışındaki kullanım için Ek III, No. 100'e bakınız.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-100"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

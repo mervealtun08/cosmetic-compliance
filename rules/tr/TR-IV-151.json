@@ -5,9 +5,9 @@
   "entry": "151",
   "rule_type": "permitted_with_conditions",
   "substance": {
-    "name": "Fenol, 4,4'-(3H-2,1-benz oksatiyol-3-iliden)bis[2- bromo- 3-metil-6-(1-metil etil)-, S,S- dioksit",
+    "name": "Fenol, 4,4'-(3H-2,1-benz oksatiyol-3-iliden)bis[2-bromo- 3-metil-6-(1-metil etil)-, S,S- dioksit",
     "inci": [
-      "Bromo thymol blue"
+      "Bromothymol blue"
     ],
     "cas": [
       "76-59-5"

@@ -5,7 +5,7 @@
   "entry": "370",
   "rule_type": "prohibition",
   "substance": {
-    "name": "N-(Trichloromethylthio)-4-cyclohexene-1,2- dicarboximide (Captan - ISO)",
+    "name": "N-(Trichloromethylthio)-4-cyclohexene-1,2-dicarboximide (Captan - ISO)",
     "inci": null,
     "cas": [
       "133-06-2"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 370 (PDF s. 49)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "370 | N-(Trichloromethylthio)-4-cyclohexene-1,2- dicarboximide (Captan - ISO) | 133-06-2 | 205-087-0"
+    "verbatim": "370 | N-(Trichloromethylthio)-4-cyclohexene-1,2-dicarboximide (Captan - ISO) | 133-06-2 | 205-087-0"
   },
   "status": "draft",
   "verified_by": null,

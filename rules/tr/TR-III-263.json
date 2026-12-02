@@ -5,7 +5,7 @@
   "entry": "263",
   "rule_type": "restriction",
   "substance": {
-    "name": "Etanol, 2,2’-[[4-[(4- aminofenil)azo]fenil]i mino]bis-",
+    "name": "Etanol, 2,2’-[[4-[(4-aminofenil)azo]fenil]i mino]bis-",
     "inci": [
       "Disperse Black 9"
     ],
@@ -25,13 +25,21 @@
     "product_type_body_parts": "Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri",
     "max_concentration": "% 0,3 (2,2’-[4-(4- aminofenilazo) fenilimino] dietanol ve lignosülfat’ın 1:1 oranında karışımı)"
   },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 0.3,
+      "basis": "as_equivalent",
+      "equivalent_to": "2,2’-[4-(4- aminofenilazo) fenilimino] dietanol ve lignosülfat’ın 1:1 oranında karışımı",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri",
+      "source_text": "% 0,3 (2,2’-[4-(4- aminofenilazo) fenilimino] dietanol ve lignosülfat’ın 1:1 oranında karışımı)"
+    }
+  ],
   "structuring": {
-    "limits": "none",
+    "limits": "complete",
     "other_conditions": "not_applicable",
-    "label_warnings": "not_applicable",
-    "unparsed": [
-      "g: % 0,3 (2,2’-[4-(4- aminofenilazo) fenilimino] dietanol ve lignosülfat’ın 1:1 oranında karışımı)"
-    ]
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -48,6 +56,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-263"
 }

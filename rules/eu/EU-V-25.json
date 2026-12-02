@@ -5,7 +5,7 @@
   "entry": "25",
   "rule_type": "restriction",
   "substance": {
-    "name": "5-Chloro-2- (2,4- dichlorophenoxy) phenol",
+    "name": "5-Chloro-2-(2,4-dichlorophenoxy) phenol",
     "inci": [
       "Triclosan"
     ],
@@ -18,6 +18,7 @@
   },
   "scope": {
     "product_types": [
+      "soap",
       "oral_products",
       "nail_products",
       "deodorants_antiperspirants",
@@ -38,7 +39,55 @@
   },
   "limits": [
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "soap",
+      "max_percent": 0.3,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Toothpastes; Hand soaps; Body soaps/Shower gels; Deodorants (non-spray); Face powders and blemish concealers; Nail products for cleaning the fingernails and toenails before the application of artificial nail systems;",
+      "source_text": "0,3 %"
+    },
+    {
+      "applies_to": "oral_products",
+      "max_percent": 0.3,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Toothpastes; Hand soaps; Body soaps/Shower gels; Deodorants (non-spray); Face powders and blemish concealers; Nail products for cleaning the fingernails and toenails before the application of artificial nail systems;",
+      "source_text": "0,3 %"
+    },
+    {
+      "applies_to": "nail_products",
+      "max_percent": 0.3,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Toothpastes; Hand soaps; Body soaps/Shower gels; Deodorants (non-spray); Face powders and blemish concealers; Nail products for cleaning the fingernails and toenails before the application of artificial nail systems;",
+      "source_text": "0,3 %"
+    },
+    {
+      "applies_to": "deodorants_antiperspirants",
+      "max_percent": 0.3,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Toothpastes; Hand soaps; Body soaps/Shower gels; Deodorants (non-spray); Face powders and blemish concealers; Nail products for cleaning the fingernails and toenails before the application of artificial nail systems;",
+      "source_text": "0,3 %"
+    },
+    {
+      "applies_to": "face_products",
+      "max_percent": 0.3,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Toothpastes; Hand soaps; Body soaps/Shower gels; Deodorants (non-spray); Face powders and blemish concealers; Nail products for cleaning the fingernails and toenails before the application of artificial nail systems;",
+      "source_text": "0,3 %"
+    },
+    {
+      "applies_to": "hand_products",
+      "max_percent": 0.3,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Toothpastes; Hand soaps; Body soaps/Shower gels; Deodorants (non-spray); Face powders and blemish concealers; Nail products for cleaning the fingernails and toenails before the application of artificial nail systems;",
+      "source_text": "0,3 %"
+    },
+    {
+      "applies_to": "body_products",
       "max_percent": 0.3,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
@@ -48,19 +97,27 @@
   ],
   "requirements": [
     {
+      "type": "not_for_children_under_age",
+      "value": 3.0,
+      "unit": "years",
+      "product_types": [
+        "toothpaste"
+      ],
+      "source_text": "Not to be used in toothpaste intended for children under 3 years of age"
+    },
+    {
       "type": "label_warning",
-      "text": "For toothpaste containing Triclosan the following labelling is obligatory: ‘ Not to be used for children under 3 years of age’.",
-      "source_text": "For toothpaste containing Triclosan the following labelling is obligatory: ‘ Not to be used for children under 3 years of age’."
+      "text": "Not to be used for children under 3 years of age",
+      "source_text": "For toothpaste containing Triclosan the following labelling is obligatory: ‘ Not to be used for children under 3 years of age’.",
+      "product_types": [
+        "toothpaste"
+      ]
     }
   ],
   "structuring": {
-    "limits": "partial",
-    "other_conditions": "none",
-    "label_warnings": "complete",
-    "unparsed": [
-      "h: Not to be used in toothpaste intended for children under 3 years of age",
-      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
-    ]
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2024-04-24",
@@ -77,5 +134,14 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M51; dipnot (22) (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M51; dipnot (22) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "22",
+      "text": "Cosmetic products containing that substance that do not comply with the conditions may, provided that they comply with the conditions applicable on 23 April 2024, be placed on the Union market until 31 December 2024 and, if they have already been placed on the market before that date, continue to be made available on the Union market until 31 October 2025.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

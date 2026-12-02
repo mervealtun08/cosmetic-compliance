@@ -5,7 +5,7 @@
   "entry": "254",
   "rule_type": "restriction",
   "substance": {
-    "name": "Disodyum 5-amino-4- hidroksi-3-(fenilazo)naftalen-2,7- disülfonat  ; (CI 17200)",
+    "name": "Disodyum 5-amino-4-hidroksi-3-(fenilazo)naftalen-2,7-disülfonat  ; (CI 17200)",
     "inci": [
       "Acid Red 33"
     ],
@@ -53,6 +53,15 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi kosulu var (f).",
-  "eu_counterpart": "EU-III-254"
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-254",
+  "footnotes": [
+    {
+      "no": "17",
+      "text": "Ek II’de bir kısıtlama olmadıkça, bu saç renklendirici bileşenin serbest baz ve tuzlarının kullanımına izin verilir.",
+      "column": "row",
+      "kind": "salts_permitted",
+      "effect": "informative"
+    }
+  ]
 }

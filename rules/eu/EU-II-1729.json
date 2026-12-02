@@ -5,7 +5,7 @@
   "entry": "1729",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Platinum (nano) [INCI] ( 11 ), Colloidal Platinum (nano) [INCI] [1] ( 11 ) Acetyl tetrapeptide-17 Colloidal Platinum (nano) [INCI] [2] ( 11 ) 12",
+    "name": "Platinum (nano) [INCI] ( 11), Colloidal Platinum (nano) [INCI] [1] ( 11) Acetyl tetrapeptide-17 Colloidal Platinum (nano) [INCI] [2] ( 11)",
     "inci": null,
     "cas": [
       "7440-06-4"
@@ -29,10 +29,19 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1729 (PDF s. 137)",
     "introduced_by": "Commission Regulation (EU) 2024/858 (M50)",
-    "verbatim": "1729 | Platinum (nano) [INCI] ( 11 ), Colloidal Platinum (nano) [INCI] [1] ( 11 ) Acetyl tetrapeptide-17 Colloidal Platinum (nano) [INCI] [2] ( 11 ) 12 | 7440-06-4 [1] — [2] | 231-116-1 [1] — [2]"
+    "verbatim": "1729 | Platinum (nano) [INCI] ( 11), Colloidal Platinum (nano) [INCI] [1] ( 11) Acetyl tetrapeptide-17 Colloidal Platinum (nano) [INCI] [2] ( 11) | 7440-06-4 [1] — [2] | 231-116-1 [1] — [2]"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M50; dipnot (11) (sources/eu_amendment_dates.json)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M50; dipnot (11) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "11",
+      "text": "From 1 February 2025 cosmetic products containing that substance shall not be placed on the Union market. From 1 November 2025 cosmetic products containing that substance shall not be made available on the Union market.",
+      "column": "name",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

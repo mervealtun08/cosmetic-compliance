@@ -7,7 +7,7 @@
   "substance": {
     "name": "Potasyum veya sodyum hidroksit",
     "inci": [
-      "Potassium hydroxide/ sodium hydroxide"
+      "Potassium hydroxide/sodium hydroxide"
     ],
     "cas": [
       "1310-58-3",
@@ -52,11 +52,12 @@
     {
       "applies_to": "nail_products",
       "max_percent": 5.0,
-      "basis": "as_is",
+      "basis": "as_equivalent",
       "concentration_in": "ready_for_use_preparation",
       "subpart": "a",
       "product_text": "Tırnak eti temizleyicisi",
-      "source_text": "% 5 ( 4)"
+      "source_text": "% 5 ( 4)",
+      "equivalent_to": "sodyum hidroksit"
     }
   ],
   "requirements": [
@@ -116,6 +117,23 @@
       ],
       "text": "Çocukların erişebileceği yerlerden uzak tutunuz. Göz ile temasından kaçınınız.",
       "source_text": "Çocukların erişebileceği yerlerden uzak tutunuz. Göz ile temasından kaçınınız."
+    },
+    {
+      "type": "group_total_max",
+      "subparts": [
+        "a"
+      ],
+      "text": "dipnot (4)",
+      "value": 5.0,
+      "unit": "%",
+      "related_entries": [
+        "III-15a",
+        "III-15b",
+        "III-15d"
+      ],
+      "basis": "as_equivalent",
+      "equivalent_to": "sodyum hidroksit",
+      "source_text": "Sodyum, potasyum veya lityum hidroksit miktarı sodyum hidroksit ağırlığı cinsinden ifade edilmiştir. Karışım halinde, toplamları g sütununda verilen sınırı geçmemelidir."
     }
   ],
   "structuring": {
@@ -143,6 +161,30 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
-  "eu_counterpart": "EU-III-15a"
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f); diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "eu_counterpart": "EU-III-15a",
+  "footnotes": [
+    {
+      "no": "4",
+      "text": "Sodyum, potasyum veya lityum hidroksit miktarı sodyum hidroksit ağırlığı cinsinden ifade edilmiştir. Karışım halinde, toplamları g sütununda verilen sınırı geçmemelidir.",
+      "column": "max_concentration",
+      "kind": "hydroxide_basis",
+      "related_entries": [
+        "III-15a",
+        "III-15b",
+        "III-15d"
+      ],
+      "effect": "applied"
+    },
+    {
+      "no": "20",
+      "text": "Potasyum hidroksitin diğer kullanımları için EK III, No 15d’ye bakınız.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-15d"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

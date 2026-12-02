@@ -5,9 +5,9 @@
   "entry": "11",
   "rule_type": "restriction",
   "substance": {
-    "name": "N-{(2 ve 4)-[(2-oksoborn-3- iliden)metil]benzil} akrilamid’in polimeri",
+    "name": "N-{(2 ve 4)-[(2-oksoborn-3-iliden)metil]benzil} akrilamid’in polimeri",
     "inci": [
-      "Polyacrylamidome thyl Benzylidene Camphor"
+      "Polyacrylamidomethyl Benzylidene Camphor"
     ],
     "cas": [
       "113783-61-2"

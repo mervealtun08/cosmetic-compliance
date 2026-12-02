@@ -5,7 +5,7 @@
   "entry": "190",
   "rule_type": "restriction",
   "substance": {
-    "name": "Benzenmetanaminyu m, N-etil-N- [4-[[4- [etil-[(3- sülfofenil)- metil]-amino]- fenil](2- sülfofenil)metilen]- 2,5- siklohekzadien-1- iliden]-3-sülfo, inner tuzları, disodyumtuzuve onun amonyum ve aluminyum tuzları  ; (CI 42090)",
+    "name": "Benzenmetanaminyu m, N-etil-N- [4-[[4-[etil-[(3-sülfofenil)-metil]-amino]-fenil](2-sülfofenil)metilen]-2,5-siklohekzadien-1-iliden]-3-sülfo, inner tuzları, disodyumtuzuve onun amonyum ve aluminyum tuzları  ; (CI 42090)",
     "inci": [
       "Acid Blue 9",
       "Acid Blue 9 Ammonium Salt",
@@ -23,7 +23,6 @@
     ],
     "components": [
       {
-        "name": "Benzenmetanaminyu m, N-etil-N- [4-[[4- [etil-[(3- sülfofenil)-",
         "cas": [
           "3844-45-9"
         ],
@@ -32,7 +31,6 @@
         ]
       },
       {
-        "name": "Benzenmetanaminyu m, N-etil-N- [4-[[4- [etil-[(3- sülfofenil)-",
         "cas": [
           "2650-18-2"
         ],
@@ -41,8 +39,6 @@
         ]
       },
       {
-        "name": "metil]-amino]- fenil](2- sülfofenil)metilen]- 2,5- siklohekzadien- 1- iliden]-3-sülfo, inner tuzları, disodyumtuzuve onun amonyum ve aluminyum tuzları ; (CI 42090)",
-        "inci": "Acid Blue 9 Acid Blue 9 Ammonium salt Acid Blue 9 Aluminum Lake Acid Blue 9 Acid Blue 9 Aluminum Lake",
         "cas": [
           "68921-42-6"
         ],
@@ -89,6 +85,15 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi kosulu var (f).",
-  "eu_counterpart": "EU-III-190"
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-190",
+  "footnotes": [
+    {
+      "no": "17",
+      "text": "Ek II’de bir kısıtlama olmadıkça, bu saç renklendirici bileşenin serbest baz ve tuzlarının kullanımına izin verilir.",
+      "column": "row",
+      "kind": "salts_permitted",
+      "effect": "informative"
+    }
+  ]
 }

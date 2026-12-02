@@ -5,7 +5,7 @@
   "entry": "35",
   "rule_type": "restriction",
   "substance": {
-    "name": "1-Hidroksi-4-metil-6-(2,4,4- trimetil pentil) 2-piridon ve onun monoetanolamin tuzu",
+    "name": "1-Hidroksi-4-metil-6-(2,4,4-trimetil pentil) 2-piridon ve onun monoetanolamin tuzu",
     "inci": [
       "1-Hydroxy-4-methyl-6-(2",
       "4",
@@ -22,20 +22,35 @@
   },
   "scope": {
     "product_types": [
-      "unmapped_scope"
+      "all"
     ]
   },
   "raw_columns": {
     "product_type_body_parts": "Durulanan ürünler Diğer ürünler",
     "max_concentration": "% 1,0 % 0,5"
   },
+  "limits": [
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 1.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Durulanan ürünler",
+      "source_text": "% 1,0"
+    },
+    {
+      "applies_to": "other_products",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Diğer ürünler",
+      "source_text": "% 0,5"
+    }
+  ],
   "structuring": {
-    "limits": "none",
+    "limits": "complete",
     "other_conditions": "not_applicable",
-    "label_warnings": "not_applicable",
-    "unparsed": [
-      "g: % 1,0 % 0,5"
-    ]
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -52,6 +67,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2). ELLE KONTROL: cok bolumlu kapsam ('diger urunler' dahil): alt bolumler elle yapilandirilacak; sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
   "eu_counterpart": "EU-V-35"
 }

@@ -30,6 +30,20 @@ HAIR_DYE_RE = re.compile(
 )
 EYELASH_DYE_RE = re.compile(r"(eyelash dye\w*|colou?ring (?:the )?eyelashes|kirpik\w* boya\w*|hair[- ]and[- ]eyelash|saç ve kirpik)", re.I)
 
+# Ozel urun tipleri (2026-11-25, sozluk v0.4): genel kaliplardan ONCE eslenir ve metinden silinir
+# ("agiz gargarasi" ayrica oral_products sayilmaz). "El sabunu" bilerek hand_products kalir.
+SPECIFIC_PATTERNS = [
+    (re.compile(r"\b(mouthwash\w*|mouth ?rinse\w*|ağız çalkalama\w*(?: su\w*)?|ağız gargara\w*|gargara\w*)", re.I), "mouthwash"),
+    (re.compile(r"\b(anti-?dandruff shampoo\w*|kepek önleyici şampuan\w*|kepeğe karşı şampuan\w*)", re.I), "antidandruff_shampoo"),
+    (re.compile(r"(?<!hand )(?<!el )\b(soaps?|sabun\w*)\b", re.I), "soap"),
+    (re.compile(r"\b(fine fragrance\w*|saf koku\w*)", re.I), "fine_fragrance"),
+    (re.compile(r"\b(eau de toilette|tuvalet su\w*)", re.I), "eau_de_toilette"),
+    (re.compile(r"\b(fragrance cream\w*|koku krem\w*|kokulu krem\w*|parfüm krem\w*|parfümlü krem\w*)", re.I), "fragrance_cream"),
+    (re.compile(r"\b(self[- ]tann\w*|otobronz\w*|kendi kendine bronzlaş\w*)", re.I), "self_tanning_products"),
+    (re.compile(r"\b(body lotions?|vücut losyon\w*)", re.I), "body_lotion"),
+    (re.compile(r"\b(body creams?|vücut krem\w*)", re.I), "body_cream"),  # v0.6 (EU/TR-V-56 (b))
+]
+
 CATEGORY_PATTERNS = [
     (re.compile(r"\b(lips?|lipsticks?|lip salves?|dudak\w*|ruj\w*)\b", re.I), "lip_products"),
     (re.compile(r"\b(eyes?|eyelash\w*|eye shadows?|mascaras?|eyeliners?|göz\w*|kirpik\w*|rimel\w*)\b", re.I), "eye_products"),
@@ -42,7 +56,7 @@ CATEGORY_PATTERNS = [
     (re.compile(r"\b(deodorants?|anti-?perspirants?|deodorant\w*|terlemeyi önleyici\w*|ter önleyici\w*)\b", re.I), "deodorants_antiperspirants"),
     (re.compile(r"\b(face|facial|yüz)\b", re.I), "face_products"),
     # "el" Türkçede "el yapımı" gibi ifadelerde de geçer; yalnızca ürün bağlamında eşleştir
-    (re.compile(r"\b(hands?|el ürün\w*|el sabun\w*|el krem\w*|eller\w*)\b", re.I), "hand_products"),
+    (re.compile(r"\b(hands?|el ürün\w*|el sabun\w*|el krem\w*|el yıkama\w*|eller\w*)\b", re.I), "hand_products"),
     (re.compile(r"\b(foot|feet|ayak(?! tırnak)\w*)\b", re.I), "foot_products"),
     (re.compile(r"\b(body|vücut\w*)\b", re.I), "body_products"),
     (re.compile(r"\b(hair|saç\w*)\b", re.I), "hair_products"),
@@ -110,6 +124,11 @@ def _categories(text: str) -> list[str]:
             found.append("eyelash_dye_products")
         # Kirpik boyası ifadesini sil ki ayrıca "göz ürünü" sayılmasın
         rest = EYELASH_DYE_RE.sub(" ", rest)
+    for rx, tag in SPECIFIC_PATTERNS:
+        if rx.search(rest):
+            if tag not in found:
+                found.append(tag)
+            rest = rx.sub(" ", rest)
     for rx, tag in CATEGORY_PATTERNS:
         if rx.search(rest) and tag not in found:
             found.append(tag)
@@ -209,6 +228,30 @@ def _parse_annex_ii(name: str) -> tuple[dict, list[str]]:
     return {"product_types": ["all"]}, []
 
 
+def _excl_parts_for_all_subparts(product_col: str, excl_parts: list[str]) -> list[str]:
+    """Urun tipi sutunu alt bentliyse yalniz etiketsiz bas kisimdaki dislamalari tutar."""
+    from subparts import split_subparts
+    segs = split_subparts(product_col)
+    if not any(labels for labels, _ in segs):
+        return excl_parts
+    _, head_parts = _split(" ".join(seg for labels, seg in segs if not labels))
+    return head_parts
+
+
+def _segments_for_all_subparts(product_col: str, other_col: str) -> str:
+    """
+    Diger kosullar sutunundan yalniz TUM urun alt bentlerine uygulanan parcalari dondurur.
+    Ornek (III-44): f "(a) Sac urunleri (b) Tirnak urunleri", h "(a) Aerosol ... kullanilmamalidir (b) pH < 4"
+    -> aerosol yasagi yalniz (a) icin; genel kapsamdan sprey dislanmaz (alt bent kosulu requirements'ta tutulur).
+    """
+    from subparts import split_subparts  # gec import: enrich_conditions -> scope_parser dongusunu onler
+    f_labels = {lab for labels, _ in split_subparts(product_col) for lab in labels}
+    if not f_labels or not other_col:
+        return other_col
+    kept = [seg for labels, seg in split_subparts(other_col) if not labels or f_labels <= set(labels)]
+    return " ".join(kept)
+
+
 def parse_scope(product_col: str, other_col: str = "", is_annex_ii: bool = False) -> tuple[dict, list[str]]:
     """
     product_col (Ek III/V/VI'da f, Ek IV'te g, Ek II'de madde adı) ve other_col (h/i)
@@ -224,7 +267,10 @@ def parse_scope(product_col: str, other_col: str = "", is_annex_ii: bool = False
     if not p_clean and not o_clean:
         return {"product_types": ["all"]}, flags
 
+    o_clean = _segments_for_all_subparts(p_clean, o_clean)
     p_residue, p_excl_parts = _split(p_clean)
+    # Urun tipi sutununda alt bende ozgu dislama ("(b) Other products except body lotion") genel kapsama yazilmaz
+    p_excl_parts = _excl_parts_for_all_subparts(p_clean, p_excl_parts)
     _, o_excl_parts = _split(o_clean)
 
     included = _categories(p_residue)
@@ -252,10 +298,14 @@ def parse_scope(product_col: str, other_col: str = "", is_annex_ii: bool = False
     if not p_clean or has_all:
         scope["product_types"] = ["all"]
     elif has_other and included:
-        scope["product_types"] = ["unmapped_scope"]
-        flags.append("cok bolumlu kapsam ('diger urunler' dahil): alt bolumler elle yapilandirilacak")
+        # "(a) X (b) Diger urunler": bentler birlikte tum urunleri kapsar; bende ozgu sinirlar limits'te
+        scope["product_types"] = ["all"]
     elif included:
         scope["product_types"] = included
+    elif re.fullmatch(r"\s*(?:rust inhibitor|anti-?corrosive agent|korozyon önleyici|pas önleyici|pas giderici)\s*",
+                      p_residue, re.I):
+        # Urun tipi degil kullanim amaci (EU-III-17 "Rust inhibitor"): tum urunler; amac requirements'ta
+        scope["product_types"] = ["all"]
     elif excluded and _is_only_filler(p_residue):
         # Ürün tipi sütunu yalnızca dışlama içeriyor: "Not to be used in eye products"
         scope["product_types"] = ["all"]

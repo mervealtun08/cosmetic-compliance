@@ -5,7 +5,7 @@
   "entry": "100",
   "rule_type": "restriction",
   "substance": {
-    "name": "1-(4-Klorofenil)- 3-(3,4-diklorofenil)üre",
+    "name": "1-(4-Klorofenil)-3-(3,4-diklorofenil)üre",
     "inci": [
       "Triclocarban"
     ],
@@ -38,6 +38,20 @@
   ],
   "requirements": [
     {
+      "type": "max_impurity_content",
+      "text": "3,3',4,4'-Tetrakloroazobenzen",
+      "value": 1.0,
+      "unit": "ppm",
+      "source_text": "3,3',4,4'- Tetrakloroazobenzen ≤ 1 ppm"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "3,3',4,4'-Tetrakloroazoksi benzen",
+      "value": 1.0,
+      "unit": "ppm",
+      "source_text": "3,3',4,4'- Tetrakloroazoksi benzen ≤ 1 ppm"
+    },
+    {
       "type": "purpose_not_preservative",
       "source_text": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır"
     },
@@ -48,11 +62,8 @@
   ],
   "structuring": {
     "limits": "complete",
-    "other_conditions": "partial",
-    "label_warnings": "not_applicable",
-    "unparsed": [
-      "h: Saflık Kriterleri: 3,3',4,4'- Tetrakloroazobenzen ≤ 1 ppm 3,3',4,4'- Tetrakloroazoksi benzen ≤ 1 ppm"
-    ]
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -69,6 +80,18 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h).",
-  "eu_counterpart": "EU-III-100"
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-100",
+  "footnotes": [
+    {
+      "no": "12",
+      "text": "Koruyucu olarak kullanımı için Ek V, 23 üncü satıra bakınız.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "V-23"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

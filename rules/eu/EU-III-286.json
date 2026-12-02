@@ -54,7 +54,87 @@
     "max_concentration": "(a) 2,5 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride (b) 1,0 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride (c) 0,5 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride",
     "other": "For purposes other than inhibiting the development of micro-organisms in the product. The purpose has to be apparent from the presentation of the product."
   },
+  "limits": [
+    {
+      "applies_to": "intersection",
+      "applies_to_all_of": [
+        "rinse_off_products",
+        "hair_products"
+      ],
+      "max_percent": 2.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Rinse-off hair products",
+      "source_text": "2,5 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride"
+    },
+    {
+      "applies_to": "intersection",
+      "applies_to_all_of": [
+        "leave_on_products",
+        "hair_products"
+      ],
+      "max_percent": 1.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Leave-on hair products",
+      "source_text": "1,0 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride"
+    },
+    {
+      "applies_to": "intersection",
+      "applies_to_all_of": [
+        "leave_on_products",
+        "face_products"
+      ],
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "Leave-on face products",
+      "source_text": "0,5 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride"
+    }
+  ],
   "requirements": [
+    {
+      "type": "group_total_max",
+      "subparts": [
+        "a"
+      ],
+      "text": "cetrimonium chloride and steartrimonium chloride",
+      "value": 2.5,
+      "unit": "%",
+      "source_text": "2,5 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride",
+      "related_entries": [
+        "III-286"
+      ]
+    },
+    {
+      "type": "group_total_max",
+      "subparts": [
+        "b"
+      ],
+      "text": "cetrimonium chloride and steartrimonium chloride",
+      "value": 1.0,
+      "unit": "%",
+      "source_text": "1,0 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride",
+      "related_entries": [
+        "III-286"
+      ]
+    },
+    {
+      "type": "group_total_max",
+      "subparts": [
+        "c"
+      ],
+      "text": "cetrimonium chloride and steartrimonium chloride",
+      "value": 0.5,
+      "unit": "%",
+      "source_text": "0,5 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride",
+      "related_entries": [
+        "III-286"
+      ]
+    },
     {
       "type": "purpose_not_preservative",
       "source_text": "For purposes other than inhibiting the development of micro-organisms in the product"
@@ -65,14 +145,9 @@
     }
   ],
   "structuring": {
-    "limits": "none",
+    "limits": "complete",
     "other_conditions": "complete",
-    "label_warnings": "not_applicable",
-    "unparsed": [
-      "g: (a) 2,5 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride",
-      "g: (b) 1,0 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride",
-      "g: (c) 0,5 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride"
-    ]
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2014-08-29",
@@ -89,5 +164,17 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M6 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M6 (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "19",
+      "text": "For use as a preservative, see Annex V, entry No 44.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "V-44"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

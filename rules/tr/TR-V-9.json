@@ -141,5 +141,17 @@
   "verified_by": null,
   "verified_date": null,
   "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
-  "eu_counterpart": "EU-V-9"
+  "eu_counterpart": "EU-V-9",
+  "footnotes": [
+    {
+      "no": "5",
+      "text": "Koruyucu dışındaki kullanım için Ek III, No. 99'a bakınız.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-99"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

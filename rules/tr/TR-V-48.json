@@ -40,18 +40,23 @@
   ],
   "requirements": [
     {
+      "type": "excluded_product_types",
+      "product_types": [
+        "inhalation_exposure_products"
+      ],
+      "source_text": "Aerosollerde (spreylerde) kullanılmamalıdır"
+    },
+    {
       "type": "label_warning",
-      "text": "Glutaral ( 9) içerir.",
-      "source_text": "Glutaral ( 9) içerir."
+      "text": "Glutaral içerir.",
+      "source_text": "Glutaral ( 9) içerir.",
+      "above_percent": 0.05
     }
   ],
   "structuring": {
     "limits": "complete",
-    "other_conditions": "none",
-    "label_warnings": "complete",
-    "unparsed": [
-      "h: Aerosollerde (spreylerde) kullanılmamalıdır"
-    ]
+    "other_conditions": "complete",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -68,6 +73,15 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2). ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h); etiket uyarisi var (i).",
-  "eu_counterpart": "EU-V-48"
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
+  "eu_counterpart": "EU-V-48",
+  "footnotes": [
+    {
+      "no": "9",
+      "text": "Yalnızca konsantrasyonu % 0,05'i aşarsa.",
+      "column": "label_warnings",
+      "kind": "label_threshold",
+      "effect": "applied"
+    }
+  ]
 }

@@ -30,7 +30,7 @@
   },
   "limits": [
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "fine_fragrance",
       "max_percent": 1.0,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
@@ -39,7 +39,7 @@
       "source_text": "1,0 % in fine fragrance"
     },
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "eau_de_toilette",
       "max_percent": 0.4,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
@@ -58,12 +58,9 @@
     }
   ],
   "structuring": {
-    "limits": "partial",
+    "limits": "complete",
     "other_conditions": "not_applicable",
-    "label_warnings": "not_applicable",
-    "unparsed": [
-      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
-    ]
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2013-07-11",
@@ -80,5 +77,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta."
 }

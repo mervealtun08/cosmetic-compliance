@@ -86,6 +86,18 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2). ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f).",
-  "eu_counterpart": "EU-V-32"
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
+  "eu_counterpart": "EU-V-32",
+  "footnotes": [
+    {
+      "no": "20",
+      "text": "Koruyucu dışındaki kullanım için Ek III, No. 310'a bakınız.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-310"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

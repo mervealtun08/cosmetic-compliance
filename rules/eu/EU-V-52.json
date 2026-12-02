@@ -46,7 +46,16 @@
       "type": "not_for_children_under_age",
       "value": 3.0,
       "unit": "years",
-      "source_text": "Not to be used in products for children under 3 years of age"
+      "source_text": "Not to be used in products for children under 3 years of age, in oral products and in eye and lip products"
+    },
+    {
+      "type": "excluded_product_types",
+      "product_types": [
+        "oral_products",
+        "eye_products",
+        "lip_products"
+      ],
+      "source_text": "Not to be used in products for children under 3 years of age, in oral products and in eye and lip products"
     }
   ],
   "structuring": {
@@ -54,7 +63,7 @@
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
     "unparsed": [
-      "h: 20 % AgCl (w/w) on TiO 2 . , in oral products and in eye and lip products"
+      "h: 20 % AgCl (w/w) on TiO 2"
     ]
   },
   "dates": {
@@ -72,5 +81,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed)."
 }

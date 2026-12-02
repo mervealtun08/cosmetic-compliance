@@ -103,7 +103,7 @@ Bu tarihler sütun metninin içinde (ör. 'As from 3 September 2017: 0,5 %'); da
 
 TR'de applies_from içe aktarıcıda üretilir (asıl metin 2023-11-08; RG 32480 satırları 2024-03-05, RG 05.03.2024/32480 Madde 6: 'yayımı tarihinde yürürlüğe girer'). Burada yalnız satıra bağlı dipnotlardaki piyasaya arz / piyasada bulundurma tarihleri doldurulur.
 
-- Satır dipnotunda geçiş tarihi olan TR kuralı: 64
+- Satır dipnotunda geçiş tarihi olan TR kuralı: 66
 
 | Ek | Dipnot | Tarihler | Kural sayısı |
 |---|---|---|---|
@@ -113,6 +113,7 @@ TR'de applies_from içe aktarıcıda üretilir (asıl metin 2023-11-08; RG 32480
 | III | (37) | arz 2026-07-31, bulundurma 2028-07-31 | 2 |
 | III | (38) | arz 2026-07-31, bulundurma 2028-07-31 | 13 |
 | III | (40) | arz 2026-07-31, bulundurma 2028-07-31 | 45 |
+| VI | (6) | arz 2023-01-28, bulundurma 2023-07-28 | 2 |
 | VI | (8) | arz 2025-01-01, bulundurma 2025-07-01 | 1 |
 
 ## Çakışmalar (dosyadaki değer korunmuştur)

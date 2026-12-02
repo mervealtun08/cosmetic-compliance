@@ -35,7 +35,8 @@
       "type": "max_peroxide_value",
       "value": 10.0,
       "unit": "mmol/L",
-      "source_text": "The peroxide value shall be less than 10 mmoles/L"
+      "source_text": "The peroxide value shall be less than 10 mmoles/L",
+      "applies_to_raw_materials": true
     }
   ],
   "structuring": {
@@ -58,5 +59,21 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M49; dipnot (38) (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M49; dipnot (38) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "15",
+      "text": "This limit applies to the substance and not to the finished cosmetic product.",
+      "column": "other",
+      "kind": "substance_not_product",
+      "effect": "applied"
+    },
+    {
+      "no": "38",
+      "text": "Cosmetic products containing that substance that do not comply with the restrictions may, provided that they comply with the restrictions applicable on 15 August 2023, be placed on the Union market until 31 July 2026 and made available on the Union market until 31 July 2028.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

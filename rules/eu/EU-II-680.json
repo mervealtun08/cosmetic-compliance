@@ -5,7 +5,7 @@
   "entry": "680",
   "rule_type": "prohibition",
   "substance": {
-    "name": "2-Ethylhexyl[[[3,5-bis(1,1-dimethylethyl)-4- hydroxyphenyl]-methyl]thio]acetate",
+    "name": "2-Ethylhexyl[[[3,5-bis(1,1-dimethylethyl)-4-hydroxyphenyl]-methyl]thio]acetate",
     "inci": null,
     "cas": [
       "80387-97-9"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 680 (PDF s. 67)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "680 | 2-Ethylhexyl[[[3,5-bis(1,1-dimethylethyl)-4- hydroxyphenyl]-methyl]thio]acetate | 80387-97-9 | 279-452-8"
+    "verbatim": "680 | 2-Ethylhexyl[[[3,5-bis(1,1-dimethylethyl)-4-hydroxyphenyl]-methyl]thio]acetate | 80387-97-9 | 279-452-8"
   },
   "status": "draft",
   "verified_by": null,

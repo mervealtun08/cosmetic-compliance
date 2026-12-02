@@ -5,7 +5,7 @@
   "entry": "1409",
   "rule_type": "prohibition",
   "substance": {
-    "name": "(4-Ethoxyphenyl)(3-(4-fluoro-3-phenoxyphenyl) propyl)dimethylsilane",
+    "name": "(4-Ethoxyphenyl)(3-(4-fluoro-3-phenoxyphenyl)propyl)dimethylsilane",
     "inci": null,
     "cas": [
       "105024-66-6"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1409 (PDF s. 111)",
     "introduced_by": "Commission Regulation (EU) 2019/831 (M32)",
-    "verbatim": "1409 | (4-Ethoxyphenyl)(3-(4-fluoro-3-phenoxyphenyl) propyl)dimethylsilane | 105024-66-6 | 405-020-7"
+    "verbatim": "1409 | (4-Ethoxyphenyl)(3-(4-fluoro-3-phenoxyphenyl)propyl)dimethylsilane | 105024-66-6 | 405-020-7"
   },
   "status": "draft",
   "verified_by": null,

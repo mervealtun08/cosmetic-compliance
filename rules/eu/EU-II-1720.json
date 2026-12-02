@@ -5,7 +5,7 @@
   "entry": "1720",
   "rule_type": "prohibition",
   "substance": {
-    "name": "N-carboxymethyliminobis(ethylenenitrilo)tetra (acetic acid); Pentetic Acid (INCI)",
+    "name": "N-carboxymethyliminobis(ethylenenitrilo)tetra(acetic acid); Pentetic Acid (INCI)",
     "inci": null,
     "cas": [
       "67-43-6"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1720 (PDF s. 136)",
     "introduced_by": "Commission Regulation (EU) 2023/1490 (M48)",
-    "verbatim": "1720 | N-carboxymethyliminobis(ethylenenitrilo)tetra (acetic acid); Pentetic Acid (INCI) | 67-43-6 | 200-652-8"
+    "verbatim": "1720 | N-carboxymethyliminobis(ethylenenitrilo)tetra(acetic acid); Pentetic Acid (INCI) | 67-43-6 | 200-652-8"
   },
   "status": "draft",
   "verified_by": null,

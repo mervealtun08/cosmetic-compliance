@@ -27,13 +27,38 @@
     "product_type_body_parts": "Stabilizer for hydrogen peroxidein rinse-off hair products Stabilizer for hydrogen peroxide in leave-on hair products",
     "max_concentration": "(0,3 % as base) (0,03 % as base)"
   },
+  "limits": [
+    {
+      "applies_to": "intersection",
+      "applies_to_all_of": [
+        "rinse_off_products",
+        "hair_products"
+      ],
+      "max_percent": 0.3,
+      "basis": "as_equivalent",
+      "equivalent_to": "base",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Stabilizer for hydrogen peroxidein rinse-off hair products",
+      "source_text": "(0,3 % as base)"
+    },
+    {
+      "applies_to": "intersection",
+      "applies_to_all_of": [
+        "leave_on_products",
+        "hair_products"
+      ],
+      "max_percent": 0.03,
+      "basis": "as_equivalent",
+      "equivalent_to": "base",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Stabilizer for hydrogen peroxide in leave-on hair products",
+      "source_text": "(0,03 % as base)"
+    }
+  ],
   "structuring": {
-    "limits": "none",
+    "limits": "complete",
     "other_conditions": "not_applicable",
-    "label_warnings": "not_applicable",
-    "unparsed": [
-      "g: (0,3 % as base) (0,03 % as base)"
-    ]
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2019-06-11",
@@ -50,5 +75,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M36; maddeye özgü hüküm (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M36; maddeye özgü hüküm (sources/eu_amendment_dates.json)."
 }

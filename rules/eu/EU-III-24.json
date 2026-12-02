@@ -5,7 +5,7 @@
   "entry": "24",
   "rule_type": "restriction",
   "substance": {
-    "name": "Water-soluble zinc salts with the exception of zinc 4- hydroxy-benzene sulphonate (entry 25 of Annex III)",
+    "name": "Water-soluble zinc salts with the exception of zinc 4-hydroxy-benzene sulphonate (entry 25 of Annex III)",
     "inci": [
       "Zinc Acetate",
       "Zinc Chloride",
@@ -83,7 +83,7 @@
   },
   "scope": {
     "product_types": [
-      "unmapped_scope"
+      "all"
     ]
   },
   "raw_columns": {
@@ -112,7 +112,7 @@
       "source_text": "0,72 % (as zinc)"
     },
     {
-      "applies_to": "oral_products",
+      "applies_to": "mouthwash",
       "max_percent": 0.1,
       "basis": "as_equivalent",
       "equivalent_to": "zinc",
@@ -152,5 +152,14 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M54; dipnot (46) (sources/eu_amendment_dates.json). ELLE KONTROL: cok bolumlu kapsam ('diger urunler' dahil): alt bolumler elle yapilandirilacak; sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M54; dipnot (46) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "46",
+      "text": "From 1 January 2027 cosmetic products containing these substances and not complying with the restrictions shall not be placed on the Union market. From 1 July 2028 cosmetic products containing these substances and not complying with the restrictions shall not be made available on the Union market.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

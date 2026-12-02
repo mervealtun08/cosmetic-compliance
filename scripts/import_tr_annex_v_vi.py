@@ -14,6 +14,7 @@ Calistirma (proje klasorundeyken):  py scripts/import_tr_annex_v_vi.py
 """
 import json
 import re
+from docx_text import cell_text, paragraph_text
 import sys
 from pathlib import Path
 
@@ -59,7 +60,7 @@ def row_cells(row):
         if c._tc is prev:
             continue
         prev = c._tc
-        out.append(clean(c.text))
+        out.append(clean(cell_text(c)))
     return out
 
 

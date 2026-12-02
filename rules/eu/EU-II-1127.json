@@ -5,7 +5,7 @@
   "entry": "1127",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Mineral wool, with the exception of those specified elsewhere in this Annex; [Man-made vitreous (silicate)fibres with random orientation with alkaline oxide and alkali earth oxide (Na O 2 + K O + CaO + MgO + BaO) content greater 2 than 18 % by weight]",
+    "name": "Mineral wool, with the exception of those specified elsewhere in this Annex; [Man-made vitreous (silicate)fibres with random orientation with alkaline oxide and alkali earth oxide (Na2O + K2O + CaO + MgO + BaO) content greater than 18 % by weight]",
     "inci": null,
     "cas": [],
     "ec": [],
@@ -27,7 +27,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1127 (PDF s. 91)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "1127 | Mineral wool, with the exception of those specified elsewhere in this Annex; [Man-made vitreous (silicate)fibres with random orientation with alkaline oxide and alkali earth oxide (Na O 2 + K O + CaO + MgO + BaO) content greater 2 than 18 % by weight] |  | "
+    "verbatim": "1127 | Mineral wool, with the exception of those specified elsewhere in this Annex; [Man-made vitreous (silicate)fibres with random orientation with alkaline oxide and alkali earth oxide (Na2O + K2O + CaO + MgO + BaO) content greater than 18 % by weight] |  | "
   },
   "status": "draft",
   "verified_by": null,

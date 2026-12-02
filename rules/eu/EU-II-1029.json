@@ -5,7 +5,7 @@
   "entry": "1029",
   "rule_type": "prohibition",
   "substance": {
-    "name": "UVCB condensation product of: tetrakis- hydroxymethylphosphonium chloride, urea and distilled hydrogenated C tallow alkylamine 16-18",
+    "name": "UVCB condensation product of: tetrakis-hydroxymethylphosphonium chloride, urea and distilled hydrogenated C16-18 tallow alkylamine",
     "inci": null,
     "cas": [
       "166242-53-1"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1029 (PDF s. 87)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "1029 | UVCB condensation product of: tetrakis- hydroxymethylphosphonium chloride, urea and distilled hydrogenated C tallow alkylamine 16-18 | 166242-53-1 | 422-720-8"
+    "verbatim": "1029 | UVCB condensation product of: tetrakis-hydroxymethylphosphonium chloride, urea and distilled hydrogenated C16-18 tallow alkylamine | 166242-53-1 | 422-720-8"
   },
   "status": "draft",
   "verified_by": null,

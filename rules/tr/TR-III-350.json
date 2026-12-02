@@ -51,7 +51,7 @@
     ]
   },
   "raw_columns": {
-    "other": "Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Citrus Aurantium Flower Oil’ olarak belirtilmiş olmalıdır."
+    "other": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Citrus Aurantium Flower Oil’ olarak belirtilmiş olmalıdır."
   },
   "requirements": [
     {
@@ -59,7 +59,7 @@
       "declared_as": "Citrus Aurantium Flower Oil",
       "leave_on_above_percent": 0.001,
       "rinse_off_above_percent": 0.01,
-      "source_text": "Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Citrus Aurantium Flower Oil’ olarak belirtilmiş olmalıdır."
+      "source_text": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Citrus Aurantium Flower Oil’ olarak belirtilmiş olmalıdır."
     }
   ],
   "structuring": {
@@ -77,11 +77,20 @@
     "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
     "location": "Ek III, referans numarası 350",
     "introduced_by": "RG 05.03.2024/32480 (Ek satır)",
-    "verbatim": "350 (Ek satır:RG-5/3/2024-32480) | Citrus aurantium amara ve dulcis çiçek yağı (40) | Citrus Aurantium Amara Flower Oil Citrus Aurantium Dulcis Flower Oil | 72968-50-4 8028-48-6/ 8016-38-4 | 277-143-2 232-433-8/ - |  |  | Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Citrus Aurantium Flower Oil’ olarak belirtilmiş olmalıdır. | "
+    "verbatim": "350 (Ek satır:RG-5/3/2024-32480) | Citrus aurantium amara ve dulcis çiçek yağı (40) | Citrus Aurantium Amara Flower Oil Citrus Aurantium Dulcis Flower Oil | 72968-50-4 8028-48-6/ 8016-38-4 | 277-143-2 232-433-8/ - |  |  | Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Citrus Aurantium Flower Oil’ olarak belirtilmiş olmalıdır. | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
-  "eu_counterpart": "EU-III-350"
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-350",
+  "footnotes": [
+    {
+      "no": "40",
+      "text": "31 Temmuz 2026 tarihinden itibaren, bu maddeyi içeren ve belirtilen koşullara uygun olmayan ürünler piyasaya arz edilemez. 31 Temmuz 2028 tarihinden itibaren bu maddeyi içeren ve belirtilen koşullara uygun olmayan maddeler piyasada bulundurulamaz.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

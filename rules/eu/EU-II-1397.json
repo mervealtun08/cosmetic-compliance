@@ -5,7 +5,7 @@
   "entry": "1397",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Perboric acid (H BO (O )), monosodium salt 3 2 2 trihydrate [1] Perboric acid, sodium salt, tetrahydrate [2] Perboric acid (HBO(O )), sodium salt, 2 tetrahydrate [3] Sodium peroxoborate, hexahydrate [4] Sodium perborate [5] Sodium peroxometaborate; sodium peroxoborate [6] Perboric acid, sodium salt [7] Perboric acid, sodium salt, monohydrate [8] Perboric acid (HBO(O )), sodium salt, 2 monohydrate [9] Trimethyl borate",
+    "name": "Perboric acid (H3BO2(O2)), monosodium salt trihydrate [1] Perboric acid, sodium salt, tetrahydrate [2] Perboric acid (HBO(O2)), sodium salt, tetrahydrate [3] Sodium peroxoborate, hexahydrate [4] Sodium perborate [5] Sodium peroxometaborate; sodium peroxoborate [6] Perboric acid, sodium salt [7] Perboric acid, sodium salt, monohydrate [8] Perboric acid (HBO(O2)), sodium salt, monohydrate [9] Trimethyl borate",
     "inci": null,
     "cas": [
       "13517-20-9",
@@ -131,7 +131,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1397 (PDF s. 110)",
     "introduced_by": "Commission Regulation (EU) 2026/78 (M53)",
-    "verbatim": "1397 | Perboric acid (H BO (O )), monosodium salt 3 2 2 trihydrate [1] Perboric acid, sodium salt, tetrahydrate [2] Perboric acid (HBO(O )), sodium salt, 2 tetrahydrate [3] Sodium peroxoborate, hexahydrate [4] Sodium perborate [5] Sodium peroxometaborate; sodium peroxoborate [6] Perboric acid, sodium salt [7] Perboric acid, sodium salt, monohydrate [8] Perboric acid (HBO(O )), sodium salt, 2 monohydrate [9] Trimethyl borate | 13517-20-9 [1] 37244-98-7 [2] 10486-00-7 [3] — [4] 15120-21-5 [5] 7632-04-4/ 10332-33-9/ 10486-00-7 [6] 11138-47-9 [7] 12040-72-1 [8] 10332-33-9 [9] 121-43-7 [10] | 239-172-9 [1] 234-390-0 [2] — [3] — [4] 239-172-9 [5] 231-556-4 [6] 234-390-0 [7] 234-390-0 [8] — [9] 204-468-9 [10]"
+    "verbatim": "1397 | Perboric acid (H3BO2(O2)), monosodium salt trihydrate [1] Perboric acid, sodium salt, tetrahydrate [2] Perboric acid (HBO(O2)), sodium salt, tetrahydrate [3] Sodium peroxoborate, hexahydrate [4] Sodium perborate [5] Sodium peroxometaborate; sodium peroxoborate [6] Perboric acid, sodium salt [7] Perboric acid, sodium salt, monohydrate [8] Perboric acid (HBO(O2)), sodium salt, monohydrate [9] Trimethyl borate | 13517-20-9 [1] 37244-98-7 [2] 10486-00-7 [3] — [4] 15120-21-5 [5] 7632-04-4/ 10332-33-9/ 10486-00-7 [6] 11138-47-9 [7] 12040-72-1 [8] 10332-33-9 [9] 121-43-7 [10] | 239-172-9 [1] 234-390-0 [2] — [3] — [4] 239-172-9 [5] 231-556-4 [6] 234-390-0 [7] 234-390-0 [8] — [9] 204-468-9 [10]"
   },
   "status": "draft",
   "verified_by": null,

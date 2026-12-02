@@ -5,7 +5,7 @@
   "entry": "1712",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Fluopicolide (ISO); 2,6-dichloro-N-[3-chloro-5- (trifluoromethyl)-2-pyridylmethyl]benzamide",
+    "name": "Fluopicolide (ISO); 2,6-dichloro-N-[3-chloro-5-(trifluoromethyl)-2-pyridylmethyl]benzamide",
     "inci": null,
     "cas": [],
     "ec": [],
@@ -27,7 +27,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1712 (PDF s. 135)",
     "introduced_by": "Commission Regulation (EU) 2023/1490 (M48)",
-    "verbatim": "1712 | Fluopicolide (ISO); 2,6-dichloro-N-[3-chloro-5- (trifluoromethyl)-2-pyridylmethyl]benzamide | 607-285-6 | 239110-15-7"
+    "verbatim": "1712 | Fluopicolide (ISO); 2,6-dichloro-N-[3-chloro-5-(trifluoromethyl)-2-pyridylmethyl]benzamide | 607-285-6 | 239110-15-7"
   },
   "status": "draft",
   "verified_by": null,

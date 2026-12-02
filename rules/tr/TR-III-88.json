@@ -23,7 +23,6 @@
     ],
     "components": [
       {
-        "name": "1-metil-4-prop-1-en-2-il-siklohekzen; dl-limonen (racemic); Dipenten",
         "cas": [
           "138-86-3"
         ],
@@ -32,7 +31,6 @@
         ]
       },
       {
-        "name": "1-metil-4-prop-1-en-2-il-siklohekzen; dl-limonen (racemic); Dipenten",
         "cas": [
           "7705-14-8"
         ],
@@ -41,7 +39,6 @@
         ]
       },
       {
-        "name": "(R)-p-menta-1,8-dien; (d-limonen) (R)-p-menta-1,8-dien; (d-limonen) (S)-p-menta-1,8-dien; (l-limonen)",
         "cas": [
           "5989-27-5"
         ],
@@ -50,7 +47,6 @@
         ]
       },
       {
-        "name": "(S)-p-menta-1,8-dien; (l-limonen)",
         "cas": [
           "5989-54-8"
         ],
@@ -79,22 +75,14 @@
       "type": "max_peroxide_value",
       "value": 20.0,
       "unit": "mmol/L",
-      "source_text": "Peroksit değeri 20 mmol/L’den az"
-    },
-    {
-      "type": "max_peroxide_value",
-      "value": 20.0,
-      "unit": "mmol/L",
-      "source_text": "Peroksit değeri 20 mmol/L’den az"
+      "source_text": "Peroksit değeri 20 mmol/L’den az",
+      "applies_to_raw_materials": true
     }
   ],
   "structuring": {
     "limits": "not_applicable",
-    "other_conditions": "partial",
-    "label_warnings": "not_applicable",
-    "unparsed": [
-      "h: (15) listesinde belirtilmiş olmalıdır. (15)"
-    ]
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2024-03-05",
@@ -111,6 +99,22 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
-  "eu_counterpart": "EU-III-88"
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-88",
+  "footnotes": [
+    {
+      "no": "15",
+      "text": "Bu limit maddeye uygulanır, bitmiş kozmetik ürüne uygulanmaz.",
+      "column": "other",
+      "kind": "substance_not_product",
+      "effect": "applied"
+    },
+    {
+      "no": "37",
+      "text": "31 Temmuz 2026 tarihinden itibaren, bu maddeyi içeren ve belirtilen koşullara uygun olmayan ürünler piyasaya arz edilemez. 31 Temmuz 2028 tarihinden itibaren bu maddeyi içeren ve belirtilen koşullara uygun olmayan maddeler piyasada bulundurulamaz.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

@@ -18,36 +18,32 @@
   },
   "scope": {
     "product_types": [
-      "unmapped_scope"
-    ],
-    "excluded_product_types": [
-      "inhalation_exposure_products",
-      "lip_products"
+      "all"
     ]
   },
   "raw_columns": {
-    "product_type_body_parts": "Ağız çalkalama suları Diğer ürünler",
+    "product_type_body_parts": "(a) Ağız çalkalama suları (b) Diğer ürünler",
     "max_concentration": "(a) % 0,15 (b) % 0,4",
-    "other": "10 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır. Dudak ürünleri, ağız bakım ürünleri (ağız çalkalama suları hariç), ve sprey ürünlerde kullanılmamalıdır.",
+    "other": "(a) 10 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır. (b) Dudak ürünleri, ağız bakım ürünleri (ağız çalkalama suları hariç), ve sprey ürünlerde kullanılmamalıdır.",
     "label_warnings": "(a) 10 yaş altı çocuklarda kullanılmamalıdır."
   },
   "limits": [
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "mouthwash",
       "max_percent": 0.15,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
       "subpart": "a",
-      "product_text": "Ağız çalkalama suları Diğer ürünler",
+      "product_text": "Ağız çalkalama suları",
       "source_text": "% 0,15"
     },
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "other_products",
       "max_percent": 0.4,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
       "subpart": "b",
-      "product_text": "Ağız çalkalama suları Diğer ürünler",
+      "product_text": "Diğer ürünler",
       "source_text": "% 0,4"
     }
   ],
@@ -56,7 +52,23 @@
       "type": "not_for_children_under_age",
       "value": 10.0,
       "unit": "years",
+      "subparts": [
+        "a"
+      ],
       "source_text": "10 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır"
+    },
+    {
+      "type": "excluded_product_types",
+      "product_types": [
+        "inhalation_exposure_products",
+        "lip_products",
+        "mouthwash",
+        "oral_products"
+      ],
+      "subparts": [
+        "b"
+      ],
+      "source_text": "Dudak ürünleri, ağız bakım ürünleri (ağız çalkalama suları hariç), ve sprey ürünlerde kullanılmamalıdır"
     },
     {
       "type": "label_warning",
@@ -68,13 +80,9 @@
     }
   ],
   "structuring": {
-    "limits": "partial",
-    "other_conditions": "partial",
-    "label_warnings": "complete",
-    "unparsed": [
-      "h: Dudak ürünleri, ağız bakım ürünleri (ağız çalkalama suları hariç), ve sprey ürünlerde kullanılmamalıdır",
-      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
-    ]
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -86,11 +94,23 @@
     "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
     "location": "Ek V, referans numarası 58",
     "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
-    "verbatim": "58 | Etil-N-alfa-dodekanoil-L-arjinat hidroklorür ( 14) | Ethyl Lauroyl Arginate HCl | 60372-77-2 | 434-630-6 | Ağız çalkalama suları Diğer ürünler | (a) % 0,15 (b) % 0,4 | 10 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır. Dudak ürünleri, ağız bakım ürünleri (ağız çalkalama suları hariç), ve sprey ürünlerde kullanılmamalıdır. | (a) 10 yaş altı çocuklarda kullanılmamalıdır."
+    "verbatim": "58 | Etil-N-alfa-dodekanoil-L-arjinat hidroklorür ( 14) | Ethyl Lauroyl Arginate HCl | 60372-77-2 | 434-630-6 | (a) Ağız çalkalama suları (b) Diğer ürünler | (a) % 0,15 (b) % 0,4 | (a) 10 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır. (b) Dudak ürünleri, ağız bakım ürünleri (ağız çalkalama suları hariç), ve sprey ürünlerde kullanılmamalıdır. | (a) 10 yaş altı çocuklarda kullanılmamalıdır."
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2). ELLE KONTROL: kategori hem izinli hem haric alt bolumlerde: oral_products (elle kontrol); cok bolumlu kapsam ('diger urunler' dahil): alt bolumler elle yapilandirilacak; sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
-  "eu_counterpart": "EU-V-58"
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
+  "eu_counterpart": "EU-V-58",
+  "footnotes": [
+    {
+      "no": "14",
+      "text": "Koruyucu dışındaki kullanımlar için Ek III, No 197'ye bakınız.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-197"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

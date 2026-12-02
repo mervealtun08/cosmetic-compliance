@@ -5,7 +5,7 @@
   "entry": "325",
   "rule_type": "restriction",
   "substance": {
-    "name": "2,6-Di-tert-butyl-p-cresol; 2,6-Di-tert-butyl-4- methylphenol",
+    "name": "2,6-Di-tert-butyl-p-cresol; 2,6-Di-tert-butyl-4-methylphenol",
     "inci": [
       "BHT"
     ],
@@ -18,6 +18,7 @@
   },
   "scope": {
     "product_types": [
+      "mouthwash",
       "oral_products",
       "rinse_off_products",
       "leave_on_products"
@@ -29,7 +30,7 @@
   },
   "limits": [
     {
-      "applies_to": "oral_products",
+      "applies_to": "mouthwash",
       "max_percent": 0.001,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
@@ -47,7 +48,16 @@
       "source_text": "0,1 %"
     },
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "rinse_off_products",
+      "max_percent": 0.8,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "Other leave-on and rinse-off products",
+      "source_text": "0,8 %"
+    },
+    {
+      "applies_to": "leave_on_products",
       "max_percent": 0.8,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
@@ -57,12 +67,9 @@
     }
   ],
   "structuring": {
-    "limits": "partial",
+    "limits": "complete",
     "other_conditions": "not_applicable",
-    "label_warnings": "not_applicable",
-    "unparsed": [
-      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
-    ]
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2022-12-01",
@@ -79,5 +86,14 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M47; dipnot (34) (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M47; dipnot (34) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "34",
+      "text": "From 1 July 2023 cosmetic products containing that substance and not complying with the restrictions shall not be placed on the Union market. From 1 January 2024 cosmetic products containing that substance and not complying with the restrictions shall not be made available on the Union market.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

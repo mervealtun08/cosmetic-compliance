@@ -19,6 +19,7 @@
   },
   "scope": {
     "product_types": [
+      "mouthwash",
       "oral_products"
     ],
     "excluded_product_types": [
@@ -41,7 +42,7 @@
       "source_text": "10 %"
     },
     {
-      "applies_to": "oral_products",
+      "applies_to": "mouthwash",
       "max_percent": 0.465,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
@@ -83,5 +84,14 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M50; dipnot (43) (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M50; dipnot (43) (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "footnotes": [
+    {
+      "no": "43",
+      "text": "From 1 February 2025 cosmetic products containing that substance and not complying with the restrictions shall not be placed on the Union market. From 1 November 2025 cosmetic products containing that substance and not complying with the restrictions shall not be made available on the Union market.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

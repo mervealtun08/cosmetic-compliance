@@ -5,7 +5,7 @@
   "entry": "259",
   "rule_type": "restriction",
   "substance": {
-    "name": "1-Metoksi-3-(β- aminoetil)amino-4- nitrobenzen, hidro klorür",
+    "name": "1-Metoksi-3-(β- aminoetil)amino-4-nitrobenzen, hidro klorür",
     "inci": [
       "HC Yellow No 9"
     ],
@@ -73,6 +73,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-259"
 }

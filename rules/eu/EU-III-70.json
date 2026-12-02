@@ -5,7 +5,7 @@
   "entry": "70",
   "rule_type": "restriction",
   "substance": {
-    "name": "3,7-Dimethyl-2,6-octadienal  (E)-3,7- dimethylocta-2,6- dienal  (Z)-3,7- dimethylocta-2,6- dienal",
+    "name": "3,7-Dimethyl-2,6-octadienal  (E)-3,7-dimethylocta-2,6-dienal  (Z)-3,7-dimethylocta-2,6-dienal",
     "inci": [
       "Citral",
       "Geranial",
@@ -92,7 +92,16 @@
       "source_text": "0,032 %"
     },
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "eye_products",
+      "max_percent": 0.65,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "Eye products, face make-up and make-up remover",
+      "source_text": "0,65 %"
+    },
+    {
+      "applies_to": "face_products",
       "max_percent": 0.65,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
@@ -128,7 +137,11 @@
       "source_text": "0,35 %"
     },
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "intersection",
+      "applies_to_all_of": [
+        "leave_on_products",
+        "hair_products"
+      ],
       "max_percent": 1.2,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
@@ -187,5 +200,21 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M54; dipnot (46), (47) (sources/eu_amendment_dates.json). ELLE KONTROL: kategori hem izinli hem haric alt bolumlerde: lip_products, deodorants_antiperspirants, eye_products, face_products (elle kontrol); sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M54; dipnot (46), (47) (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f).",
+  "footnotes": [
+    {
+      "no": "46",
+      "text": "From 1 January 2027 cosmetic products containing these substances and not complying with the restrictions shall not be placed on the Union market. From 1 July 2028 cosmetic products containing these substances and not complying with the restrictions shall not be made available on the Union market.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    },
+    {
+      "no": "47",
+      "text": "From 1 January 2027 cosmetic products containing these substances and not complying with the restrictions shall not be placed on the Union market. From 1 August 2028 cosmetic products containing these substances and not complying with the restrictions shall not be made available on the Union market.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

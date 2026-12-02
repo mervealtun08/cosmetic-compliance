@@ -176,13 +176,19 @@
   "raw_columns": {
     "other": "Maximum concentration of peanut proteins: 0,5 ppm ( 22 )"
   },
+  "requirements": [
+    {
+      "type": "max_impurity_content",
+      "text": "peanut proteins",
+      "value": 0.5,
+      "unit": "ppm",
+      "source_text": "Maximum concentration of peanut proteins: 0,5 ppm"
+    }
+  ],
   "structuring": {
     "limits": "not_applicable",
-    "other_conditions": "none",
-    "label_warnings": "not_applicable",
-    "unparsed": [
-      "h: Maximum concentration of peanut proteins: 0,5 ppm ( 22 )"
-    ]
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2017-12-25",
@@ -199,5 +205,14 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M25; dipnot (22) (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M25; dipnot (22) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "22",
+      "text": "From 25 September 2018 cosmetic products containing peanut oil, extracts and derivatives and not complying with that restriction shall not be placed on the Union market. From 25 December 2018 cosmetic products containing peanut oil, extracts and derivatives and not complying with that restriction shall not be made available on the Union market.",
+      "column": "other",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

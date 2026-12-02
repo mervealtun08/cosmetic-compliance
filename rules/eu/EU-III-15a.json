@@ -97,7 +97,8 @@
     "other_conditions": "complete",
     "label_warnings": "complete",
     "unparsed": [
-      "g: (a) 5 % ( 4 ) 2 % ( 4 ) 4,5 % ( 4 )"
+      "g: (a) 5 % ( 4 ) 2 % ( 4 ) 4,5 % ( 4 )",
+      "dipnot (4): The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g."
     ]
   },
   "dates": {
@@ -115,5 +116,29 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M13 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M13 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f).",
+  "footnotes": [
+    {
+      "no": "4",
+      "text": "The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.",
+      "column": "max_concentration",
+      "kind": "hydroxide_basis",
+      "related_entries": [
+        "III-15a",
+        "III-15b",
+        "III-15d"
+      ],
+      "effect": "unstructured"
+    },
+    {
+      "no": "20",
+      "text": "For other uses of potassium hydroxide, see Annex III, No 15d.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-15d"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

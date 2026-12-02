@@ -6,7 +6,7 @@
 - Tek bileşen (bir maddeye birden çok CAS/EC; eşleşme kaynakta yok, düz diziler doğru): 81
 - Elle kontrol (kaynak satırları düz dizilerle uyuşmadı): 0
 - Elle biçimlendirilmiş dosya, öneri aşağıda: 7
-- Tek elemanlı inci listesi olan kural (çoğu gerçekten tek INCI): 744
+- Tek elemanlı inci listesi olan kural (çoğu gerçekten tek INCI): 735
 
 ## Elle kontrol
 
@@ -533,7 +533,6 @@ Bu dosyalar elle düzenlendiği için betik yazmadı; aşağıdaki substance blo
   ],
   "components": [
     {
-      "name": "Salisilik asit ve tuzları",
       "inci": "Salicylic acid",
       "cas": [
         "69-72-7"
@@ -559,7 +558,6 @@ Bu dosyalar elle düzenlendiği için betik yazmadı; aşağıdaki substance blo
       ]
     },
     {
-      "inci": "MEA- salicylate",
       "cas": [
         "59866-70-5"
       ],
@@ -568,7 +566,6 @@ Bu dosyalar elle düzenlendiği için betik yazmadı; aşağıdaki substance blo
       ]
     },
     {
-      "inci": "Sodium salicylate",
       "cas": [
         "54-21-7"
       ],
@@ -577,7 +574,6 @@ Bu dosyalar elle düzenlendiği için betik yazmadı; aşağıdaki substance blo
       ]
     },
     {
-      "inci": "Potassium salicylate",
       "cas": [
         "578-36-9"
       ],
@@ -586,7 +582,6 @@ Bu dosyalar elle düzenlendiği için betik yazmadı; aşağıdaki substance blo
       ]
     },
     {
-      "inci": "TEA- salicylate",
       "cas": [
         "2174-16-5"
       ],
@@ -604,7 +599,7 @@ Bu dosyalar elle düzenlendiği için betik yazmadı; aşağıdaki substance blo
 {
   "name": "Titanyum dioksit",
   "inci": [
-    "Titanium Dioxide (Nano)"
+    "Titanium Dioxide (nano)"
   ],
   "cas": [
     "13463-67-7",

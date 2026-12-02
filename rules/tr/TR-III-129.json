@@ -29,7 +29,8 @@
       "type": "max_peroxide_value",
       "value": 10.0,
       "unit": "mmol/L",
-      "source_text": "Peroksit değeri 10 mmol /L’den az"
+      "source_text": "Peroksit değeri 10 mmol /L’den az",
+      "applies_to_raw_materials": true
     }
   ],
   "structuring": {
@@ -52,6 +53,15 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
-  "eu_counterpart": "EU-III-129"
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-129",
+  "footnotes": [
+    {
+      "no": "15",
+      "text": "Bu limit maddeye uygulanır, bitmiş kozmetik ürüne uygulanmaz.",
+      "column": "other",
+      "kind": "substance_not_product",
+      "effect": "applied"
+    }
+  ]
 }

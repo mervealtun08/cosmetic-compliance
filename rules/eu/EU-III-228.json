@@ -5,7 +5,7 @@
   "entry": "228",
   "rule_type": "restriction",
   "substance": {
-    "name": "3-Methyl -1- phenyl -5-pyrazolone",
+    "name": "3-Methyl -1-phenyl -5-pyrazolone",
     "inci": [
       "Phenyl methyl pyrazoloné"
     ],
@@ -63,5 +63,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json). ELLE KONTROL: urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json)."
 }

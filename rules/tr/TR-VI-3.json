@@ -5,7 +5,7 @@
   "entry": "3",
   "rule_type": "restriction",
   "substance": {
-    "name": "Benzoik asit, 2-hidroksi-, 3,3,5- trimetilsiklohekzil ester/Homosalat",
+    "name": "Benzoik asit, 2-hidroksi-, 3,3,5-trimetilsiklohekzil ester/Homosalat",
     "inci": [
       "Homosalate"
     ],
@@ -56,6 +56,15 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2). ELLE KONTROL: urun tipi kosulu var (f).",
-  "eu_counterpart": "EU-VI-3"
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
+  "eu_counterpart": "EU-VI-3",
+  "footnotes": [
+    {
+      "no": "8",
+      "text": "1 Ocak 2025 tarihinden itibaren bu maddeyi içeren ve belirtilen koşullara uygun olmayan ürünler piyasaya arz edilemez. 1 Temmuz 2025 tarihinden itibaren bu maddeyi içeren ve belirtilen koşullara uygun olmayan maddeler piyasada bulundurulamaz.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

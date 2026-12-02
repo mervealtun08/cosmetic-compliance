@@ -7,7 +7,16 @@
   "substance": {
     "name": "Cupressus sempervirens yağ ve ekstresi",
     "inci": [
-      "Cupressus Sempervirens Leaf Oil; Bark Extract; Cupressus Sempervirens Cone Extract; Cupressus Sempervirens Fruit Extract; Cupressus Sempervirens Leaf Extract; Cupressus Sempervirens Leaf/Nut/Stem Oil; Cupressus Sempervirens Leaf/Stem Extract; Cupressus Sempervirens Leaf Water; Cupressus Sempervirens Seed Extract; Cupressus Sempervirens Oil"
+      "Cupressus Sempervirens Leaf Oil",
+      "Cupressus Sempervirens Bark Extract",
+      "Cupressus Sempervirens Cone Extract",
+      "Cupressus Sempervirens Fruit Extract",
+      "Cupressus Sempervirens Leaf Extract",
+      "Cupressus Sempervirens Leaf/Nut/Stem Oil",
+      "Cupressus Sempervirens Leaf/Stem Extract",
+      "Cupressus Sempervirens Leaf Water",
+      "Cupressus Sempervirens Seed Extract",
+      "Cupressus Sempervirens Oil"
     ],
     "cas": [
       "84696-07-1"
@@ -29,7 +38,8 @@
       "type": "max_peroxide_value",
       "value": 10.0,
       "unit": "mmol/L",
-      "source_text": "Peroksit değeri 10 mmol /L’den az"
+      "source_text": "Peroksit değeri 10 mmol /L’den az",
+      "applies_to_raw_materials": true
     }
   ],
   "structuring": {
@@ -47,11 +57,20 @@
     "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
     "location": "Ek III, referans numarası 123",
     "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
-    "verbatim": "123 | Cupressus sempervirens yağ ve ekstresi | Cupressus Sempervirens Leaf Oil; Bark Extract; Cupressus Sempervirens Cone Extract; Cupressus Sempervirens Fruit Extract; Cupressus Sempervirens Leaf Extract; Cupressus Sempervirens Leaf/Nut/Stem Oil; Cupressus Sempervirens Leaf/Stem Extract; Cupressus Sempervirens Leaf Water; Cupressus Sempervirens Seed Extract; Cupressus Sempervirens Oil | 84696- 07-1 | 283-626- 9 |  |  | Peroksit değeri 10 mmol /L’den az (15) | "
+    "verbatim": "123 | Cupressus sempervirens yağ ve ekstresi | Cupressus Sempervirens Leaf Oil; Cupressus Sempervirens Bark Extract; Cupressus Sempervirens Cone Extract; Cupressus Sempervirens Fruit Extract; Cupressus Sempervirens Leaf Extract; Cupressus Sempervirens Leaf/Nut/Stem Oil; Cupressus Sempervirens Leaf/Stem Extract; Cupressus Sempervirens Leaf Water; Cupressus Sempervirens Seed Extract; Cupressus Sempervirens Oil | 84696- 07-1 | 283-626- 9 |  |  | Peroksit değeri 10 mmol /L’den az (15) | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
-  "eu_counterpart": "EU-III-123"
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-123",
+  "footnotes": [
+    {
+      "no": "15",
+      "text": "Bu limit maddeye uygulanır, bitmiş kozmetik ürüne uygulanmaz.",
+      "column": "other",
+      "kind": "substance_not_product",
+      "effect": "applied"
+    }
+  ]
 }

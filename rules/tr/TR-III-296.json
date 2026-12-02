@@ -5,7 +5,7 @@
   "entry": "296",
   "rule_type": "restriction",
   "substance": {
-    "name": "Disodyum 3- hidroksi-4-[(E)-(4- metil-2- sülfonatofenil)diazeni l]-2- naftoat",
+    "name": "Disodyum 3-hidroksi-4-[(E)-(4-metil-2-sülfonatofenil)diazeni l]-2-naftoat",
     "inci": [
       "Pigment Red 57"
     ],
@@ -53,6 +53,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-296"
 }

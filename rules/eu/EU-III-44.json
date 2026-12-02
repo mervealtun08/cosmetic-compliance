@@ -20,9 +20,6 @@
     "product_types": [
       "nail_products",
       "hair_products"
-    ],
-    "excluded_product_types": [
-      "inhalation_exposure_products"
     ]
   },
   "raw_columns": {
@@ -94,5 +91,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta."
 }

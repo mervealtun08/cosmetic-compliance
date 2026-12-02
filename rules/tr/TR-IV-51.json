@@ -5,7 +5,7 @@
   "entry": "51",
   "rule_type": "permitted_with_conditions",
   "substance": {
-    "name": "1-(4-(Fenilazo)fenilazo)-2- naftol",
+    "name": "1-(4-(Fenilazo)fenilazo)-2-naftol",
     "inci": null,
     "cas": [],
     "ec": [],
@@ -24,13 +24,47 @@
     "product_type_body_parts": "Mukoz membrana uygulanan ürünlerde kullanılmamalıdır.",
     "other": "Saflık kriterleri: anilin ≤ %0,2 2-naftol ≤ %0,2 4-amino azobenzen ≤ %0,1 1-(fenilazo)-2- naftol ≤%3 1-[2-(fenilazo) fenilazo]- 2- napthalenol ≤ %2"
   },
+  "requirements": [
+    {
+      "type": "max_impurity_content",
+      "text": "anilin",
+      "value": 0.2,
+      "unit": "%",
+      "source_text": "anilin ≤ %0,2"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "2-naftol",
+      "value": 0.2,
+      "unit": "%",
+      "source_text": "2-naftol ≤ %0,2"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "4-amino azobenzen",
+      "value": 0.1,
+      "unit": "%",
+      "source_text": "4-amino azobenzen ≤ %0,1"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "1-(fenilazo)-2-naftol",
+      "value": 3.0,
+      "unit": "%",
+      "source_text": "1-(fenilazo)-2- naftol ≤%3"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "1-[2-(fenilazo) fenilazo]-2-napthalenol",
+      "value": 2.0,
+      "unit": "%",
+      "source_text": "1-[2-(fenilazo) fenilazo]- 2- napthalenol ≤ %2"
+    }
+  ],
   "structuring": {
     "limits": "not_applicable",
-    "other_conditions": "none",
-    "label_warnings": "not_applicable",
-    "unparsed": [
-      "h: Saflık kriterleri: anilin ≤ %0,2 2-naftol ≤ %0,2 4-amino azobenzen ≤ %0,1 1-(fenilazo)-2- naftol ≤%3 1-[2-(fenilazo) fenilazo]- 2- napthalenol ≤ %2"
-    ]
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -47,6 +81,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). ELLE KONTROL: diger kosul var (i).",
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2).",
   "eu_counterpart": "EU-IV-51"
 }

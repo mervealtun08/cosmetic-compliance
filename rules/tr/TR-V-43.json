@@ -5,7 +5,7 @@
   "entry": "43",
   "rule_type": "restriction",
   "substance": {
-    "name": "1-Fenoksipropan-2- ol",
+    "name": "1-Fenoksipropan-2-ol",
     "inci": [
       "Phenoxyisopropanol"
     ],
@@ -53,6 +53,18 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2). ELLE KONTROL: urun tipi kosulu var (f).",
-  "eu_counterpart": "EU-V-43"
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
+  "eu_counterpart": "EU-V-43",
+  "footnotes": [
+    {
+      "no": "8",
+      "text": "Koruyucu dışındaki kullanım için Ek III, No. 54'e bakınız.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-54"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

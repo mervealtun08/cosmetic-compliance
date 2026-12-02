@@ -26,20 +26,22 @@
     {
       "applies_to": "hair_dye_products",
       "max_percent": 3.0,
-      "basis": "as_is",
+      "basis": "as_equivalent",
+      "equivalent_to": "free base",
       "concentration_in": "after_mixing_oxidative",
       "subpart": "a",
       "product_text": "Hair dye substance in oxidative hair dye products",
-      "source_text": "After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 3 %"
+      "source_text": "After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 3 % calculated as free base"
     },
     {
       "applies_to": "hair_dye_products",
       "max_percent": 3.0,
-      "basis": "as_is",
+      "basis": "as_equivalent",
+      "equivalent_to": "free base",
       "concentration_in": "after_mixing_oxidative",
       "subpart": "b",
       "product_text": "Hair dye substance in oxidative hair dye products",
-      "source_text": "After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 3 %"
+      "source_text": "After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 3 % calculated as free base"
     }
   ],
   "requirements": [
@@ -72,15 +74,22 @@
       ],
       "text": "To be printed on the label: The mixing ratio. ‘For professional use only Hair colourants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past. Contains phenylenediamines. Wear suitable gloves’",
       "source_text": "To be printed on the label: The mixing ratio. ‘For professional use only Hair colourants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past. Contains phenylenediamines. Wear suitable gloves’"
+    },
+    {
+      "type": "sum_of_ratios_max",
+      "value": 1.0,
+      "related_entries": [
+        "III-8",
+        "III-9",
+        "III-9a"
+      ],
+      "source_text": "These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1."
     }
   ],
   "structuring": {
     "limits": "not_applicable",
-    "other_conditions": "partial",
-    "label_warnings": "complete",
-    "unparsed": [
-      "h: (a,b) calculated as free base"
-    ]
+    "other_conditions": "complete",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2013-07-11",
@@ -97,5 +106,19 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json). ELLE KONTROL: urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "1",
+      "text": "These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1.",
+      "column": "row",
+      "kind": "sum_of_ratios",
+      "related_entries": [
+        "III-8",
+        "III-9",
+        "III-9a"
+      ],
+      "effect": "applied"
+    }
+  ]
 }

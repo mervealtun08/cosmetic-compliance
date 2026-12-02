@@ -12,6 +12,7 @@ Calistirma:  py scripts/import_annex_iv.py
 """
 import json
 import re
+from docx_text import cell_text, paragraph_text
 import sys
 import warnings
 from pathlib import Path
@@ -107,7 +108,7 @@ def tr_rows():
                 if c._tc is prev:
                     continue
                 prev = c._tc
-                out.append(clean(c.text))
+                out.append(clean(cell_text(c)))
             if len(out) == 10:
                 yield out
 

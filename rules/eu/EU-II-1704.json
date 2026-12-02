@@ -5,7 +5,7 @@
   "entry": "1704",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Quinoclamine (ISO); 2-amino-3-chloro-1,4- naphthoquinone",
+    "name": "Quinoclamine (ISO); 2-amino-3-chloro-1,4-naphthoquinone",
     "inci": null,
     "cas": [
       "2797-51-5"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1704 (PDF s. 135)",
     "introduced_by": "Commission Regulation (EU) 2023/1490 (M48)",
-    "verbatim": "1704 | Quinoclamine (ISO); 2-amino-3-chloro-1,4- naphthoquinone | 2797-51-5 | 220-529-2"
+    "verbatim": "1704 | Quinoclamine (ISO); 2-amino-3-chloro-1,4-naphthoquinone | 2797-51-5 | 220-529-2"
   },
   "status": "draft",
   "verified_by": null,

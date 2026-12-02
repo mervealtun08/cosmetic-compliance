@@ -52,14 +52,14 @@
     ]
   },
   "raw_columns": {
-    "other": "Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır."
+    "other": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır."
   },
   "requirements": [
     {
       "type": "ingredient_list_declaration",
       "leave_on_above_percent": 0.001,
       "rinse_off_above_percent": 0.01,
-      "source_text": "Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır."
+      "source_text": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır."
     }
   ],
   "structuring": {
@@ -77,11 +77,20 @@
     "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
     "location": "Ek III, referans numarası 341",
     "introduced_by": "RG 05.03.2024/32480 (Ek satır)",
-    "verbatim": "341 (Ek satır:RG-5/3/2024-32480) | 5-(2,3-Dimetil-trisiklo[2.2.1.02,6]-hept-3-il)-2-metilpent-2-en-1-ol (alpha-Santalol); (1S-(1a,2a(Z),4a))-2-Metil-5-(2-metil-3-metilenbisiklo[2.2.1]hept-2-il)-2-penten-1-ol (beta-Santalol) (40) | Santalol | 11031-45-1/ 115-71-9/ 77-42-9 | 234-262-4/ 204-102-8/ 201-027-2 |  |  | Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır. | "
+    "verbatim": "341 (Ek satır:RG-5/3/2024-32480) | 5-(2,3-Dimetil-trisiklo[2.2.1.02,6]-hept-3-il)-2-metilpent-2-en-1-ol (alpha-Santalol); (1S-(1a,2a(Z),4a))-2-Metil-5-(2-metil-3-metilenbisiklo[2.2.1]hept-2-il)-2-penten-1-ol (beta-Santalol) (40) | Santalol | 11031-45-1/ 115-71-9/ 77-42-9 | 234-262-4/ 204-102-8/ 201-027-2 |  |  | Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır. | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
-  "eu_counterpart": "EU-III-341"
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-341",
+  "footnotes": [
+    {
+      "no": "40",
+      "text": "31 Temmuz 2026 tarihinden itibaren, bu maddeyi içeren ve belirtilen koşullara uygun olmayan ürünler piyasaya arz edilemez. 31 Temmuz 2028 tarihinden itibaren bu maddeyi içeren ve belirtilen koşullara uygun olmayan maddeler piyasada bulundurulamaz.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

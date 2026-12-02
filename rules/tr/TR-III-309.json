@@ -46,9 +46,6 @@
     "product_types": [
       "rinse_off_products",
       "leave_on_products"
-    ],
-    "excluded_product_types": [
-      "sunscreen_products"
     ]
   },
   "raw_columns": {
@@ -76,13 +73,34 @@
       "source_text": "% 0,1"
     }
   ],
+  "requirements": [
+    {
+      "type": "max_impurity_content",
+      "text": "Ekstredeki/yağdaki alfa terthienyl (tertiyofen)",
+      "value": 0.35,
+      "unit": "%",
+      "subparts": [
+        "a",
+        "b"
+      ],
+      "source_text": "Ekstredeki/yağdaki alfa terthienyl (tertiyofen) miktarı ≤ % 0,35"
+    },
+    {
+      "type": "excluded_product_types",
+      "product_types": [
+        "sunscreen_products"
+      ],
+      "subparts": [
+        "a"
+      ],
+      "source_text": "Güneşten koruma ürünlerinde ve kullandıktan sonra doğal/yapay UV ışığına maruz kalınması amaçlanan ürünlerde kullanılmamalıdır"
+    }
+  ],
   "structuring": {
     "limits": "complete",
-    "other_conditions": "none",
+    "other_conditions": "partial",
     "label_warnings": "not_applicable",
     "unparsed": [
-      "h: (a,b) Ekstredeki/yağdaki alfa terthienyl (tertiyofen) miktarı ≤ % 0,35",
-      "h: (a) Güneşten koruma ürünlerinde ve kullandıktan sonra doğal/yapay UV ışığına maruz kalınması amaçlanan ürünlerde kullanılmamalıdır",
       "h: (a,b) 308 numaralı satırda yer alan Tagetes minuta ile kombine olarak kullanılması halinde, Tagetes’in kullanıma hazır üründeki toplam miktarı",
       "h: (g) sütununda belirtilen maksimum konsantrasyon düzeylerini geçmemelidir"
     ]
@@ -102,6 +120,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
   "eu_counterpart": "EU-III-309"
 }

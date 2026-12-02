@@ -5,7 +5,7 @@
   "entry": "310",
   "rule_type": "restriction",
   "substance": {
-    "name": "1-(4-Klorofenoksi)-1-(imidazol-1-il)-3,3- dimetilbutan-2-on",
+    "name": "1-(4-Klorofenoksi)-1-(imidazol-1-il)-3,3-dimetilbutan-2-on",
     "inci": [
       "Climbazole"
     ],
@@ -18,6 +18,7 @@
   },
   "scope": {
     "product_types": [
+      "antidandruff_shampoo",
       "rinse_off_products"
     ]
   },
@@ -27,6 +28,14 @@
     "other": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır."
   },
   "limits": [
+    {
+      "applies_to": "antidandruff_shampoo",
+      "max_percent": 2.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Durulanan kepek önleyici şampuanlar",
+      "source_text": "% 2,0"
+    },
     {
       "applies_to": "rinse_off_products",
       "max_percent": 2.0,
@@ -66,6 +75,18 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h).",
-  "eu_counterpart": "EU-III-310"
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-310",
+  "footnotes": [
+    {
+      "no": "28",
+      "text": "Koruyucu olarak kullanımı için Ek V, 32 nci satıra bakınız.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "V-32"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

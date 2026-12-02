@@ -7,9 +7,8 @@
   "substance": {
     "name": "1,4-Benzenediamine, 2-methyl-2,5-Diaminotoluene sulphate",
     "inci": [
-      "Toluene-2",
-      "5-Diamine Toluene-2",
-      "5-Diamine Sulfate"
+      "Toluene-2,5-Diamine",
+      "Toluene-2,5-Diamine Sulfate"
     ],
     "cas": [
       "95-70-5",
@@ -119,6 +118,16 @@
       ],
       "text": "As from 3 March 2018, to be printed on the label: The mixing ratio. ‘ This product can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase the risk of allergy. Eyelashes shall not be coloured if the consumer: — has a rash on the face or sensitive, irritated and damaged scalp, — has experienced any reaction after colouring hair or eyelashes, — has experienced a reaction to a temporary “black henna” tattoo in the past. Rinse eyes immediately if product comes into contact with them. Contains phenylenediamines (toluenediamines). Wear suitable gloves. For professional use only’.",
       "source_text": "As from 3 March 2018, to be printed on the label: The mixing ratio. ‘ This product can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase the risk of allergy. Eyelashes shall not be coloured if the consumer: — has a rash on the face or sensitive, irritated and damaged scalp, — has experienced any reaction after colouring hair or eyelashes, — has experienced a reaction to a temporary “black henna” tattoo in the past. Rinse eyes immediately if product comes into contact with them. Contains phenylenediamines (toluenediamines). Wear suitable gloves. For professional use only’."
+    },
+    {
+      "type": "sum_of_ratios_max",
+      "value": 1.0,
+      "related_entries": [
+        "III-8",
+        "III-9",
+        "III-9a"
+      ],
+      "source_text": "These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1."
     }
   ],
   "structuring": {
@@ -145,5 +154,19 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M18 (sources/eu_amendment_dates.json). ELLE KONTROL: urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M18 (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "footnotes": [
+    {
+      "no": "1",
+      "text": "These substances may be used singly or in combination provided that the sum of the ratios of the levels of each of them in the cosmetic product expressed with reference to the maximum level authorised for each of them does not exceed 1.",
+      "column": "row",
+      "kind": "sum_of_ratios",
+      "related_entries": [
+        "III-8",
+        "III-9",
+        "III-9a"
+      ],
+      "effect": "applied"
+    }
+  ]
 }

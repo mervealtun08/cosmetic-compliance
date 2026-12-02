@@ -33,6 +33,15 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
+  "requirements": [
+    {
+      "type": "mutually_exclusive_with",
+      "related_entries": [
+        "V-39"
+      ],
+      "source_text": "Metilizotiyazolinonun Metilkloroizotiyazolinon ile olan karışımı Ek V’in 39 numaralı satırında düzenlenmiştir. Metilkloroizotiyazolinon ve Metilizotiyazolinon karışımına ilaveten tek başına Metilizotiyazolinon kullanımı uygun değildir."
+    }
+  ],
   "structuring": {
     "limits": "complete",
     "other_conditions": "not_applicable",
@@ -53,6 +62,18 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2). ELLE KONTROL: urun tipi kosulu var (f).",
-  "eu_counterpart": "EU-V-57"
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
+  "eu_counterpart": "EU-V-57",
+  "footnotes": [
+    {
+      "no": "18",
+      "text": "Metilizotiyazolinonun Metilkloroizotiyazolinon ile olan karışımı Ek V’in 39 numaralı satırında düzenlenmiştir. Metilkloroizotiyazolinon ve Metilizotiyazolinon karışımına ilaveten tek başına Metilizotiyazolinon kullanımı uygun değildir.",
+      "column": "row",
+      "kind": "mutually_exclusive",
+      "related_entries": [
+        "V-39"
+      ],
+      "effect": "applied"
+    }
+  ]
 }

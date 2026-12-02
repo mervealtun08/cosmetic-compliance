@@ -32,7 +32,6 @@
     ],
     "components": [
       {
-        "name": "Benzalkonyum klorür, bromür ve sakkarinat",
         "cas": [
           "8001-54-5"
         ],
@@ -41,7 +40,6 @@
         ]
       },
       {
-        "name": "Benzalkonyum klorür, bromür ve sakkarinat",
         "cas": [
           "63449-41-2"
         ],
@@ -50,7 +48,6 @@
         ]
       },
       {
-        "inci": "benzalkonium",
         "cas": [
           "91080-29-4"
         ],
@@ -59,7 +56,6 @@
         ]
       },
       {
-        "inci": "bromide",
         "cas": [
           "68989-01-5"
         ],
@@ -68,7 +64,6 @@
         ]
       },
       {
-        "inci": "benzalkonium",
         "cas": [
           "68424-85-1"
         ],
@@ -77,7 +72,6 @@
         ]
       },
       {
-        "inci": "saccharinate",
         "cas": [
           "68391-01-5",
           "61789-71-7",
@@ -135,6 +129,18 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2). ELLE KONTROL: etiket uyarisi var (i).",
-  "eu_counterpart": "EU-V-54"
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
+  "eu_counterpart": "EU-V-54",
+  "footnotes": [
+    {
+      "no": "10",
+      "text": "Koruyucu dışındaki kullanım için Ek III, No. 65'e bakınız.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-65"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

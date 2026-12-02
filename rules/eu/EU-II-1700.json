@@ -5,7 +5,7 @@
   "entry": "1700",
   "rule_type": "prohibition",
   "substance": {
-    "name": "2,2-dimethylpropan-1-ol,tribromo derivative; 3- bromo-2,2-bis(bromomethyl)propan-1-ol",
+    "name": "2,2-dimethylpropan-1-ol,tribromo derivative; 3-bromo-2,2-bis(bromomethyl)propan-1-ol",
     "inci": null,
     "cas": [
       "36483-57-5",
@@ -46,7 +46,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1700 (PDF s. 135)",
     "introduced_by": "Commission Regulation (EU) 2023/1490 (M48)",
-    "verbatim": "1700 | 2,2-dimethylpropan-1-ol,tribromo derivative; 3- bromo-2,2-bis(bromomethyl)propan-1-ol | 36483-57-5/ 1522-92-5 | 253-057-0/-"
+    "verbatim": "1700 | 2,2-dimethylpropan-1-ol,tribromo derivative; 3-bromo-2,2-bis(bromomethyl)propan-1-ol | 36483-57-5/ 1522-92-5 | 253-057-0/-"
   },
   "status": "draft",
   "verified_by": null,

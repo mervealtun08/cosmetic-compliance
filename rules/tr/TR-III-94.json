@@ -27,6 +27,16 @@
     "other": "Profesyonel kullanım",
     "label_warnings": "Sadece profesyonel kullanım içindir. Cilt ile temasından kaçınınız. Kullanma talimatını dikkatlice okuyunuz."
   },
+  "limits": [
+    {
+      "applies_to": "nail_products",
+      "max_percent": 0.7,
+      "basis": "as_is",
+      "concentration_in": "after_mixing_for_use",
+      "product_text": "Yapay tırnak sistemleri",
+      "source_text": "%0,7 (kullanım için karıştırıldıktan sonra)"
+    }
+  ],
   "requirements": [
     {
       "type": "professional_use_only",
@@ -39,12 +49,9 @@
     }
   ],
   "structuring": {
-    "limits": "none",
+    "limits": "complete",
     "other_conditions": "complete",
-    "label_warnings": "complete",
-    "unparsed": [
-      "g: %0,7 (kullanım için karıştırıldıktan sonra)"
-    ]
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -61,6 +68,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-94"
 }

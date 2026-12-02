@@ -43,12 +43,73 @@
       "text": "fluorine compounds",
       "value": 0.15,
       "unit": "%",
-      "source_text": "When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %"
+      "source_text": "When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %",
+      "related_entries": [
+        "III-26",
+        "III-27",
+        "III-28",
+        "III-29",
+        "III-30",
+        "III-31",
+        "III-32",
+        "III-33",
+        "III-34",
+        "III-35",
+        "III-36",
+        "III-37",
+        "III-38",
+        "III-39",
+        "III-40",
+        "III-41",
+        "III-42",
+        "III-43",
+        "III-47",
+        "III-56"
+      ],
+      "basis": "as_equivalent",
+      "equivalent_to": "F"
     },
     {
       "type": "label_warning",
-      "text": "Contains ammonium fluoride. For any toothpaste with compounds containing fluorine in a concentration of 0,1 to 0,15 % calculated as F unless it is already labelled as contra-indicated for children (e.g. ‘for adult use only’) the following labelling is obligatory: ‘Children of 6 years and younger: use a pea-sized amount for supervised brushing to minimise swallowing. In case of intake of fluoride from other sources consult a dentist or doctor.’",
-      "source_text": "Contains ammonium fluoride. For any toothpaste with compounds containing fluorine in a concentration of 0,1 to 0,15 % calculated as F unless it is already labelled as contra-indicated for children (e.g. ‘for adult use only’) the following labelling is obligatory: ‘Children of 6 years and younger: use a pea-sized amount for supervised brushing to minimise swallowing. In case of intake of fluoride from other sources consult a dentist or doctor.’"
+      "text": "Contains ammonium fluoride",
+      "source_text": "Contains ammonium fluoride"
+    },
+    {
+      "type": "label_warning",
+      "text": "Children of 6 years and younger: use a pea-sized amount for supervised brushing to minimise swallowing. In case of intake of fluoride from other sources consult a dentist or doctor.",
+      "product_types": [
+        "toothpaste"
+      ],
+      "concentration_range": {
+        "min_percent": 0.1,
+        "max_percent": 0.15,
+        "equivalent_to": "F",
+        "of": "group_total"
+      },
+      "related_entries": [
+        "III-26",
+        "III-27",
+        "III-28",
+        "III-29",
+        "III-30",
+        "III-31",
+        "III-32",
+        "III-33",
+        "III-34",
+        "III-35",
+        "III-36",
+        "III-37",
+        "III-38",
+        "III-39",
+        "III-40",
+        "III-41",
+        "III-42",
+        "III-43",
+        "III-47",
+        "III-56"
+      ],
+      "exempt_if_labelled_as": "contra-indicated for children (e.g. ‘for adult use only’)",
+      "source_text": "For any toothpaste with compounds containing fluorine in a concentration of 0,1 to 0,15 % calculated as F unless it is already labelled as contra-indicated for children (e.g. ‘for adult use only’) the following labelling is obligatory: ‘Children of 6 years and younger: use a pea-sized amount for supervised brushing to minimise swallowing. In case of intake of fluoride from other sources consult a dentist or doctor.’"
     }
   ],
   "structuring": {
@@ -71,5 +132,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json)."
 }

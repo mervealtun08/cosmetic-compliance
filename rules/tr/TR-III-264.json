@@ -5,7 +5,7 @@
   "entry": "264",
   "rule_type": "restriction",
   "substance": {
-    "name": "9,10-Antrasen dion, 1,4-bis[(2,3- dihidroksipro pil)amino]-",
+    "name": "9,10-Antrasen dion, 1,4-bis[(2,3-dihidroksipro pil)amino]-",
     "inci": [
       "HC Blue No 14"
     ],
@@ -72,6 +72,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-264"
 }

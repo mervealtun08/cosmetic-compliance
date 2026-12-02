@@ -8,7 +8,7 @@
     "name": "3-Asetil-6-metil piran-2,4 (3H)-dion ve tuzları",
     "inci": [
       "Dehydroacetic acid",
-      "Sodium dehydroacetate"
+      "sodium dehydroacetate"
     ],
     "cas": [
       "520-45-6",
@@ -67,6 +67,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2). ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h).",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
   "eu_counterpart": "EU-V-13"
 }

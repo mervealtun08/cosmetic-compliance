@@ -7,7 +7,7 @@
   "substance": {
     "name": "Disodyum fluorofosfat",
     "inci": [
-      "Sodium Mono-fluorophosphate"
+      "Sodium Monofluorophosphate"
     ],
     "cas": [
       "10163-15-2",
@@ -63,12 +63,73 @@
       "text": "Flor bileşikleri",
       "value": 0.15,
       "unit": "%",
-      "source_text": "Bu ekte izin verilen diğer Flor bileşikleri ile karışım halinde kullanıldığında toplam F konsantrasyonu % 0,15’i geçmemelidir"
+      "source_text": "Bu ekte izin verilen diğer Flor bileşikleri ile karışım halinde kullanıldığında toplam F konsantrasyonu % 0,15’i geçmemelidir",
+      "related_entries": [
+        "III-26",
+        "III-27",
+        "III-28",
+        "III-29",
+        "III-30",
+        "III-31",
+        "III-32",
+        "III-33",
+        "III-34",
+        "III-35",
+        "III-36",
+        "III-37",
+        "III-38",
+        "III-39",
+        "III-40",
+        "III-41",
+        "III-42",
+        "III-43",
+        "III-47",
+        "III-56"
+      ],
+      "basis": "as_equivalent",
+      "equivalent_to": "F"
     },
     {
       "type": "label_warning",
-      "text": "Sodyum monoflorofosfat içerir. F olarak hesaplandığında % 0,1 ile % 0,15 arasında flor içeren diş macunlarının çocukların kullanımı için kontrendike olduğu etikette belirtilmedikçe (örn: “Sadece yetişkinler içindir”) aşağıdaki şekilde etiketleme yapılması zorunludur. “6 yaş ve daha küçük çocuklarda: yutmayı en aza indirgemek amacıyla yetişkin gözetiminde fırçanın üzerine bezelye büyüklüğünde sürülmelidir. Diğer yollardan florür alınması durumunda bir diş hekimine veya doktora danışınız.”",
-      "source_text": "Sodyum monoflorofosfat içerir. F olarak hesaplandığında % 0,1 ile % 0,15 arasında flor içeren diş macunlarının çocukların kullanımı için kontrendike olduğu etikette belirtilmedikçe (örn: “Sadece yetişkinler içindir”) aşağıdaki şekilde etiketleme yapılması zorunludur. “6 yaş ve daha küçük çocuklarda: yutmayı en aza indirgemek amacıyla yetişkin gözetiminde fırçanın üzerine bezelye büyüklüğünde sürülmelidir. Diğer yollardan florür alınması durumunda bir diş hekimine veya doktora danışınız.”"
+      "text": "Sodyum monoflorofosfat içerir",
+      "source_text": "Sodyum monoflorofosfat içerir"
+    },
+    {
+      "type": "label_warning",
+      "text": "6 yaş ve daha küçük çocuklarda: yutmayı en aza indirgemek amacıyla yetişkin gözetiminde fırçanın üzerine bezelye büyüklüğünde sürülmelidir. Diğer yollardan florür alınması durumunda bir diş hekimine veya doktora danışınız.",
+      "product_types": [
+        "toothpaste"
+      ],
+      "concentration_range": {
+        "min_percent": 0.1,
+        "max_percent": 0.15,
+        "equivalent_to": "F",
+        "of": "group_total"
+      },
+      "related_entries": [
+        "III-26",
+        "III-27",
+        "III-28",
+        "III-29",
+        "III-30",
+        "III-31",
+        "III-32",
+        "III-33",
+        "III-34",
+        "III-35",
+        "III-36",
+        "III-37",
+        "III-38",
+        "III-39",
+        "III-40",
+        "III-41",
+        "III-42",
+        "III-43",
+        "III-47",
+        "III-56"
+      ],
+      "exempt_if_labelled_as": "çocukların kullanımı için kontrendike olduğu (“Sadece yetişkinler içindir”)",
+      "source_text": "F olarak hesaplandığında % 0,1 ile % 0,15 arasında flor içeren diş macunlarının çocukların kullanımı için kontrendike olduğu etikette belirtilmedikçe (örn: “Sadece yetişkinler içindir”) aşağıdaki şekilde etiketleme yapılması zorunludur. “6 yaş ve daha küçük çocuklarda: yutmayı en aza indirgemek amacıyla yetişkin gözetiminde fırçanın üzerine bezelye büyüklüğünde sürülmelidir. Diğer yollardan florür alınması durumunda bir diş hekimine veya doktora danışınız.”"
     }
   ],
   "structuring": {
@@ -91,6 +152,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); etiket uyarisi var (i).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-27"
 }

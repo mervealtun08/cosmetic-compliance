@@ -5,7 +5,7 @@
   "entry": "1685",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Azamethiphos (ISO); S-[(6-chloro-2-oxooxazolo [4,5-b]pyridin-3(2H)-yl)methyl] O,O-dimethyl thiophosphate",
+    "name": "Azamethiphos (ISO); S-[(6-chloro-2-oxooxazolo[4,5-b]pyridin-3(2H)-yl)methyl] O,O-dimethyl thiophosphate",
     "inci": null,
     "cas": [
       "35575-96-3"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1685 (PDF s. 134)",
     "introduced_by": "Commission Regulation (EU) 2022/1531 (M46)",
-    "verbatim": "1685 | Azamethiphos (ISO); S-[(6-chloro-2-oxooxazolo [4,5-b]pyridin-3(2H)-yl)methyl] O,O-dimethyl thiophosphate | 35575-96-3 | 252-626-0"
+    "verbatim": "1685 | Azamethiphos (ISO); S-[(6-chloro-2-oxooxazolo[4,5-b]pyridin-3(2H)-yl)methyl] O,O-dimethyl thiophosphate | 35575-96-3 | 252-626-0"
   },
   "status": "draft",
   "verified_by": null,

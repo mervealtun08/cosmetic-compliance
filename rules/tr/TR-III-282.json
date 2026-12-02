@@ -5,7 +5,7 @@
   "entry": "282",
   "rule_type": "restriction",
   "substance": {
-    "name": "1-Propanaminium, 3- [[9,10-dihidro-4-(metilamino)-9,10- diokso-1-antrasenil] amino]-N,N- dimetil- N-propil-, bromür",
+    "name": "1-Propanaminium, 3-[[9,10-dihidro-4-(metilamino)-9,10-diokso-1-antrasenil] amino]-N,N- dimetil- N-propil-, bromür",
     "inci": [
       "HC Blue 16"
     ],
@@ -72,6 +72,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-282"
 }

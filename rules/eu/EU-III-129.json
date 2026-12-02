@@ -29,7 +29,8 @@
       "type": "max_peroxide_value",
       "value": 10.0,
       "unit": "mmol/L",
-      "source_text": "Peroxide value less than 10 mmoles/L"
+      "source_text": "Peroxide value less than 10 mmoles/L",
+      "applies_to_raw_materials": true
     }
   ],
   "structuring": {
@@ -52,5 +53,14 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "15",
+      "text": "This limit applies to the substance and not to the finished cosmetic product.",
+      "column": "other",
+      "kind": "substance_not_product",
+      "effect": "applied"
+    }
+  ]
 }

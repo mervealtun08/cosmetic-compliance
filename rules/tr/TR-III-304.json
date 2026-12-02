@@ -5,7 +5,7 @@
   "entry": "304",
   "rule_type": "restriction",
   "substance": {
-    "name": "2-Naftalenaminyum, 8-[(4- amino-3- nitrofenil)azo]-7- hidroksiN,N,N- trimetil-, klorür",
+    "name": "2-Naftalenaminyum, 8-[(4-amino-3-nitrofenil)azo]-7-hidroksiN,N,N- trimetil-, klorür",
     "inci": [
       "Basic Brown 17"
     ],
@@ -53,6 +53,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-304"
 }

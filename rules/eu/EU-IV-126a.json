@@ -43,8 +43,52 @@
   ],
   "requirements": [
     {
+      "type": "max_impurity_content",
+      "text": "Ash",
+      "value": 0.15,
+      "unit": "%",
+      "source_text": "Ash content ≤ 0,15 %"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "total sulphur",
+      "value": 0.65,
+      "unit": "%",
+      "source_text": "total sulphur ≤ 0,65 %"
+    },
+    {
       "type": "no_inhalation_exposure",
       "source_text": "Not to be used in applications that may lead to exposure of the end user's lungs by inhalation"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "5 ppb, total As",
+      "value": 3.0,
+      "unit": "ppm",
+      "subparts": [
+        "h"
+      ],
+      "source_text": "5 ppb, total As ≤ 3 ppm"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "total Pb",
+      "value": 10.0,
+      "unit": "ppm",
+      "subparts": [
+        "h"
+      ],
+      "source_text": "total Pb ≤ 10 ppm"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "and total Hg",
+      "value": 1.0,
+      "unit": "ppm",
+      "subparts": [
+        "h"
+      ],
+      "source_text": "and total Hg ≤ 1 ppm"
     }
   ],
   "structuring": {
@@ -52,8 +96,8 @@
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
     "unparsed": [
-      "h: Only nanomaterials having the following characteristics are allowed: — Purity > 97 %, with the following impurity profile: Ash content ≤ 0,15 %, total sulphur ≤ 0,65 %, total PAH ≤ 500 ppb and benzo(a)pyrene ≤ 5 ppb, dibenz(a",
-      "h: (h) anthracene ≤ 5 ppb, total As ≤ 3 ppm, total Pb ≤ 10 ppm, and total Hg ≤ 1 ppm; — Primary particle size ≥ 20 nm"
+      "h: Only nanomaterials having the following characteristics are allowed: — Purity > 97 %, with the following impurity profile: , , total PAH ≤ 500 ppb and benzo(a)pyrene ≤ 5 ppb, dibenz(a",
+      "h: (h) anthracene ≤ , , ; — Primary particle size ≥ 20 nm"
     ]
   },
   "dates": {
@@ -71,5 +115,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). Tarihler: M14 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (h); diger kosul var (i)."
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). Tarihler: M14 (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed)."
 }

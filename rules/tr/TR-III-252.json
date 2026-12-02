@@ -5,9 +5,9 @@
   "entry": "252",
   "rule_type": "restriction",
   "substance": {
-    "name": "2-Amino-6-kloro-4- nitrofenol",
+    "name": "2-Amino-6-kloro-4-nitrofenol",
     "inci": [
-      "2-Amino-6-chloro-4-nitro phenol"
+      "2-Amino-6-chloro-4-nitrophenol"
     ],
     "cas": [
       "6358-09-4"
@@ -85,6 +85,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-252"
 }

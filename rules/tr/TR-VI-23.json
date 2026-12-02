@@ -5,9 +5,9 @@
   "entry": "23",
   "rule_type": "restriction",
   "substance": {
-    "name": "2,2′-Metilen- bis(6-(2H-benzotriazol-2-il)-4-(1,1,3,3- tetrametilbutil)fenol)/Bizoktrizol",
+    "name": "2,2′-Metilen- bis(6-(2H-benzotriazol-2-il)-4-(1,1,3,3-tetrametilbutil)fenol)/Bizoktrizol",
     "inci": [
-      "Methylene Bis-Benzotriazolyl Tetramethylbutyl-Phenol"
+      "Methylene Bis-Benzotriazolyl Tetramethylbutylphenol"
     ],
     "cas": [
       "103597-45-1"
@@ -32,6 +32,20 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
+  "requirements": [
+    {
+      "type": "group_total_max",
+      "text": "dipnot (5)",
+      "value": 10.0,
+      "unit": "%",
+      "related_entries": [
+        "VI-23",
+        "VI-23a"
+      ],
+      "basis": "as_is",
+      "source_text": "Metilen Bis-Benzotriazolil Tetrametilbutilfenol ve Metilen Bis-Benzotriazolil Tetrametilbutilfenol (nano)'nun birlikte kullanılması durumunda, toplam, g sütununda verilen limiti aşmamalıdır."
+    }
+  ],
   "structuring": {
     "limits": "complete",
     "other_conditions": "not_applicable",
@@ -53,5 +67,18 @@
   "verified_by": null,
   "verified_date": null,
   "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
-  "eu_counterpart": "EU-VI-23"
+  "eu_counterpart": "EU-VI-23",
+  "footnotes": [
+    {
+      "no": "5",
+      "text": "Metilen Bis-Benzotriazolil Tetrametilbutilfenol ve Metilen Bis-Benzotriazolil Tetrametilbutilfenol (nano)'nun birlikte kullanılması durumunda, toplam, g sütununda verilen limiti aşmamalıdır.",
+      "column": "max_concentration",
+      "kind": "combined_use_sum",
+      "related_entries": [
+        "VI-23",
+        "VI-23a"
+      ],
+      "effect": "applied"
+    }
+  ]
 }

@@ -5,7 +5,7 @@
   "entry": "1653",
   "rule_type": "prohibition",
   "substance": {
-    "name": "halosulfuron-methyl (ISO); methyl 3-chloro-5- {[(4,6- dimethoxypyrimidin-2-yl) carbamoyl] sulfamoyl}-1- methyl-1H-pyrazole-4- carboxylate",
+    "name": "halosulfuron-methyl (ISO); methyl 3-chloro-5-{[(4,6-dimethoxypyrimidin-2-yl) carbamoyl]sulfamoyl}-1-methyl-1H-pyrazole-4-carboxylate",
     "inci": null,
     "cas": [
       "100784-20-1"
@@ -27,7 +27,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1653 (PDF s. 132)",
     "introduced_by": "Commission Regulation (EU) 2021/850 (M40), düzeltme C9 (OJ L 214, 17.6.2021, p. 68)",
-    "verbatim": "1653 | halosulfuron-methyl (ISO); methyl 3-chloro-5- {[(4,6- dimethoxypyrimidin-2-yl) carbamoyl] sulfamoyl}-1- methyl-1H-pyrazole-4- carboxylate | 100784-20-1 | -"
+    "verbatim": "1653 | halosulfuron-methyl (ISO); methyl 3-chloro-5-{[(4,6- dimethoxypyrimidin-2-yl) carbamoyl]sulfamoyl}-1- methyl-1H-pyrazole-4- carboxylate | 100784-20-1 | -"
   },
   "status": "draft",
   "verified_by": null,

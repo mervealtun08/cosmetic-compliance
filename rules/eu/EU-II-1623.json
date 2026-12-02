@@ -5,7 +5,7 @@
   "entry": "1623",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Amisulbrom (ISO)3-(3-bromo-6-fluoro-2- methylindol-1-ylsulfonyl)- N,N-dimethyl-1H- 1,2,4-triazole-1-sulfonamide",
+    "name": "Amisulbrom (ISO)3-(3-bromo-6-fluoro-2-methylindol-1-ylsulfonyl)-N,N-dimethyl-1H-1,2,4-triazole-1-sulfonamide",
     "inci": null,
     "cas": [
       "348635-87-0"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1623 (PDF s. 131)",
     "introduced_by": "Commission Regulation (EU) 2019/1966 (M36), düzeltme C6 (OJ L 324, 13.12.2019, p. 80)",
-    "verbatim": "1623 | Amisulbrom (ISO)3-(3-bromo-6-fluoro-2- methylindol-1-ylsulfonyl)- N,N-dimethyl-1H- 1,2,4-triazole-1-sulfonamide | 348635-87-0 | 672-776-4"
+    "verbatim": "1623 | Amisulbrom (ISO)3-(3-bromo-6-fluoro-2-methylindol-1-ylsulfonyl)-N,N-dimethyl-1H-1,2,4-triazole-1-sulfonamide | 348635-87-0 | 672-776-4"
   },
   "status": "draft",
   "verified_by": null,

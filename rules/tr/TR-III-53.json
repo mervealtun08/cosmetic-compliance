@@ -18,11 +18,12 @@
   },
   "scope": {
     "product_types": [
+      "soap",
       "hair_products"
     ]
   },
   "raw_columns": {
-    "product_type_body_parts": "Saç ürünleri Sabun",
+    "product_type_body_parts": "(a) Saç ürünleri (b) Sabun",
     "max_concentration": "%1,5 (etidronik asit olarak) %0,2 (etidronik asit olarak)"
   },
   "structuring": {
@@ -43,7 +44,7 @@
     "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
     "location": "Ek III, referans numarası 53",
     "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
-    "verbatim": "53 | (1-Hidroksietiliden- difosfonik asit) ve tuzları | Etidronic acid | 2809-21- 4 | 220-552- 8 | Saç ürünleri Sabun | %1,5 (etidronik asit olarak) %0,2 (etidronik asit olarak) |  | "
+    "verbatim": "53 | (1-Hidroksietiliden- difosfonik asit) ve tuzları | Etidronic acid | 2809-21- 4 | 220-552- 8 | (a) Saç ürünleri (b) Sabun | %1,5 (etidronik asit olarak) %0,2 (etidronik asit olarak) |  | "
   },
   "status": "draft",
   "verified_by": null,

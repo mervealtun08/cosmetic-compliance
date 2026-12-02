@@ -57,6 +57,16 @@
   },
   "limits": [
     {
+      "applies_to": "rinse_off_products",
+      "max_percent": 0.2,
+      "basis": "as_equivalent",
+      "equivalent_to": "phenol",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Rinse-off products",
+      "source_text": "0,2 % (as phenol"
+    },
+    {
       "applies_to": "leave_on_products",
       "max_percent": 0.15,
       "basis": "as_equivalent",
@@ -69,8 +79,45 @@
   ],
   "requirements": [
     {
+      "type": "group_total_max",
+      "text": "o-Phenylphenol and Sodium o-Phenylphenate combined (as phenol)",
+      "value": 0.15,
+      "unit": "%",
+      "product_types": [
+        "leave_on_products"
+      ],
+      "source_text": "When o-Phenylphenol and Sodium o-Phenylphenate are used together, the combined concentration (as phenol) shall not exceed 0,2 % in rinse-off and 0,15 % in leave-on products",
+      "related_entries": [
+        "V-7"
+      ],
+      "basis": "as_equivalent",
+      "equivalent_to": "phenol"
+    },
+    {
+      "type": "group_total_max",
+      "text": "o-Phenylphenol and Sodium o-Phenylphenate combined (as phenol)",
+      "value": 0.2,
+      "unit": "%",
+      "product_types": [
+        "rinse_off_products"
+      ],
+      "source_text": "When o-Phenylphenol and Sodium o-Phenylphenate are used together, the combined concentration (as phenol) shall not exceed 0,2 % in rinse-off and 0,15 % in leave-on products",
+      "related_entries": [
+        "V-7"
+      ],
+      "basis": "as_equivalent",
+      "equivalent_to": "phenol"
+    },
+    {
       "type": "no_inhalation_exposure",
       "source_text": "Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation"
+    },
+    {
+      "type": "excluded_product_types",
+      "product_types": [
+        "oral_products"
+      ],
+      "source_text": "Not to be used in oral products"
     },
     {
       "type": "label_warning",
@@ -79,13 +126,9 @@
     }
   ],
   "structuring": {
-    "limits": "partial",
-    "other_conditions": "partial",
-    "label_warnings": "complete",
-    "unparsed": [
-      "g: (a) 0,2 % (as phenol",
-      "h: When o-Phenylphenol and Sodium o-Phenylphenate are used together, the combined concentration (as phenol) shall not exceed 0,2 % in rinse-off and 0,15 % in leave-on products. . Not to be used in oral products"
-    ]
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2026-05-01",
@@ -102,5 +145,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M53 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M53 (sources/eu_amendment_dates.json)."
 }

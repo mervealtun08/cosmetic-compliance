@@ -1791,6 +1791,21 @@
       "all"
     ]
   },
+  "requirements": [
+    {
+      "type": "prohibited_if_content_above",
+      "text": "benzen",
+      "value": 0.1,
+      "unit": "%",
+      "inclusive": true,
+      "source_text": "% 0,1’e eşit ve fazla benzen"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "label_warnings": "not_applicable",
+    "other_conditions": "complete"
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

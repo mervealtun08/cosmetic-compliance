@@ -18,6 +18,7 @@
   },
   "scope": {
     "product_types": [
+      "soap",
       "hair_products"
     ]
   },

@@ -5,7 +5,7 @@
   "entry": "1688",
   "rule_type": "prohibition",
   "substance": {
-    "name": "N-{2-[[1,1'-bi(cyclopropyl)]-2-yl]phenyl}-3- (difluoromethyl)-1-methyl-1H-pyrazole-4-carboxamide; sedaxane",
+    "name": "N-{2-[[1,1'-bi(cyclopropyl)]-2-yl]phenyl}-3-(difluoromethyl)-1-methyl-1H-pyrazole-4-carboxamide; sedaxane",
     "inci": null,
     "cas": [
       "874967-67-6"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1688 (PDF s. 134)",
     "introduced_by": "Commission Regulation (EU) 2022/1531 (M46)",
-    "verbatim": "1688 | N-{2-[[1,1'-bi(cyclopropyl)]-2-yl]phenyl}-3- (difluoromethyl)-1-methyl-1H-pyrazole-4-carboxamide; sedaxane | 874967-67-6 | 688-331-2"
+    "verbatim": "1688 | N-{2-[[1,1'-bi(cyclopropyl)]-2-yl]phenyl}-3-(difluoromethyl)-1-methyl-1H-pyrazole-4-carboxamide; sedaxane | 874967-67-6 | 688-331-2"
   },
   "status": "draft",
   "verified_by": null,

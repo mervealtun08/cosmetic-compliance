@@ -53,5 +53,17 @@
   "verified_by": null,
   "verified_date": null,
   "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
-  "eu_counterpart": "EU-V-34"
+  "eu_counterpart": "EU-V-34",
+  "footnotes": [
+    {
+      "no": "7",
+      "text": "Koruyucu dışındaki kullanımlar için Ek III, No. 45'e bakınız.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-45"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

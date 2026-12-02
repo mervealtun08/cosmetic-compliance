@@ -34,7 +34,6 @@
     ],
     "components": [
       {
-        "name": "Lavandula hibrida yağ/ekstresi",
         "cas": [
           "91722-69-9"
         ],
@@ -43,28 +42,24 @@
         ]
       },
       {
-        "name": "Lavandula hibrida yağ/ekstresi",
         "cas": [
           "8022-15-9"
         ],
         "ec": []
       },
       {
-        "name": "Lavandula hibrida yağ/ekstresi",
         "cas": [
           "93455-96-0"
         ],
         "ec": []
       },
       {
-        "name": "Lavandula hibrida yağ/ekstresi",
         "cas": [
           "93455-97-1"
         ],
         "ec": []
       },
       {
-        "name": "Lavandula hibrida yağ/ekstresi",
         "cas": [
           "92623-76-2"
         ],
@@ -73,7 +68,6 @@
         ]
       },
       {
-        "name": "Lavandula intermedia yağ/ekstresi",
         "inci": "Lavandula Intermedia Flower/Leaf/Stem Extract",
         "cas": [
           "84776-65-8"
@@ -83,7 +77,6 @@
         ]
       },
       {
-        "name": "Lavandula intermedia yağ/ekstresi",
         "inci": "Lavandula Intermedia Flower/Leaf/Stem Oil",
         "cas": [
           "8000-28-0"
@@ -91,7 +84,6 @@
         "ec": []
       },
       {
-        "name": "Lavandula intermedia yağ/ekstresi",
         "inci": "Lavandula Intermedia Oil",
         "cas": [
           "90063-37-9"
@@ -101,7 +93,6 @@
         ]
       },
       {
-        "name": "Lavandula angustifolia yağ/ekstresi",
         "cas": [
           "84776-65-8"
         ],
@@ -110,14 +101,12 @@
         ]
       },
       {
-        "name": "Lavandula angustifolia yağ/ekstresi",
         "cas": [
           "8000-28-0"
         ],
         "ec": []
       },
       {
-        "name": "Lavandula angustifolia yağ/ekstresi",
         "cas": [
           "90063-37-9"
         ],
@@ -133,7 +122,7 @@
     ]
   },
   "raw_columns": {
-    "other": "Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Lavandula Oil/ Extract’ olarak belirtilmiş olmalıdır."
+    "other": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Lavandula Oil/ Extract’ olarak belirtilmiş olmalıdır."
   },
   "requirements": [
     {
@@ -141,7 +130,7 @@
       "declared_as": "Lavandula Oil/ Extract",
       "leave_on_above_percent": 0.001,
       "rinse_off_above_percent": 0.01,
-      "source_text": "Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Lavandula Oil/ Extract’ olarak belirtilmiş olmalıdır."
+      "source_text": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Lavandula Oil/ Extract’ olarak belirtilmiş olmalıdır."
     }
   ],
   "structuring": {
@@ -159,11 +148,20 @@
     "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
     "location": "Ek III, referans numarası 360",
     "introduced_by": "RG 05.03.2024/32480 (Ek satır)",
-    "verbatim": "360 (Ek satır:RG-5/3/2024-32480) | Lavandula hibrida yağ/ekstresi; Lavandula intermedia yağ/ekstresi; Lavandula angustifolia yağ/ekstresi (40) | Lavandula Hybrida Oil; Lavandula Hybrida Extract; Lavandula Hybrida Flower Extract; Lavandula Intermedia Flower/Leaf/Stem Extract; Lavandula Intermedia Flower/Leaf/Stem Oil; Lavandula Intermedia Oil Lavandula Angustifolia Oil; Lavandula Angustifolia Flower/Leaf/Stem Extract | 91722-69-9/ 8022-15-9/ 93455-96-0/ 93455-97-1/ 92623-76-2 84776-65-8/ 8000-28-0/ 90063-37-9 | 294-470-6/ -/ -/ -/ 296-408-3 283-994-0/ -/ 289-995-2 |  |  | Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Lavandula Oil/ Extract’ olarak belirtilmiş olmalıdır. | "
+    "verbatim": "360 (Ek satır:RG-5/3/2024-32480) | Lavandula hibrida yağ/ekstresi; Lavandula intermedia yağ/ekstresi; Lavandula angustifolia yağ/ekstresi (40) | Lavandula Hybrida Oil; Lavandula Hybrida Extract; Lavandula Hybrida Flower Extract; Lavandula Intermedia Flower/Leaf/Stem Extract; Lavandula Intermedia Flower/Leaf/Stem Oil; Lavandula Intermedia Oil Lavandula Angustifolia Oil; Lavandula Angustifolia Flower/Leaf/Stem Extract | 91722-69-9/ 8022-15-9/ 93455-96-0/ 93455-97-1/ 92623-76-2 84776-65-8/ 8000-28-0/ 90063-37-9 | 294-470-6/ -/ -/ -/ 296-408-3 283-994-0/ -/ 289-995-2 |  |  | Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Lavandula Oil/ Extract’ olarak belirtilmiş olmalıdır. | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
-  "eu_counterpart": "EU-III-360"
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-360",
+  "footnotes": [
+    {
+      "no": "40",
+      "text": "31 Temmuz 2026 tarihinden itibaren, bu maddeyi içeren ve belirtilen koşullara uygun olmayan ürünler piyasaya arz edilemez. 31 Temmuz 2028 tarihinden itibaren bu maddeyi içeren ve belirtilen koşullara uygun olmayan maddeler piyasada bulundurulamaz.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

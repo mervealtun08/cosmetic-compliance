@@ -13,6 +13,7 @@ Calistirma:  py scripts/import_annex_iii.py
 """
 import json
 import re
+from docx_text import cell_text, paragraph_text
 import sys
 import warnings
 from pathlib import Path
@@ -143,7 +144,7 @@ def tr_entries():
                 if c._tc is prev:
                     continue
                 prev = c._tc
-                cells.append(clean(c.text))
+                cells.append(clean(cell_text(c)))
             if len(cells) == 10:
                 cells = cells[:2] + [cells[2] + " " + cells[3]] + cells[4:]
             elif len(cells) == 6:
@@ -164,7 +165,7 @@ def tr_entries():
 
 # ---------- kural uretme ----------
 
-NUMBER_COLUMNS = (3, 4)  # d: CAS, e: EC
+NUMBER_COLUMNS = (2, 3, 4)  # c: INCI, d: CAS, e: EC -- tekrar eden onekler/parcalar korunur
 
 
 def column(rows, i):
@@ -297,8 +298,9 @@ def build(jur, e, names):
     cas, ec = nums(CAS_RE, d), nums(EC_RE, ecol)
     c_clean = FOOTNOTE_RE.sub("", c)
     c_clean = re.sub(r"-\s+", "-", c_clean).strip()
-    if len(cas) > 1 and "," in c_clean:
-        inci = [x.strip() for x in c_clean.split(",") if x.strip()]
+    if len(cas) > 1 and re.search(r",\s+(?=[A-Za-z])", c_clean):
+        # Yalniz "virgul + bosluk + harf" ayractir; "3-Amino-2,4-dichlorophenol" icindeki virgul bolunmez (TR-III-227)
+        inci = [x.strip() for x in re.split(r",\s+(?=[A-Za-z])", c_clean) if x.strip()]
     else:
         inci = [c_clean] if c_clean else None
     substance = {"name": b_clean or c_clean, "inci": inci, "cas": cas, "ec": ec}

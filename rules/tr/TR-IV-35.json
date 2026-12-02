@@ -5,7 +5,7 @@
   "entry": "35",
   "rule_type": "permitted_with_conditions",
   "substance": {
-    "name": "Trisodyum 1-(1-naftilazo)- 2- hidroksinaftalen-4',6,8- trisülfonat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+    "name": "Trisodyum 1-(1-naftilazo)-2-hidroksinaftalen-4',6,8-trisülfonat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
     "inci": null,
     "cas": [],
     "ec": [
@@ -48,6 +48,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). ELLE KONTROL: diger kosul var (i).",
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2).",
   "eu_counterpart": "EU-IV-35"
 }

@@ -24,7 +24,7 @@
     ]
   },
   "raw_columns": {
-    "other": "Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Pinus Pumila’ olarak belirtilmiş olmalıdır. Peroksit değeri 10 mmol/L’den az (15)"
+    "other": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Pinus Pumila’ olarak belirtilmiş olmalıdır. Peroksit değeri 10 mmol/L’den az (15)"
   },
   "requirements": [
     {
@@ -32,13 +32,14 @@
       "declared_as": "Pinus Pumila",
       "leave_on_above_percent": 0.001,
       "rinse_off_above_percent": 0.01,
-      "source_text": "Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Pinus Pumila’ olarak belirtilmiş olmalıdır."
+      "source_text": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Pinus Pumila’ olarak belirtilmiş olmalıdır."
     },
     {
       "type": "max_peroxide_value",
       "value": 10.0,
       "unit": "mmol/L",
-      "source_text": "Peroksit değeri 10 mmol/L’den az"
+      "source_text": "Peroksit değeri 10 mmol/L’den az",
+      "applies_to_raw_materials": true
     }
   ],
   "structuring": {
@@ -56,11 +57,27 @@
     "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
     "location": "Ek III, referans numarası 114",
     "introduced_by": "RG 05.03.2024/32480 (Değişik satır)",
-    "verbatim": "114 (Değişik satır:RG-5/3/2024-32480) | Pinus pumila yaprak ve dal yağı ve ekstraktı (38) | Pinus Pumila Needle Extract; Pinus Pumila Twig Leaf Extract; Pinus Pumila Twig Leaf Oil | 97676-05-6 | 307-681-6 |  |  | Konsantrasyonunun durulanmayan ürünlerde % 0,001 durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Pinus Pumila’ olarak belirtilmiş olmalıdır. Peroksit değeri 10 mmol/L’den az (15) | "
+    "verbatim": "114 (Değişik satır:RG-5/3/2024-32480) | Pinus pumila yaprak ve dal yağı ve ekstraktı (38) | Pinus Pumila Needle Extract; Pinus Pumila Twig Leaf Extract; Pinus Pumila Twig Leaf Oil | 97676-05-6 | 307-681-6 |  |  | Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Pinus Pumila’ olarak belirtilmiş olmalıdır. Peroksit değeri 10 mmol/L’den az (15) | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
-  "eu_counterpart": "EU-III-114"
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-114",
+  "footnotes": [
+    {
+      "no": "15",
+      "text": "Bu limit maddeye uygulanır, bitmiş kozmetik ürüne uygulanmaz.",
+      "column": "other",
+      "kind": "substance_not_product",
+      "effect": "applied"
+    },
+    {
+      "no": "38",
+      "text": "Bu maddeyi içeren ve kısıtlamalara uymayan kozmetik ürünler, 15 Ağustos 2023 tarihinde geçerli olan kısıtlamalara uymak kaydıyla 31 Temmuz 2026 tarihinden itibaren piyasaya arz edilemez. 31 Temmuz 2028 tarihinden itibaren bu maddeyi içeren ve belirtilen koşullara uymayan maddeler piyasada bulundurulamaz.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

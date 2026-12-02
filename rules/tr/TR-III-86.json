@@ -23,7 +23,6 @@
     ],
     "components": [
       {
-        "name": "Citronellol/ (±) 3,7-Dimetil-6-okten-1-ol",
         "cas": [
           "106-22-9"
         ],
@@ -32,7 +31,6 @@
         ]
       },
       {
-        "name": "Citronellol/ (±) 3,7-Dimetil-6-okten-1-ol",
         "cas": [
           "26489-01-0"
         ],
@@ -41,7 +39,6 @@
         ]
       },
       {
-        "name": "Citronellol/ (±) 3,7-Dimetil-6-okten-1-ol",
         "inci": "Citronellol",
         "cas": [
           "1117-61-9"
@@ -51,7 +48,6 @@
         ]
       },
       {
-        "name": "(3R)-3,7-dimetilokt-6-en-1-ol",
         "inci": "Citronellol",
         "cas": [
           "1117-61-9"
@@ -61,7 +57,6 @@
         ]
       },
       {
-        "name": "(3S)-3,7-dimetilokt-6-en-1-ol",
         "cas": [
           "7540-51-4"
         ],
@@ -107,6 +102,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-86"
 }

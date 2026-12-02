@@ -5,7 +5,7 @@
   "entry": "243",
   "rule_type": "restriction",
   "substance": {
-    "name": "1,3-Benzenediol, 2- methyl",
+    "name": "1,3-Benzenediol, 2-methyl",
     "inci": [
       "2-Methylresorcinol"
     ],
@@ -102,5 +102,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M18 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M18 (sources/eu_amendment_dates.json)."
 }

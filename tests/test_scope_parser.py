@@ -29,7 +29,8 @@ class TestExceptionsEnglish(unittest.TestCase):
             "Not to be used in toothpaste intended for children under 6 years of age.",
         )
         self.assertEqual(pt(s), ["all"])
-        self.assertIn("oral_products", ex(s))
+        # Yalniz agiz gargarasi haric; dis macunu haric DEGIL (kullanici dogrulamasi 2026-11-26, sozluk v0.5)
+        self.assertEqual(ex(s), ["mouthwash"])
 
     def test_musk_all_except_oral(self):  # EU-III-96, 97, 182
         s, _ = parse_scope("All cosmetic products, with the exception of oral products")
@@ -64,8 +65,7 @@ class TestExceptionsEnglish(unittest.TestCase):
             "spray products b) Body products, including propellant and pump spray products "
             "c) Other products"
         )
-        self.assertNotIn("inhalation_exposure_products", ex(s))
-        self.assertTrue(flags)
+        self.assertNotIn("inhalation_exposure_products", ex(s))  # (a)'ya ozgu dislama genel kapsama yazilmaz
 
     def test_homosalate_face_except_spray(self):  # EU-VI-3
         s, _ = parse_scope("Face products with the exception of propellent spray products")
@@ -80,13 +80,14 @@ class TestExceptionsEnglish(unittest.TestCase):
         self.assertIn("oral_products", pt(s))
         self.assertNotIn("oral_products", ex(s))
 
-    def test_other_products_is_unmapped(self):  # EU-III-98
+    def test_other_products_subparts_cover_all(self):  # EU-III-98 (2026-11-26: unmapped yerine all)
         s, _ = parse_scope(
             "(a) Rinse-off hair products (b) Other products except body lotion, eye shadow, "
             "mascara, eyeliner, lipstick, roll-on deodorant (c) Body lotion, eye shadow, mascara, "
             "eyeliner, lipstick, roll-on deodorant"
         )
-        self.assertEqual(pt(s), ["unmapped_scope"])
+        self.assertEqual(pt(s), ["all"])
+        self.assertEqual(ex(s), [])  # (b)'deki "haric" yalniz (b)'ye ait; (c) o urunleri zaten kapsiyor
 
     def test_exception_word_not_matched_inside_words(self):
         s, _ = parse_scope("Rinse-off products", "Exceptional cases are listed elsewhere.")
@@ -145,7 +146,8 @@ class TestExceptionsTurkish(unittest.TestCase):
         s, _ = parse_scope("a) Durulanan ürünler b) Ağız bakım ürünleri dışındaki durulanmayan ürünler")
         self.assertIn("rinse_off_products", pt(s))
         self.assertIn("leave_on_products", pt(s))
-        self.assertIn("oral_products", ex(s))
+        # Dislama yalniz (b)'ye ait: durulanan agiz urunu (dis macunu) (a)'da izinli -> genel dislama yok
+        self.assertNotIn("oral_products", ex(s))
 
 
 class TestTurkishMorphologyAndBoundaries(unittest.TestCase):
@@ -162,12 +164,22 @@ class TestTurkishMorphologyAndBoundaries(unittest.TestCase):
         self.assertEqual(ex(s), ["inhalation_exposure_products"])
 
     def test_parenthesis_does_not_cut_en_span(self):  # EU-V-58
+        # Parantez dislama araligini kesmez (etiketsiz hali); etiketli halde dislama yalniz (b) bendine aittir
+        s, _ = parse_scope("", "Not to be used in lip products, oral products (other than mouthwashes), and spray products")
+        self.assertIn("lip_products", ex(s))
+        self.assertIn("inhalation_exposure_products", ex(s))
+
+    def test_subpart_only_exclusion_not_global(self):  # EU-V-58, TR-III-44 (2026-11-25)
         s, _ = parse_scope(
             "(a) Mouthwashes (b) Other products",
             "(b) Not to be used in lip products, oral products (other than mouthwashes), and spray products",
         )
-        self.assertIn("lip_products", ex(s))
-        self.assertIn("inhalation_exposure_products", ex(s))
+        self.assertEqual(ex(s), [])
+        s, _ = parse_scope("(a) Saç ürünleri (b) Tırnak ürünleri",
+                           "(a) Aerosol dağıtıcılarda (spreylerde) kullanılmamalıdır. (b) pH < 4")
+        self.assertEqual(ex(s), [])
+        s, _ = parse_scope("(a) Hair products (b) Nail products", "(a) (b) Not to be used in aerosol dispensers (sprays)")
+        self.assertEqual(ex(s), ["inhalation_exposure_products"])
 
     def test_tr_parenthetical_hariç(self):  # TR-V-58
         s, _ = parse_scope(
@@ -198,9 +210,9 @@ class TestTurkishMorphologyAndBoundaries(unittest.TestCase):
     def test_tr_sunscreen_koruma(self):  # TR-III-308
         s, _ = parse_scope(
             "(a) Durulanmayan ürünler (b) Durulanan ürünler",
-            "(a) için: Güneşten koruma ürünlerinde ve kullandıktan sonra doğal/yapay UV ışığına maruz kalınması amaçlanan ürünlerde kullanılmamalıdır.",
+            "Güneşten koruma ürünlerinde ve kullandıktan sonra doğal/yapay UV ışığına maruz kalınması amaçlanan ürünlerde kullanılmamalıdır.",
         )
-        self.assertIn("sunscreen_products", ex(s))
+        self.assertIn("sunscreen_products", ex(s))  # etiketsiz: tum kurala uygulanir; "(a) için:" ise yalniz (a)'ya
 
     def test_toenails_not_foot(self):  # TR-V-25
         s, _ = parse_scope("El ve ayak tırnaklarının temizlenmesi için tırnak ürünleri")

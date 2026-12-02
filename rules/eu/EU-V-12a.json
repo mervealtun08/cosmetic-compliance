@@ -90,6 +90,9 @@
   "scope": {
     "product_types": [
       "all"
+    ],
+    "excluded_product_types": [
+      "children_under_3_products"
     ]
   },
   "raw_columns": {
@@ -97,31 +100,66 @@
     "other": "Not to be used in leave-on products designed for application on the nappy area of children under three years of age.",
     "label_warnings": "For leave-on products designed for children under three years of age: ‘Do not use on the nappy area’"
   },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.14,
+      "basis": "as_acid",
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "0,14 % (as acid) for the sum of the individual concentrations 0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0,14 %"
+    }
+  ],
   "requirements": [
     {
+      "type": "group_total_max",
+      "text": "sum of the individual concentrations of the substances of this entry",
+      "value": 0.14,
+      "unit": "%",
+      "source_text": "0,14 % (as acid) for the sum of the individual concentrations 0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0,14 %",
+      "related_entries": [
+        "V-12a"
+      ],
+      "basis": "as_acid"
+    },
+    {
+      "type": "group_total_max",
+      "text": "mixtures of substances of entries 12 and 12a",
+      "value": 0.8,
+      "unit": "%",
+      "related_entries": [
+        "V-12",
+        "V-12a"
+      ],
+      "condition": "butyl- and propylparaben and their salts <= 0,14 %",
+      "source_text": "0,14 % (as acid) for the sum of the individual concentrations 0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0,14 %",
+      "basis": "as_acid"
+    },
+    {
+      "type": "not_for_children_under_age",
+      "value": 3.0,
+      "unit": "years",
+      "product_types": [
+        "leave_on_products"
+      ],
+      "body_area": "nappy_area",
+      "source_text": "Not to be used in leave-on products designed for application on the nappy area of children under three years of age"
+    },
+    {
       "type": "label_warning",
-      "text": "For leave-on products designed for children under three years of age: ‘Do not use on the nappy area’",
-      "source_text": "For leave-on products designed for children under three years of age: ‘Do not use on the nappy area’"
+      "text": "Do not use on the nappy area",
+      "source_text": "For leave-on products designed for children under three years of age: ‘Do not use on the nappy area’",
+      "product_types": [
+        "leave_on_products"
+      ],
+      "children_under_age": 3.0,
+      "children_relation": "designed_for"
     }
   ],
   "structuring": {
-    "limits": "none",
-    "other_conditions": "none",
-    "label_warnings": "complete",
-    "unparsed": [
-      "g: 0,14 % (as acid) for the sum of the individual concentrations 0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0,14 %",
-      "h: Not to be used in leave-on products designed for application on the nappy area of children under three years of age"
-    ]
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
   },
-  "warnings": [
-    {
-      "text": "Do not use on the nappy area",
-      "required_when": "For leave-on products designed for children under three years of age"
-    }
-  ],
-  "unrepresentable_conditions": [
-    "Not to be used in leave-on products designed for application on the nappy area of children under three years of age."
-  ],
   "dates": {
     "applies_from": "2015-04-16",
     "placing_prohibited_from": "2015-04-16",
@@ -137,5 +175,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M8 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M8 (sources/eu_amendment_dates.json)."
 }

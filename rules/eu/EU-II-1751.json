@@ -5,7 +5,7 @@
   "entry": "1751",
   "rule_type": "prohibition",
   "substance": {
-    "name": "foramsulfuron (ISO); 2-{[(4,6-dimethoxypyrimidin-2-yl)carbamoyl]sulfamoyl}-4-formamido- N,N-dimethylbenzamide; 1-(4,6-dimethoxypyrimidin-2-yl)-3-(2-dimethylcarbamoyl-5-formamidophenylsulfonyl)urea",
+    "name": "foramsulfuron (ISO); 2-{[(4,6-dimethoxypyrimidin-2-yl)carbamoyl]sulfamoyl}-4-formamido-N,N-dimethylbenzamide; 1-(4,6-dimethoxypyrimidin-2-yl)-3-(2-dimethylcarbamoyl-5-formamidophenylsulfonyl)urea",
     "inci": null,
     "cas": [
       "173159-57-4"
@@ -27,7 +27,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1751 (PDF s. 138)",
     "introduced_by": "Commission Regulation (EU) 2025/877 (M52)",
-    "verbatim": "1751 | foramsulfuron (ISO); 2-{[(4,6-dimethoxypyrimidin-2-yl)carbamoyl]sulfamoyl}-4-formamido- N,N-dimethylbenzamide; 1-(4,6-dimethoxypyrimidin-2-yl)-3-(2-dimethylcarbamoyl-5-formamidophenylsulfonyl)urea | 173159-57-4 | -"
+    "verbatim": "1751 | foramsulfuron (ISO); 2-{[(4,6-dimethoxypyrimidin-2-yl)carbamoyl]sulfamoyl}-4-formamido-N,N-dimethylbenzamide; 1-(4,6-dimethoxypyrimidin-2-yl)-3-(2-dimethylcarbamoyl-5-formamidophenylsulfonyl)urea | 173159-57-4 | -"
   },
   "status": "draft",
   "verified_by": null,

@@ -5,7 +5,7 @@
   "entry": "986",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Disodium 3,3′-[[1,1′-biphenyl]-4,4′-diylbis(azo)] bis(4-aminonaphthalene-1-sulphonate)",
+    "name": "Disodium 3,3′-[[1,1′-biphenyl]-4,4′-diylbis(azo)]bis(4-aminonaphthalene-1-sulphonate)",
     "inci": null,
     "cas": [
       "573-58-0"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 986 (PDF s. 86)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "986 | Disodium 3,3′-[[1,1′-biphenyl]-4,4′-diylbis(azo)] bis(4-aminonaphthalene-1-sulphonate) | 573-58-0 | 209-358-4"
+    "verbatim": "986 | Disodium 3,3′-[[1,1′-biphenyl]-4,4′-diylbis(azo)]bis(4-aminonaphthalene-1-sulphonate) | 573-58-0 | 209-358-4"
   },
   "status": "draft",
   "verified_by": null,

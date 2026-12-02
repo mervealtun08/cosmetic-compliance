@@ -5,7 +5,7 @@
   "entry": "191",
   "rule_type": "restriction",
   "substance": {
-    "name": "Disodyum 6- hidroksi-5-[(2- metoksi-4- sülfonato- mtolil)azo]naftalen-2- sülfonat  ; (CI 16035)",
+    "name": "Disodyum 6-hidroksi-5-[(2-metoksi-4-sülfonato- mtolil)azo]naftalen-2-sülfonat  ; (CI 16035)",
     "inci": [
       "Curry Red"
     ],
@@ -53,6 +53,15 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi kosulu var (f).",
-  "eu_counterpart": "EU-III-191"
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-191",
+  "footnotes": [
+    {
+      "no": "17",
+      "text": "Ek II’de bir kısıtlama olmadıkça, bu saç renklendirici bileşenin serbest baz ve tuzlarının kullanımına izin verilir.",
+      "column": "row",
+      "kind": "salts_permitted",
+      "effect": "informative"
+    }
+  ]
 }

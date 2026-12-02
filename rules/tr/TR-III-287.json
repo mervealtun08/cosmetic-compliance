@@ -5,7 +5,7 @@
   "entry": "287",
   "rule_type": "restriction",
   "substance": {
-    "name": "C22- alkiltrimetilamonyum klorür",
+    "name": "C22-alkiltrimetilamonyum klorür",
     "inci": [
       "Behentrimonium chloride"
     ],
@@ -64,6 +64,18 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h).",
-  "eu_counterpart": "EU-III-287"
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f).",
+  "eu_counterpart": "EU-III-287",
+  "footnotes": [
+    {
+      "no": "19",
+      "text": "Koruyucu olarak kullanım için Ek V, 44 üncü satıra bakınız.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "V-44"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

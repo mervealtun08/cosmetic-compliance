@@ -5,7 +5,7 @@
   "entry": "224",
   "rule_type": "prohibition",
   "substance": {
-    "name": "2-(4-Allyl-2-methoxyphenoxy)- N,N-diethylacetamide and its salts",
+    "name": "2-(4-Allyl-2-methoxyphenoxy)-N,N-diethylacetamide and its salts",
     "inci": null,
     "cas": [
       "305-13-5"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 224 (PDF s. 43)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "224 | 2-(4-Allyl-2-methoxyphenoxy)- N,N-diethylacetamide and its salts | 305-13-5 | "
+    "verbatim": "224 | 2-(4-Allyl-2-methoxyphenoxy)-N,N-diethylacetamide and its salts | 305-13-5 | "
   },
   "status": "draft",
   "verified_by": null,

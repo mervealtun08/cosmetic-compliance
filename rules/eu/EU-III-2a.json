@@ -33,20 +33,36 @@
     {
       "applies_to": "unmapped_scope",
       "max_percent": 5.0,
-      "basis": "as_is",
+      "basis": "as_equivalent",
+      "equivalent_to": "thioglycolic acid",
       "concentration_in": "ready_for_use_preparation",
       "subpart": "b",
       "product_text": "Depilatories",
       "source_text": "5 %"
     },
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "intersection",
+      "applies_to_all_of": [
+        "rinse_off_products",
+        "hair_products"
+      ],
       "max_percent": 2.0,
-      "basis": "as_is",
+      "basis": "as_equivalent",
+      "equivalent_to": "thioglycolic acid",
       "concentration_in": "ready_for_use_preparation",
       "subpart": "c",
       "product_text": "Other hair rinse-off products",
       "source_text": "2 %"
+    },
+    {
+      "applies_to": "eye_products",
+      "max_percent": 11.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "thioglycolic acid",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "d",
+      "product_text": "Products intended for eyelash waving",
+      "source_text": "11 %"
     }
   ],
   "requirements": [
@@ -134,7 +150,6 @@
     "label_warnings": "complete",
     "unparsed": [
       "g: (a) (i) 8 % (ii) 11 %",
-      "g: (d) 11 % The abovementioned percentages are calculated as thioglycolic acid",
       "h: (a) (i) General use ready for use pH 7 to 9,5 (ii) Professional use ready for use pH 7 to 9,5",
       "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
     ]
@@ -154,5 +169,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M9 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M9 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f); diger kosul kismen yapilandirildi (structuring.unparsed)."
 }

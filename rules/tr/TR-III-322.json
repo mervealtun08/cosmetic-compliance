@@ -5,7 +5,7 @@
   "entry": "322",
   "rule_type": "restriction",
   "substance": {
-    "name": "1,3-Dihidroksi-2- propanon",
+    "name": "1,3-Dihidroksi-2-propanon",
     "inci": [
       "Dihydroxyacetone"
     ],
@@ -18,7 +18,8 @@
   },
   "scope": {
     "product_types": [
-      "hair_dye_products"
+      "hair_dye_products",
+      "self_tanning_products"
     ]
   },
   "raw_columns": {
@@ -36,7 +37,7 @@
       "source_text": "% 6,25"
     },
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "self_tanning_products",
       "max_percent": 10.0,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
@@ -46,12 +47,9 @@
     }
   ],
   "structuring": {
-    "limits": "partial",
+    "limits": "complete",
     "other_conditions": "not_applicable",
-    "label_warnings": "not_applicable",
-    "unparsed": [
-      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
-    ]
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -68,6 +66,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-322"
 }

@@ -5,7 +5,7 @@
   "entry": "121",
   "rule_type": "restriction",
   "substance": {
-    "name": "3-Caren; 3,7,7- Trimetilbisiklo[4.1.0] hept-3- en (izodipiren)",
+    "name": "3-Caren; 3,7,7-Trimetilbisiklo[4.1.0] hept-3-en (izodipiren)",
     "inci": null,
     "cas": [
       "13466-78-9"
@@ -27,7 +27,8 @@
       "type": "max_peroxide_value",
       "value": 10.0,
       "unit": "mmol/L",
-      "source_text": "Peroksit değeri 10 mmol /L’den az"
+      "source_text": "Peroksit değeri 10 mmol /L’den az",
+      "applies_to_raw_materials": true
     }
   ],
   "structuring": {
@@ -50,6 +51,15 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
-  "eu_counterpart": "EU-III-121"
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-121",
+  "footnotes": [
+    {
+      "no": "15",
+      "text": "Bu limit maddeye uygulanır, bitmiş kozmetik ürüne uygulanmaz.",
+      "column": "other",
+      "kind": "substance_not_product",
+      "effect": "applied"
+    }
+  ]
 }

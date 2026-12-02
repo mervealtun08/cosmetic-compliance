@@ -5,7 +5,7 @@
   "entry": "1683",
   "rule_type": "prohibition",
   "substance": {
-    "name": "(5-chloro-2-methoxy-4-methyl-3-pyridyl)(4,5,6- trimethoxy-o-tolyl)methanone; pyriofenone",
+    "name": "(5-chloro-2-methoxy-4-methyl-3-pyridyl)(4,5,6-trimethoxy-o-tolyl)methanone; pyriofenone",
     "inci": null,
     "cas": [
       "688046-61-9"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1683 (PDF s. 134)",
     "introduced_by": "Commission Regulation (EU) 2022/1531 (M46)",
-    "verbatim": "1683 | (5-chloro-2-methoxy-4-methyl-3-pyridyl)(4,5,6- trimethoxy-o-tolyl)methanone; pyriofenone | 688046-61-9 | 692-456-8"
+    "verbatim": "1683 | (5-chloro-2-methoxy-4-methyl-3-pyridyl)(4,5,6-trimethoxy-o-tolyl)methanone; pyriofenone | 688046-61-9 | 692-456-8"
   },
   "status": "draft",
   "verified_by": null,

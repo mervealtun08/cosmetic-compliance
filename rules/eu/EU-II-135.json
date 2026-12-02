@@ -5,7 +5,7 @@
   "entry": "135",
   "rule_type": "prohibition",
   "substance": {
-    "name": "7-[2-Hydroxy-3-(2-hydroxyethyl- N-methylamino)propyl]theophylline (xanthinol)",
+    "name": "7-[2-Hydroxy-3-(2-hydroxyethyl-N-methylamino)propyl]theophylline (xanthinol)",
     "inci": null,
     "cas": [
       "2530-97-4"
@@ -27,7 +27,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 135 (PDF s. 40)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "135 | 7-[2-Hydroxy-3-(2-hydroxyethyl- N-methylamino)propyl]theophylline (xanthinol) | 2530-97-4 | "
+    "verbatim": "135 | 7-[2-Hydroxy-3-(2-hydroxyethyl-N-methylamino)propyl]theophylline (xanthinol) | 2530-97-4 | "
   },
   "status": "draft",
   "verified_by": null,

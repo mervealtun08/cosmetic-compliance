@@ -5,7 +5,7 @@
   "entry": "286",
   "rule_type": "restriction",
   "substance": {
-    "name": "C16- alkiltrimetilamonyum klorür C18-alkiltrimetil amonyum klorür",
+    "name": "C16-alkiltrimetilamonyum klorür C18-alkiltrimetil amonyum klorür",
     "inci": [
       "Cetrimonium chloride",
       "Steartrimonium chloride"
@@ -29,10 +29,90 @@
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Durulanan saç ürünleri (b) Durulanmayan saç ürünleri (c) Durulanmayan yüz ürünleri",
-    "max_concentration": "Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 2,5 Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 1,0 Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 0,5",
+    "max_concentration": "(a) Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 2,5 (b) Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 1,0 (c) Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 0,5",
     "other": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır."
   },
+  "limits": [
+    {
+      "applies_to": "intersection",
+      "applies_to_all_of": [
+        "rinse_off_products",
+        "hair_products"
+      ],
+      "max_percent": 2.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Durulanan saç ürünleri",
+      "source_text": "Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 2,5"
+    },
+    {
+      "applies_to": "intersection",
+      "applies_to_all_of": [
+        "leave_on_products",
+        "hair_products"
+      ],
+      "max_percent": 1.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Durulanmayan saç ürünleri",
+      "source_text": "Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 1,0"
+    },
+    {
+      "applies_to": "intersection",
+      "applies_to_all_of": [
+        "leave_on_products",
+        "face_products"
+      ],
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "Durulanmayan yüz ürünleri",
+      "source_text": "Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 0,5"
+    }
+  ],
   "requirements": [
+    {
+      "type": "group_total_max",
+      "subparts": [
+        "a"
+      ],
+      "text": "setrimonyum klorür ve steartrimonyum klorürün",
+      "value": 2.5,
+      "unit": "%",
+      "source_text": "Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 2,5",
+      "related_entries": [
+        "III-286"
+      ]
+    },
+    {
+      "type": "group_total_max",
+      "subparts": [
+        "b"
+      ],
+      "text": "setrimonyum klorür ve steartrimonyum klorürün",
+      "value": 1.0,
+      "unit": "%",
+      "source_text": "Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 1,0",
+      "related_entries": [
+        "III-286"
+      ]
+    },
+    {
+      "type": "group_total_max",
+      "subparts": [
+        "c"
+      ],
+      "text": "setrimonyum klorür ve steartrimonyum klorürün",
+      "value": 0.5,
+      "unit": "%",
+      "source_text": "Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 0,5",
+      "related_entries": [
+        "III-286"
+      ]
+    },
     {
       "type": "purpose_not_preservative",
       "source_text": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır"
@@ -43,12 +123,9 @@
     }
   ],
   "structuring": {
-    "limits": "none",
+    "limits": "complete",
     "other_conditions": "complete",
-    "label_warnings": "not_applicable",
-    "unparsed": [
-      "g: Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 2,5 Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 1,0 Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 0,5"
-    ]
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -60,11 +137,23 @@
     "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
     "location": "Ek III, referans numarası 286",
     "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
-    "verbatim": "286 | C16- alkiltrimetilamonyum klorür C18-alkiltrimetil amonyum klorür | Cetrimonium chloride ( 19) Steartrimonium chloride ( 19) | 112-02-7 112-03-8 112-03-8 | 203- 928-6 203-929- 1 | (a) Durulanan saç ürünleri (b) Durulanmayan saç ürünleri (c) Durulanmayan yüz ürünleri | Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 2,5 Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 1,0 Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 0,5 | Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır. | "
+    "verbatim": "286 | C16- alkiltrimetilamonyum klorür C18-alkiltrimetil amonyum klorür | Cetrimonium chloride ( 19) Steartrimonium chloride ( 19) | 112-02-7 112-03-8 112-03-8 | 203- 928-6 203-929- 1 | (a) Durulanan saç ürünleri (b) Durulanmayan saç ürünleri (c) Durulanmayan yüz ürünleri | (a) Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 2,5 (b) Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 1,0 (c) Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 0,5 | Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır. | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h).",
-  "eu_counterpart": "EU-III-286"
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-286",
+  "footnotes": [
+    {
+      "no": "19",
+      "text": "Koruyucu olarak kullanım için Ek V, 44 üncü satıra bakınız.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "V-44"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

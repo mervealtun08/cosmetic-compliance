@@ -5,9 +5,9 @@
   "entry": "144",
   "rule_type": "restriction",
   "substance": {
-    "name": "Allil fenilasetat; 2- Propenil Benze neasetat",
+    "name": "Allil fenilasetat; 2-Propenil Benze neasetat",
     "inci": [
-      "Allyl Phenylacetate"
+      "Allyl phenylacetate"
     ],
     "cas": [
       "1797-74-6"
@@ -52,6 +52,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-144"
 }

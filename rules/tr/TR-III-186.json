@@ -58,6 +58,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'Ürün bileşeninde iz (eser) olarak'; sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'Ürün bileşeninde iz (eser) olarak'; sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f).",
   "eu_counterpart": "EU-III-186"
 }

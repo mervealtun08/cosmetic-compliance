@@ -5,7 +5,7 @@
   "entry": "1631",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Acetochlor (ISO); 2- chloro-N-(ethoxymethyl)- N-(2-ethyl-6- methylphenyl)acetamide",
+    "name": "Acetochlor (ISO); 2-chloro-N-(ethoxymethyl)-N-(2-ethyl-6-methylphenyl)acetamide",
     "inci": null,
     "cas": [
       "34256-82-1"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1631 (PDF s. 131)",
     "introduced_by": "Commission Regulation (EU) 2019/1966 (M36), düzeltme C6 (OJ L 324, 13.12.2019, p. 80)",
-    "verbatim": "1631 | Acetochlor (ISO); 2- chloro-N-(ethoxymethyl)- N-(2-ethyl-6- methylphenyl)acetamide | 34256-82-1 | 251-899-3"
+    "verbatim": "1631 | Acetochlor (ISO); 2- chloro-N-(ethoxymethyl)-N-(2-ethyl-6- methylphenyl)acetamide | 34256-82-1 | 251-899-3"
   },
   "status": "draft",
   "verified_by": null,

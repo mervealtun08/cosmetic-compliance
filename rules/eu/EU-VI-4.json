@@ -18,7 +18,7 @@
   },
   "scope": {
     "product_types": [
-      "unmapped_scope"
+      "all"
     ]
   },
   "raw_columns": {
@@ -63,8 +63,12 @@
         "a",
         "b"
       ],
-      "text": "Contains Benzophenone-3 ( 1 )",
-      "source_text": "Contains Benzophenone-3 ( 1 )"
+      "text": "Contains Benzophenone-3",
+      "source_text": "Contains Benzophenone-3 ( 1 )",
+      "exempt_if": {
+        "max_percent": 0.5,
+        "purpose": "product_protection_only"
+      }
     }
   ],
   "structuring": {
@@ -93,5 +97,21 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M44; dipnot (6) (sources/eu_amendment_dates.json). ELLE KONTROL: kismi sprey kosulu: bir bolumde sprey haric, digerinde dahil (elle kontrol); cok bolumlu kapsam ('diger urunler' dahil): alt bolumler elle yapilandirilacak; sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M44; dipnot (6) (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f); diger kosul var (h).",
+  "footnotes": [
+    {
+      "no": "1",
+      "text": "Not required if concentration is 0,5 % or less and when it is used only for product protection purposes.",
+      "column": "label_warnings",
+      "kind": "label_exemption",
+      "effect": "applied"
+    },
+    {
+      "no": "6",
+      "text": "However, cosmetic products containing that substance and complying with the restrictions set out in Regulation (EC) No 1223/2009 as applicable on 27 July 2022 may be placed on the Union market until 28 January 2023 and be made available on the Union market until 28 July 2023.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

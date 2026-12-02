@@ -5,7 +5,7 @@
   "entry": "25",
   "rule_type": "restriction",
   "substance": {
-    "name": "5-Kloro-2-(2,4- diklorofenoksi) fenol",
+    "name": "5-Kloro-2-(2,4-diklorofenoksi) fenol",
     "inci": [
       "Triclosan"
     ],
@@ -18,6 +18,8 @@
   },
   "scope": {
     "product_types": [
+      "mouthwash",
+      "soap",
       "oral_products",
       "nail_products",
       "deodorants_antiperspirants",
@@ -44,7 +46,7 @@
       "source_text": "% 0,3"
     },
     {
-      "applies_to": "oral_products",
+      "applies_to": "mouthwash",
       "max_percent": 0.2,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
@@ -76,6 +78,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2). ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2). ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f).",
   "eu_counterpart": "EU-V-25"
 }

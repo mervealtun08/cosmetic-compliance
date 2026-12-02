@@ -5,7 +5,7 @@
   "entry": "1664",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Paclobutrazol (ISO); (2RS,3RS)-1-(4-chlorophenyl)-4,4-dimethyl- 2-(1H-1,2,4-triazol-1- yl) pentan-3-ol",
+    "name": "Paclobutrazol (ISO); (2RS,3RS)-1-(4-chlorophenyl)-4,4-dimethyl- 2-(1H-1,2,4-triazol-1-yl)pentan-3-ol",
     "inci": null,
     "cas": [
       "76738-62-0"
@@ -27,7 +27,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1664 (PDF s. 133)",
     "introduced_by": "Commission Regulation (EU) 2021/1902 (M42)",
-    "verbatim": "1664 | Paclobutrazol (ISO); (2RS,3RS)-1-(4-chlorophenyl)-4,4-dimethyl- 2-(1H-1,2,4-triazol-1- yl) pentan-3-ol | 76738-62-0 | -"
+    "verbatim": "1664 | Paclobutrazol (ISO); (2RS,3RS)-1-(4-chlorophenyl)-4,4-dimethyl- 2-(1H-1,2,4-triazol-1- yl)pentan-3-ol | 76738-62-0 | -"
   },
   "status": "draft",
   "verified_by": null,

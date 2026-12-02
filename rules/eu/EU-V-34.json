@@ -52,5 +52,17 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M1 (sources/eu_amendment_dates.json)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M1 (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "7",
+      "text": "For other uses than preservatives, see Annex III, entry No 45.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-45"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

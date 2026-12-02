@@ -5,7 +5,7 @@
   "entry": "1609",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Triadimenol (ISO); (1RS,2RS;1RS,2SR)-1-(4- chlorophenoxy)-3,3-dimethyl-1-(1 H-1,2,4- triazol-1-yl)butan-2-ol; α-tert-butyl-β-(4-chlorophenoxy)-1H-1,2,4-triazole-1-ethanol",
+    "name": "Triadimenol (ISO); (1RS,2RS;1RS,2SR)-1-(4-chlorophenoxy)-3,3-dimethyl-1-(1H-1,2,4-triazol-1-yl)butan-2-ol; α-tert-butyl-β-(4-chlorophenoxy)-1H-1,2,4-triazole-1-ethanol",
     "inci": null,
     "cas": [
       "55219-65-3"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1609 (PDF s. 130)",
     "introduced_by": "Commission Regulation (EU) 2019/831 (M32)",
-    "verbatim": "1609 | Triadimenol (ISO); (1RS,2RS;1RS,2SR)-1-(4- chlorophenoxy)-3,3-dimethyl-1-(1 H-1,2,4- triazol-1-yl)butan-2-ol; α-tert-butyl-β-(4-chlorophenoxy)-1H-1,2,4-triazole-1-ethanol | 55219-65-3 | 259-537-6"
+    "verbatim": "1609 | Triadimenol (ISO); (1RS,2RS;1RS,2SR)-1-(4-chlorophenoxy)-3,3-dimethyl-1-(1H-1,2,4-triazol-1-yl)butan-2-ol; α-tert-butyl-β-(4-chlorophenoxy)-1H-1,2,4-triazole-1-ethanol | 55219-65-3 | 259-537-6"
   },
   "status": "draft",
   "verified_by": null,

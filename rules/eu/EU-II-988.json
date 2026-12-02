@@ -5,7 +5,7 @@
   "entry": "988",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Tetrasodium 3,3′-[[1,1′-biphenyl]-4,4′-diylbis (azo)]bis[5-amino-4-hydroxynaphthalene-2,7- disulphonate]",
+    "name": "Tetrasodium 3,3′-[[1,1′-biphenyl]-4,4′-diylbis(azo)]bis[5-amino-4-hydroxynaphthalene-2,7-disulphonate]",
     "inci": null,
     "cas": [
       "2602-46-2"
@@ -29,7 +29,7 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 988 (PDF s. 86)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "988 | Tetrasodium 3,3′-[[1,1′-biphenyl]-4,4′-diylbis (azo)]bis[5-amino-4-hydroxynaphthalene-2,7- disulphonate] | 2602-46-2 | 220-012-1"
+    "verbatim": "988 | Tetrasodium 3,3′-[[1,1′-biphenyl]-4,4′-diylbis(azo)]bis[5-amino-4-hydroxynaphthalene-2,7-disulphonate] | 2602-46-2 | 220-012-1"
   },
   "status": "draft",
   "verified_by": null,

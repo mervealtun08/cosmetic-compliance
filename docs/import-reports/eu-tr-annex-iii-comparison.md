@@ -1,9 +1,9 @@
 # AB–TR Ek III karşılaştırması
 
 - AB: **370** kural  |  TR: **358** kural
-- İki tarafta da olan ve karşılaştırılan alanlarda fark bulunmayan: **350**
+- İki tarafta da olan ve karşılaştırılan alanlarda fark bulunmayan: **351**
 - Yalnızca AB'de: **15**  |  Yalnızca TR'de: **3**
-- CAS farkı: **2**  |  Sınır farkı: **0**  |  Kapsam farkı: **4**  |  Koşul sütunu farkı: **3**
+- CAS farkı: **2**  |  Sınır farkı: **0**  |  Kapsam farkı: **2**  |  Koşul sütunu farkı: **3**
 - Eklenen eu_counterpart bağlantısı: **354**
 
 Not: Koşul metinleri farklı dilde olduğu için içerik değil, sütunun dolu/boş olması karşılaştırıldı. "Fark yok" sonucu, koşul metinlerinin aynı olduğu anlamına gelmez.
@@ -52,10 +52,8 @@ Not: Koşul metinleri farklı dilde olduğu için içerik değil, sütunun dolu/
 
 | No | AB | TR | Madde |
 |---|---|---|---|
-| 24 | {'product_types': ['unmapped_scope']} | {'product_types': ['all']} | Water-soluble zinc salts with the exception of zinc 4- hydro… |
 | 70 | {'product_types': ['lip_products', 'eye_products', 'oral_products', 'nail_products', 'rinse_off_products', 'leave_on_products', 'deodorants_antiperspirants', 'face_products', 'hair_products'], 'excluded_product_types': ['inhalation_exposure_products']} | {'product_types': ['all']} | 3,7-Dimethyl-2,6-octadienal  (E)-3,7- dimethylocta-2,6- dien… |
-| 75 | {'product_types': ['oral_products', 'rinse_off_products', 'leave_on_products', 'deodorants_antiperspirants', 'face_products', 'body_products', 'hair_products'], 'excluded_product_types': ['inhalation_exposure_products']} | {'product_types': ['all']} | 2-hydroxybenzoic acid phenylmethyl ester |
-| 324 | {'product_types': ['lip_products', 'eye_products', 'oral_products', 'rinse_off_products', 'leave_on_products', 'deodorants_antiperspirants', 'face_products', 'hand_products', 'body_products', 'hair_products'], 'excluded_product_types': ['inhalation_exposure_products']} | {'product_types': ['lip_products', 'eye_products', 'oral_products', 'rinse_off_products', 'leave_on_products', 'deodorants_antiperspirants', 'face_products', 'body_products', 'hair_products'], 'excluded_product_types': ['inhalation_exposure_products']} | Methyl 2-hydroxybenzoate |
+| 75 | {'product_types': ['body_lotion', 'oral_products', 'rinse_off_products', 'leave_on_products', 'deodorants_antiperspirants', 'face_products', 'hair_products'], 'excluded_product_types': ['inhalation_exposure_products']} | {'product_types': ['all']} | 2-hydroxybenzoic acid phenylmethyl ester |
 
 ## Koşul sütunu farkları
 

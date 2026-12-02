@@ -41,6 +41,18 @@
     {
       "type": "no_inhalation_exposure",
       "source_text": "Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır"
+    },
+    {
+      "type": "group_total_max",
+      "text": "dipnot (3)",
+      "value": 25.0,
+      "unit": "%",
+      "related_entries": [
+        "VI-30",
+        "VI-30a"
+      ],
+      "basis": "as_is",
+      "source_text": "Çinko oksit ve çinko oksit (nano)’nun kombine kullanımı durumunda toplam, g sütununda verilen limiti aşmamalıdır."
     }
   ],
   "structuring": {
@@ -63,6 +75,19 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2). ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h).",
-  "eu_counterpart": "EU-VI-30"
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
+  "eu_counterpart": "EU-VI-30",
+  "footnotes": [
+    {
+      "no": "3",
+      "text": "Çinko oksit ve çinko oksit (nano)’nun kombine kullanımı durumunda toplam, g sütununda verilen limiti aşmamalıdır.",
+      "column": "max_concentration",
+      "kind": "combined_use_sum",
+      "related_entries": [
+        "VI-30",
+        "VI-30a"
+      ],
+      "effect": "applied"
+    }
+  ]
 }

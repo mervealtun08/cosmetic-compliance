@@ -43,7 +43,15 @@
       "text": "stronsiyum ürünleri",
       "value": 3.5,
       "unit": "%",
-      "source_text": "İzin verilen diğer stronsiyum ürünleri ile karıştırıldığında toplam stronsiyum içeriği % 3,5’i aşmamalıdır"
+      "source_text": "İzin verilen diğer stronsiyum ürünleri ile karıştırıldığında toplam stronsiyum içeriği % 3,5’i aşmamalıdır",
+      "related_entries": [
+        "III-57",
+        "III-58",
+        "III-63",
+        "III-64"
+      ],
+      "basis": "as_equivalent",
+      "equivalent_to": "stronsiyum"
     },
     {
       "type": "label_warning",
@@ -71,6 +79,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); etiket uyarisi var (i).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-58"
 }

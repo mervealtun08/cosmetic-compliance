@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "rule.schema.json",
   "title": "Kozmetik mevzuat kural kaydi",
-  "description": "v0.4 - Pilot kurallardan cikarildi (v0.1); v0.2 sablon genisletmesi; v0.3 substance.components; v0.4 limits alt bent alanlari, requirements ve structuring. Her kural dosyasi bu kaliba uymalidir.",
+  "description": "v0.7 - Pilot kurallardan cikarildi (v0.1); v0.2 sablon genisletmesi; v0.3 substance.components; v0.4 limits alt bent alanlari, requirements ve structuring; v0.5 yeni urun tipleri (definitions/product_type_hierarchy.json); v0.6 kesisim siniri (applies_to=intersection + applies_to_all_of), toothpaste/bath_shower_products/body_cream, after_mixing_for_use, atom_ratio_range ve requirements daraltma alanlari; v0.7 grup toplami esasi/uyeleri, etiket kosullari (concentration_range, children_under_age, above_percent, exempt_if...), limits.except_product_types, satir dipnotlari (footnotes). Her kural dosyasi bu kaliba uymalidir.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -189,7 +189,8 @@
               "ph_max", "ph_min", "ph_range", "purity_criteria_reference",
               "no_inhalation_exposure", "no_aerosol_spray", "professional_use_only", "general_use",
               "purpose_not_preservative", "purpose_apparent_from_presentation", "not_for_children_under_age",
-              "avoid_nitrosamine_formation", "max_impurity_content", "group_total_max"
+              "avoid_nitrosamine_formation", "max_impurity_content", "group_total_max", "excluded_product_types", "prohibited_if_content_above", "exception_known_refining_history_non_carcinogen", "free_from", "min_purity", "permitted_use_purpose", "atom_ratio_range",
+              "sum_of_ratios_max", "mutually_exclusive_with", "subject_to_entry"
             ]
           },
           "subparts": { "type": "array", "items": { "type": "string", "pattern": "^[a-z]$" } },
@@ -200,6 +201,39 @@
           "leave_on_above_percent": { "$ref": "#/$defs/percent" },
           "rinse_off_above_percent": { "$ref": "#/$defs/percent" },
           "declared_as": { "type": "string" },
+          "product_types": { "description": "excluded_product_types: dislanan tipler; not_for_children_under_age: yasagin gecerli oldugu urunler (or. toothpaste).", "type": "array", "items": { "$ref": "#/$defs/product_type" } },
+          "except_product_types": { "description": "Kosulun gecerli OLMADIGI urunler (or. 'banyo urunleri ve sampuan haric').", "type": "array", "items": { "$ref": "#/$defs/product_type" } },
+          "body_area": { "description": "Kosulun gecerli oldugu vucut bolgesi: urun bu bolgeye uygulaniyorsa kosul gecerlidir (not_for_children_under_age: bez bolgesi; excluded_product_types: vucudun buyuk bolumune uygulanan urunler, V-56 dipnot 13).", "enum": ["nappy_area", "large_body_area"] },
+          "numerator": { "description": "atom_ratio_range: pay (atom).", "type": "string", "minLength": 1 },
+          "denominator": { "description": "atom_ratio_range: payda (atom).", "type": "string", "minLength": 1 },
+          "related_entries": { "description": "group_total_max / sum_of_ratios_max: toplamin kapsadigi ek maddeleri (or. V-12, V-12a; kural kendi maddesini de icerir). mutually_exclusive_with / subject_to_entry: ilgili madde. label_warning + concentration_range.of=group_total: araligin hesaplandigi grup.", "type": "array", "items": { "type": "string", "pattern": "^(II|III|IV|V|VI)-[0-9]+[a-z]?$" } },
+          "condition": { "description": "group_total_max: toplamin gecerli oldugu ek kosul (metin).", "type": "string", "minLength": 1 },
+          "applies_to_raw_materials": { "description": "Kosul hammaddeye / maddenin kendisine uygulanir, bitmis urune degil ('applies to raw materials'; III dipnot 15).", "type": "boolean" },
+          "basis": { "description": "Deger hangi esasla ifade edilir (limits.basis ile ayni sozluk).", "enum": ["as_is", "as_acid", "retinol_equivalent", "as_equivalent"] },
+          "equivalent_to": { "description": "basis=as_equivalent icin esas (or. F, strontium, Hg).", "type": "string", "minLength": 1 },
+          "concentration_range": {
+            "description": "label_warning: uyari yalniz konsantrasyon bu araliktaysa zorunludur (or. florlu dis macunu, F olarak %0,1-0,15). of=group_total: related_entries grubunun toplami.",
+            "type": "object", "additionalProperties": false, "required": ["min_percent", "max_percent"],
+            "properties": {
+              "min_percent": { "$ref": "#/$defs/percent" },
+              "max_percent": { "$ref": "#/$defs/percent" },
+              "equivalent_to": { "type": "string", "minLength": 1 },
+              "of": { "enum": ["substance", "group_total"] }
+            }
+          },
+          "exempt_if_labelled_as": { "description": "label_warning: urun etiketinde bu ifade zaten varsa uyari gerekmez (or. cocuklar icin kontrendike, 'yalniz yetiskinler icin').", "type": "string", "minLength": 1 },
+          "children_under_age": { "description": "label_warning: uyari yalniz bu yasin altindaki cocuklara yonelik urunlerde zorunludur (yil).", "type": "number" },
+          "children_relation": { "description": "children_under_age ile: designed_for = bu cocuklar icin tasarlanmis urunler; may_be_used_by = bu cocuklarca kullanilabilecek urunler (V-56 dipnot 11/12).", "enum": ["designed_for", "may_be_used_by"] },
+          "prolonged_skin_contact": { "description": "label_warning: yalniz ciltle uzun sure temasta kalan urunler (V-3 dipnot 2).", "type": "boolean" },
+          "above_percent": { "description": "label_warning: uyari yalniz konsantrasyon bu degeri asarsa zorunludur (V-48 dipnot 9).", "$ref": "#/$defs/percent" },
+          "exempt_if": {
+            "description": "label_warning: bu kosullarin HEPSI saglaniyorsa uyari gerekmez (VI-4 dipnot 1).",
+            "type": "object", "additionalProperties": false,
+            "properties": {
+              "max_percent": { "$ref": "#/$defs/percent" },
+              "purpose": { "enum": ["product_protection_only"] }
+            }
+          },
           "text": { "type": "string", "minLength": 1 },
           "source_text": { "type": "string", "minLength": 1 }
         }
@@ -216,6 +250,27 @@
         "other_conditions": { "enum": ["complete", "partial", "none", "not_applicable"] },
         "label_warnings": { "enum": ["complete", "partial", "none", "not_applicable"] },
         "unparsed": { "type": "array", "items": { "type": "string", "minLength": 1 } }
+      }
+    },
+
+    "footnotes": {
+      "description": "Kaynak tablodaki satir dipnotlari (kaynak kaydi). Hukuki etkisi olanlar limits/requirements'a islenir (effect=applied); effect=unstructured olanlar structuring.unparsed'a da yazilir. enrich_conditions.py uretir.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["no", "text", "kind", "effect"],
+        "properties": {
+          "no": { "type": "string", "pattern": "^[0-9]+$" },
+          "text": { "type": "string", "minLength": 1 },
+          "column": { "description": "Dipnot isaretinin bulundugu sutun; row = satirda ama sutunu belirlenemedi.", "enum": ["name", "product_type_body_parts", "max_concentration", "other", "label_warnings", "row"] },
+          "kind": { "enum": ["transitional_dates", "cross_reference", "informative", "salts_permitted", "substance_not_product",
+                             "children_products_only", "large_body_area", "label_threshold", "label_exemption",
+                             "combined_use_sum", "sum_of_ratios", "hydroxide_basis", "mutually_exclusive", "subject_to_entry",
+                             "unrecognized"] },
+          "related_entries": { "type": "array", "items": { "type": "string", "pattern": "^(II|III|IV|V|VI)-[0-9]+[a-z]?$" } },
+          "effect": { "description": "applied: limits/requirements'a islendi; informative: hukuki kosul degil (capraz atif, kaynak); dates: dates alanina islendi (enrich_dates); unstructured: islenemedi, elle kontrol.", "enum": ["applied", "informative", "dates", "unstructured"] }
+        }
       }
     },
 
@@ -336,6 +391,16 @@
         "deodorants_antiperspirants",
         "sunscreen_products",
         "children_under_3_products",
+        "mouthwash",
+        "soap",
+        "antidandruff_shampoo",
+        "fine_fragrance",
+        "eau_de_toilette",
+        "fragrance_cream",
+        "self_tanning_products",
+        "toothpaste",
+        "bath_shower_products",
+        "body_cream",
         "unmapped_scope"
       ]
     },
@@ -346,9 +411,12 @@
       "type": "object",
       "additionalProperties": false,
       "required": ["applies_to", "max_percent", "concentration_in"],
+      "if": { "properties": { "applies_to": { "const": "intersection" } } },
+      "then": { "required": ["applies_to_all_of"] },
+      "else": { "not": { "required": ["applies_to_all_of"] } },
       "properties": {
         "applies_to": {
-          "description": "Urun tipi ya da madde durumu (tek ester / karisim). other_products: ayni kuraldaki diger alt bentlere girmeyen urunler ('Other products' / 'Diğer ürünler').",
+          "description": "Urun tipi ya da madde durumu (tek ester / karisim). other_products: ayni kuraldaki diger alt bentlere girmeyen urunler ('Other products' / 'Diğer ürünler'). intersection: urun applies_to_all_of'taki TUM tiplere aitse (or. durulanan + sac).",
           "enum": [
             "all",
             "other_products",
@@ -379,15 +447,34 @@
             "deodorants_antiperspirants",
             "sunscreen_products",
             "children_under_3_products",
+            "mouthwash",
+            "soap",
+            "antidandruff_shampoo",
+            "fine_fragrance",
+            "eau_de_toilette",
+            "fragrance_cream",
+            "self_tanning_products",
+            "toothpaste",
+            "bath_shower_products",
+            "body_cream",
+            "intersection",
             "unmapped_scope"
           ]
+        },
+        "applies_to_all_of": {
+          "description": "applies_to=intersection icin: urunun ait olmasi gereken tipler (kesisim). Alt tipler product_type_hierarchy.json'dan.",
+          "type": "array", "minItems": 2, "uniqueItems": true, "items": { "$ref": "#/$defs/product_type" }
+        },
+        "except_product_types": {
+          "description": "Sinirin gecerli OLMADIGI alt tipler ('Rinse-off products, except oral products'; 'Ağız bakım ürünleri hariç durulanan ürünler').",
+          "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/product_type" }
         },
         "max_percent": { "$ref": "#/$defs/percent" },
         "basis": { "enum": ["as_is", "as_acid", "retinol_equivalent", "as_equivalent"] },
         "equivalent_to": { "type": ["string", "null"] },
         "concentration_in": {
-          "description": "after_mixing_oxidative: oksidatif kosullarda karistirildiktan sonra saca/kirpige uygulanan konsantrasyon.",
-          "enum": ["ready_for_use_preparation", "finished_product", "after_mixing_oxidative"]
+          "description": "after_mixing_oxidative: oksidatif kosullarda karistirildiktan sonra saca/kirpige uygulanan konsantrasyon. after_mixing_for_use: kullanim icin karistirildiktan sonra (III-14).",
+          "enum": ["ready_for_use_preparation", "finished_product", "after_mixing_oxidative", "after_mixing_for_use"]
         },
         "original_value": { "type": "string" },
         "subpart": { "description": "Kaynaktaki alt bent harfi (a, b, ...).", "type": "string", "pattern": "^[a-z]$" },

@@ -43,8 +43,52 @@
   ],
   "requirements": [
     {
+      "type": "max_impurity_content",
+      "text": "kül",
+      "value": 0.15,
+      "unit": "%",
+      "source_text": "kül miktarı ≤ % 0,15"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "toplam sülfür",
+      "value": 0.65,
+      "unit": "%",
+      "source_text": "toplam sülfür ≤ % 0,65"
+    },
+    {
       "type": "no_inhalation_exposure",
       "source_text": "Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "5 ppb, toplam As",
+      "value": 3.0,
+      "unit": "ppm",
+      "subparts": [
+        "h"
+      ],
+      "source_text": "5 ppb, toplam As ≤ 3 ppm"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "toplam Pb",
+      "value": 10.0,
+      "unit": "ppm",
+      "subparts": [
+        "h"
+      ],
+      "source_text": "toplam Pb ≤ 10 ppm"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "ve toplam Hg",
+      "value": 1.0,
+      "unit": "ppm",
+      "subparts": [
+        "h"
+      ],
+      "source_text": "ve toplam Hg ≤ 1 ppm"
     }
   ],
   "structuring": {
@@ -52,8 +96,8 @@
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
     "unparsed": [
-      "h: Yalnızca aşağıdaki nitelikleri taşıyan nanomateryallere izin verilir: — Saflık > % 97, safsızlık profili: kül miktarı ≤ % 0,15, toplam sülfür ≤ % 0,65, toplam PAH (polisiklik aromatik hidrokarbon) ≤ 500 ppb ve benzo(a)piren ≤ 5 ppb, dibenz(a",
-      "h: (h) antrasen ≤ 5 ppb, toplam As ≤ 3 ppm, toplam Pb ≤ 10 ppm, ve toplam Hg ≤ 1 ppm; — Primer partikül boyutu ≥ 20 nm"
+      "h: Yalnızca aşağıdaki nitelikleri taşıyan nanomateryallere izin verilir: — Saflık > % 97, safsızlık profili: , , toplam PAH (polisiklik aromatik hidrokarbon) ≤ 500 ppb ve benzo(a)piren ≤ 5 ppb, dibenz(a",
+      "h: (h) antrasen ≤ , , ; — Primer partikül boyutu ≥ 20 nm"
     ]
   },
   "dates": {
@@ -71,6 +115,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). ELLE KONTROL: sinir degeri yapilandirilmadi (h); diger kosul var (i).",
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
   "eu_counterpart": "EU-IV-126a"
 }

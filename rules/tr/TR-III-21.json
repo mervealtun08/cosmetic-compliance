@@ -5,7 +5,7 @@
   "entry": "21",
   "rule_type": "restriction",
   "substance": {
-    "name": "Cinchonan-9-ol, 6'- metoksi-, (8.alfa., 9R)- ve tuzları",
+    "name": "Cinchonan-9-ol, 6'-metoksi-, (8.alfa., 9R)- ve tuzları",
     "inci": [
       "Quinine"
     ],
@@ -29,7 +29,11 @@
   },
   "limits": [
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "intersection",
+      "applies_to_all_of": [
+        "rinse_off_products",
+        "hair_products"
+      ],
       "max_percent": 0.5,
       "basis": "as_equivalent",
       "equivalent_to": "kinin bazı",
@@ -44,8 +48,7 @@
     "other_conditions": "not_applicable",
     "label_warnings": "not_applicable",
     "unparsed": [
-      "g: (b) %0,2 (kinin",
-      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
+      "g: (b) %0,2 (kinin"
     ]
   },
   "dates": {
@@ -63,6 +66,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f).",
   "eu_counterpart": "EU-III-21"
 }

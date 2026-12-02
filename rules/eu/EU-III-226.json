@@ -7,11 +7,8 @@
   "substance": {
     "name": "4,4′-[1,3-Propanediylbis(oxy)]bisbenzene-1,3-diamine and its tetrahydrochloride salt",
     "inci": [
-      "1",
-      "3-bis-(2",
-      "4-Diaminophenoxy)propane 1",
-      "3-bis-(2",
-      "4-Diaminophenoxy)propane HCl"
+      "1,3-bis-(2,4-Diaminophenoxy)propane",
+      "1,3-bis-(2,4-Diaminophenoxy)propane HCl"
     ],
     "cas": [
       "81892-72-0",
@@ -57,11 +54,42 @@
     {
       "applies_to": "hair_dye_products",
       "max_percent": 1.2,
-      "basis": "as_is",
+      "basis": "as_equivalent",
+      "equivalent_to": "free base",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Hair dye substance in non-oxidative hair dye products",
+      "source_text": "1,2 % as free base (1,8 % as tetrahydrochloride salt)"
+    },
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 1.8,
+      "basis": "as_equivalent",
+      "equivalent_to": "tetrahydrochloride salt",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Hair dye substance in non-oxidative hair dye products",
+      "source_text": "1,2 % as free base (1,8 % as tetrahydrochloride salt)"
+    },
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 1.2,
+      "basis": "as_equivalent",
+      "equivalent_to": "free base",
       "concentration_in": "after_mixing_oxidative",
       "subpart": "a",
       "product_text": "Hair dye substance in oxidative hair dye products",
-      "source_text": "After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 1,2 %"
+      "source_text": "After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 1,2 % calculated as free base (1,8 % as tetrahydrochloride salt)"
+    },
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 1.8,
+      "basis": "as_equivalent",
+      "equivalent_to": "tetrahydrochloride salt",
+      "concentration_in": "after_mixing_oxidative",
+      "subpart": "a",
+      "product_text": "Hair dye substance in oxidative hair dye products",
+      "source_text": "After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 1,2 % calculated as free base (1,8 % as tetrahydrochloride salt)"
     }
   ],
   "requirements": [
@@ -83,13 +111,9 @@
     }
   ],
   "structuring": {
-    "limits": "none",
-    "other_conditions": "partial",
-    "label_warnings": "complete",
-    "unparsed": [
-      "g: (b) 1,2 % as free base (1,8 % as tetrahydrochloride salt)",
-      "h: (a) calculated as free base (1,8 % as tetrahydrochloride salt)"
-    ]
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2013-07-11",
@@ -106,5 +130,14 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "17",
+      "text": "The free base and salts of this hair colouring ingredient, unless prohibited under Annex II, are permitted for use.",
+      "column": "row",
+      "kind": "salts_permitted",
+      "effect": "informative"
+    }
+  ]
 }
