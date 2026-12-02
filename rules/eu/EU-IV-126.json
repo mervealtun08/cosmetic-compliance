@@ -34,6 +34,7 @@
       "text": "Ash",
       "value": 0.15,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "%",
       "source_text": "Ash content ≤ 0,15 %"
     },
@@ -42,6 +43,7 @@
       "text": "total sulphur",
       "value": 0.65,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "%",
       "source_text": "total sulphur ≤ 0,65 %"
     },
@@ -50,6 +52,7 @@
       "text": "5 ppb, total As",
       "value": 3.0,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "ppm",
       "subparts": [
         "h"
@@ -61,6 +64,7 @@
       "text": "total Pb",
       "value": 10.0,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "ppm",
       "subparts": [
         "h"
@@ -72,6 +76,7 @@
       "text": "total Hg",
       "value": 1.0,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "ppm",
       "subparts": [
         "h"

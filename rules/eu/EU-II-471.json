@@ -25,6 +25,7 @@
       "text": "Butadiene",
       "value": 0.1,
       "operator": ">",
+      "operator_source": "condition_text",
       "unit": "%",
       "inclusive": false,
       "source_text": "if it contains > 0,1 % w/w Butadiene"

@@ -56,6 +56,7 @@
       "text": "Flor bileşikleri",
       "value": 0.15,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "%",
       "source_text": "Bu ekte izin verilen diğer Flor bileşikleri ile karışım halinde kullanıldığında toplam F konsantrasyonu % 0,15’i geçmemelidir",
       "related_entries": [

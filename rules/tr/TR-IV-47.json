@@ -27,6 +27,7 @@
       "text": "3,3'-dimetil benzidin",
       "value": 5.0,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "ppm",
       "source_text": "Boya maddesindeki maksimum 3,3'- dimetil benzidin konsantrasyon: 5 ppm"
     }

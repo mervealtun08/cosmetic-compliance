@@ -43,6 +43,7 @@
       "type": "ph_max",
       "value": 12.7,
       "operator": "<=",
+      "operator_source": "condition_text",
       "inclusive": true,
       "source_text": "pH ≤ 12,7"
     },

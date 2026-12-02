@@ -51,6 +51,7 @@
       "value": 6.0,
       "value_max": 9.5,
       "operator": "between",
+      "operator_source": "condition_text",
       "source_text": "ready for use pH 6 to 9,5"
     },
     {

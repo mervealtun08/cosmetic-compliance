@@ -547,6 +547,7 @@
       "text": "benzen",
       "value": 0.1,
       "operator": ">=",
+      "operator_source": "condition_text",
       "unit": "%",
       "inclusive": true,
       "source_text": "% 0,1’e eşit ve fazla benzen"
@@ -556,6 +557,7 @@
       "text": "benzo[a]piren",
       "value": 0.005,
       "operator": ">=",
+      "operator_source": "condition_text",
       "unit": "%",
       "inclusive": true,
       "source_text": "%0,005’e eşit ve fazla benzo[a]piren"

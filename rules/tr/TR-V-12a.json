@@ -115,6 +115,7 @@
       "text": "sum of the individual concentrations of the substances of this entry",
       "value": 0.14,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "%",
       "source_text": "Tek başına konsantrasyonları toplamı için % 0, 14 (asit olarak). Butil ve propilparabenin ve tuzlarının tek tek konsantrasyonları nın toplamı % 0,14’ü geçmeyecek şekilde, 12 ve 12a numaralı satırlarda belirtilen madde karışımları için % 0,8 (asit olarak)",
       "related_entries": [
@@ -126,7 +127,8 @@
       "type": "group_total_max",
       "text": "mixtures of substances of entries 12 and 12a",
       "value": 0.8,
-      "needs_review": true,
+      "operator": "<=",
+      "operator_source": "column_g_header",
       "unit": "%",
       "related_entries": [
         "V-12",
@@ -140,6 +142,7 @@
       "type": "not_for_children_under_age",
       "value": 3.0,
       "operator": "<",
+      "operator_source": "condition_text",
       "unit": "years",
       "product_types": [
         "leave_on_products"
@@ -159,12 +162,9 @@
     }
   ],
   "structuring": {
-    "limits": "partial",
+    "limits": "complete",
     "other_conditions": "complete",
-    "label_warnings": "complete",
-    "unparsed": [
-      "esitsizlik yonu taninmadi (group_total_max): Tek başına konsantrasyonları toplamı için % 0, 14 (asit olarak). Butil ve propilparabenin ve tuzlarının tek tek konsantrasyonları nın toplamı % 0,14’ü geçmeyecek şekilde, 12 ve 12a numaralı satırlarda"
-    ]
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -181,6 +181,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2). ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed).",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
   "eu_counterpart": "EU-V-12a"
 }

@@ -26,6 +26,7 @@
       "type": "max_secondary_amine_content",
       "value": 0.5,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "%",
       "source_text": "Maximum secondary amine content: 0,5 %"
     },
@@ -41,6 +42,7 @@
       "type": "max_secondary_amine_content",
       "value": 5.0,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "%",
       "applies_to_raw_materials": true,
       "source_text": "Maximum secondary amine content: 5 % (applies to raw materials)"
@@ -49,6 +51,7 @@
       "type": "max_nitrosamine_content",
       "value": 50.0,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "μg/kg",
       "source_text": "Maximum nitrosamine content: 50 μg/kg"
     }

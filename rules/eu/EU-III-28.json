@@ -43,6 +43,7 @@
       "text": "fluorine compounds",
       "value": 0.15,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "%",
       "source_text": "When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %",
       "related_entries": [

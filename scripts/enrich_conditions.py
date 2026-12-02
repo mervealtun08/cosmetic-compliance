@@ -26,7 +26,8 @@ from collections import Counter
 from pathlib import Path
 
 import footnotes as FN
-from operators import comparison_operator
+from operators import comparison_operator, direction_ops
+from rule_protection import Guard
 from scope_parser import parse_scope
 from subparts import (LABEL_RE, ROMAN_NESTED_RE, split_subparts,  # noqa: F401
                       subpart_map, protect_refs, restore_refs)
@@ -1047,11 +1048,20 @@ def normalize_texts(base):
     return base
 
 
+# g sutunu = "Maximum concentration in ready for use preparation" olan ekler (Ek IV'te bu baslik h sutunundadir)
+G_IS_MAX_CONCENTRATION = ("III", "V", "VI")
+
+
 def assign_operators(base, st):
     """
     H4 (sema v1.0): value'lu her requirement'a kaynak parcasindan esitsizlik yonu (operator) yazilir.
     Tip adi kategoridir, yon veridir: max_peroxide_value + "less than" -> "<" (tip adi degistirilmez).
     Yon taninmazsa operator YAZILMAZ: needs_review=true, ilgili boyut kismi, parca structuring.unparsed'a (tahmin yok).
+
+    v1.1 operator_source: "condition_text" = yon kosul metnindeki acik ifadeden. "column_g_header" = deger Ek III/V/VI
+    g sutunundan geliyor, kendi metninde HIC yon ifadesi yok ve sutunun mevzuattaki basligi "Maximum concentration in
+    ready for use preparation" / "Kullanima hazir urunlerdeki maksimum konsantrasyon" -> "<=" (transkripsiyon; limits.
+    max_percent ayni kabulle yazilir). Metinde CELISEN yonler varsa baslik kullanilmaz: needs_review.
     """
     raw = base.get("raw_columns") or {}
     out = []
@@ -1059,11 +1069,21 @@ def assign_operators(base, st):
         if "value" not in q:
             out.append(q)
             continue
-        op = comparison_operator(q.get("source_text", ""), "value_max" in q, q["value"])
-        q = {k: v for k, v in q.items() if k not in ("operator", "needs_review")}
+        src_text = q.get("source_text", "")
+        if "value_max" in q:
+            op = comparison_operator(src_text, True, q["value"])
+            source = "condition_text" if op else None
+        else:
+            ops = direction_ops(src_text, q["value"])
+            op = next(iter(ops)) if len(ops) == 1 and "between" not in ops else None
+            source = "condition_text" if op else None
+            if not ops and base.get("annex") in G_IS_MAX_CONCENTRATION and src_text \
+                    and src_text in raw.get("max_concentration", ""):
+                op, source = "<=", "column_g_header"
+        q = {k: v for k, v in q.items() if k not in ("operator", "operator_source", "needs_review")}
         pos = list(q).index("value_max" if "value_max" in q else "value") + 1
         items = list(q.items())
-        extra = [("operator", op)] if op else [("needs_review", True)]
+        extra = [("operator", op), ("operator_source", source)] if op else [("needs_review", True)]
         q = dict(items[:pos] + extra + items[pos:])
         if not op and st is not None:
             src = q.get("source_text", "")
@@ -1150,6 +1170,7 @@ def main():
     counts = {"limits": Counter(), "other_conditions": Counter(), "label_warnings": Counter()}
     req_types, manual, written = Counter(), [], 0
     unparsed_examples = []
+    guard = Guard("enrich_conditions.py")  # korunan dosyaya yalniz sema geregi eklemeler, kayitli
     for path in sorted(Path("rules").glob("*/*.json")):
         text = path.read_text(encoding="utf-8")
         rule = json.loads(text)
@@ -1168,8 +1189,9 @@ def main():
         if not canonical:
             manual.append(rule["rule_id"])
             continue
-        path.write_text(json.dumps(new, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        written += 1
+        if guard.write(path, json.loads(text), new, json.dumps(new, ensure_ascii=False, indent=2) + "\n"):
+            written += 1
+    guard.finish()
 
     lines = ["# Koşul yapılandırma raporu (Ek III–VI)", "",
              "Üreten: `scripts/enrich_conditions.py`. Her kuralın `structuring` alanı ayrıntıyı verir.", "",

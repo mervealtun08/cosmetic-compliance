@@ -104,6 +104,7 @@
       "text": "The level of ethylene glycol impurity in Ethoxydiglycol must be",
       "value": 0.1,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "%",
       "subparts": [
         "a",

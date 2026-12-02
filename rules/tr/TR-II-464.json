@@ -25,6 +25,7 @@
       "text": "Butadien",
       "value": 0.1,
       "operator": ">=",
+      "operator_source": "condition_text",
       "unit": "%",
       "inclusive": true,
       "source_text": "% 0,1’e eşit ve fazla Butadien"

@@ -38,6 +38,7 @@
       "text": "dipnot (5)",
       "value": 10.0,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "%",
       "related_entries": [
         "VI-23",

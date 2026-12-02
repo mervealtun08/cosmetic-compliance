@@ -48,6 +48,7 @@
       "text": "dipnot (4)",
       "value": 1.5,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "%",
       "related_entries": [
         "III-15a",

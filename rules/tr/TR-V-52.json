@@ -46,6 +46,7 @@
       "type": "not_for_children_under_age",
       "value": 3.0,
       "operator": "<",
+      "operator_source": "condition_text",
       "unit": "years",
       "source_text": "3 yaşın altındaki çocuklara yönelik ürünlerde, ağız bakım ürünlerinde, göz ve dudak ürünlerinde kullanılmamalıdır"
     },

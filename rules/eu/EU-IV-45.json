@@ -27,6 +27,7 @@
       "text": "3,3'-dimethylbenzidine",
       "value": 5.0,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "ppm",
       "source_text": "Maximum 3,3'-dimethylbenzidine concentration in the colouring agent: 5 ppm"
     }

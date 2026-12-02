@@ -44,6 +44,7 @@
       "type": "ph_max",
       "value": 12.7,
       "operator": "<",
+      "operator_source": "condition_text",
       "inclusive": false,
       "subparts": [
         "b"
@@ -54,6 +55,7 @@
       "type": "ph_max",
       "value": 11.0,
       "operator": "<",
+      "operator_source": "condition_text",
       "inclusive": false,
       "subparts": [
         "c"

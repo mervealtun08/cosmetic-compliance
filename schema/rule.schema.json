@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "rule.schema.json",
   "title": "Kozmetik mevzuat kural kaydi",
-  "description": "v1.0 - Pilot kurallardan cikarildi (v0.1); v0.2 sablon genisletmesi; v0.3 substance.components; v0.4 limits alt bent alanlari, requirements ve structuring; v0.5 yeni urun tipleri (definitions/product_type_hierarchy.json); v0.6 kesisim siniri (applies_to=intersection + applies_to_all_of), toothpaste/bath_shower_products/body_cream, after_mixing_for_use, atom_ratio_range ve requirements daraltma alanlari; v0.7 grup toplami esasi/uyeleri, etiket kosullari (concentration_range, children_under_age, above_percent, exempt_if...), limits.except_product_types, satir dipnotlari (footnotes); v0.8 oxidative_hair_dye_products / non_oxidative_hair_dye_products (hair_dye_products alt tipleri, Ek III f sutunundaki 'okside edici (olmayan)' ayrimi); v0.9 hair_lotion (ust tipi hair_products); v1.0 requirements[].operator (<, <=, >, >=, between; value varsa zorunlu, yon kaynak metinden) ve needs_review. Her kural dosyasi bu kaliba uymalidir.",
+  "description": "v1.1 - Pilot kurallardan cikarildi (v0.1); v0.2 sablon genisletmesi; v0.3 substance.components; v0.4 limits alt bent alanlari, requirements ve structuring; v0.5 yeni urun tipleri (definitions/product_type_hierarchy.json); v0.6 kesisim siniri (applies_to=intersection + applies_to_all_of), toothpaste/bath_shower_products/body_cream, after_mixing_for_use, atom_ratio_range ve requirements daraltma alanlari; v0.7 grup toplami esasi/uyeleri, etiket kosullari (concentration_range, children_under_age, above_percent, exempt_if...), limits.except_product_types, satir dipnotlari (footnotes); v0.8 oxidative_hair_dye_products / non_oxidative_hair_dye_products (hair_dye_products alt tipleri, Ek III f sutunundaki 'okside edici (olmayan)' ayrimi); v0.9 hair_lotion (ust tipi hair_products); v1.0 requirements[].operator (<, <=, >, >=, between; value varsa zorunlu, yon kaynak metinden) ve needs_review; v1.1 requirements[].operator_source (condition_text | column_g_header; operator varsa zorunlu). Her kural dosyasi bu kaliba uymalidir.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -199,7 +199,16 @@
           },
           {
             "if": { "required": ["operator"] },
-            "then": { "required": ["value"], "not": { "required": ["needs_review"] } }
+            "then": { "required": ["value", "operator_source"], "not": { "required": ["needs_review"] } }
+          },
+          {
+            "if": { "required": ["operator_source"] },
+            "then": { "required": ["operator"] }
+          },
+          {
+            "description": "v1.1: sutun basligindan turetilen yon yalniz 'Maximum concentration' -> '<=' olabilir.",
+            "if": { "required": ["operator_source"], "properties": { "operator_source": { "const": "column_g_header" } } },
+            "then": { "properties": { "operator": { "const": "<=" } } }
           }
         ],
         "properties": {
@@ -221,6 +230,10 @@
           "operator": {
             "description": "v1.0: kosulun yonu, KAYNAK METINDEN (tip adindan degil): olculen deger <op> value. between: value <= x <= value_max (aralik). Ornek: max_peroxide_value + 'less than 10' -> '<' (10,0 uygun degil).",
             "enum": ["<", "<=", ">", ">=", "between"]
+          },
+          "operator_source": {
+            "description": "v1.1: operatorun kaynagi. condition_text = kosul metnindeki acik yon ifadesi ('less than', 'must not exceed', '<' ...). column_g_header = deger Ek III/V/VI g sutunundan ve kendi metninde yon ifadesi yok; yon sutunun mevzuattaki basligindan ('Maximum concentration in ready for use preparation' / 'Kullanima hazir urunlerdeki maksimum konsantrasyon') -> '<='.",
+            "enum": ["condition_text", "column_g_header"]
           },
           "needs_review": {
             "description": "v1.0: value var ama kaynakta yon ifadesi tanınmadi; operator yazilmaz (tahmin yok), kosul structuring.unparsed'da.",

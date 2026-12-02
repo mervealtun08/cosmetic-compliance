@@ -10,6 +10,8 @@ import re
 import sys
 from pathlib import Path
 
+from rule_protection import Guard
+
 EU_DIR, TR_DIR = Path("rules/eu"), Path("rules/tr")
 COLS = {"product_type_body_parts": "f (ürün tipi)", "other": "h (diğer)", "label_warnings": "i (uyarı)"}
 
@@ -47,6 +49,7 @@ def compare_annex(annex):
     eu, tr = load(EU_DIR, "EU", annex), load(TR_DIR, "TR", annex)
     only_eu, only_tr, cas_diff, lim_diff, col_diff, scope_diff = [], [], [], [], [], []
     same, linked = 0, 0
+    guard = Guard(f"compare_annexes.py {annex}")
     for entry in sorted(set(eu) | set(tr), key=sort_key):
         if entry not in tr:
             only_eu.append(eu[entry][1])
@@ -76,9 +79,10 @@ def compare_annex(annex):
         same += 0 if problem else 1
         if (not e_cas or not t_cas or e_cas & t_cas) and "Otomatik aktarım" in t.get("notes", "") \
                 and t.get("eu_counterpart") != e["rule_id"]:
+            old = json.loads(tr_path.read_text(encoding="utf-8"))
             t["eu_counterpart"] = e["rule_id"]
-            tr_path.write_text(json.dumps(t, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-            linked += 1
+            if guard.write(tr_path, old, t, json.dumps(t, indent=2, ensure_ascii=False) + "\n"):
+                linked += 1
 
     L = [f"# AB–TR Ek {annex} karşılaştırması", "",
          f"- AB: **{len(eu)}** kural  |  TR: **{len(tr)}** kural",
@@ -103,6 +107,7 @@ def compare_annex(annex):
     report = Path(f"docs/import-reports/eu-tr-annex-{annex.lower()}-comparison.md")
     report.parent.mkdir(parents=True, exist_ok=True)
     report.write_text("\n".join(L) + "\n", encoding="utf-8")
+    guard.finish()
 
     print(f"--- Ek {annex} ---  AB: {len(eu)}  |  TR: {len(tr)}")
     print(f"Fark bulunmayan       : {same}")

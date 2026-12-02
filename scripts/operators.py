@@ -122,11 +122,19 @@ def comparison_operator(text: str, has_range: bool = False, value: float | None 
         if ops <= {"between"} and (ops or RANGE_RE.search(text)):
             return "between"
         return None  # iki sinirli kosul ama metin aralik demiyor: elle
-    distinct = {n[2] for n in unit_numbers(text)}
-    if value is not None and len(distinct) > 1:
-        ops = _bound_ops(text, value)
-    else:
-        ops = {m[1] for m in operator_matches(text)}
+    ops = direction_ops(text, value)
     if len(ops) == 1 and "between" not in ops:  # tek sinirli kosulda "between" tek basina anlamsiz
         return ops.pop()
     return None
+
+
+def direction_ops(text: str, value: float | None = None) -> set[str]:
+    """
+    Tek sinirli kosul icin metindeki (cok degerli metinde: yalniz `value`'ya bagli) yon ifadelerinin operatorleri.
+    Bos kume = metinde yon ifadesi YOK (sutun basligi gibi baska bir kaynak gerekir); birden cok = CELISKI (elle).
+    """
+    text = text or ""
+    distinct = {n[2] for n in unit_numbers(text)}
+    if value is not None and len(distinct) > 1:
+        return _bound_ops(text, value)
+    return {m[1] for m in operator_matches(text)}

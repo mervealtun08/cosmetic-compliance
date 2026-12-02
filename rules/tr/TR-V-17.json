@@ -66,6 +66,7 @@
       "text": "civa bileşikleri",
       "value": 0.007,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "%",
       "source_text": "Bu Yönetmelikte izin verilen başka civa bileşikleriyle karıştırılırsa, maksimum civa konsantrasyonu% 0,007’de sabit olmalıdır",
       "related_entries": [

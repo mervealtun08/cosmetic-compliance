@@ -4,7 +4,7 @@
 
 | Sütun | tam | kısmi | hiç | uygulanamaz |
 |---|---|---|---|---|
-| Maks. konsantrasyon (g) | 527 | 41 | 25 | 1082 |
+| Maks. konsantrasyon (g) | 531 | 37 | 25 | 1082 |
 | Diğer koşullar (h) | 1288 | 44 | 28 | 315 |
 | Etiket uyarıları (i) | 314 | 0 | 0 | 1361 |
 
@@ -71,9 +71,6 @@ Yok.
 - EU-III-212: h: (When both 2-Methyl-1-Naphthol and 1-Acetoxy-2-Methylnaphthalene are present in a hair dye formulation, the maximum concentration on the head of 2-Methyl-1-Naphthol should not exceed 2,0 %)
 - EU-III-213: h: (When both 2-Methyl-1-Naphthol and 1-Acetoxy-2-Methylnaphthalene are present in a hair dye formulation, the maximum concentration on the head of 2-Methyl-1-Naphthol should not exceed 2,0 %.)
 - EU-III-23: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
-- EU-III-286: esitsizlik yonu taninmadi (group_total_max): 2,5 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride
-- EU-III-286: esitsizlik yonu taninmadi (group_total_max): 1,0 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride
-- EU-III-286: esitsizlik yonu taninmadi (group_total_max): 0,5 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride
 - EU-III-287: g: (a) 5,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride 
 - EU-III-287: g: (b) 3,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride 
 - EU-III-287: g: (c) 3,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride 
@@ -125,7 +122,6 @@ Yok.
 - EU-IV-77: h: Only in free acid form, when used in lip products
 - EU-IV-78: h: Not more than 1 % 2-(6-hydroxy-3-oxo-3Η xanthen-9-yl) benzoic acid and 2 % 2-(bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl) benzoic acid
 - EU-IV-79: h: Not more than 1 % 2-(6-hydroxy-3-oxo-3Η xanthen-9-yl) benzoic acid and 2 % 2-(bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl) benzoic acid
-- EU-V-12a: esitsizlik yonu taninmadi (group_total_max): 0,14 % (as acid) for the sum of the individual concentrations 0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and pro
 - EU-V-51: h: Not to be used unless it can be shown that the maximum theoretical concentration of rel w/w
 - EU-V-52: h: 20 % AgCl (w/w) on TiO 2
 - EU-V-59: g: 0,2 %, corresponding to 0,0024 % of silver
@@ -173,9 +169,6 @@ Yok.
 - TR-III-212: h: (2-Metil-1- Naftol ve 1-Asetoksi-2- Metilnaftalen bir saç boyası formülasyonunda beraber bulunduğunda, 2- Metil-1-Naftol’ün kafadaki maksimum konsantrasyonu % 2,0’ı geçmemelidir.)
 - TR-III-213: h: (2-Metil-1- Naftol ve 1-Asetoksi-2- Metilnaftalen bir saç boyası formülasyonunda beraber bulunduğunda, 2- Metil-1-Naftol’ün kafadaki maksimum konsantrasyonu % 2,0’ı geçmemelidir.)
 - TR-III-23: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
-- TR-III-286: esitsizlik yonu taninmadi (group_total_max): Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 2,5
-- TR-III-286: esitsizlik yonu taninmadi (group_total_max): Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 1,0
-- TR-III-286: esitsizlik yonu taninmadi (group_total_max): Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 0,5
 - TR-III-287: g: (a) Tek başına behentrimonyum klorür konsantrasyonu veya setrimonyum klorür, steartrimonyum klorür ve klorürün tek başına konsantrasyonları nın toplamı için % 5,0. Aynı zamanda 286 numaralı satırda düzenlenen setrimonyum klorürün toplamı için belirlenen maksimum konsantrasyona uyulmalıdır.
 - TR-III-287: g: (b) Tek başına başına konsantrasyonları nın toplamı için % 3,0. Aynı zamanda 286 numaralı satırda düzenlenen setrimonyum klorür ve steartrimonyum klorürün toplamı için belirtilen maksimum konsantrasyona uyulmalıdır.
 - TR-III-287: g: (c) Tek başına behentrimonyum klorür konsantrasyonu veya setrimonyum klorür ve steartrimonium klorür ve behentrimonium klorürün tek başına konsantrasyonları nın toplamı için % 3.0. Aynı zamanda 286 numaralı satırda düzenlenen setrimonyum klorür ve steartrimonyum klorürün toplamı için belirtilen m
@@ -216,7 +209,6 @@ Yok.
 - TR-IV-77: h: Dudak ürünlerinde kullanıldığında yalnızca serbest asit formunda
 - TR-IV-78: h: %1’den fazla 2- (6- hidroksi-3- okso-3Η ksanten- 9-il) benzoik asit ve %2 2-(bromo- 6-hidroksi-3- okso- 3H- ksanten-9-il) benzoik asit olmamalıdır
 - TR-IV-79: h: %1’den fazla 2- (6- hidroksi-3- okso-3Η ksanten- 9-il) benzoik asit ve %2 2-(bromo- 6-hidroksi-3- okso- 3H- ksanten-9-il) benzoik asit olmamalıdır
-- TR-V-12a: esitsizlik yonu taninmadi (group_total_max): Tek başına konsantrasyonları toplamı için % 0, 14 (asit olarak). Butil ve propilparabenin ve tuzlarının tek tek konsantrasyonları nın toplamı % 0,14’ü geçmeyecek şekilde, 12 ve 12a numaralı satırlarda
 - TR-V-25: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
 - TR-V-51: h: Kaynağına bakılmaksızın, piyasay a/a olduğu kanıtlanmadan kullanılmamalıdır
 - TR-V-52: h: TiO2 üzerinde % 20 (a/a) AgCl

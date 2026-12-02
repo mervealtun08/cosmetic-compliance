@@ -97,6 +97,7 @@
       "text": "benzo[a]piren",
       "value": 0.005,
       "operator": ">=",
+      "operator_source": "condition_text",
       "unit": "%",
       "inclusive": true,
       "source_text": "% 0,005’e eşit ve fazla benzo[a]piren"

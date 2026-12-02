@@ -40,6 +40,7 @@
       "text": "a arz edilen karışımlarda açığa çıkabilecek formaldehitin maksimum teorik konsantrasyonunun",
       "value": 0.1,
       "operator": "<",
+      "operator_source": "condition_text",
       "unit": "%",
       "inclusive": false,
       "source_text": "a arz edilen karışımlarda açığa çıkabilecek formaldehitin maksimum teorik konsantrasyonunun <% 0,1"

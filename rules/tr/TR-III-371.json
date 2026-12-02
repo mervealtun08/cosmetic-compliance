@@ -75,6 +75,7 @@
       "type": "max_peroxide_value",
       "value": 10.0,
       "operator": "<",
+      "operator_source": "condition_text",
       "unit": "mmol/L",
       "source_text": "Peroksit değeri 10 mmol/L’den az",
       "applies_to_raw_materials": true

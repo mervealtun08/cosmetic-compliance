@@ -30,6 +30,7 @@
       "text": "aniline",
       "value": 0.2,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "%",
       "source_text": "aniline ≤ 0,2 %"
     },
@@ -38,6 +39,7 @@
       "text": "2-naphtol",
       "value": 0.2,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "%",
       "source_text": "2-naphtol ≤ 0,2 %"
     },
@@ -46,6 +48,7 @@
       "text": "4-aminoazobenzene",
       "value": 0.1,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "%",
       "source_text": "4-aminoazobenzene ≤ 0,1 %"
     },
@@ -54,6 +57,7 @@
       "text": "1-(phenylazo)-2-naphtol",
       "value": 3.0,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "%",
       "source_text": "1-(phenylazo)-2-naphtol ≤ 3 %"
     },
@@ -62,6 +66,7 @@
       "text": "1-[2-(phenylazo)phenylazo]-2-napthalenol",
       "value": 2.0,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "%",
       "source_text": "1-[2-(phenylazo)phenylazo]-2-napthalenol ≤ 2 %"
     }

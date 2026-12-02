@@ -71,6 +71,7 @@
       "value": 7.0,
       "value_max": 9.5,
       "operator": "between",
+      "operator_source": "condition_text",
       "subparts": [
         "a"
       ],
@@ -95,6 +96,7 @@
       "value": 7.0,
       "value_max": 12.7,
       "operator": "between",
+      "operator_source": "condition_text",
       "subparts": [
         "b"
       ],
@@ -105,6 +107,7 @@
       "value": 7.0,
       "value_max": 9.5,
       "operator": "between",
+      "operator_source": "condition_text",
       "subparts": [
         "c"
       ],
@@ -115,6 +118,7 @@
       "value": 7.0,
       "value_max": 9.5,
       "operator": "between",
+      "operator_source": "condition_text",
       "subparts": [
         "d"
       ],

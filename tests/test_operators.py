@@ -146,23 +146,76 @@ class NoDefaultDirection(unittest.TestCase):
         # Sentetik: iki zıt yön aynı değere -> hangisi olduğu bilinemez: None
         self.assertIsNone(op("not less than 5 % and less than 5 %"))
 
-    def test_assign_operators_marks_needs_review(self):
-        base = {"raw_columns": {"max_concentration": "2,5 % for the individual concentrations"},
+    def test_no_direction_outside_column_g_needs_review(self):
+        # h sütunundan, yön ifadesi olmayan sayısal koşul (sentetik): sütun başlığı yok -> needs_review, tahmin yok
+        base = {"annex": "III", "raw_columns": {"other": "Cetrimonium total 2,5 % for the sum"},
                 "requirements": [{"type": "group_total_max", "value": 2.5, "unit": "%",
-                                  "source_text": "2,5 % for the individual concentrations"},
-                                 {"type": "max_peroxide_value", "value": 10.0,
-                                  "source_text": "Peroxide value less than 10 mmoles/L"},
+                                  "source_text": "Cetrimonium total 2,5 % for the sum"},
                                  {"type": "label_warning", "text": "Contains X", "source_text": "Contains X"}]}
         st = {"limits": "complete", "other_conditions": "complete", "label_warnings": "complete"}
         E.assign_operators(base, st)
-        g, p, w = base["requirements"]
+        g, w = base["requirements"]
         self.assertNotIn("operator", g)
         self.assertIs(g["needs_review"], True)
-        self.assertEqual(st["limits"], "partial")  # değer g sütunundan: limits boyutu kısmi
+        self.assertEqual(st["other_conditions"], "partial")
         self.assertTrue(any("esitsizlik yonu taninmadi" in u for u in st["unparsed"]))
-        self.assertEqual(p["operator"], "<")
         self.assertNotIn("operator", w)  # value yok: operator gerekmez
-        self.assertEqual(list(p)[:3], ["type", "value", "operator"])  # operator value'nun hemen ardında
+
+
+class ColumnGHeader(unittest.TestCase):
+    """
+    v1.1: Ek III/V/VI g sütununun mevzuattaki başlığı (AB konsolide metin, Ek III/V/VI tabloları):
+      "Maximum concentration in ready for use preparation"
+    TR (Word ekleri): "Kullanıma hazır ürünlerdeki maksimum konsantrasyon"
+    Başlık o sütundaki her değeri tanımlar: değerin kendi metninde yön yoksa "maximum" -> "<=" (transkripsiyon).
+    Ek IV'te bu başlık h sütunundadır (araya "Colour" girer): orada column_g_header KULLANILMAZ.
+    """
+
+    G = "2,5 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride"
+
+    def base(self, annex="III", g=G, text=G):
+        return {"annex": annex, "raw_columns": {"max_concentration": g},
+                "requirements": [{"type": "group_total_max", "value": 2.5, "unit": "%", "source_text": text},
+                                 {"type": "max_peroxide_value", "value": 10.0,
+                                  "source_text": "Peroxide value less than 10 mmoles/L"}]}
+
+    def test_column_g_value_without_direction_gets_header(self):
+        # EU-III-286 g: "2,5 % for the individual concentrations or the sum ..." -> başlık "Maximum" -> "<="
+        b = self.base()
+        st = {"limits": "complete", "other_conditions": "complete", "label_warnings": "complete"}
+        E.assign_operators(b, st)
+        g, p = b["requirements"]
+        self.assertEqual((g["operator"], g["operator_source"]), ("<=", "column_g_header"))
+        self.assertNotIn("needs_review", g)
+        self.assertEqual(st["limits"], "complete")  # artık tanınmayan parça yok
+        # açık ifadeden gelen yön ayırt edilebilir
+        self.assertEqual((p["operator"], p["operator_source"]), ("<", "condition_text"))
+        self.assertEqual(list(p)[:4], ["type", "value", "operator", "operator_source"])
+
+    def test_header_never_masks_contradiction(self):
+        # g'den gelse de metinde ÇELİŞEN yönler varsa başlık uygulanmaz: needs_review
+        t = "not less than 2,5 % and less than 2,5 %"
+        b = self.base(g=t, text=t)
+        E.assign_operators(b, {"limits": "complete", "other_conditions": "complete", "label_warnings": "complete"})
+        self.assertIs(b["requirements"][0].get("needs_review"), True)
+        self.assertNotIn("operator", b["requirements"][0])
+
+    def test_annex_iv_has_no_column_g_header(self):
+        # Ek IV'te "Maximum concentration ..." h sütunudur: column_g_header etiketi yanlış olur -> needs_review
+        b = self.base(annex="IV")
+        E.assign_operators(b, {"limits": "complete", "other_conditions": "complete", "label_warnings": "complete"})
+        self.assertIs(b["requirements"][0].get("needs_review"), True)
+
+    def test_v12a_0_8_from_header_0_14_from_text(self):
+        # EU-V-12a g: 0,14 için yön metinden ("does not exceed 0,14 %"), 0,8 için metinde yön yok -> başlıktan
+        g = ValueBinding.V12A_EU
+        b = {"annex": "V", "raw_columns": {"max_concentration": g},
+             "requirements": [{"type": "group_total_max", "value": 0.14, "source_text": g},
+                              {"type": "group_total_max", "value": 0.8, "source_text": g}]}
+        E.assign_operators(b, {"limits": "complete", "other_conditions": "complete", "label_warnings": "complete"})
+        q14, q8 = b["requirements"]
+        self.assertEqual((q14["operator"], q14["operator_source"]), ("<=", "condition_text"))
+        self.assertEqual((q8["operator"], q8["operator_source"]), ("<=", "column_g_header"))
 
 
 class SchemaV10(unittest.TestCase):
@@ -178,14 +231,23 @@ class SchemaV10(unittest.TestCase):
 
     def test_value_requires_operator_or_needs_review(self):
         base = {"type": "max_peroxide_value", "value": 10.0, "source_text": "x"}
+        src = {"operator_source": "condition_text"}
         self.assertFalse(self.ok(base))
-        self.assertTrue(self.ok({**base, "operator": "<"}))
+        self.assertTrue(self.ok({**base, "operator": "<", **src}))
         self.assertTrue(self.ok({**base, "needs_review": True}))
-        self.assertFalse(self.ok({**base, "operator": "<", "needs_review": True}))
-        self.assertFalse(self.ok({**base, "operator": "=="}))
+        self.assertFalse(self.ok({**base, "operator": "<", **src, "needs_review": True}))
+        self.assertFalse(self.ok({**base, "operator": "==", **src}))
+
+    def test_operator_source_required_and_constrained(self):  # v1.1
+        base = {"type": "group_total_max", "value": 2.5, "source_text": "x"}
+        self.assertFalse(self.ok({**base, "operator": "<="}))  # kaynak belirtilmeli
+        self.assertFalse(self.ok({**base, "needs_review": True, "operator_source": "condition_text"}))  # operatorsüz
+        self.assertTrue(self.ok({**base, "operator": "<=", "operator_source": "column_g_header"}))
+        self.assertFalse(self.ok({**base, "operator": "<", "operator_source": "column_g_header"}))  # başlık yalnız <=
+        self.assertFalse(self.ok({**base, "operator": "<=", "operator_source": "guess"}))
 
     def test_between_requires_value_max(self):
-        base = {"type": "ph_range", "value": 7.0, "source_text": "x"}
+        base = {"type": "ph_range", "value": 7.0, "source_text": "x", "operator_source": "condition_text"}
         self.assertFalse(self.ok({**base, "operator": "between"}))
         self.assertTrue(self.ok({**base, "value_max": 9.5, "operator": "between"}))
         self.assertFalse(self.ok({**base, "value_max": 9.5, "operator": "<="}))

@@ -78,7 +78,7 @@ REQ_FIELDS = {"type", "subparts", "value", "value_max", "unit", "inclusive", "le
               "rinse_off_above_percent", "declared_as", "product_types", "text", "source_text", "except_product_types",
               "body_area", "numerator", "denominator", "related_entries", "condition", "applies_to_raw_materials",
               "basis", "equivalent_to", "concentration_range", "exempt_if_labelled_as", "children_under_age",
-              "children_relation", "prolonged_skin_contact", "above_percent", "exempt_if", "operator", "needs_review"}
+              "children_relation", "prolonged_skin_contact", "above_percent", "exempt_if", "operator", "operator_source", "needs_review"}
 OPERATOR_TEXT = {"<": "< (sınır dahil değil)", "<=": "≤ (sınır dahil)", ">": "> (sınır dahil değil)",
                  ">=": "≥ (sınır dahil)", "between": "aralık (iki uç dahil)"}
 
@@ -126,7 +126,9 @@ def req_extra(q):
     if q.get("inclusive") is False and q["type"] == "max_impurity_content":
         out.append("sınır dahil değil (<)")
     if q.get("operator"):  # v1.0: yon veriden (kaynak metinden), tip adindan degil
-        out.append("yön: " + OPERATOR_TEXT[q["operator"]])
+        out.append("yön: " + OPERATOR_TEXT[q["operator"]]
+                   + (" — g sütunu başlığından ('maksimum konsantrasyon')"
+                      if q.get("operator_source") == "column_g_header" else ""))
     if q.get("needs_review"):
         out.append("YÖN TANINMADI (elle kontrol)")
     return (" — " + "; ".join(out)) if out else ""

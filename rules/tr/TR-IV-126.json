@@ -34,6 +34,7 @@
       "text": "Kül",
       "value": 0.15,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "%",
       "source_text": "Kül miktarı ≤ %0,15"
     },
@@ -42,6 +43,7 @@
       "text": "toplam sülfür",
       "value": 0.65,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "%",
       "source_text": "toplam sülfür ≤ % 0,65"
     },
@@ -50,6 +52,7 @@
       "text": "5 ppb, toplam As",
       "value": 3.0,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "ppm",
       "subparts": [
         "h"
@@ -61,6 +64,7 @@
       "text": "toplam Pb",
       "value": 10.0,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "ppm",
       "subparts": [
         "h"
@@ -72,6 +76,7 @@
       "text": "toplam Hg",
       "value": 1.0,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "ppm",
       "subparts": [
         "h"

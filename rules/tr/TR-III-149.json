@@ -30,6 +30,7 @@
       "type": "max_free_allyl_alcohol_in_ester",
       "value": 0.1,
       "operator": "<",
+      "operator_source": "condition_text",
       "unit": "%",
       "source_text": "Esterdeki serbest allil alkol düzeyi % 0,1’den az olmalıdır"
     }

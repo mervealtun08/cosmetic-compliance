@@ -83,6 +83,7 @@
       "text": "o-Phenylphenol and Sodium o-Phenylphenate combined (as phenol)",
       "value": 0.15,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "%",
       "product_types": [
         "leave_on_products"
@@ -99,6 +100,7 @@
       "text": "o-Phenylphenol and Sodium o-Phenylphenate combined (as phenol)",
       "value": 0.2,
       "operator": "<=",
+      "operator_source": "condition_text",
       "unit": "%",
       "product_types": [
         "rinse_off_products"
