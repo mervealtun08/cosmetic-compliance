@@ -17,8 +17,27 @@ v0.3 ilkeleri:
   içerir ama alt bölümler ayrı yapılandırılmadığı için ["unmapped_scope"] atanır.
 - Ek II'de kapsam yalnızca "when used (as a substance) in X" / "X ... kullanıldığında"
   bağlamından çıkarılır; madde adındaki diğer istisnalar ürün dışlaması değildir.
+
+v0.8 (şema v0.8): saç boyası ifadesinin hemen önündeki niteleyici alt tipi belirler:
+"non-oxidative / okside edici olmayan / oksidatif olmayan" -> non_oxidative_hair_dye_products,
+"oxidative / okside edici / oksidatif" -> oxidative_hair_dye_products; niteleyici yoksa hair_dye_products.
 """
+import json
 import re
+from functools import lru_cache
+from pathlib import Path
+
+HIERARCHY_PATH = Path(__file__).resolve().parent.parent / "definitions" / "product_type_hierarchy.json"
+
+
+@lru_cache(maxsize=1)
+def _parents() -> dict[str, list[str]]:
+    return json.loads(HIERARCHY_PATH.read_text(encoding="utf-8"))["parents"]
+
+
+def _covers(tag: str, included: list[str]) -> bool:
+    """tag izinli listede ya da izinli bir alt tipinin ust tipi mi? (oxidative_hair_dye_products -> hair_dye_products)"""
+    return tag in included or any(tag in _parents().get(t, []) for t in included)
 
 # ---------------------------------------------------------------------------
 # Ürün kategorisi kalıpları (saç/kirpik boyası genel saçtan önce aranır)
@@ -28,6 +47,20 @@ HAIR_DYE_RE = re.compile(
     r"saç ve kirpik boya\w*|saç boya\w*|saç boyama\w*)",
     re.I,
 )
+# v0.8 (sema v0.8): Ek III f sutunu okside edici / okside edici olmayan saç boyalarini ayirir.
+# Niteleyici saç boyasi ifadesinin HEMEN onunde olmali; HAIR_DYE_RE'den ONCE eslenir ve metinden silinir.
+# "okside edici olmayan" once aranir (yoksa "okside edici" onun icinde eslesirdi); (?<![\w-]) "non-oxidative"
+# ve satir sonu birlestirilmis "nonoxidative" icindeki "oxidative"i dislar.
+_HAIR_DYE_CORE = r"(?:hair dye\w*|hair colou?r\w*|saç boya\w*|saç boyama\w*)"
+QUALIFIED_HAIR_DYE_PATTERNS = [
+    (re.compile(rf"\b(?:non[- ]?oxidative|okside edici olmayan|oksidatif olmayan)\s+{_HAIR_DYE_CORE}", re.I),
+     "non_oxidative_hair_dye_products"),
+    (re.compile(rf"(?<![\w-])(?:oxidative|okside edici|oksidatif)\s+{_HAIR_DYE_CORE}", re.I),
+     "oxidative_hair_dye_products"),
+]
+# "Hair dye substance in oxidative hair dye products" / "... saç boyalarında kullanılan saç boya maddeleri":
+# maddenin rolu, ayri bir urun tipi degil. Yalniz nitelikli bir saç boyasi bulunduysa silinir (yoksa genel tip kalir).
+HAIR_DYE_SUBSTANCE_RE = re.compile(r"\b(?:hair dye substances?|saç boya madde\w*)", re.I)
 EYELASH_DYE_RE = re.compile(r"(eyelash dye\w*|colou?ring (?:the )?eyelashes|kirpik\w* boya\w*|hair[- ]and[- ]eyelash|saç ve kirpik)", re.I)
 
 # Ozel urun tipleri (2026-11-25, sozluk v0.4): genel kaliplardan ONCE eslenir ve metinden silinir
@@ -115,6 +148,17 @@ def _categories(text: str) -> list[str]:
     # Satır sonu tiresi ("Durulanma- yan", "Deo-dorants") için birleştirilmiş biçimi de ekle
     joined = re.sub(r"(\w)-\s*(\w)", r"\1\2", text)
     rest = text if joined == text else f"{text} | {joined}"
+    # Nitelikli saç boyasi (okside edici / olmayan): metindeki siraya gore eklenir. Eslesme ayni uzunlukta
+    # boslukla silinir ki konumlar karsilastirilabilir kalsin ve genel HAIR_DYE_RE tekrar eslesmesin.
+    hits = []
+    for rx, tag in QUALIFIED_HAIR_DYE_PATTERNS:
+        m = rx.search(rest)
+        if m:
+            hits.append((m.start(), tag))
+            rest = rx.sub(lambda x: " " * len(x.group(0)), rest)
+    if hits:
+        found += [tag for _, tag in sorted(hits)]
+        rest = HAIR_DYE_SUBSTANCE_RE.sub(" ", rest)
     if HAIR_DYE_RE.search(rest):
         found.append("hair_dye_products")
         # Saç boyası ifadesini sil ki genel "saç/hair" ayrıca eşleşmesin
@@ -285,8 +329,10 @@ def parse_scope(product_col: str, other_col: str = "", is_annex_ii: bool = False
         excluded.remove("inhalation_exposure_products")
         flags.append("kismi sprey kosulu: bir bolumde sprey haric, digerinde dahil (elle kontrol)")
 
-    # Bir kategori hem olumlu hem dışlanmışsa (farklı alt bölümler) genel dışlama yapılmaz
-    both = [t for t in excluded if t in included]
+    # Bir kategori hem olumlu hem dışlanmışsa (farklı alt bölümler) genel dışlama yapılmaz.
+    # v0.8: alt tipi olumluysa üst tip de sayılır (III-297: "(a) Oxidative hair dye ... (c) Rinse-off products
+    # other than hair dye products" -> hair_dye_products genel kapsamdan dışlanmaz; (c) dışlaması limits'te).
+    both = [t for t in excluded if _covers(t, included)]
     if both:
         excluded = [t for t in excluded if t not in both]
         flags.append(f"kategori hem izinli hem haric alt bolumlerde: {', '.join(both)} (elle kontrol)")

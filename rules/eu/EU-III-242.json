@@ -46,7 +46,7 @@
   },
   "scope": {
     "product_types": [
-      "hair_dye_products",
+      "oxidative_hair_dye_products",
       "eyelash_dye_products"
     ]
   },
@@ -57,7 +57,7 @@
   },
   "limits": [
     {
-      "applies_to": "hair_dye_products",
+      "applies_to": "oxidative_hair_dye_products",
       "max_percent": 2.0,
       "basis": "as_equivalent",
       "equivalent_to": "hydrochloride",

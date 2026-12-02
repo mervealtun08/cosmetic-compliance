@@ -25,7 +25,7 @@
   },
   "scope": {
     "product_types": [
-      "hair_dye_products",
+      "oxidative_hair_dye_products",
       "eyelash_dye_products"
     ]
   },
@@ -36,7 +36,7 @@
   },
   "limits": [
     {
-      "applies_to": "hair_dye_products",
+      "applies_to": "oxidative_hair_dye_products",
       "max_percent": 1.2,
       "basis": "as_is",
       "concentration_in": "after_mixing_oxidative",

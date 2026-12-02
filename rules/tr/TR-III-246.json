@@ -18,7 +18,7 @@
   },
   "scope": {
     "product_types": [
-      "hair_dye_products"
+      "oxidative_hair_dye_products"
     ]
   },
   "raw_columns": {
@@ -28,7 +28,7 @@
   },
   "limits": [
     {
-      "applies_to": "hair_dye_products",
+      "applies_to": "oxidative_hair_dye_products",
       "max_percent": 1.5,
       "basis": "as_is",
       "concentration_in": "after_mixing_oxidative",

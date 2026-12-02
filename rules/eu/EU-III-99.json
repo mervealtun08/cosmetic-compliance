@@ -14,7 +14,7 @@
   },
   "scope": {
     "product_types": [
-      "hair_dye_products",
+      "oxidative_hair_dye_products",
       "self_tanning_products",
       "face_products",
       "hair_products"
@@ -27,7 +27,7 @@
   },
   "limits": [
     {
-      "applies_to": "hair_dye_products",
+      "applies_to": "oxidative_hair_dye_products",
       "max_percent": 0.67,
       "basis": "as_equivalent",
       "equivalent_to": "free SO 2",

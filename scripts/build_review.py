@@ -52,6 +52,8 @@ PT = {
     "mucous_membrane_products": "mukoz membran ürünleri", "oral_products": "ağız bakım ürünleri",
     "oral_hygiene": "ağız hijyeni", "toothpaste_children": "çocuk diş macunu", "shampoo": "şampuan",
     "inhalation_exposure": "solunum yoluyla maruziyet", "hair_dye_products": "saç boyası ürünleri",
+    "oxidative_hair_dye_products": "okside edici saç boyaları",
+    "non_oxidative_hair_dye_products": "okside edici olmayan saç boyaları",
     "eyelash_dye_products": "kirpik boyası ürünleri", "rinse_off_products": "durulanan ürünler",
     "eye_products": "göz ürünleri", "leave_on_products": "durulanmayan ürünler",
     "inhalation_exposure_products": "sprey/solunumla maruziyet ürünleri", "nail_products": "tırnak ürünleri",
