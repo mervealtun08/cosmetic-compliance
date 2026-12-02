@@ -20,7 +20,8 @@
     "product_types": [
       "oxidative_hair_dye_products",
       "eyelash_dye_products",
-      "hair_products"
+      "shampoo",
+      "hair_lotion"
     ]
   },
   "raw_columns": {
@@ -31,7 +32,16 @@
   },
   "limits": [
     {
-      "applies_to": "hair_products",
+      "applies_to": "shampoo",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "Hair lotions and shampoos",
+      "source_text": "0,5 %"
+    },
+    {
+      "applies_to": "hair_lotion",
       "max_percent": 0.5,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",

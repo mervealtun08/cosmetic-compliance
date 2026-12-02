@@ -18,6 +18,7 @@
   },
   "scope": {
     "product_types": [
+      "shampoo",
       "oral_products",
       "face_products"
     ]

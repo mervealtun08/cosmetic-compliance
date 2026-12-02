@@ -19,8 +19,9 @@
   "scope": {
     "product_types": [
       "mouthwash",
+      "shampoo",
+      "toothpaste",
       "lip_products",
-      "oral_products",
       "rinse_off_products",
       "leave_on_products",
       "face_products",
@@ -66,7 +67,7 @@
       "source_text": "0,3 %"
     },
     {
-      "applies_to": "oral_products",
+      "applies_to": "toothpaste",
       "max_percent": 0.001,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
@@ -82,6 +83,15 @@
       "subpart": "e",
       "product_text": "Mouthwash",
       "source_text": "0,001 %"
+    },
+    {
+      "applies_to": "shampoo",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "f",
+      "product_text": "Shower gel/bath products, hand wash, shampoo, hair conditioner, body, face and hand (skin) care products, lipstick/lip balm and fragrance products intended for children below 3 years of age",
+      "source_text": "0,1 %"
     },
     {
       "applies_to": "lip_products",

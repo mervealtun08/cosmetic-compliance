@@ -19,6 +19,7 @@
   "scope": {
     "product_types": [
       "mouthwash",
+      "toothpaste",
       "body_lotion",
       "lip_products",
       "eye_products",
@@ -128,7 +129,7 @@
       "source_text": "% 0,03"
     },
     {
-      "applies_to": "oral_products",
+      "applies_to": "toothpaste",
       "max_percent": 2.52,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",

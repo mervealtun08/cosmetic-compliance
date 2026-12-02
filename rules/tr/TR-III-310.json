@@ -18,8 +18,7 @@
   },
   "scope": {
     "product_types": [
-      "antidandruff_shampoo",
-      "rinse_off_products"
+      "antidandruff_shampoo"
     ]
   },
   "raw_columns": {
@@ -30,14 +29,6 @@
   "limits": [
     {
       "applies_to": "antidandruff_shampoo",
-      "max_percent": 2.0,
-      "basis": "as_is",
-      "concentration_in": "ready_for_use_preparation",
-      "product_text": "Durulanan kepek önleyici şampuanlar",
-      "source_text": "% 2,0"
-    },
-    {
-      "applies_to": "rinse_off_products",
       "max_percent": 2.0,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",

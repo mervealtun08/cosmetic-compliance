@@ -29,7 +29,7 @@
 | EU-V-21 | Bronopol | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h) |
 | EU-V-23 | 1-(4-Chlorophenyl)-3-(3,4-dichlorophenyl)urea | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i) |
 | EU-V-24 | Chlorocresol | urun tipi kosulu var (f) |
-| EU-V-25 | 5-Chloro-2- (2,4- dichlorophenoxy) phenol | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i) |
+| EU-V-25 | 5-Chloro-2- (2,4- dichlorophenoxy) phenol | sprey dislamasi f'teki 'non-spray' niteleyicisinden cikarildi, kaynakta acik yasak yok; niteleyici yalniz bir kalemi daraltiyorsa genel dislama kaynaktan genis (elle kontrol); sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i) |
 | EU-V-28 | Polyhexamethylene biguanide hydrochloride | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h) |
 | EU-V-32 | 1-(4-Chlorophenoxy)-1-(imidazol-1-yl)-3,3-dimethylbutan-2-on… | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f) |
 | EU-V-35 | 1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl) 2-pyridon and i… | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f) |

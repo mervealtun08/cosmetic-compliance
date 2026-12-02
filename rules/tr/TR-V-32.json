@@ -18,10 +18,10 @@
   },
   "scope": {
     "product_types": [
-      "rinse_off_products",
+      "shampoo",
+      "hair_lotion",
       "face_products",
-      "foot_products",
-      "hair_products"
+      "foot_products"
     ]
   },
   "raw_columns": {
@@ -30,7 +30,7 @@
   },
   "limits": [
     {
-      "applies_to": "hair_products",
+      "applies_to": "hair_lotion",
       "max_percent": 0.2,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
@@ -57,7 +57,7 @@
       "source_text": "% 0,2"
     },
     {
-      "applies_to": "rinse_off_products",
+      "applies_to": "shampoo",
       "max_percent": 0.5,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",

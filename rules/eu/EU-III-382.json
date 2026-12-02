@@ -41,9 +41,6 @@
       "rinse_off_products",
       "leave_on_products",
       "deodorants_antiperspirants"
-    ],
-    "excluded_product_types": [
-      "inhalation_exposure_products"
     ]
   },
   "raw_columns": {

@@ -28,7 +28,7 @@
 | TR-V-21 | Bronopol | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h) |
 | TR-V-23 | 1-(4-Klorofenil)-3-(3,4- diklorofenil) üre | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h) |
 | TR-V-24 | Klorokrezol | urun tipi kosulu var (f) |
-| TR-V-25 | 5-Kloro-2-(2,4- diklorofenoksi) fenol | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f) |
+| TR-V-25 | 5-Kloro-2-(2,4- diklorofenoksi) fenol | sprey dislamasi f'teki 'non-spray' niteleyicisinden cikarildi, kaynakta acik yasak yok; niteleyici yalniz bir kalemi daraltiyorsa genel dislama kaynaktan genis (elle kontrol); sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f) |
 | TR-V-28 | Polihekzametilen biguanid hidroklorür | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h) |
 | TR-V-32 | 1-(4-Klorofenoksi)-1-(imidazol-1il)-3,3-dimetilbutan-2-on | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f) |
 | TR-V-35 | 1-Hidroksi-4-metil-6-(2,4,4- trimetil pentil) 2-piridon ve o… | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f) |

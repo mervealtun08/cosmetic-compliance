@@ -11,6 +11,7 @@ rules/ klasorundeki tum kural dosyalarini kontrol eder.
    - limits[].applies_to ile scope.product_types birbiriyle uyumlu mu?
    - f sutununda "(non-)oxidative / okside edici (olmayan)" varken saç boyasi alt tipi kapsamda ve sinirda var mi?
    - (BILGI) kapsam ["all"] ama sinirlar urun tipine ozel: motor scope ve limits'i birlikte okumali
+   - (BILGI) ust tip genislemesi: f'te alt tipi olan urun adi var ama kapsamda/sinirda yalniz ust tipi var
    - raw_columns.other icinde inhalasyon/sprey yasagi varken kor limit uretilmis mi?
    - Word satir kirilmasindan bolunmus tek kelimelik INCI parcasi veya dipnot artigi var mi?
 
@@ -60,6 +61,49 @@ HAIR_DYE_QUALIFIERS = (
 # Dislama ifadeleri. Ingilizcede urun anahtar kelimeden SONRA, Turkcede ONCE gelir.
 EN_NEG_RE = re.compile(r"(with the exception of|except for\b|except\b|other than\b|excluding\b|not to be used (?:in|on|for)\b)([^.;:|()]*)", re.I)
 TR_NEG_RE = re.compile(r"([^.;:|()]*?)(hariç|haricinde|dışında\w*|kullanılma-?malıdır|kullanılmamalı|kullanılmaz)", re.I)
+
+
+# v0.9: sozlukte alt tipi olan urun adlari. f'te gecip kapsamda yalniz UST tipi varsa sinir mevzuatin saymadigi
+# urunlere de uygulanir (or. "Toothpaste" -> oral_products). Tipler/ust tipler product_type_hierarchy.json'dan.
+SUBTYPE_HINTS = {
+    "toothpaste": r"tooth ?pastes?|diş macun",
+    "shampoo": r"shampoo|şampuan",
+    "antidandruff_shampoo": r"anti-?dandruff shampoo|kepek önleyici şampuan|kepeğe karşı şampuan",
+    "hair_lotion": r"hair lotion|saç losyon",
+    "mouthwash": r"mouthwash|mouth ?rinse|ağız çalkalama|gargara",
+    "soap": r"\bsoaps?\b|sabun",
+    "body_lotion": r"body lotion|vücut losyon",
+    "body_cream": r"body cream|vücut krem",
+    "bath_shower_products": r"shower gel|bath product|duş jel|banyo ürün",
+    "fine_fragrance": r"fine fragrance|saf koku",
+    "eau_de_toilette": r"eau de toilette|tuvalet su",
+    "self_tanning_products": r"self[- ]tann|otobronz",
+    "hair_dye_products": r"hair dye|saç boya",
+    "eyelash_dye_products": r"eyelash dye|colou?ring (?:the )?eyelashes|kirpik\w* boya",
+}
+_HIER = None
+
+
+def _hierarchy():
+    global _HIER
+    if _HIER is None:
+        p = Path("definitions/product_type_hierarchy.json")
+        _HIER = json.loads(p.read_text(encoding="utf-8"))["parents"] if p.exists() else {}
+    return _HIER
+
+
+def widened_subtypes(text, types):
+    """text'te adi gecen alt tipler: types'ta ne kendisi ne bir alt tipi var, ama bir UST tipi var -> [(alt, ust)]."""
+    hier, out = _hierarchy(), []
+    for sub, rx in SUBTYPE_HINTS.items():
+        if not re.search(rx, text, re.I) or sub in types:
+            continue
+        if any(sub in hier.get(t, []) for t in types):  # daha ozel bir alt tip zaten var
+            continue
+        parents = [t for t in hier.get(sub, []) if t in types]
+        if parents:
+            out.append((sub, parents))
+    return out
 
 
 def _hint_categories(text):
@@ -240,6 +284,29 @@ def check_semantic_consistency(rule: dict) -> tuple[list[str], list[str]]:
         if specific:
             notes.append(f"kapsam genel ama sinirlar urun tipine ozel ({', '.join(specific)}); "
                          f"motor scope ve limits[].applies_to alanlarinin ikisini de okumali")
+
+    # 4d) v0.9 Ust tip genislemesi (BILGI): f'te sozlukte alt tipi olan bir urun adi geciyor ama kapsamda (ya da o
+    #     alt bendin sinirinda) yalniz ust tipi var. Dislama ifadeleri ("except shower gel") olumlu metinden cikarilir.
+    positive_pt = raw_pt
+    for rx in (EN_NEG_RE, TR_NEG_RE):
+        positive_pt = rx.sub(" ", positive_pt)
+    if not ({"all", "unmapped_scope"} & ptypes):
+        for sub, parents in widened_subtypes(positive_pt, ptypes):
+            notes.append(f"ust tip genislemesi: f'te '{sub}' urunu geciyor ama kapsamda yalniz ust tipi var ({', '.join(parents)})")
+    # Sinirlar alt bent metnine gore gruplanir: ayni metinden bolunmus kardes sinirlar birlikte degerlendirilir
+    # ("..., shampoo, hair conditioner" -> shampoo + hair_products: hair_products sac kremi icin dogru).
+    bents: dict = {}
+    for lim in rule.get("limits", []):
+        if lim.get("product_text"):
+            key = (lim.get("subpart") or "-", lim["product_text"])
+            bents.setdefault(key, set()).update([lim.get("applies_to"), *lim.get("applies_to_all_of", [])])
+    for (subpart, ptext_raw), types in bents.items():
+        ptext = ptext_raw
+        for rx in (EN_NEG_RE, TR_NEG_RE):
+            ptext = rx.sub(" ", ptext)
+        for sub, parents in widened_subtypes(ptext, types):
+            notes.append(f"ust tip genislemesi: limits (bent {subpart}) '{ptext_raw[:50]}' -> "
+                         f"applies_to {', '.join(parents)} ('{sub}' alt tipi var)")
 
     # 5) h (other) sutununda inhalasyon/sprey yasagi varken kor limit uretilmisse hata ver
     #    Alt bende ozgu yasak (requirements icinde subparts ile) da gecerli kayittir (or. III-44 yalniz (a)).
