@@ -57,6 +57,7 @@
     {
       "type": "max_peroxide_value",
       "value": 10.0,
+      "operator": "<",
       "unit": "mmol/L",
       "source_text": "The peroxide value shall be less than 10 mmoles/L",
       "applies_to_raw_materials": true

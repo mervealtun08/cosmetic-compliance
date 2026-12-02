@@ -596,6 +596,7 @@
       "type": "prohibited_if_content_above",
       "text": "1,3-butadien",
       "value": 0.1,
+      "operator": ">=",
       "unit": "%",
       "inclusive": true,
       "source_text": "% 0.1’e eşit ve fazla 1,3-butadien"

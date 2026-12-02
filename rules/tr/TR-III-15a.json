@@ -71,6 +71,7 @@
     {
       "type": "ph_max",
       "value": 12.7,
+      "operator": "<",
       "inclusive": false,
       "subparts": [
         "c"
@@ -80,6 +81,7 @@
     {
       "type": "ph_max",
       "value": 11.0,
+      "operator": "<",
       "inclusive": false,
       "subparts": [
         "d"
@@ -125,6 +127,7 @@
       ],
       "text": "dipnot (4)",
       "value": 5.0,
+      "operator": "<=",
       "unit": "%",
       "related_entries": [
         "III-15a",

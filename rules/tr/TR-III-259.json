@@ -49,6 +49,7 @@
     {
       "type": "max_nitrosamine_content",
       "value": 50.0,
+      "operator": "<=",
       "unit": "μg/kg",
       "source_text": "Maksimum nitrozamin içeriği 50 μg/kg"
     }

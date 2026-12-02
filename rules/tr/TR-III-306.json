@@ -146,6 +146,7 @@
       "type": "max_impurity_content",
       "text": "Yer fıstığı proteini",
       "value": 0.5,
+      "operator": "<=",
       "unit": "ppm",
       "source_text": "Yer fıstığı proteini konsantrasyonu maksimum 0,5 ppm"
     }

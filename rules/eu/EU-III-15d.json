@@ -47,6 +47,7 @@
       "type": "group_total_max",
       "text": "dipnot (4)",
       "value": 1.5,
+      "operator": "<=",
       "unit": "%",
       "related_entries": [
         "III-15a",

@@ -103,6 +103,7 @@
       "type": "max_impurity_content",
       "text": "The level of ethylene glycol impurity in Ethoxydiglycol must be",
       "value": 0.1,
+      "operator": "<=",
       "unit": "%",
       "subparts": [
         "a",

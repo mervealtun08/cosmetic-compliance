@@ -24,6 +24,7 @@
       "type": "prohibited_if_content_above",
       "text": "DMSO extract",
       "value": 3.0,
+      "operator": ">",
       "unit": "%",
       "inclusive": false,
       "source_text": "if it contains > 3 % w/w DMSO extract"

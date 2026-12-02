@@ -1796,6 +1796,7 @@
       "type": "prohibited_if_content_above",
       "text": "benzene",
       "value": 0.1,
+      "operator": ">=",
       "unit": "%",
       "inclusive": true,
       "source_text": "if they contain ≥ 0,1 % w/w benzene"

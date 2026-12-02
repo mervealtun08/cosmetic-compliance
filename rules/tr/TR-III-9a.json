@@ -122,6 +122,7 @@
     {
       "type": "sum_of_ratios_max",
       "value": 1.0,
+      "operator": "<=",
       "related_entries": [
         "III-8",
         "III-9",

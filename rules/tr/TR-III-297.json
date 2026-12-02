@@ -103,6 +103,7 @@
       "type": "max_impurity_content",
       "text": "Etoksidiglikol içindeki Etilen glikol safsızlık",
       "value": 0.1,
+      "operator": "<=",
       "unit": "%",
       "subparts": [
         "a",

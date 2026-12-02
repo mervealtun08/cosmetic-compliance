@@ -39,6 +39,7 @@
       "type": "max_impurity_content",
       "text": "easable formaldehyde, irrespective of the source, in the mixture as placed on the market is",
       "value": 0.1,
+      "operator": "<",
       "unit": "%",
       "inclusive": false,
       "source_text": "easable formaldehyde, irrespective of the source, in the mixture as placed on the market is < 0,1 %"

@@ -175,6 +175,7 @@
     {
       "type": "not_for_children_under_age",
       "value": 6.0,
+      "operator": "<",
       "unit": "years",
       "except_product_types": [
         "toothpaste"

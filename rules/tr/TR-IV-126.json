@@ -33,6 +33,7 @@
       "type": "max_impurity_content",
       "text": "Kül",
       "value": 0.15,
+      "operator": "<=",
       "unit": "%",
       "source_text": "Kül miktarı ≤ %0,15"
     },
@@ -40,6 +41,7 @@
       "type": "max_impurity_content",
       "text": "toplam sülfür",
       "value": 0.65,
+      "operator": "<=",
       "unit": "%",
       "source_text": "toplam sülfür ≤ % 0,65"
     },
@@ -47,6 +49,7 @@
       "type": "max_impurity_content",
       "text": "5 ppb, toplam As",
       "value": 3.0,
+      "operator": "<=",
       "unit": "ppm",
       "subparts": [
         "h"
@@ -57,6 +60,7 @@
       "type": "max_impurity_content",
       "text": "toplam Pb",
       "value": 10.0,
+      "operator": "<=",
       "unit": "ppm",
       "subparts": [
         "h"
@@ -67,6 +71,7 @@
       "type": "max_impurity_content",
       "text": "toplam Hg",
       "value": 1.0,
+      "operator": "<=",
       "unit": "ppm",
       "subparts": [
         "h"

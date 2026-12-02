@@ -1796,6 +1796,7 @@
       "type": "prohibited_if_content_above",
       "text": "benzen",
       "value": 0.1,
+      "operator": ">=",
       "unit": "%",
       "inclusive": true,
       "source_text": "% 0,1’e eşit ve fazla benzen"

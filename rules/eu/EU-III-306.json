@@ -181,6 +181,7 @@
       "type": "max_impurity_content",
       "text": "peanut proteins",
       "value": 0.5,
+      "operator": "<=",
       "unit": "ppm",
       "source_text": "Maximum concentration of peanut proteins: 0,5 ppm"
     }

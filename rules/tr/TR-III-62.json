@@ -54,6 +54,7 @@
     {
       "type": "max_secondary_amine_content",
       "value": 0.5,
+      "operator": "<=",
       "unit": "%",
       "applies_to_raw_materials": true,
       "subparts": [
@@ -65,6 +66,7 @@
     {
       "type": "max_nitrosamine_content",
       "value": 50.0,
+      "operator": "<=",
       "unit": "μg/kg",
       "subparts": [
         "a",
@@ -75,6 +77,7 @@
     {
       "type": "min_purity",
       "value": 99.0,
+      "operator": ">=",
       "unit": "%",
       "subparts": [
         "a",

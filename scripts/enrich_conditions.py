@@ -13,6 +13,8 @@ Ilkeler:
 - Ice aktaricinin ya da elle girilmis limits (source_text'siz) dokunulmaz.
 - Betik once kendi onceki ciktisini (source_text'li limits, requirements, structuring) siler, sonra yeniden uretir.
 - Elle bicimlendirilmis (kanonik olmayan) dosyalara yazilmaz; raporda listelenir.
+- v1.0: value'lu her requirement'a esitsizlik yonu (operator) kaynak parcasindan yazilir (scripts/operators.py);
+  yon taninmazsa needs_review (varsayilan yok).
 
 Calistirma:  py scripts/enrich_conditions.py
 Rapor:       docs/import-reports/conditions.md
@@ -24,6 +26,7 @@ from collections import Counter
 from pathlib import Path
 
 import footnotes as FN
+from operators import comparison_operator
 from scope_parser import parse_scope
 from subparts import (LABEL_RE, ROMAN_NESTED_RE, split_subparts,  # noqa: F401
                       subpart_map, protect_refs, restore_refs)
@@ -1044,6 +1047,36 @@ def normalize_texts(base):
     return base
 
 
+def assign_operators(base, st):
+    """
+    H4 (sema v1.0): value'lu her requirement'a kaynak parcasindan esitsizlik yonu (operator) yazilir.
+    Tip adi kategoridir, yon veridir: max_peroxide_value + "less than" -> "<" (tip adi degistirilmez).
+    Yon taninmazsa operator YAZILMAZ: needs_review=true, ilgili boyut kismi, parca structuring.unparsed'a (tahmin yok).
+    """
+    raw = base.get("raw_columns") or {}
+    out = []
+    for q in base.get("requirements", []):
+        if "value" not in q:
+            out.append(q)
+            continue
+        op = comparison_operator(q.get("source_text", ""), "value_max" in q, q["value"])
+        q = {k: v for k, v in q.items() if k not in ("operator", "needs_review")}
+        pos = list(q).index("value_max" if "value_max" in q else "value") + 1
+        items = list(q.items())
+        extra = [("operator", op)] if op else [("needs_review", True)]
+        q = dict(items[:pos] + extra + items[pos:])
+        if not op and st is not None:
+            src = q.get("source_text", "")
+            dim = ("limits" if src and src in raw.get("max_concentration", "")
+                   else "label_warnings" if q["type"] == "label_warning" or (src and src in raw.get("label_warnings", ""))
+                   else "other_conditions")
+            st[dim] = {"complete": "partial", "not_applicable": "none"}.get(st[dim], st[dim])
+            st.setdefault("unparsed", []).append(f"esitsizlik yonu taninmadi ({q['type']}): {src[:200]}")
+        out.append(q)
+    if out:
+        base["requirements"] = out
+
+
 def enrich(rule):
     base, st = enrich_core(rule)
     return normalize_texts(base), st
@@ -1055,6 +1088,7 @@ def enrich_core(rule):
     if base["annex"] == "II":
         base, st = enrich_annex_ii(base)
         merge_footnotes(base, st)
+        assign_operators(base, st)
         return base, st
     if not any(raw.get(k) for k in ("max_concentration", "other", "label_warnings")):
         return base, None
@@ -1093,6 +1127,7 @@ def enrich_core(rule):
     if unparsed:
         st["unparsed"] = unparsed
     merge_footnotes(base, st)
+    assign_operators(base, st)  # dipnot requirement'lari da dahil; notlar structuring'e gore temizlenmeden ONCE
     base["structuring"] = st
     clean_notes(base, st)
     return base, st

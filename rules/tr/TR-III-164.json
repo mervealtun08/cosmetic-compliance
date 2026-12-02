@@ -37,6 +37,7 @@
       "type": "group_total_max",
       "text": "dipnot (16)",
       "value": 0.02,
+      "operator": "<=",
       "unit": "%",
       "related_entries": [
         "III-157",

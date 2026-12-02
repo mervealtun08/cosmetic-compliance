@@ -24,6 +24,7 @@
       "type": "prohibited_if_content_above",
       "text": "Butadiene",
       "value": 0.1,
+      "operator": ">",
       "unit": "%",
       "inclusive": false,
       "source_text": "if it contains > 0,1 % w/w Butadiene"

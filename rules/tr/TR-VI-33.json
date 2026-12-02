@@ -37,6 +37,7 @@
       "type": "group_total_max",
       "text": "dipnot (9)",
       "value": 10.0,
+      "operator": "<=",
       "unit": "%",
       "related_entries": [
         "VI-33",

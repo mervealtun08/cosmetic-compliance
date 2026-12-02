@@ -41,6 +41,7 @@
     {
       "type": "min_purity",
       "value": 98.0,
+      "operator": ">=",
       "unit": "%",
       "source_text": "Purity ≥ 98 %"
     },

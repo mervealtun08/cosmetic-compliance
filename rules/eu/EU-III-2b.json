@@ -50,6 +50,7 @@
       "type": "ph_range",
       "value": 6.0,
       "value_max": 9.5,
+      "operator": "between",
       "source_text": "ready for use pH 6 to 9,5"
     },
     {

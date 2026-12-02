@@ -39,6 +39,7 @@
       "type": "max_impurity_content",
       "text": "a arz edilen karışımlarda açığa çıkabilecek formaldehitin maksimum teorik konsantrasyonunun",
       "value": 0.1,
+      "operator": "<",
       "unit": "%",
       "inclusive": false,
       "source_text": "a arz edilen karışımlarda açığa çıkabilecek formaldehitin maksimum teorik konsantrasyonunun <% 0,1"

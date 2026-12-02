@@ -32,12 +32,14 @@
     {
       "type": "ph_max",
       "value": 12.7,
+      "operator": "<",
       "inclusive": false,
       "source_text": "pH < 12,7"
     },
     {
       "type": "ph_max",
       "value": 11.0,
+      "operator": "<",
       "inclusive": false,
       "source_text": "pH < 11"
     },

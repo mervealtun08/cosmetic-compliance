@@ -39,6 +39,7 @@
       "type": "max_impurity_content",
       "text": "Di-n-hexyl phthalate (DnHexP)",
       "value": 10.0,
+      "operator": "<=",
       "unit": "ppm",
       "source_text": "Di-n-hexyl phthalate (DnHexP) as an unavoidable trace impurity in DHHB must not exceed 10 ppm"
     }

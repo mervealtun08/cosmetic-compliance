@@ -45,6 +45,7 @@
     {
       "type": "not_for_children_under_age",
       "value": 3.0,
+      "operator": "<",
       "unit": "years",
       "source_text": "Not to be used in products for children under 3 years of age, in oral products and in eye and lip products"
     },

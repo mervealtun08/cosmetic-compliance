@@ -51,6 +51,7 @@
       "denominator": "zirkonyum",
       "value": 2.0,
       "value_max": 10.0,
+      "operator": "between",
       "source_text": "Alüminyum atom sayılarının zirkonyum atom sayılarına oranı 2 ile 10 arasında olmalıdır"
     },
     {
@@ -59,6 +60,7 @@
       "denominator": "klorür",
       "value": 0.9,
       "value_max": 2.1,
+      "operator": "between",
       "source_text": "(Al+Zr) atom sayılarının klorür atom sayılarına oranı 0,9 ile 2,1 arasında olmalıdır"
     },
     {

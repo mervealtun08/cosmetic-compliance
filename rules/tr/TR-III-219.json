@@ -69,6 +69,7 @@
     {
       "type": "max_nitrosamine_content",
       "value": 50.0,
+      "operator": "<=",
       "unit": "μg/kg",
       "subparts": [
         "a",

@@ -70,6 +70,7 @@
       "type": "ph_range",
       "value": 7.0,
       "value_max": 9.5,
+      "operator": "between",
       "subparts": [
         "a"
       ],
@@ -93,6 +94,7 @@
       "type": "ph_range",
       "value": 7.0,
       "value_max": 12.7,
+      "operator": "between",
       "subparts": [
         "b"
       ],
@@ -102,6 +104,7 @@
       "type": "ph_range",
       "value": 7.0,
       "value_max": 9.5,
+      "operator": "between",
       "subparts": [
         "c"
       ],
@@ -111,6 +114,7 @@
       "type": "ph_range",
       "value": 7.0,
       "value_max": 9.5,
+      "operator": "between",
       "subparts": [
         "d"
       ],

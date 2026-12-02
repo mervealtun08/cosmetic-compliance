@@ -103,6 +103,7 @@
       ],
       "text": "cetrimonium chloride and steartrimonium chloride",
       "value": 2.5,
+      "needs_review": true,
       "unit": "%",
       "source_text": "2,5 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride",
       "related_entries": [
@@ -116,6 +117,7 @@
       ],
       "text": "cetrimonium chloride and steartrimonium chloride",
       "value": 1.0,
+      "needs_review": true,
       "unit": "%",
       "source_text": "1,0 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride",
       "related_entries": [
@@ -129,6 +131,7 @@
       ],
       "text": "cetrimonium chloride and steartrimonium chloride",
       "value": 0.5,
+      "needs_review": true,
       "unit": "%",
       "source_text": "0,5 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride",
       "related_entries": [
@@ -145,9 +148,14 @@
     }
   ],
   "structuring": {
-    "limits": "complete",
+    "limits": "partial",
     "other_conditions": "complete",
-    "label_warnings": "not_applicable"
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "esitsizlik yonu taninmadi (group_total_max): 2,5 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride",
+      "esitsizlik yonu taninmadi (group_total_max): 1,0 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride",
+      "esitsizlik yonu taninmadi (group_total_max): 0,5 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride"
+    ]
   },
   "dates": {
     "applies_from": "2014-08-29",
@@ -164,7 +172,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M6 (sources/eu_amendment_dates.json).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M6 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f).",
   "footnotes": [
     {
       "no": "19",

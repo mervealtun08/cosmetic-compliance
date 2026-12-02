@@ -12,6 +12,7 @@ rules/ klasorundeki tum kural dosyalarini kontrol eder.
    - f sutununda "(non-)oxidative / okside edici (olmayan)" varken saç boyasi alt tipi kapsamda ve sinirda var mi?
    - (BILGI) kapsam ["all"] ama sinirlar urun tipine ozel: motor scope ve limits'i birlikte okumali
    - (BILGI) ust tip genislemesi: f'te alt tipi olan urun adi var ama kapsamda/sinirda yalniz ust tipi var
+   - v1.0: value'lu requirement'ta operator var mi (needs_review muaf), eski inclusive alaniyla celisiyor mu?
    - raw_columns.other icinde inhalasyon/sprey yasagi varken kor limit uretilmis mi?
    - Word satir kirilmasindan bolunmus tek kelimelik INCI parcasi veya dipnot artigi var mi?
 
@@ -428,6 +429,14 @@ def main():
             if lim.get("applies_to") in lim.get("except_product_types", []):
                 problems.append(f"limits[{i}]: except_product_types kendi applies_to tipini ({lim['applies_to']}) iceriyor")
         for i, q in enumerate(rule.get("requirements", [])):
+            # v1.0 (H4): sayisal kosulun yonu kaynaktan okunmus olmali; needs_review olanlar muaf (elle kontrolde)
+            if "value" in q and "operator" not in q and not q.get("needs_review"):
+                problems.append(f"requirements[{i}] ({q.get('type')}): value={q['value']} var ama operator yok "
+                                f"(yon kaynaktan okunamadiysa needs_review gerekir)")
+            if "operator" in q and "inclusive" in q and q["operator"] != "between" \
+                    and q["inclusive"] != (q["operator"] in ("<=", ">=")):
+                problems.append(f"requirements[{i}] ({q.get('type')}): inclusive={q['inclusive']} ile "
+                                f"operator='{q['operator']}' celisiyor")
             cr = q.get("concentration_range")
             if cr and cr["min_percent"] > cr["max_percent"]:
                 problems.append(f"requirements[{i}].concentration_range: min > max")

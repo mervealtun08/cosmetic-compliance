@@ -73,6 +73,7 @@
       "type": "max_impurity_content",
       "text": "Ekstredeki/yağdaki alfa terthienyl (tertiyofen)",
       "value": 0.35,
+      "operator": "<=",
       "unit": "%",
       "subparts": [
         "a",

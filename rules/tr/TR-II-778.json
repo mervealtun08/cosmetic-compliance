@@ -24,6 +24,7 @@
       "type": "prohibited_if_content_above",
       "text": "DMSO ekstresi",
       "value": 3.0,
+      "operator": ">",
       "unit": "%",
       "inclusive": false,
       "source_text": "% 3’ten fazla DMSO ekstresi"
