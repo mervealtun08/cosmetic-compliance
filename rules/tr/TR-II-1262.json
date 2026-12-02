@@ -5,7 +5,7 @@
   "entry": "1262",
   "rule_type": "prohibition",
   "substance": {
-    "name": "2-[(4-Kloro-2-nitrofenil)azo]-N-(2-metoksifenil)- 3-oksobutanamid (Pigment Yellow 73) ve tuzları, saç boyalarında kullanıldığında",
+    "name": "2-[(4-Kloro-2-nitrofenil)azo]-N-(2-metoksifenil)-3-oksobutanamid (Pigment Yellow 73) ve tuzları, saç boyalarında kullanıldığında",
     "inci": null,
     "cas": [
       "13515-40-7"
@@ -36,6 +36,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1262"
 }

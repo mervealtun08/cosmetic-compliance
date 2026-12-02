@@ -1,0 +1,65 @@
+{
+  "rule_id": "EU-III-258",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "258",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2-Nitro-N1-phenyl-benzene-1,4-diamine",
+    "inci": [
+      "HC Red No 1"
+    ],
+    "cas": [
+      "2784-89-6"
+    ],
+    "ec": [
+      "220-494-3"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Hair dye substance in non-oxidative hair dye products",
+    "max_concentration": "1,0 %",
+    "label_warnings": "‘ Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’"
+  },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 1.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "‘ Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’",
+      "source_text": "‘ Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete"
+  },
+  "dates": {
+    "applies_from": "2013-09-01",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 258",
+    "introduced_by": "Commission Regulation (EU) No 658/2013 (M3)",
+    "verbatim": "258 | 2-Nitro-N1-phenyl-benzene-1,4-diamine | HC Red No 1 | 2784-89-6 | 220-494-3 | Hair dye substance in non-oxidative hair dye products | 1,0 % |  | ‘ Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M3 (sources/eu_amendment_dates.json)."
+}

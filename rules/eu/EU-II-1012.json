@@ -16,6 +16,32 @@
       "201-778-6",
       "205-025-2",
       "231-911-3"
+    ],
+    "components": [
+      {
+        "cas": [
+          "87-86-5"
+        ],
+        "ec": [
+          "201-778-6"
+        ]
+      },
+      {
+        "cas": [
+          "131-52-2"
+        ],
+        "ec": [
+          "205-025-2"
+        ]
+      },
+      {
+        "cas": [
+          "7778-73-6"
+        ],
+        "ec": [
+          "231-911-3"
+        ]
+      }
     ]
   },
   "scope": {
@@ -38,5 +64,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

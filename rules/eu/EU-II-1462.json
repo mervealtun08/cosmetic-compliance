@@ -25,6 +25,78 @@
       "235-033-1",
       "235-379-3",
       "234-828-0"
+    ],
+    "components": [
+      {
+        "name": "Nickel boride (NiB)",
+        "cas": [
+          "12007-00-0"
+        ],
+        "ec": [
+          "234-493-0"
+        ]
+      },
+      {
+        "name": "Dinickel boride",
+        "cas": [
+          "12007-01-1"
+        ],
+        "ec": [
+          "234-494-6"
+        ]
+      },
+      {
+        "name": "Trinickel boride",
+        "cas": [
+          "12007-02-2"
+        ],
+        "ec": [
+          "234-495-1"
+        ]
+      },
+      {
+        "name": "Nickel boride",
+        "cas": [
+          "12619-90-8"
+        ],
+        "ec": [
+          "235-723-2"
+        ]
+      },
+      {
+        "name": "Dinickel silicide",
+        "cas": [
+          "12059-14-2"
+        ],
+        "ec": [
+          "235-033-1"
+        ]
+      },
+      {
+        "name": "Nickel disilicide",
+        "cas": [
+          "12201-89-7"
+        ],
+        "ec": [
+          "235-379-3"
+        ]
+      },
+      {
+        "name": "Dinickel phosphide",
+        "cas": [
+          "12035-64-2"
+        ],
+        "ec": [
+          "234-828-0"
+        ]
+      },
+      {
+        "name": "Nickel boron phosphide",
+        "cas": [
+          "65229-23-4"
+        ],
+        "ec": []
+      }
     ]
   },
   "scope": {
@@ -33,7 +105,7 @@
     ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2019-06-12",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -47,5 +119,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M32 (sources/eu_amendment_dates.json)."
 }

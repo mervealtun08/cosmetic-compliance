@@ -1,0 +1,83 @@
+{
+  "rule_id": "EU-III-58",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "58",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Strontium acetate hemihydrate",
+    "inci": [
+      "Strontium acetate"
+    ],
+    "cas": [
+      "543-94-2"
+    ],
+    "ec": [
+      "208-854-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "oral_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Oral products",
+    "max_concentration": "3,5 % (as strontium). When mixed with other permitted strontium compounds the total strontium content must not exceed 3,5 %",
+    "label_warnings": "Contains strontium acetate Frequent use by children is not advisable"
+  },
+  "limits": [
+    {
+      "applies_to": "oral_products",
+      "max_percent": 3.5,
+      "basis": "as_equivalent",
+      "equivalent_to": "strontium",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Oral products",
+      "source_text": "3,5 % (as strontium). When mixed with other permitted strontium compounds the total strontium content must not exceed 3,5 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "group_total_max",
+      "text": "strontium compounds",
+      "value": 3.5,
+      "unit": "%",
+      "source_text": "When mixed with other permitted strontium compounds the total strontium content must not exceed 3,5 %",
+      "related_entries": [
+        "III-57",
+        "III-58",
+        "III-63",
+        "III-64"
+      ],
+      "basis": "as_equivalent",
+      "equivalent_to": "strontium"
+    },
+    {
+      "type": "label_warning",
+      "text": "Contains strontium acetate Frequent use by children is not advisable",
+      "source_text": "Contains strontium acetate Frequent use by children is not advisable"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 58",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "58 | Strontium acetate hemihydrate | Strontium acetate | 543-94-2 | 208-854-8 | Oral products | 3,5 % (as strontium). When mixed with other permitted strontium compounds the total strontium content must not exceed 3,5 % |  | Contains strontium acetate Frequent use by children is not advisable"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta."
+}

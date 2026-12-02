@@ -1,0 +1,66 @@
+{
+  "rule_id": "EU-III-191",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "191",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Disodium 6-hydroxy-5-[(2-methoxy-4-sulphonato-m-tolyl)azo]naphthalene-2-sulphonate  ; (CI 16035)",
+    "inci": [
+      "Curry Red"
+    ],
+    "cas": [
+      "25956-17-6"
+    ],
+    "ec": [
+      "247-368-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Hair dye substance in non-oxidative hair dye products",
+    "max_concentration": "0,4 %"
+  },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 0.4,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 191",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "191 | Disodium 6-hydroxy-5-[(2-methoxy-4-sulphonato-m-tolyl)azo]naphthalene-2-sulphonate ( 17 ) ; (CI 16035) | Curry Red | 25956-17-6 | 247-368-0 | Hair dye substance in non-oxidative hair dye products | 0,4 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "17",
+      "text": "The free base and salts of this hair colouring ingredient, unless prohibited under Annex II, are permitted for use.",
+      "column": "row",
+      "kind": "salts_permitted",
+      "effect": "informative"
+    }
+  ]
+}

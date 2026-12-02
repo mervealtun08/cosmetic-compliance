@@ -5,7 +5,7 @@
   "entry": "103",
   "rule_type": "permitted_with_conditions",
   "substance": {
-    "name": "5,12-Dihidro-2,9-dimetil kino[2,3-b]akridin-7,14- dion",
+    "name": "5,12-Dihidro-2,9-dimetil kino[2,3-b]akridin-7,14-dion",
     "inci": null,
     "cas": [],
     "ec": [],
@@ -35,6 +35,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1).",
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2).",
   "eu_counterpart": "EU-IV-103"
 }

@@ -1,0 +1,107 @@
+{
+  "rule_id": "EU-III-2b",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "2b",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Thioglycolic acid esters",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Hair waving or straightening products",
+    "max_concentration": "(a) 8 % (b) 11 % The abovementioned percentages are calculated as thioglycolic acid",
+    "other": "General use ready for use pH 6 to 9,5 Professional use ready for use pH 6 to 9,5",
+    "label_warnings": "Conditions of use: (a) (b) May cause sensitization in the event of skin contact Avoid contact with eyes In the event of contact with eyes, rinse immediately with plenty of water and seek medical advice Wear suitable gloves Warnings: Contains thioglycolate Follow the instructions Keep out of reach of children (b) For professional use only"
+  },
+  "limits": [
+    {
+      "applies_to": "hair_products",
+      "max_percent": 8.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "thioglycolic acid",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Hair waving or straightening products",
+      "source_text": "8 %"
+    },
+    {
+      "applies_to": "hair_products",
+      "max_percent": 11.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "thioglycolic acid",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Hair waving or straightening products",
+      "source_text": "11 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "ph_range",
+      "value": 6.0,
+      "value_max": 9.5,
+      "source_text": "ready for use pH 6 to 9,5"
+    },
+    {
+      "type": "professional_use_only",
+      "source_text": "Professional use"
+    },
+    {
+      "type": "general_use",
+      "source_text": "General use"
+    },
+    {
+      "type": "label_warning",
+      "text": "Conditions of use",
+      "source_text": "Conditions of use"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a",
+        "b"
+      ],
+      "text": "May cause sensitization in the event of skin contact Avoid contact with eyes In the event of contact with eyes, rinse immediately with plenty of water and seek medical advice Wear suitable gloves Warnings: Contains thioglycolate Follow the instructions Keep out of reach of children",
+      "source_text": "May cause sensitization in the event of skin contact Avoid contact with eyes In the event of contact with eyes, rinse immediately with plenty of water and seek medical advice Wear suitable gloves Warnings: Contains thioglycolate Follow the instructions Keep out of reach of children"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "b"
+      ],
+      "text": "For professional use only",
+      "source_text": "For professional use only"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 2b",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "2b | Thioglycolic acid esters |  |  |  | Hair waving or straightening products | (a) 8 % (b) 11 % The abovementioned percentages are calculated as thioglycolic acid | General use ready for use pH 6 to 9,5 Professional use ready for use pH 6 to 9,5 | Conditions of use: (a) (b) May cause sensitization in the event of skin contact Avoid contact with eyes In the event of contact with eyes, rinse immediately with plenty of water and seek medical advice Wear suitable gloves Warnings: Contains thioglycolate Follow the instructions Keep out of reach of children (b) For professional use only"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta."
+}

@@ -5,7 +5,7 @@
   "entry": "1412",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Dimetil (2-(hidroksimetilkarbamoil)etil)fosfonat; dietil (2- (hidroksimetilkarbamoil)etil)fosfonat; metil etil (2- (hidroksimetilkarbamoil)etil)fosfonat’ın reaksiyon kütlesi",
+    "name": "Dimetil (2-(hidroksimetilkarbamoil)etil)fosfonat; dietil (2-(hidroksimetilkarbamoil)etil)fosfonat; metil etil (2-(hidroksimetilkarbamoil)etil)fosfonat’ın reaksiyon kütlesi",
     "inci": null,
     "cas": [],
     "ec": [
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1412"
 }

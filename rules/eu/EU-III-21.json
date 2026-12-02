@@ -1,0 +1,81 @@
+{
+  "rule_id": "EU-III-21",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "21",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Cinchonan-9-ol, 6'-methoxy-, (8.alpha., 9R)- and its salts",
+    "inci": [
+      "Quinine"
+    ],
+    "cas": [
+      "130-95-0"
+    ],
+    "ec": [
+      "205-003-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Hair rinse-off products (b) Hair leave-on products",
+    "max_concentration": "(a) 0,5 % (as quinine base) (b) 0,2 % (as quinine base)"
+  },
+  "limits": [
+    {
+      "applies_to": "intersection",
+      "applies_to_all_of": [
+        "rinse_off_products",
+        "hair_products"
+      ],
+      "max_percent": 0.5,
+      "basis": "as_equivalent",
+      "equivalent_to": "quinine base",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Hair rinse-off products",
+      "source_text": "0,5 % (as quinine base)"
+    },
+    {
+      "applies_to": "intersection",
+      "applies_to_all_of": [
+        "leave_on_products",
+        "hair_products"
+      ],
+      "max_percent": 0.2,
+      "basis": "as_equivalent",
+      "equivalent_to": "quinine base",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Hair leave-on products",
+      "source_text": "0,2 % (as quinine base)"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 21",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "21 | Cinchonan-9-ol, 6'-methoxy-, (8.alpha., 9R)- and its salts | Quinine | 130-95-0 | 205-003-2 | (a) Hair rinse-off products (b) Hair leave-on products | (a) 0,5 % (as quinine base) (b) 0,2 % (as quinine base) |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta."
+}

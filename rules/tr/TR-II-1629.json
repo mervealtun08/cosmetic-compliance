@@ -5,7 +5,7 @@
   "entry": "1629",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Brodifacoum (ISO); 4-hidroksi-3-(3-(4′-bromo-4- bifenilil)-1,2,3,4- tetrahidro-1-naftil)kumarin",
+    "name": "Brodifacoum (ISO); 4-hidroksi-3-(3-(4′-bromo-4-bifenilil)-1,2,3,4-tetrahidro-1-naftil)kumarin",
     "inci": null,
     "cas": [
       "56073-10-0"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1629"
 }

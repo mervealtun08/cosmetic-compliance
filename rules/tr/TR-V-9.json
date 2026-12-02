@@ -5,7 +5,7 @@
   "entry": "9",
   "rule_type": "restriction",
   "substance": {
-    "name": "İnorganik sülfitler ve hidrojen- sülfitler (5)",
+    "name": "İnorganik sülfitler ve hidrojen- sülfitler",
     "inci": [
       "Sodium sulfite",
       "ammonium bisulfite",
@@ -35,6 +35,72 @@
       "231-548-0",
       "231-673-0",
       "240-795-3"
+    ],
+    "components": [
+      {
+        "cas": [
+          "7757-83-7"
+        ],
+        "ec": [
+          "231-821-4"
+        ]
+      },
+      {
+        "cas": [
+          "10192-30-0"
+        ],
+        "ec": [
+          "233-469-7"
+        ]
+      },
+      {
+        "cas": [
+          "10196-04-0"
+        ],
+        "ec": [
+          "233-484-9"
+        ]
+      },
+      {
+        "cas": [
+          "10117-38-1"
+        ],
+        "ec": [
+          "233-321-1"
+        ]
+      },
+      {
+        "cas": [
+          "7773-03-7"
+        ],
+        "ec": [
+          "231-870-1"
+        ]
+      },
+      {
+        "cas": [
+          "7631-90-5"
+        ],
+        "ec": [
+          "231-548-0"
+        ]
+      },
+      {
+        "cas": [
+          "7681-57-4"
+        ],
+        "ec": [
+          "231-673-0"
+        ]
+      },
+      {
+        "cas": [
+          "16731-55-8"
+        ],
+        "ec": [
+          "240-795-3"
+        ]
+      }
     ]
   },
   "scope": {
@@ -44,6 +110,20 @@
   },
   "raw_columns": {
     "max_concentration": "%0,2 (serbest SO2 olarak)"
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.2,
+      "basis": "as_equivalent",
+      "equivalent_to": "serbest SO2",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -60,6 +140,18 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik).",
-  "eu_counterpart": "EU-V-9"
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
+  "eu_counterpart": "EU-V-9",
+  "footnotes": [
+    {
+      "no": "5",
+      "text": "Koruyucu dışındaki kullanım için Ek III, No. 99'a bakınız.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-99"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

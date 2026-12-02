@@ -5,7 +5,7 @@
   "entry": "1336",
   "rule_type": "prohibition",
   "substance": {
-    "name": "3′,6′-Dihidroksi-4′,5′-diiyodospiro(izobenzofuran- 1(3H),9′- [9H]ksanten)-3-on; (Solvent Red 73) ve sodyum tuzu (Asit Red 95; CI 45425) saç boyalarında kullanıldığında",
+    "name": "3′,6′-Dihidroksi-4′,5′-diiyodospiro(izobenzofuran- 1(3H),9′-[9H]ksanten)-3-on; (Solvent Red 73) ve sodyum tuzu (Asit Red 95; CI 45425) saç boyalarında kullanıldığında",
     "inci": null,
     "cas": [
       "38577-97-8",
@@ -14,6 +14,24 @@
     "ec": [
       "254-010-7",
       "251-419-2"
+    ],
+    "components": [
+      {
+        "cas": [
+          "38577-97-8"
+        ],
+        "ec": [
+          "254-010-7"
+        ]
+      },
+      {
+        "cas": [
+          "33239-19-9"
+        ],
+        "ec": [
+          "251-419-2"
+        ]
+      }
     ]
   },
   "scope": {
@@ -36,6 +54,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1336"
 }

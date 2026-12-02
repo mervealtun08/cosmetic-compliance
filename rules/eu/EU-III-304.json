@@ -1,0 +1,59 @@
+{
+  "rule_id": "EU-III-304",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "304",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2-Naphthalenaminium, 8-[(4-amino-3-nitrophenyl)azo]-7-hydroxy-N,N,N-trimethyl-, chloride",
+    "inci": [
+      "Basic Brown 17"
+    ],
+    "cas": [
+      "68391-32-2"
+    ],
+    "ec": [
+      "269-944-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Hair dye substance in non-oxidative hair dye products",
+    "max_concentration": "As from 3 September 2017: 2,0 %"
+  },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 2.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Hair dye substance in non-oxidative hair dye products",
+      "source_text": "As from 3 September 2017: 2,0 %"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2017-03-03",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 304",
+    "introduced_by": "Commission Regulation (EU) 2017/237 (M18)",
+    "verbatim": "304 | 2-Naphthalenaminium, 8-[(4-amino-3-nitrophenyl)azo]-7-hydroxy-N,N,N-trimethyl-, chloride | Basic Brown 17 | 68391-32-2 | 269-944-0 | Hair dye substance in non-oxidative hair dye products | As from 3 September 2017: 2,0 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M18 (sources/eu_amendment_dates.json)."
+}

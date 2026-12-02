@@ -5,7 +5,7 @@
   "entry": "1618",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Tetrametrin (ISO); (1,3-diokso-1,3,4,5,6,7-hekzahidro-2H-izoindol-2-il)metil 2,2- dimetil-3-(2-metilprop-1-en-1-il)siklopropankarboksilat",
+    "name": "Tetrametrin (ISO); (1,3-diokso-1,3,4,5,6,7-hekzahidro-2H-izoindol-2-il)metil 2,2-dimetil-3-(2-metilprop-1-en-1-il)siklopropankarboksilat",
     "inci": null,
     "cas": [
       "7696-12-0"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1618"
 }

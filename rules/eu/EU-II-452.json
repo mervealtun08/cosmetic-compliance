@@ -5,7 +5,7 @@
   "entry": "452",
   "rule_type": "prohibition",
   "substance": {
-    "name": "6-(2-Chloroethyl)-6-(2-methoxyethoxy)-2,5,7,10- tetraoxa-6-silaundecane",
+    "name": "6-(2-Chloroethyl)-6-(2-methoxyethoxy)-2,5,7,10-tetraoxa-6-silaundecane",
     "inci": null,
     "cas": [
       "37894-46-5"
@@ -29,10 +29,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 452 (PDF s. 53)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "452 | 6-(2-Chloroethyl)-6-(2-methoxyethoxy)-2,5,7,10- tetraoxa-6-silaundecane | 37894-46-5 | 253-704-7"
+    "verbatim": "452 | 6-(2-Chloroethyl)-6-(2-methoxyethoxy)-2,5,7,10-tetraoxa-6-silaundecane | 37894-46-5 | 253-704-7"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

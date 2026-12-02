@@ -5,7 +5,7 @@
   "entry": "1190",
   "rule_type": "prohibition",
   "substance": {
-    "name": "5-(3-Butiril-2,4,6-trimetilfenil)-2-[1-(etoksi­ imino)propil]-3- hidroksisikloheks-2-en-1-on",
+    "name": "5-(3-Butiril-2,4,6-trimetilfenil)-2-[1-(etoksi­ imino)propil]-3-hidroksisikloheks-2-en-1-on",
     "inci": null,
     "cas": [
       "138164-12-2"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1190"
 }

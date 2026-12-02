@@ -1,0 +1,116 @@
+{
+  "rule_id": "EU-III-323",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "323",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Methyl-N-methylanthranilate",
+    "inci": null,
+    "cas": [
+      "85-91-6"
+    ],
+    "ec": [
+      "201-642-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Leave-on products (b) Rinse-off products",
+    "max_concentration": "(a) 0,1 % (b) 0,2 %",
+    "other": "For (a): Not to be used in sunscreen products and products marketed for exposure to natural or artificial UV light. For (a) and (b): — Do not use with nitrosating agents — Maximum nitrosamine content: 50 μg/kg — Keep in nitrite-free containers"
+  },
+  "limits": [
+    {
+      "applies_to": "leave_on_products",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Leave-on products",
+      "source_text": "0,1 %"
+    },
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 0.2,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Rinse-off products",
+      "source_text": "0,2 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "excluded_product_types",
+      "product_types": [
+        "sunscreen_products"
+      ],
+      "subparts": [
+        "a"
+      ],
+      "source_text": "Not to be used in sunscreen products and products marketed for exposure to natural or artificial UV light"
+    },
+    {
+      "type": "no_nitrosating_agents",
+      "subparts": [
+        "a",
+        "b"
+      ],
+      "source_text": "Do not use with nitrosating agents"
+    },
+    {
+      "type": "nitrite_free_container",
+      "subparts": [
+        "a",
+        "b"
+      ],
+      "source_text": "Keep in nitrite-free containers"
+    },
+    {
+      "type": "max_nitrosamine_content",
+      "value": 50.0,
+      "unit": "μg/kg",
+      "subparts": [
+        "a",
+        "b"
+      ],
+      "source_text": "Maximum nitrosamine content: 50 μg/kg"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2022-02-21",
+    "placing_prohibited_from": "2022-08-21",
+    "availability_prohibited_from": "2022-11-21"
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 323",
+    "introduced_by": "Commission Regulation (EU) 2022/135 (M43)",
+    "verbatim": "323 | Methyl-N-methylanthranilate ( 33 ) |  | 85-91-6 | 201-642-6 | (a) Leave-on products (b) Rinse-off products | (a) 0,1 % (b) 0,2 % | For (a): Not to be used in sunscreen products and products marketed for exposure to natural or artificial UV light. For (a) and (b): — Do not use with nitrosating agents — Maximum nitrosamine content: 50 μg/kg — Keep in nitrite-free containers | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M43; dipnot (33) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "33",
+      "text": "From 21 August 2022 cosmetic products containing that substance and not complying with the restrictions shall not be placed on the Union market. From 21 November 2022 cosmetic products containing that substance and not complying with the restrictions shall not be made available on the Union market.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
+}

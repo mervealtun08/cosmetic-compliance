@@ -1,0 +1,81 @@
+{
+  "rule_id": "EU-III-97",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "97",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "4'-tert-Butyl-2',6'-dimethyl-3',5'-dinitroacetophenone",
+    "inci": [
+      "Musk ketone"
+    ],
+    "cas": [
+      "81-14-1"
+    ],
+    "ec": [
+      "201-328-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ],
+    "excluded_product_types": [
+      "oral_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "All cosmetic products, with the exception of oral products",
+    "max_concentration": "(a) 1,4 % in fine fragrance (b) 0,56 % in eau de toilette (c) 0,042 % in other products"
+  },
+  "limits": [
+    {
+      "applies_to": "fine_fragrance",
+      "max_percent": 1.4,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "fine fragrance",
+      "source_text": "1,4 % in fine fragrance"
+    },
+    {
+      "applies_to": "eau_de_toilette",
+      "max_percent": 0.56,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "eau de toilette",
+      "source_text": "0,56 % in eau de toilette"
+    },
+    {
+      "applies_to": "other_products",
+      "max_percent": 0.042,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "other products",
+      "source_text": "0,042 % in other products"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 97",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "97 | 4'-tert-Butyl-2',6'-dimethyl-3',5'-dinitroacetophenone | Musk ketone | 81-14-1 | 201-328-9 | All cosmetic products, with the exception of oral products | (a) 1,4 % in fine fragrance (b) 0,56 % in eau de toilette (c) 0,042 % in other products |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta."
+}

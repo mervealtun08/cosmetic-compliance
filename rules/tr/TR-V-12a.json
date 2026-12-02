@@ -8,11 +8,11 @@
     "name": "Butil 4-hidroksi benzoat ve tuzları Propil 4-hidroksi benzoat ve tuzları",
     "inci": [
       "Butylparaben",
-      "Propylparaben",
-      "Sodium propylparaben",
-      "Sodium butylparaben",
-      "Potassium butylparaben",
-      "Potassium propylparaben"
+      "propylparaben",
+      "sodium propylparaben",
+      "sodium butylparaben",
+      "potassium butylparaben",
+      "potassium propylparaben"
     ],
     "cas": [
       "94-26-8",
@@ -29,17 +29,136 @@
       "253-049-7",
       "254-009-1",
       "284-597-5"
+    ],
+    "components": [
+      {
+        "inci": "Butylparaben",
+        "cas": [
+          "94-26-8"
+        ],
+        "ec": [
+          "202-318-7"
+        ]
+      },
+      {
+        "inci": "propylparaben",
+        "cas": [
+          "94-13-3"
+        ],
+        "ec": [
+          "202-307-7"
+        ]
+      },
+      {
+        "inci": "sodium propylparaben",
+        "cas": [
+          "35285-69-9"
+        ],
+        "ec": [
+          "252-488-1"
+        ]
+      },
+      {
+        "inci": "sodium butylparaben",
+        "cas": [
+          "36457-20-2"
+        ],
+        "ec": [
+          "253-049-7"
+        ]
+      },
+      {
+        "inci": "potassium butylparaben",
+        "cas": [
+          "38566-94-8"
+        ],
+        "ec": [
+          "254-009-1"
+        ]
+      },
+      {
+        "inci": "potassium propylparaben",
+        "cas": [
+          "84930-16-5"
+        ],
+        "ec": [
+          "284-597-5"
+        ]
+      }
     ]
   },
   "scope": {
     "product_types": [
       "all"
+    ],
+    "excluded_product_types": [
+      "children_under_3_products"
     ]
   },
   "raw_columns": {
     "max_concentration": "Tek başına konsantrasyonları toplamı için % 0, 14 (asit olarak). Butil ve propilparabenin ve tuzlarının tek tek konsantrasyonları nın toplamı % 0,14’ü geçmeyecek şekilde, 12 ve 12a numaralı satırlarda belirtilen madde karışımları için % 0,8 (asit olarak)",
     "other": "Üç yaşın altındaki çocukların bez bölgesine uygulanmak üzere tasarlanmış durulanmayan ürünlerde kullanılmamalıdır.",
     "label_warnings": "Üç yaşından küçük çocuklar için tasarlanmış durulanmayan ürünler için: “Bebek bezi bölgesinde kullanılmamalıdır.”"
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.14,
+      "basis": "as_acid",
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "Tek başına konsantrasyonları toplamı için % 0, 14 (asit olarak). Butil ve propilparabenin ve tuzlarının tek tek konsantrasyonları nın toplamı % 0,14’ü geçmeyecek şekilde, 12 ve 12a numaralı satırlarda belirtilen madde karışımları için % 0,8 (asit olarak)"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "group_total_max",
+      "text": "sum of the individual concentrations of the substances of this entry",
+      "value": 0.14,
+      "unit": "%",
+      "source_text": "Tek başına konsantrasyonları toplamı için % 0, 14 (asit olarak). Butil ve propilparabenin ve tuzlarının tek tek konsantrasyonları nın toplamı % 0,14’ü geçmeyecek şekilde, 12 ve 12a numaralı satırlarda belirtilen madde karışımları için % 0,8 (asit olarak)",
+      "related_entries": [
+        "V-12a"
+      ],
+      "basis": "as_acid"
+    },
+    {
+      "type": "group_total_max",
+      "text": "mixtures of substances of entries 12 and 12a",
+      "value": 0.8,
+      "unit": "%",
+      "related_entries": [
+        "V-12",
+        "V-12a"
+      ],
+      "condition": "Butil ve propilparabenin ve tuzlarının <= 0,14 %",
+      "source_text": "Tek başına konsantrasyonları toplamı için % 0, 14 (asit olarak). Butil ve propilparabenin ve tuzlarının tek tek konsantrasyonları nın toplamı % 0,14’ü geçmeyecek şekilde, 12 ve 12a numaralı satırlarda belirtilen madde karışımları için % 0,8 (asit olarak)",
+      "basis": "as_acid"
+    },
+    {
+      "type": "not_for_children_under_age",
+      "value": 3.0,
+      "unit": "years",
+      "product_types": [
+        "leave_on_products"
+      ],
+      "body_area": "nappy_area",
+      "source_text": "Üç yaşın altındaki çocukların bez bölgesine uygulanmak üzere tasarlanmış durulanmayan ürünlerde kullanılmamalıdır"
+    },
+    {
+      "type": "label_warning",
+      "text": "Bebek bezi bölgesinde kullanılmamalıdır.",
+      "source_text": "Üç yaşından küçük çocuklar için tasarlanmış durulanmayan ürünler için: “Bebek bezi bölgesinde kullanılmamalıdır.”",
+      "product_types": [
+        "leave_on_products"
+      ],
+      "children_under_age": 3.0,
+      "children_relation": "designed_for"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -56,6 +175,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); diger kosul var (h); etiket uyarisi var (i).",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
   "eu_counterpart": "EU-V-12a"
 }

@@ -5,7 +5,7 @@
   "entry": "100",
   "rule_type": "permitted_with_conditions",
   "substance": {
-    "name": "6-Kloro-2-(6-kloro-4-metil- 3- oksobenzo[b]tien-2(3H)- iliden)- 4-metil benzo[b]tiyofen-3(2H)- on",
+    "name": "6-Kloro-2-(6-kloro-4-metil- 3-oksobenzo[b]tien-2(3H)-iliden)-4-metil benzo[b]tiyofen-3(2H)-on",
     "inci": null,
     "cas": [],
     "ec": [],
@@ -33,6 +33,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1).",
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2).",
   "eu_counterpart": "EU-IV-100"
 }

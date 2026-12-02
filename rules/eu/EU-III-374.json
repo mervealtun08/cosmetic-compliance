@@ -1,0 +1,65 @@
+{
+  "rule_id": "EU-III-374",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "374",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Daidzeol; 4',7-Dihydroxyisoflavone; 7-hydroxy-3-(4-hydroxyphenyl)-4-benzopyrone",
+    "inci": [
+      "Daidzein"
+    ],
+    "cas": [
+      "486-66-8"
+    ],
+    "ec": [
+      "207-635-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "max_concentration": "0,02 %"
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.02,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2024-04-24",
+    "placing_prohibited_from": "2025-02-01",
+    "availability_prohibited_from": "2025-11-01"
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 374",
+    "introduced_by": "Commission Regulation (EU) 2024/996 (M51)",
+    "verbatim": "374 | Daidzeol; 4',7-Dihydroxyisoflavone; 7-hydroxy-3-(4-hydroxyphenyl)-4-benzopyrone ( 44 ) | Daidzein | 486-66-8 | 207-635-4 |  | 0,02 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M51; dipnot (44) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "44",
+      "text": "From 1 February 2025 cosmetic products containing that substance and not complying with the conditions shall not be placed on the Union market. From 1 November 2025 cosmetic products containing that substance and not complying with the conditions shall not be made available on the Union market.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
+}

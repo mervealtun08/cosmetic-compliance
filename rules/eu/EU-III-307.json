@@ -1,0 +1,88 @@
+{
+  "rule_id": "EU-III-307",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "307",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Hydrolyzed wheat protein",
+    "inci": [
+      "Hydrolyzed Wheat Protein"
+    ],
+    "cas": [
+      "94350-06-8",
+      "222400-28-4",
+      "70084-87-6",
+      "100209-50-5"
+    ],
+    "ec": [
+      "305-225-0",
+      "309-358-5"
+    ],
+    "components": [
+      {
+        "cas": [
+          "94350-06-8",
+          "222400-28-4",
+          "70084-87-6",
+          "100209-50-5"
+        ],
+        "ec": [
+          "305-225-0"
+        ]
+      },
+      {
+        "cas": [
+          "94350-06-8",
+          "222400-28-4",
+          "70084-87-6",
+          "100209-50-5"
+        ],
+        "ec": [
+          "309-358-5"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Maximum molecular weight average of the peptides in hydrolysates: 3,5 kDa ( 23 )"
+  },
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: Maximum molecular weight average of the peptides in hydrolysates: 3,5 kDa ( 23 )"
+    ]
+  },
+  "dates": {
+    "applies_from": "2017-12-25",
+    "placing_prohibited_from": "2018-09-25",
+    "availability_prohibited_from": "2018-12-25"
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 307",
+    "introduced_by": "Commission Regulation (EU) 2017/2228 (M25)",
+    "verbatim": "307 | Hydrolyzed wheat protein | Hydrolyzed Wheat Protein | 94350-06-8 / 222400-28-4 / 70084-87-6 / 100209-50-5 | 305-225-0 309-358-5 |  |  | Maximum molecular weight average of the peptides in hydrolysates: 3,5 kDa ( 23 ) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M25; dipnot (23) (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul var (h).",
+  "footnotes": [
+    {
+      "no": "23",
+      "text": "From 25 September 2018 cosmetic products containing hydrolyzed wheat proteins and not complying with that restriction shall not be placed on the Union market. From 25 December 2018 cosmetic products containing hydrolyzed wheat proteins and not complying with that restriction shall not be made available on the Union market.",
+      "column": "other",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
+}

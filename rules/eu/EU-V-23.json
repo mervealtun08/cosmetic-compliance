@@ -5,7 +5,7 @@
   "entry": "23",
   "rule_type": "restriction",
   "substance": {
-    "name": "1-(4-Chlorophenyl)-3-(3,4-dichlorophenyl)urea ( 22 ) ( 6 )",
+    "name": "1-(4-Chlorophenyl)-3-(3,4-dichlorophenyl)urea",
     "inci": [
       "Triclocarban"
     ],
@@ -19,6 +19,9 @@
   "scope": {
     "product_types": [
       "all"
+    ],
+    "excluded_product_types": [
+      "mouthwash"
     ]
   },
   "raw_columns": {
@@ -27,10 +30,58 @@
     "other": "Purity criteria: 3,3',4,4'-Tetrachloroazobenzene ≤ 1 ppm 3,3',4,4'-Tetrachloroazoxybenzene ≤ 1 ppm Not to be used in toothpaste intended for children under 6 years of age.",
     "label_warnings": "For toothpaste containing Triclocarban the following labelling is obligatory: ‘ Not to be used for children under 6 years of age’."
   },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.2,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "All cosmetic products, with the exception of mouthwash.",
+      "source_text": "0,2 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "not_for_children_under_age",
+      "value": 6.0,
+      "unit": "years",
+      "product_types": [
+        "toothpaste"
+      ],
+      "source_text": "Not to be used in toothpaste intended for children under 6 years of age"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "3,3',4,4'-Tetrachloroazobenzene",
+      "value": 1.0,
+      "unit": "ppm",
+      "source_text": "3,3',4,4'-Tetrachloroazobenzene ≤ 1 ppm"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "3,3',4,4'-Tetrachloroazoxybenzene",
+      "value": 1.0,
+      "unit": "ppm",
+      "source_text": "3,3',4,4'-Tetrachloroazoxybenzene ≤ 1 ppm"
+    },
+    {
+      "type": "label_warning",
+      "text": "Not to be used for children under 6 years of age",
+      "source_text": "For toothpaste containing Triclocarban the following labelling is obligatory: ‘ Not to be used for children under 6 years of age’.",
+      "product_types": [
+        "toothpaste"
+      ]
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
+  },
   "dates": {
-    "applies_from": null,
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "applies_from": "2024-04-24",
+    "placing_prohibited_from": "2025-01-01",
+    "availability_prohibited_from": "2025-11-01"
   },
   "source": {
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
@@ -42,5 +93,24 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M51; dipnot (22) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "6",
+      "text": "For use other than as a preservative, see Annex III, No. 100.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-100"
+      ],
+      "effect": "informative"
+    },
+    {
+      "no": "22",
+      "text": "Cosmetic products containing that substance that do not comply with the conditions may, provided that they comply with the conditions applicable on 23 April 2024, be placed on the Union market until 31 December 2024 and, if they have already been placed on the market before that date, continue to be made available on the Union market until 31 October 2025.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

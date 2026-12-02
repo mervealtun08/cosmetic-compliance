@@ -1,0 +1,66 @@
+{
+  "rule_id": "TR-III-185",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "185",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Benzen, metil-",
+    "inci": [
+      "Toluene"
+    ],
+    "cas": [
+      "108-88-3"
+    ],
+    "ec": [
+      "203-625-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "nail_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Tırnak ürünleri",
+    "max_concentration": "% 25",
+    "label_warnings": "Çocukların ulaşabilecekleri yerlerden uzak tutunuz. Sadece yetişkinler tarafından kullanılabilir."
+  },
+  "limits": [
+    {
+      "applies_to": "nail_products",
+      "max_percent": 25.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "Çocukların ulaşabilecekleri yerlerden uzak tutunuz. Sadece yetişkinler tarafından kullanılabilir.",
+      "source_text": "Çocukların ulaşabilecekleri yerlerden uzak tutunuz. Sadece yetişkinler tarafından kullanılabilir."
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 185",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "185 | Benzen, metil- | Toluene | 108-88-3 | 203-625- 9 | Tırnak ürünleri | % 25 |  | Çocukların ulaşabilecekleri yerlerden uzak tutunuz. Sadece yetişkinler tarafından kullanılabilir."
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-185"
+}

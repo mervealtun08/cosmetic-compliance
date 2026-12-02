@@ -23,12 +23,49 @@
       "231-321-6",
       "231-819-3",
       "246-376-1"
+    ],
+    "components": [
+      {
+        "cas": [
+          "110-44-1"
+        ],
+        "ec": [
+          "203-768-7"
+        ]
+      },
+      {
+        "cas": [
+          "7492-55-9"
+        ],
+        "ec": [
+          "231-321-6"
+        ]
+      },
+      {
+        "cas": [
+          "7757-81-5"
+        ],
+        "ec": [
+          "231-819-3"
+        ]
+      },
+      {
+        "cas": [
+          "24634-61-5"
+        ],
+        "ec": [
+          "246-376-1"
+        ]
+      }
     ]
   },
   "scope": {
     "product_types": [
       "all"
     ]
+  },
+  "raw_columns": {
+    "max_concentration": "0,6 % (acid)"
   },
   "limits": [
     {
@@ -38,11 +75,13 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "0,6 % (acid)"
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2013-07-11",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -50,11 +89,11 @@
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex V, reference number 4",
-    "introduced_by": "Commission Regulation (EU) 2019/1966 (M36)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
     "verbatim": "4 | Hexa-2,4-dienoic acid and its salts | Sorbic acid, calcium sorbate, sodium sorbate, potassium sorbate | 110-44-1, 7492-55-9, 7757-81-5, 24634-61-5 | 203-768-7, 231-321-6, 231-819-3, 246-376-1 |  | 0,6 % (acid) |  | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2)."
 }

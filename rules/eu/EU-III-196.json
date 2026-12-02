@@ -1,0 +1,102 @@
+{
+  "rule_id": "EU-III-196",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "196",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Verbena absolute",
+    "inci": [
+      "Lippia citriodora absolute"
+    ],
+    "cas": [
+      "8024-12-2",
+      "85116-63-8"
+    ],
+    "ec": [
+      "285-515-0"
+    ],
+    "components": [
+      {
+        "cas": [
+          "8024-12-2"
+        ],
+        "ec": []
+      },
+      {
+        "cas": [
+          "85116-63-8"
+        ],
+        "ec": [
+          "285-515-0"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "max_concentration": "0,2 %",
+    "other": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.2,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "0,2 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "ingredient_list_declaration",
+      "leave_on_above_percent": 0.001,
+      "rinse_off_above_percent": 0.01,
+      "source_text": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2023-08-16",
+    "placing_prohibited_from": "2026-08-01",
+    "availability_prohibited_from": "2028-08-01"
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 196",
+    "introduced_by": "Commission Regulation (EU) 2023/1545 (M49)",
+    "verbatim": "196 | Verbena absolute ( 38 ) ( 39 ) | Lippia citriodora absolute | 8024-12-2/ 85116-63-8 | - 285-515-0 |  | 0,2 % | The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M49; dipnot (38) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "38",
+      "text": "Cosmetic products containing that substance that do not comply with the restrictions may, provided that they comply with the restrictions applicable on 15 August 2023, be placed on the Union market until 31 July 2026 and made available on the Union market until 31 July 2028.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    },
+    {
+      "no": "39",
+      "text": "For use as Verbena essential oils (Lippia citriodora Kunth. ) and derivatives, see Annex II, No 450.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "II-450"
+      ],
+      "effect": "informative"
+    }
+  ]
+}

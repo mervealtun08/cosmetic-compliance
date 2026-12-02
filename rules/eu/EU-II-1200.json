@@ -5,7 +5,7 @@
   "entry": "1200",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Chlorotoluron (3-(3-chloro-p-tolyl)-1,1- dimethylurea)",
+    "name": "Chlorotoluron (3-(3-chloro-p-tolyl)-1,1-dimethylurea)",
     "inci": null,
     "cas": [
       "15545-48-9"
@@ -29,10 +29,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1200 (PDF s. 95)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "1200 | Chlorotoluron (3-(3-chloro-p-tolyl)-1,1- dimethylurea) | 15545-48-9 | 239-592-2"
+    "verbatim": "1200 | Chlorotoluron (3-(3-chloro-p-tolyl)-1,1-dimethylurea) | 15545-48-9 | 239-592-2"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

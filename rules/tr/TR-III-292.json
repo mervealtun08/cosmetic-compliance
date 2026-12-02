@@ -1,0 +1,120 @@
+{
+  "rule_id": "TR-III-292",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "292",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1,4-Benzendiamin, 2-(metoksimetil) 1,4-Benzendiamin, 2-(metoksimetil)-, sülfat",
+    "inci": [
+      "2-Methoxymethyl-p-Phenylenediamine",
+      "2-Methoxymethyl-p-Phenylenediamine Sulfate"
+    ],
+    "cas": [
+      "337906-36-2",
+      "337906-37-3"
+    ],
+    "ec": [
+      "679-526-3",
+      "638-749-6"
+    ],
+    "components": [
+      {
+        "cas": [
+          "337906-36-2"
+        ],
+        "ec": [
+          "679-526-3"
+        ]
+      },
+      {
+        "cas": [
+          "337906-37-3"
+        ],
+        "ec": [
+          "638-749-6"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products",
+      "eyelash_dye_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Okside edici saç boyalarında kullanılan saç boya maddeleri (b) Kirpik boyama amaçlı ürünler",
+    "other": "(a) ve (b) Oksidatif koşullar altında karıştırıldıktan sonra saça veya kirpiklere uygulanan maksimum konsantrasyon % 1,8’i aşmamalıdır. (Serbest baz olarak hesaplanan) (b) Profesyonel kullanım",
+    "label_warnings": "(a) Aşağıdakiler etikette belirtilmelidir: Karışım oranı. ‘” Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.” (b) Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “Bu ürün şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda tüketicinin kirpikleri boyanmamalıdır: — Yüzünde bir kızarıklık varsa veya saç derisi hassas, tahriş olmuş ve hasarlı ise, — Saç ya da kirpik boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa. Sadece profesyonel kullanım içindir. Ürünün gözle teması halinde derhal durulayınız.”"
+  },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 1.8,
+      "basis": "as_equivalent",
+      "equivalent_to": "Serbest baz",
+      "concentration_in": "after_mixing_oxidative",
+      "subpart": "a",
+      "product_text": "Okside edici saç boyalarında kullanılan saç boya maddeleri",
+      "source_text": "Oksidatif koşullar altında karıştırıldıktan sonra saça veya kirpiklere uygulanan maksimum konsantrasyon % 1,8’i aşmamalıdır. (Serbest baz olarak hesaplanan)"
+    },
+    {
+      "applies_to": "eyelash_dye_products",
+      "max_percent": 1.8,
+      "basis": "as_equivalent",
+      "equivalent_to": "Serbest baz",
+      "concentration_in": "after_mixing_oxidative",
+      "subpart": "b",
+      "product_text": "Kirpik boyama amaçlı ürünler",
+      "source_text": "Oksidatif koşullar altında karıştırıldıktan sonra saça veya kirpiklere uygulanan maksimum konsantrasyon % 1,8’i aşmamalıdır. (Serbest baz olarak hesaplanan)"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "professional_use_only",
+      "subparts": [
+        "b"
+      ],
+      "source_text": "Profesyonel kullanım"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a"
+      ],
+      "text": "Aşağıdakiler etikette belirtilmelidir: Karışım oranı. ‘” Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”",
+      "source_text": "Aşağıdakiler etikette belirtilmelidir: Karışım oranı. ‘” Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "b"
+      ],
+      "text": "Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “Bu ürün şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda tüketicinin kirpikleri boyanmamalıdır: — Yüzünde bir kızarıklık varsa veya saç derisi hassas, tahriş olmuş ve hasarlı ise, — Saç ya da kirpik boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa. Sadece profesyonel kullanım içindir. Ürünün gözle teması halinde derhal durulayınız.”",
+      "source_text": "Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “Bu ürün şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda tüketicinin kirpikleri boyanmamalıdır: — Yüzünde bir kızarıklık varsa veya saç derisi hassas, tahriş olmuş ve hasarlı ise, — Saç ya da kirpik boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa. Sadece profesyonel kullanım içindir. Ürünün gözle teması halinde derhal durulayınız.”"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 292",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "292 | 1,4-Benzendiamin, 2- (metoksimetil) 1,4-Benzendiamin, 2- (metoksimetil)-, sülfat | 2-Methoxy- methyl-p- Phenylene diamine 2-Methoxy methyl-p- Phenylene diamine Sulfate | 337906- 36-2 337906- 37-3 | 679-526- 3 638-749- 6 | (a) Okside edici saç boyalarında kullanılan saç boya maddeleri (b) Kirpik boyama amaçlı ürünler |  | (a) ve (b) Oksidatif koşullar altında karıştırıldıktan sonra saça veya kirpiklere uygulanan maksimum konsantrasyon % 1,8’i aşmamalıdır. (Serbest baz olarak hesaplanan) (b) Profesyonel kullanım | (a) Aşağıdakiler etikette belirtilmelidir: Karışım oranı. ‘” Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.” (b) Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “Bu ürün şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda tüketicinin kirpikleri boyanmamalıdır: — Yüzünde bir kızarıklık varsa veya saç derisi hassas, tahriş olmuş ve hasarlı ise, — Saç ya da kirpik boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa. Sadece profesyonel kullanım içindir. Ürünün gözle teması halinde derhal durulayınız.”"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-292"
+}

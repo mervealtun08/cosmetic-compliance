@@ -5,7 +5,7 @@
   "entry": "72",
   "rule_type": "permitted_with_conditions",
   "substance": {
-    "name": "Hidrojen 9-(2-karboksilatofenil)-3- (2-metilanilino)-6- (2-metil-4- sülfoanilino) ksantiliyum, monosodyum tuzu",
+    "name": "Hidrojen 9-(2-karboksilatofenil)-3-(2-metilanilino)-6-(2-metil-4-sülfoanilino) ksantiliyum, monosodyum tuzu",
     "inci": null,
     "cas": [],
     "ec": [],
@@ -35,6 +35,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1).",
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2).",
   "eu_counterpart": "EU-IV-72"
 }

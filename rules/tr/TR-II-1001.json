@@ -5,7 +5,7 @@
   "entry": "1001",
   "rule_type": "prohibition",
   "substance": {
-    "name": "(+/–)-2-(2,4-Diklorofenil)-3-(1H-1,2,4-triazol-1-il)propil-1,1,2,2- tetrafloroetileter (Tetrakonazol - ISO)",
+    "name": "(+/–)-2-(2,4-Diklorofenil)-3-(1H-1,2,4-triazol-1-il)propil-1,1,2,2-tetrafloroetileter (Tetrakonazol - ISO)",
     "inci": null,
     "cas": [
       "112281-77-3"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1001"
 }

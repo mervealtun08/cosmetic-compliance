@@ -5,7 +5,7 @@
   "entry": "1194",
   "rule_type": "prohibition",
   "substance": {
-    "name": "2-{]4-(2-Amoniyopropilamino)-6-[}4-hidroksi-3-(5- metil-2-metoksi-4- sülfamoilfenilazo)-2-sülfonatonaft-7-ilamino{]-1,3,5-triazin-2- ilamino[}-2-aminopropil format",
+    "name": "2-{]4-(2-Amoniyopropilamino)-6-[}4-hidroksi-3-(5-metil-2-metoksi-4-sülfamoilfenilazo)-2-sülfonatonaft-7-ilamino{]-1,3,5-triazin-2-ilamino[}-2-aminopropil format",
     "inci": null,
     "cas": [],
     "ec": [
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1194"
 }

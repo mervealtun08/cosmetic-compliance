@@ -24,6 +24,48 @@
     "product_type_body_parts": "Not to be used in products applied on mucous membranes",
     "other": "Purity criteria: aniline ≤ 0,2 % 2-naphtol ≤ 0,2 % 4-aminoazobenzene ≤ 0,1 % 1-(phenylazo)-2-naphtol ≤ 3 % 1-[2-(phenylazo)phenylazo]-2-napthalenol ≤ 2 %"
   },
+  "requirements": [
+    {
+      "type": "max_impurity_content",
+      "text": "aniline",
+      "value": 0.2,
+      "unit": "%",
+      "source_text": "aniline ≤ 0,2 %"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "2-naphtol",
+      "value": 0.2,
+      "unit": "%",
+      "source_text": "2-naphtol ≤ 0,2 %"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "4-aminoazobenzene",
+      "value": 0.1,
+      "unit": "%",
+      "source_text": "4-aminoazobenzene ≤ 0,1 %"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "1-(phenylazo)-2-naphtol",
+      "value": 3.0,
+      "unit": "%",
+      "source_text": "1-(phenylazo)-2-naphtol ≤ 3 %"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "1-[2-(phenylazo)phenylazo]-2-napthalenol",
+      "value": 2.0,
+      "unit": "%",
+      "source_text": "1-[2-(phenylazo)phenylazo]-2-napthalenol ≤ 2 %"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,
@@ -39,5 +81,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: diger kosul var (i)."
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2)."
 }

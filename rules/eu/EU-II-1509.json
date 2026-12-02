@@ -18,6 +18,44 @@
       "244-077-0",
       "242-818-2",
       "258-872-5"
+    ],
+    "components": [
+      {
+        "name": "Hydroxylammonium hydrogensulfate; hydroxylamine sulfate(1:1)",
+        "cas": [
+          "10046-00-1"
+        ],
+        "ec": [
+          "233-154-4"
+        ]
+      },
+      {
+        "name": "Hydroxylamine phosphate",
+        "cas": [
+          "20845-01-6"
+        ],
+        "ec": [
+          "244-077-0"
+        ]
+      },
+      {
+        "name": "Hydroxylamine dihydrogenphosphate",
+        "cas": [
+          "19098-16-9"
+        ],
+        "ec": [
+          "242-818-2"
+        ]
+      },
+      {
+        "name": "Hydroxylamine 4-methylbenzenesulfonate",
+        "cas": [
+          "53933-48-5"
+        ],
+        "ec": [
+          "258-872-5"
+        ]
+      }
     ]
   },
   "scope": {
@@ -26,7 +64,7 @@
     ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2019-06-12",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -40,5 +78,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M32 (sources/eu_amendment_dates.json)."
 }

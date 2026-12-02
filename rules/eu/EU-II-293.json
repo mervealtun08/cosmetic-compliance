@@ -5,7 +5,7 @@
   "entry": "293",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Radioactive substances, as defined by Directive 1 96/29/Euratom ( ) laying down basic safety standards for the protection of the health of workers and the general public against the dangers arising from ionising radiation",
+    "name": "Radioactive substances, as defined by Directive 96/29/Euratom ( 1) laying down basic safety standards for the protection of the health of workers and the general public against the dangers arising from ionising radiation",
     "inci": null,
     "cas": [],
     "ec": [],
@@ -27,10 +27,19 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 293 (PDF s. 46)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "293 | Radioactive substances, as defined by Directive 1 96/29/Euratom ( ) laying down basic safety standards for the protection of the health of workers and the general public against the dangers arising from ionising radiation |  | "
+    "verbatim": "293 | Radioactive substances, as defined by Directive 96/29/Euratom ( 1) laying down basic safety standards for the protection of the health of workers and the general public against the dangers arising from ionising radiation |  | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2).",
+  "footnotes": [
+    {
+      "no": "1",
+      "text": "OJ L 159, 29.6.1996, p. 1",
+      "column": "name",
+      "kind": "informative",
+      "effect": "informative"
+    }
+  ]
 }

@@ -28,7 +28,7 @@
     "Only nanomaterials having the following characteristics are allowed: purity >= 99 %; rutile form, or rutile with up to 5 % anatase, with crystalline structure and physical appearance as clusters of spherical, needle, or lanceolate shapes; median particle size based on number size distribution >= 30 nm; aspect ratio from 1 to 4,5, and volume specific surface area <= 460 m2/cm3; coated with Silica, Hydrated Silica, Alumina, Aluminium Hydroxide, Aluminium Stearate, Stearic Acid, Trimethoxycaprylylsilane, Glycerin, Dimethicone, Hydrogen Dimethicone, Simethicone, or one of the listed combinations; photocatalytic activity <= 10 % compared to uncoated or non-doped reference; nanoparticles are photostable in the final formulation."
   ],
   "dates": {
-    "applies_from": null,
+    "applies_from": "2019-11-27",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },

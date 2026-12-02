@@ -5,7 +5,7 @@
   "entry": "54",
   "rule_type": "permitted_with_conditions",
   "substance": {
-    "name": "Benzensülfonik asit, 2,2'- (1,2- etendiil)bis[5-nitro-, disodyum tuzu, 4-[(4-aminofenil)azo] benzensülfonik asit ile reaksiyon ürünleri, sodyum tuzları",
+    "name": "Benzensülfonik asit, 2,2'-(1,2-etendiil)bis[5-nitro-, disodyum tuzu, 4-[(4-aminofenil)azo] benzensülfonik asit ile reaksiyon ürünleri, sodyum tuzları",
     "inci": null,
     "cas": [],
     "ec": [],
@@ -35,6 +35,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1).",
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2).",
   "eu_counterpart": "EU-IV-54"
 }

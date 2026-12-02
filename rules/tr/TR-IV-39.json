@@ -5,7 +5,7 @@
   "entry": "39",
   "rule_type": "permitted_with_conditions",
   "substance": {
-    "name": "2,7-Naftalendisülfonik asit, 3- ((4-siklohekzil-2- metilfenil)azo)-4-hidroksi- 5-(((4- metilfenil)sülfonil)amino)-, disodyum tuzu",
+    "name": "2,7-Naftalendisülfonik asit, 3-((4-siklohekzil-2-metilfenil)azo)-4-hidroksi- 5-(((4-metilfenil)sülfonil)amino)-, disodyum tuzu",
     "inci": null,
     "cas": [],
     "ec": [],
@@ -35,6 +35,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1).",
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2).",
   "eu_counterpart": "EU-IV-39"
 }

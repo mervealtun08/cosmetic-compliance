@@ -1,0 +1,109 @@
+{
+  "rule_id": "TR-III-15b",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "15b",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Lityum hidroksit",
+    "inci": [
+      "Lithium hydroxide"
+    ],
+    "cas": [
+      "1310-65-2"
+    ],
+    "ec": [
+      "215-183-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Saç düzleştirici ürünler (b) Tüy dökücüler için pH ayarlayıcı (c) Diğer pH ayarlayıcısı olarak kullanımlar (sadece durulanabilen ürünler için)",
+    "max_concentration": "% 2 ( 5) % 4,5 ( 5)",
+    "other": "Genel Kullanım Profesyonel Kullanım pH < 12,7 pH < 11",
+    "label_warnings": "(a) Alkali içerir. Gözle temasından kaçınınız. Körlüğe neden olabilir. Çocukların erişebileceği yerlerden uzak tutunuz. (b) Alkali İçerir. Çocukların erişebileceği yerlerden uzak tutunuz. Gözle temasından kaçınınız."
+  },
+  "requirements": [
+    {
+      "type": "ph_max",
+      "value": 12.7,
+      "inclusive": false,
+      "source_text": "pH < 12,7"
+    },
+    {
+      "type": "ph_max",
+      "value": 11.0,
+      "inclusive": false,
+      "source_text": "pH < 11"
+    },
+    {
+      "type": "professional_use_only",
+      "source_text": "Profesyonel Kullanım"
+    },
+    {
+      "type": "general_use",
+      "source_text": "Genel Kullanım"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a"
+      ],
+      "text": "Alkali içerir. Gözle temasından kaçınınız. Körlüğe neden olabilir. Çocukların erişebileceği yerlerden uzak tutunuz.",
+      "source_text": "Alkali içerir. Gözle temasından kaçınınız. Körlüğe neden olabilir. Çocukların erişebileceği yerlerden uzak tutunuz."
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "b"
+      ],
+      "text": "Alkali İçerir. Çocukların erişebileceği yerlerden uzak tutunuz. Gözle temasından kaçınınız.",
+      "source_text": "Alkali İçerir. Çocukların erişebileceği yerlerden uzak tutunuz. Gözle temasından kaçınınız."
+    }
+  ],
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "complete",
+    "label_warnings": "complete",
+    "unparsed": [
+      "g: % 2 ( 5) % 4,5 ( 5)",
+      "dipnot (5): Sodyum, potasyum veya lityum hidroksit konsantrasyonları sodyum hidroksit ağırlığı cinsinden ifade edilmiştir. Karışım halinde, toplamları g sütununda verilen sınırı geçmemelidir."
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 15b",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "15b | Lityum hidroksit | Lithium hydroxide | 1310-65- 2 | 215-183- 4 | (a) Saç düzleştirici ürünler (b) Tüy dökücüler için pH ayarlayıcı (c) Diğer pH ayarlayıcısı olarak kullanımlar (sadece durulanabilen ürünler için) | % 2 ( 5) % 4,5 ( 5) | Genel Kullanım Profesyonel Kullanım pH < 12,7 pH < 11 | (a) Alkali içerir. Gözle temasından kaçınınız. Körlüğe neden olabilir. Çocukların erişebileceği yerlerden uzak tutunuz. (b) Alkali İçerir. Çocukların erişebileceği yerlerden uzak tutunuz. Gözle temasından kaçınınız."
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f).",
+  "eu_counterpart": "EU-III-15b",
+  "footnotes": [
+    {
+      "no": "5",
+      "text": "Sodyum, potasyum veya lityum hidroksit konsantrasyonları sodyum hidroksit ağırlığı cinsinden ifade edilmiştir. Karışım halinde, toplamları g sütununda verilen sınırı geçmemelidir.",
+      "column": "max_concentration",
+      "kind": "hydroxide_basis",
+      "related_entries": [
+        "III-15a",
+        "III-15b",
+        "III-15d"
+      ],
+      "effect": "unstructured"
+    }
+  ]
+}

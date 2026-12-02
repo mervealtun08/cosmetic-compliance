@@ -5,7 +5,7 @@
   "entry": "52",
   "rule_type": "permitted_with_conditions",
   "substance": {
-    "name": "Tetrasodyum 6-amino-4- hidroksi-3-[[7-sülfonato-4- [(4- sülfonatofenil)azo]-1- naftil]azo]naftalen-2,7- disülfonat",
+    "name": "Tetrasodyum 6-amino-4-hidroksi-3-[[7-sülfonato-4-[(4-sülfonatofenil)azo]-1-naftil]azo]naftalen-2,7-disülfonat",
     "inci": null,
     "cas": [],
     "ec": [],
@@ -33,6 +33,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1).",
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2).",
   "eu_counterpart": "EU-IV-52"
 }

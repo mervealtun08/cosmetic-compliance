@@ -23,19 +23,82 @@
   "scope": {
     "product_types": [
       "all"
+    ],
+    "excluded_product_types": [
+      "inhalation_exposure_products"
     ]
+  },
+  "raw_columns": {
+    "max_concentration": "% 10",
+    "other": "Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır. Yalnızca aşağıdaki nitelikleri taşıyan nanomateryallere izin verilir: — Saflık > % 97, safsızlık profili: kül miktarı ≤ % 0,15, toplam sülfür ≤ % 0,65, toplam PAH (polisiklik aromatik hidrokarbon) ≤ 500 ppb ve benzo(a)piren ≤ 5 ppb, dibenz(a,h)antrasen ≤ 5 ppb, toplam As ≤ 3 ppm, toplam Pb ≤ 10 ppm, ve toplam Hg ≤ 1 ppm; — Primer partikül boyutu ≥ 20 nm."
   },
   "limits": [
     {
       "applies_to": "all",
       "max_percent": 10.0,
       "basis": "as_is",
-      "concentration_in": "ready_for_use_preparation"
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "% 10"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "% 10",
-    "other": "Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır. Yalnızca aşağıdaki nitelikleri taşıyan nanomateryallere izin verilir: — Saflık > % 97, safsızlık profili: kül miktarı ≤ % 0,15, toplam sülfür ≤ % 0,65, toplam PAH (polisiklik aromatik hidrokarbon) ≤ 500 ppb ve benzo(a)piren ≤ 5 ppb, dibenz(a,h)antrasen ≤ 5 ppb, toplam As ≤ 3 ppm, toplam Pb ≤ 10 ppm, ve toplam Hg ≤ 1 ppm; — Primer partikül boyutu ≥ 20 nm."
+  "requirements": [
+    {
+      "type": "max_impurity_content",
+      "text": "kül",
+      "value": 0.15,
+      "unit": "%",
+      "source_text": "kül miktarı ≤ % 0,15"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "toplam sülfür",
+      "value": 0.65,
+      "unit": "%",
+      "source_text": "toplam sülfür ≤ % 0,65"
+    },
+    {
+      "type": "no_inhalation_exposure",
+      "source_text": "Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "5 ppb, toplam As",
+      "value": 3.0,
+      "unit": "ppm",
+      "subparts": [
+        "h"
+      ],
+      "source_text": "5 ppb, toplam As ≤ 3 ppm"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "toplam Pb",
+      "value": 10.0,
+      "unit": "ppm",
+      "subparts": [
+        "h"
+      ],
+      "source_text": "toplam Pb ≤ 10 ppm"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "ve toplam Hg",
+      "value": 1.0,
+      "unit": "ppm",
+      "subparts": [
+        "h"
+      ],
+      "source_text": "ve toplam Hg ≤ 1 ppm"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "partial",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: Yalnızca aşağıdaki nitelikleri taşıyan nanomateryallere izin verilir: — Saflık > % 97, safsızlık profili: , , toplam PAH (polisiklik aromatik hidrokarbon) ≤ 500 ppb ve benzo(a)piren ≤ 5 ppb, dibenz(a",
+      "h: (h) antrasen ≤ , , ; — Primer partikül boyutu ≥ 20 nm"
+    ]
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -52,6 +115,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: diger kosul var (i).",
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
   "eu_counterpart": "EU-IV-126a"
 }

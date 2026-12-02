@@ -1,0 +1,107 @@
+{
+  "rule_id": "TR-III-86",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "86",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Citronellol/ (±) 3,7-Dimetil-6-okten-1-ol (3R)-3,7-dimetilokt-6-en-1-ol (3S)-3,7-dimetilokt-6-en-1-ol",
+    "inci": [
+      "Citronellol"
+    ],
+    "cas": [
+      "106-22-9",
+      "26489-01-0",
+      "1117-61-9",
+      "7540-51-4"
+    ],
+    "ec": [
+      "203-375-0",
+      "247-737-6",
+      "214-250-5",
+      "231-415-7"
+    ],
+    "components": [
+      {
+        "cas": [
+          "106-22-9"
+        ],
+        "ec": [
+          "203-375-0"
+        ]
+      },
+      {
+        "cas": [
+          "26489-01-0"
+        ],
+        "ec": [
+          "247-737-6"
+        ]
+      },
+      {
+        "inci": "Citronellol",
+        "cas": [
+          "1117-61-9"
+        ],
+        "ec": [
+          "214-250-5"
+        ]
+      },
+      {
+        "inci": "Citronellol",
+        "cas": [
+          "1117-61-9"
+        ],
+        "ec": [
+          "214-250-5"
+        ]
+      },
+      {
+        "cas": [
+          "7540-51-4"
+        ],
+        "ec": [
+          "231-415-7"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır."
+  },
+  "requirements": [
+    {
+      "type": "ingredient_list_declaration",
+      "leave_on_above_percent": 0.001,
+      "rinse_off_above_percent": 0.01,
+      "source_text": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır."
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2024-03-05",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 86",
+    "introduced_by": "RG 05.03.2024/32480 (Değişik satır)",
+    "verbatim": "86 (Değişik satır:RG-5/3/2024-32480) | Citronellol/ (±) 3,7-Dimetil-6-okten-1-ol (3R)-3,7-dimetilokt-6-en-1-ol (3S)-3,7-dimetilokt-6-en-1-ol | Citronellol | 106-22-9/ 26489-01-0 1117-61-9 7540-51-4 | 203-375-0/ 247-737-6 214-250-5 231-415-7 |  |  | Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-86"
+}

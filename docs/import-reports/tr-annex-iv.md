@@ -1,6 +1,6 @@
 # TR Ek IV otomatik aktarım raporu
 
-- Program: import_annex_iv.py v0.1
+- Program: import_annex_iv.py v0.2
 - Okunan referans numarası: **154**
 - Kaldırılmış/boş: **0** 
 - Yazılan dosya: **153**  |  Korunan (elle yazılmış): **1**
@@ -31,7 +31,7 @@
 | TR-IV-56 | 8'-apo-.beta.-Karoten-8'-al | diger kosul var (i) |
 | TR-IV-57 | Etil 8'-apo-.beta.-karoten-8'- oat | diger kosul var (i) |
 | TR-IV-58 | Kantaksantin | diger kosul var (i) |
-| TR-IV-59 | Amonyum, (4-(alfa-(p-(dietil amino)fenil)-2,4-disülfo benzil | urun tipi ifadesi taninmadi: 'uygulanan ürünlerde kullanılmamalıdır.' |
+| TR-IV-59 | Amonyum, (4-(alfa-(p-(dietil amino)fenil)-2,4-disülfo benzil | urun tipi eslestirilemedi ('all' atanmadi): 'uygulanan ürünlerde kullanılmamalıdır.' |
 | TR-IV-60 | Etanaminyum, N-(4-((4-(die tillamino)fenil)(5-hidroksi- 2,4- | diger kosul var (i) |
 | TR-IV-63 | Benzen-metanaminyum, N- etil- N-(4-((4-(etil((3- sülfofenil) | diger kosul var (i) |
 | TR-IV-67 | 4-[(4-Amino-m-tolil)(4-imino- 3- metilsiklohekza-2,5-dien-1- | sinir degeri yapilandirilmadi (h) |
@@ -53,7 +53,7 @@
 | TR-IV-117 | Aluminyum | diger kosul var (i) |
 | TR-IV-124 | Kalsiyum karbonat | diger kosul var (i) |
 | TR-IV-126 | Karbon siyahı | diger kosul var (i) |
-| TR-IV-126a | Karbon siyahı | diger kosul var (i) |
+| TR-IV-126a | Karbon siyahı | sinir degeri yapilandirilmadi (h); diger kosul var (i) |
 | TR-IV-129 | Krom (III) oksit | diger kosul var (i) |
 | TR-IV-130 | Krom (III) hidroksit | diger kosul var (i) |
 | TR-IV-133 | Altın | diger kosul var (i) |
@@ -62,8 +62,8 @@
 | TR-IV-137 | Demir oksit siyahı | diger kosul var (i) |
 | TR-IV-138 | Demir amonyum ferro siyanür | diger kosul var (i) |
 | TR-IV-142 | Gümüş | diger kosul var (i) |
-| TR-IV-143 | Titanyum dioksit (1) | diger kosul var (i) |
-| TR-IV-144 | Çinko oksit (2) | diger kosul var (i) |
+| TR-IV-143 | Titanyum dioksit | diger kosul var (i) |
+| TR-IV-144 | Çinko oksit | diger kosul var (i) |
 | TR-IV-145 | Riboflavin | CI numarasi yok (c sutununda ad var); diger kosul var (i) |
 | TR-IV-146 | Karamel | CI numarasi yok (c sutununda ad var); diger kosul var (i) |
 | TR-IV-147 | Paprika ekstresi, Kapsantin, Kapsorubin | CI numarasi yok (c sutununda ad var); diger kosul var (i) |

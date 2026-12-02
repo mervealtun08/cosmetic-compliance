@@ -21,6 +21,9 @@
       "all"
     ]
   },
+  "raw_columns": {
+    "max_concentration": "0,7 %"
+  },
   "limits": [
     {
       "applies_to": "all",
@@ -29,11 +32,13 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "0,7 %"
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2019-11-27",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -47,5 +52,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M35 (sources/eu_amendment_dates.json)."
 }

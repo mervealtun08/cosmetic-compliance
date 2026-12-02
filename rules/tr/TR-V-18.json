@@ -8,11 +8,11 @@
     "name": "Undek-10-enoik asit ve tuzları",
     "inci": [
       "Undecylenic acid",
-      "potassium undecyl enate",
-      "sodium undecyl enate",
-      "calcium undecyl enate",
-      "TEA-undecyl enate",
-      "MEA-unde cylenate"
+      "potassium undecylenate",
+      "sodium undecylenate",
+      "calcium undecylenate",
+      "TEA-undecylenate",
+      "MEA-undecylenate"
     ],
     "cas": [
       "112-38-9",
@@ -28,12 +28,67 @@
       "215-331-8",
       "282-908-9",
       "260-247-7"
+    ],
+    "components": [
+      {
+        "cas": [
+          "112-38-9"
+        ],
+        "ec": [
+          "203-965-8"
+        ]
+      },
+      {
+        "cas": [
+          "6159-41-7"
+        ],
+        "ec": [
+          "222-264-8"
+        ]
+      },
+      {
+        "cas": [
+          "3398-33-2"
+        ],
+        "ec": [
+          "215-331-8"
+        ]
+      },
+      {
+        "cas": [
+          "1322-14-1"
+        ],
+        "ec": []
+      },
+      {
+        "cas": [],
+        "ec": [
+          "282-908-9"
+        ]
+      },
+      {
+        "cas": [
+          "84471-25-0"
+        ],
+        "ec": [
+          "260-247-7"
+        ]
+      },
+      {
+        "cas": [
+          "56532-40-2"
+        ],
+        "ec": []
+      }
     ]
   },
   "scope": {
     "product_types": [
       "all"
     ]
+  },
+  "raw_columns": {
+    "max_concentration": "% 0,2 (asit olarak)"
   },
   "limits": [
     {
@@ -43,8 +98,10 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "% 0,2 (asit olarak)"
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -61,6 +118,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı.",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
   "eu_counterpart": "EU-V-18"
 }

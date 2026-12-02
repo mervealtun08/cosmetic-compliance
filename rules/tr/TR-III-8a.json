@@ -1,0 +1,140 @@
+{
+  "rule_id": "TR-III-8a",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "8a",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "p-Fenilendiamin ve tuzları",
+    "inci": [
+      "p-Phenylenediamine",
+      "p-Phenylenediamine HCl",
+      "p-Phenylenediamine Sulphate"
+    ],
+    "cas": [
+      "106-50-3",
+      "624-18-0",
+      "16245-77-5"
+    ],
+    "ec": [
+      "203-404-7",
+      "210-834-9",
+      "240-357-1"
+    ],
+    "components": [
+      {
+        "inci": "p-Phenylenediamine",
+        "cas": [
+          "106-50-3"
+        ],
+        "ec": [
+          "203-404-7"
+        ]
+      },
+      {
+        "inci": "p-Phenylenediamine HCl",
+        "cas": [
+          "624-18-0"
+        ],
+        "ec": [
+          "210-834-9"
+        ]
+      },
+      {
+        "inci": "p-Phenylenediamine Sulphate",
+        "cas": [
+          "16245-77-5"
+        ],
+        "ec": [
+          "240-357-1"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Okside edici saç boyalarında kullanılan saç boya maddeleri",
+    "other": "(a) Genel kullanım (b) Profesyonel kullanım (a) ve (b) için: Oksidatif koşullar altında karıştırıldıktan sonra saça uygulanan serbest baz olarak hesaplanan maksimum konsantrasyon % 2’yi aşmamalıdır.",
+    "label_warnings": "(a) Aşağıdakiler etikette belirtilmelidir. Karışım oranı. “ Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa. Fenilendiaminler içerir. Kaş ve kirpik boyamak için kullanılmaz.” (b) Aşağıdakiler etikette belirtilmelidir. Karışım oranı. “Sadece profesyonel kullanım içindir. Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa. Fenilendiaminler içerir. Uygun eldiven kullanınız.”"
+  },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 2.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "serbest baz",
+      "concentration_in": "after_mixing_oxidative",
+      "subpart": "a",
+      "product_text": "Okside edici saç boyalarında kullanılan saç boya maddeleri",
+      "source_text": "Oksidatif koşullar altında karıştırıldıktan sonra saça uygulanan serbest baz olarak hesaplanan maksimum konsantrasyon % 2’yi aşmamalıdır"
+    },
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 2.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "serbest baz",
+      "concentration_in": "after_mixing_oxidative",
+      "subpart": "b",
+      "product_text": "Okside edici saç boyalarında kullanılan saç boya maddeleri",
+      "source_text": "Oksidatif koşullar altında karıştırıldıktan sonra saça uygulanan serbest baz olarak hesaplanan maksimum konsantrasyon % 2’yi aşmamalıdır"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "general_use",
+      "subparts": [
+        "a"
+      ],
+      "source_text": "Genel kullanım"
+    },
+    {
+      "type": "professional_use_only",
+      "subparts": [
+        "b"
+      ],
+      "source_text": "Profesyonel kullanım"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a"
+      ],
+      "text": "Aşağıdakiler etikette belirtilmelidir. Karışım oranı. “ Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa. Fenilendiaminler içerir. Kaş ve kirpik boyamak için kullanılmaz.”",
+      "source_text": "Aşağıdakiler etikette belirtilmelidir. Karışım oranı. “ Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa. Fenilendiaminler içerir. Kaş ve kirpik boyamak için kullanılmaz.”"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "b"
+      ],
+      "text": "Aşağıdakiler etikette belirtilmelidir. Karışım oranı. “Sadece profesyonel kullanım içindir. Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa. Fenilendiaminler içerir. Uygun eldiven kullanınız.”",
+      "source_text": "Aşağıdakiler etikette belirtilmelidir. Karışım oranı. “Sadece profesyonel kullanım içindir. Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa. Fenilendiaminler içerir. Uygun eldiven kullanınız.”"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 8a",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "8a | p-Fenilendiamin ve tuzları | p-Phenylene- diamine; p-Phenylene- diamine HCl; p-Phenylene- diamine Sulphate | 106-50-3 / 624-18-0 / 16245- 77-5 | 203-404- 7 / 210-834- 9 / 240-357- 1 | Okside edici saç boyalarında kullanılan saç boya maddeleri |  | (a) Genel kullanım (b) Profesyonel kullanım (a) ve (b) için: Oksidatif koşullar altında karıştırıldıktan sonra saça uygulanan serbest baz olarak hesaplanan maksimum konsantrasyon % 2’yi aşmamalıdır. | (a) Aşağıdakiler etikette belirtilmelidir. Karışım oranı. “ Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa. Fenilendiaminler içerir. Kaş ve kirpik boyamak için kullanılmaz.” (b) Aşağıdakiler etikette belirtilmelidir. Karışım oranı. “Sadece profesyonel kullanım içindir. Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa. Fenilendiaminler içerir. Uygun eldiven kullanınız.”"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-8a"
+}

@@ -5,7 +5,7 @@
   "entry": "1064",
   "rule_type": "prohibition",
   "substance": {
-    "name": "5-(2,4-Dioxo-1,2,3,4-tetrahydropyrimidine)-3- fluoro-2-hydroxymethyltetrahydrofuran",
+    "name": "5-(2,4-Dioxo-1,2,3,4-tetrahydropyrimidine)-3-fluoro-2-hydroxymethyltetrahydrofuran",
     "inci": null,
     "cas": [
       "41107-56-6"
@@ -29,10 +29,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1064 (PDF s. 89)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "1064 | 5-(2,4-Dioxo-1,2,3,4-tetrahydropyrimidine)-3- fluoro-2-hydroxymethyltetrahydrofuran | 41107-56-6 | 415-360-8"
+    "verbatim": "1064 | 5-(2,4-Dioxo-1,2,3,4-tetrahydropyrimidine)-3-fluoro-2-hydroxymethyltetrahydrofuran | 41107-56-6 | 415-360-8"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

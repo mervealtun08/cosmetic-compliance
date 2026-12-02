@@ -5,7 +5,7 @@
   "entry": "1501",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Triamonyum 6-amino-3-((2,5- dietoksi-4-(3-fosfonofenil)azo)fenil)azo- 4- hidroksi-2-naftalensülfonat; diamonyum 3-((4-((7- amino-1-hidroksi- 3-sülfo-naftalen-2-il)azo)-2,5- dietoksifenil)azo) benzoat reaksiyon kütlesi",
+    "name": "Triamonyum 6-amino-3-((2,5-dietoksi-4-(3-fosfonofenil)azo)fenil)azo- 4-hidroksi-2-naftalensülfonat; diamonyum 3-((4-((7-amino-1-hidroksi- 3-sülfo-naftalen-2-il)azo)-2,5-dietoksifenil)azo) benzoat reaksiyon kütlesi",
     "inci": null,
     "cas": [
       "163879-69-4"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1501"
 }

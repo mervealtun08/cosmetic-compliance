@@ -1,0 +1,105 @@
+{
+  "rule_id": "TR-III-321",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "321",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Aerodinamik çapı ≤ 10 µm olan, %1 veya daha fazla partikül içeren toz halinde titanyum dioksit",
+    "inci": [
+      "Titanium Dioxide"
+    ],
+    "cas": [
+      "13463-67-7",
+      "1317-70-0",
+      "1317-80-2"
+    ],
+    "ec": [
+      "236-675-5",
+      "215-280-1",
+      "215-282-2"
+    ],
+    "components": [
+      {
+        "cas": [
+          "13463-67-7"
+        ],
+        "ec": [
+          "236-675-5"
+        ]
+      },
+      {
+        "cas": [
+          "1317-70-0"
+        ],
+        "ec": [
+          "215-280-1"
+        ]
+      },
+      {
+        "cas": [
+          "1317-80-2"
+        ],
+        "ec": [
+          "215-282-2"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) gevşek toz formunda yüz ürünleri (b) saç aerosol sprey ürünleri (c) Diğer ürünler",
+    "max_concentration": "(a) %25; (b) Genel tüketiciler için %1,4 ve profesyonel kullanım için % 1,1",
+    "other": "(a) (b)Sadece pigment formunda (c) Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır."
+  },
+  "limits": [
+    {
+      "applies_to": "face_products",
+      "max_percent": 25.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "gevşek toz formunda yüz ürünleri",
+      "source_text": "%25"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "no_inhalation_exposure",
+      "subparts": [
+        "c"
+      ],
+      "source_text": "Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır"
+    }
+  ],
+  "structuring": {
+    "limits": "partial",
+    "other_conditions": "partial",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: (b) Genel tüketiciler için %1,4 ve profesyonel kullanım için % 1,1",
+      "h: (a,b) Sadece pigment formunda"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 321",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "321 | Aerodinamik çapı ≤ 10 µm olan, %1 veya daha fazla partikül içeren toz halinde titanyum dioksit | Titanium Dioxide | 13463- 67- 7/1317- 70- 0/1317- 80-2 | 236-675- 5/215- 280- 1/215- 282-2 | (a) gevşek toz formunda yüz ürünleri (b) saç aerosol sprey ürünleri (c) Diğer ürünler | (a) %25; (b) Genel tüketiciler için %1,4 ve profesyonel kullanım için % 1,1 | (a) (b)Sadece pigment formunda (c) Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f); diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "eu_counterpart": "EU-III-321"
+}

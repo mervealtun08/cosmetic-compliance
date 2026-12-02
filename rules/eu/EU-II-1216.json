@@ -5,7 +5,7 @@
   "entry": "1216",
   "rule_type": "prohibition",
   "substance": {
-    "name": "2-Methoxymethyl- p-Aminophenol and its HCl salt, when used as a substance in hair dye products",
+    "name": "2-Methoxymethyl-p-Aminophenol and its HCl salt, when used as a substance in hair dye products",
     "inci": null,
     "cas": [
       "135043-65-1",
@@ -28,10 +28,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1216 (PDF s. 96)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "1216 | 2-Methoxymethyl- p-Aminophenol and its HCl salt, when used as a substance in hair dye products | 135043-65-1/ 29785-47-5 | "
+    "verbatim": "1216 | 2-Methoxymethyl-p-Aminophenol and its HCl salt, when used as a substance in hair dye products | 135043-65-1/ 29785-47-5 | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

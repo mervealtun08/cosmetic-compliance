@@ -5,7 +5,7 @@
   "entry": "48",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Benzimidazol-2(3 H)-one",
+    "name": "Benzimidazol-2(3H)-one",
     "inci": null,
     "cas": [
       "615-16-7"
@@ -29,10 +29,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 48 (PDF s. 37)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "48 | Benzimidazol-2(3 H)-one | 615-16-7 | 210-412-4"
+    "verbatim": "48 | Benzimidazol-2(3H)-one | 615-16-7 | 210-412-4"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

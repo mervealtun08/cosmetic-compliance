@@ -1,0 +1,55 @@
+{
+  "rule_id": "TR-III-171",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "171",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Metoksi disiklo pentadien karboks aldehit; Oktahidro-5-metoksi-4,7-Metano-1H-inden-2-karboksaldehit",
+    "inci": [
+      "Scentenal"
+    ],
+    "cas": [
+      "86803-90-9"
+    ],
+    "ec": []
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "max_concentration": "% 0,5"
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 171",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "171 | Metoksi disiklo pentadien karboks aldehit; Oktahidro-5- metoksi-4,7- Metano-1H-inden- 2- karboksaldehit | Scentenal | 86803- 90-9 | — |  | % 0,5 |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-171"
+}

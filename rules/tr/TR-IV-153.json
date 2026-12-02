@@ -5,7 +5,7 @@
   "entry": "153",
   "rule_type": "permitted_with_conditions",
   "substance": {
-    "name": "Sodyum 4-[(4,5-dihidro-3- metil-5-okso-1-fenil-1H- pirazol-4-il)azo]-3-hidroksi naftalen-1-sülfonat",
+    "name": "Sodyum 4-[(4,5-dihidro-3-metil-5-okso-1-fenil-1H- pirazol-4-il)azo]-3-hidroksi naftalen-1-sülfonat",
     "inci": [
       "Acid red 195"
     ],
@@ -41,6 +41,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: CI numarasi yok (c sutununda ad var).",
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). ELLE KONTROL: CI numarasi yok (c sutununda ad var).",
   "eu_counterpart": "EU-IV-153"
 }

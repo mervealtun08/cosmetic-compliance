@@ -16,6 +16,40 @@
       "284-032-2",
       "205-017-9",
       "210-088-4"
+    ],
+    "components": [
+      {
+        "name": "1,2-Benzendikarboksilik asit, dipentilester, dallı ve düz zincirli",
+        "cas": [
+          "84777-06-0"
+        ],
+        "ec": [
+          "284-032-2"
+        ]
+      },
+      {
+        "name": "n-Pentil-izopentilftalat",
+        "cas": [],
+        "ec": []
+      },
+      {
+        "name": "di-n-Pentil ftalat",
+        "cas": [
+          "131-18-0"
+        ],
+        "ec": [
+          "205-017-9"
+        ]
+      },
+      {
+        "name": "Diizopentilftalat",
+        "cas": [
+          "605-50-5"
+        ],
+        "ec": [
+          "210-088-4"
+        ]
+      }
     ]
   },
   "scope": {
@@ -38,6 +72,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1151"
 }

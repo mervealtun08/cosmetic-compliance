@@ -1,0 +1,89 @@
+{
+  "rule_id": "EU-III-192",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "192",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Trisodium 1-(1-naphthylazo)-2-hydroxynaphthalene-4′,6,8-trisulphonate and aluminium lake  ; (CI 16255)",
+    "inci": [
+      "Acid Red 18",
+      "Acid Red 18 Aluminum Lake"
+    ],
+    "cas": [
+      "2611-82-7",
+      "12227-64-4"
+    ],
+    "ec": [
+      "220-036-2",
+      "235-438-3"
+    ],
+    "components": [
+      {
+        "inci": "Acid Red 18",
+        "cas": [
+          "2611-82-7"
+        ],
+        "ec": [
+          "220-036-2"
+        ]
+      },
+      {
+        "inci": "Acid Red 18 Aluminum Lake",
+        "cas": [
+          "12227-64-4"
+        ],
+        "ec": [
+          "235-438-3"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Hair dye substance in non-oxidative hair dye products",
+    "max_concentration": "0,5 %"
+  },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 192",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "192 | Trisodium 1-(1-naphthylazo)-2-hydroxynaphthalene-4′,6,8-trisulphonate and aluminium lake ( 17 ) ; (CI 16255) | Acid Red 18; Acid Red 18 Aluminum Lake | 2611-82-7 / 12227-64-4 | 220-036-2 / 235-438-3 | Hair dye substance in non-oxidative hair dye products | 0,5 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "17",
+      "text": "The free base and salts of this hair colouring ingredient, unless prohibited under Annex II, are permitted for use.",
+      "column": "row",
+      "kind": "salts_permitted",
+      "effect": "informative"
+    }
+  ]
+}

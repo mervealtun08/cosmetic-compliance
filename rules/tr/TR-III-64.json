@@ -1,0 +1,87 @@
+{
+  "rule_id": "TR-III-64",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "64",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Stronsiyum peroksit",
+    "inci": [
+      "Strontium peroxide"
+    ],
+    "cas": [
+      "1314-18-7"
+    ],
+    "ec": [
+      "215-224-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Durulanan saç ürünleri",
+    "max_concentration": "%4,5 (stronsiyum olarak)",
+    "other": "Tüm ürünler hidrojen peroksit açığa çıkarma gerekliliklerini karşılamalıdır. Profesyonel kullanım",
+    "label_warnings": "Gözle temasından kaçınınız. Ürünün gözle teması halinde derhal durulayınız. Sadece profesyonel kullanım için Uygun eldiven kullanınız."
+  },
+  "limits": [
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 4.5,
+      "basis": "as_equivalent",
+      "equivalent_to": "stronsiyum",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Durulanan saç ürünleri",
+      "source_text": "%4,5 (stronsiyum olarak)"
+    },
+    {
+      "applies_to": "hair_products",
+      "max_percent": 4.5,
+      "basis": "as_equivalent",
+      "equivalent_to": "stronsiyum",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Durulanan saç ürünleri",
+      "source_text": "%4,5 (stronsiyum olarak)"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "professional_use_only",
+      "source_text": "Profesyonel kullanım"
+    },
+    {
+      "type": "label_warning",
+      "text": "Gözle temasından kaçınınız. Ürünün gözle teması halinde derhal durulayınız. Sadece profesyonel kullanım için Uygun eldiven kullanınız.",
+      "source_text": "Gözle temasından kaçınınız. Ürünün gözle teması halinde derhal durulayınız. Sadece profesyonel kullanım için Uygun eldiven kullanınız."
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "partial",
+    "label_warnings": "complete",
+    "unparsed": [
+      "h: Tüm ürünler hidrojen peroksit açığa çıkarma gerekliliklerini karşılamalıdır"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 64",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "64 | Stronsiyum peroksit | Strontium peroxide | 1314-18- 7 | 215-224- 6 | Durulanan saç ürünleri | %4,5 (stronsiyum olarak) | Tüm ürünler hidrojen peroksit açığa çıkarma gerekliliklerini karşılamalıdır. Profesyonel kullanım | Gözle temasından kaçınınız. Ürünün gözle teması halinde derhal durulayınız. Sadece profesyonel kullanım için Uygun eldiven kullanınız."
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "eu_counterpart": "EU-III-64"
+}

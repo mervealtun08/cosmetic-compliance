@@ -5,7 +5,7 @@
   "entry": "307",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Sulphonamides (sulphanilamide and its derivatives obtained by substitution of one or more H- atoms of the -NH groups) and their salts 2",
+    "name": "Sulphonamides (sulphanilamide and its derivatives obtained by substitution of one or more H-atoms of the -NH2 groups) and their salts",
     "inci": null,
     "cas": [],
     "ec": [],
@@ -27,10 +27,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 307 (PDF s. 46)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "307 | Sulphonamides (sulphanilamide and its derivatives obtained by substitution of one or more H- atoms of the -NH groups) and their salts 2 |  | "
+    "verbatim": "307 | Sulphonamides (sulphanilamide and its derivatives obtained by substitution of one or more H-atoms of the -NH2 groups) and their salts |  | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

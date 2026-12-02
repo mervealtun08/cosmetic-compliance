@@ -1,0 +1,82 @@
+{
+  "rule_id": "EU-III-361",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "361",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Mentha piperita oil",
+    "inci": [
+      "Mentha Piperita Oil"
+    ],
+    "cas": [
+      "8006-90-4",
+      "84082-70-2"
+    ],
+    "ec": [
+      "282-015-4"
+    ],
+    "components": [
+      {
+        "cas": [
+          "8006-90-4"
+        ],
+        "ec": []
+      },
+      {
+        "cas": [
+          "84082-70-2"
+        ],
+        "ec": [
+          "282-015-4"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+  },
+  "requirements": [
+    {
+      "type": "ingredient_list_declaration",
+      "leave_on_above_percent": 0.001,
+      "rinse_off_above_percent": 0.01,
+      "source_text": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2023-08-16",
+    "placing_prohibited_from": "2026-08-01",
+    "availability_prohibited_from": "2028-08-01"
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 361",
+    "introduced_by": "Commission Regulation (EU) 2023/1545 (M49)",
+    "verbatim": "361 | Mentha piperita oil ( 40 ) | Mentha Piperita Oil | 8006-90-4/ 84082-70-2 | -/ 282-015-4 |  |  | The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M49; dipnot (40) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "40",
+      "text": "Cosmetic products containing that substance that do not comply with the restriction(s) may be placed on the Union market until 31 July 2026 and made available on the Union market until 31 July 2028.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
+}

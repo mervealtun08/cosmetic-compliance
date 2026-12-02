@@ -18,13 +18,48 @@
   },
   "scope": {
     "product_types": [
-      "all"
+      "rinse_off_products",
+      "leave_on_products"
     ]
   },
   "raw_columns": {
     "product_type_body_parts": "(a)Durulanan ürünler (b)Durulanma- yan ürünler",
     "max_concentration": "(a) % 0,2 (fenol olarak) (b) % 0,15 (fenol olarak)",
     "label_warnings": "Göz ile temasından kaçınınız."
+  },
+  "limits": [
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 0.2,
+      "basis": "as_equivalent",
+      "equivalent_to": "fenol",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Durulanan ürünler",
+      "source_text": "% 0,2 (fenol olarak)"
+    },
+    {
+      "applies_to": "leave_on_products",
+      "max_percent": 0.15,
+      "basis": "as_equivalent",
+      "equivalent_to": "fenol",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Durulanma- yan ürünler",
+      "source_text": "% 0,15 (fenol olarak)"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "Göz ile temasından kaçınınız.",
+      "source_text": "Göz ile temasından kaçınınız."
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -41,6 +76,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f); etiket uyarisi var (i).",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
   "eu_counterpart": "EU-V-7"
 }

@@ -1,0 +1,96 @@
+{
+  "rule_id": "EU-III-100",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "100",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1-(4-Chlorophenyl)-3-(3,4-dichlorophenyl)urea",
+    "inci": [
+      "Triclocarban"
+    ],
+    "cas": [
+      "101-20-2"
+    ],
+    "ec": [
+      "202-924-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Rinse-off products",
+    "max_concentration": "1,5 %",
+    "other": "Purity criteria: 3,3',4,4'-Tetrachloroazobenzene ≤ 1 ppm 3,3',4,4'-Tetrachloroazoxybenzene ≤ 1 ppm For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product"
+  },
+  "limits": [
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 1.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Rinse-off products",
+      "source_text": "1,5 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "max_impurity_content",
+      "text": "3,3',4,4'-Tetrachloroazobenzene",
+      "value": 1.0,
+      "unit": "ppm",
+      "source_text": "3,3',4,4'-Tetrachloroazobenzene ≤ 1 ppm"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "3,3',4,4'-Tetrachloroazoxybenzene",
+      "value": 1.0,
+      "unit": "ppm",
+      "source_text": "3,3',4,4'-Tetrachloroazoxybenzene ≤ 1 ppm"
+    },
+    {
+      "type": "purpose_not_preservative",
+      "source_text": "For purposes other than inhibiting the development of micro-organisms in the product"
+    },
+    {
+      "type": "purpose_apparent_from_presentation",
+      "source_text": "This purpose has to be apparent from the presentation of the product"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 100",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "100 | 1-(4-Chlorophenyl)-3-(3,4-dichlorophenyl)urea ( 12 ) | Triclocarban | 101-20-2 | 202-924-1 | Rinse-off products | 1,5 % | Purity criteria: 3,3',4,4'-Tetrachloroazobenzene ≤ 1 ppm 3,3',4,4'-Tetrachloroazoxybenzene ≤ 1 ppm For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "footnotes": [
+    {
+      "no": "12",
+      "text": "For use as a preservative, see AnnexV, No 23.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "V-23"
+      ],
+      "effect": "informative"
+    }
+  ]
+}

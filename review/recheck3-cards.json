@@ -1,0 +1,19 @@
+{
+  "round": 3,
+  "cards": {
+    "TR-III-286": "TR Ek III",
+    "TR-III-50": "kısmi yapılandırılmış",
+    "EU-V-23": "önceden düzeltilmiş (regresyon)",
+    "EU-V-12a": "elle eklenmiş alanlı",
+    "EU-V-56": "elle eklenmiş alanlı",
+    "TR-III-43": "simetri-grubu S1",
+    "TR-III-292": "simetri-grubu S2",
+    "EU-III-305": "simetri-grubu S3",
+    "EU-III-61": "simetri-grubu S4",
+    "EU-IV-146": "simetri-grubu S5",
+    "TR-V-23": "simetri-grubu S6",
+    "TR-V-1": "simetri-grubu S7",
+    "EU-III-286": "simetri-grubu S8",
+    "EU-V-7": "simetri-grubu S9"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "rule_id": "TR-III-357",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "357",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Jasminum grandiflorum / officinale yağ ve ekstresi",
+    "inci": [
+      "Jasminum Grandiflorum Flower Extract",
+      "Jasminum Officinale Oil",
+      "Jasminum Officinale Flower Extract"
+    ],
+    "cas": [
+      "84776-64-7",
+      "90045-94-6",
+      "8022-96-6",
+      "8024-43-9"
+    ],
+    "ec": [
+      "283-993-5",
+      "289-960-1"
+    ],
+    "components": [
+      {
+        "cas": [
+          "84776-64-7"
+        ],
+        "ec": [
+          "283-993-5"
+        ]
+      },
+      {
+        "cas": [
+          "90045-94-6"
+        ],
+        "ec": [
+          "289-960-1"
+        ]
+      },
+      {
+        "cas": [
+          "8022-96-6"
+        ],
+        "ec": []
+      },
+      {
+        "cas": [
+          "8024-43-9"
+        ],
+        "ec": []
+      },
+      {
+        "cas": [
+          "90045-94-6"
+        ],
+        "ec": [
+          "289-960-1"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Konsantrasyonunun —durulanmayan ürünlerde % 0,001 —durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Jasmine Oil/Extract’ olarak belirtilmiş olmalıdır."
+  },
+  "requirements": [
+    {
+      "type": "ingredient_list_declaration",
+      "declared_as": "Jasmine Oil/Extract",
+      "leave_on_above_percent": 0.001,
+      "rinse_off_above_percent": 0.01,
+      "source_text": "Konsantrasyonunun —durulanmayan ürünlerde % 0,001 —durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Jasmine Oil/Extract’ olarak belirtilmiş olmalıdır."
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2024-03-05",
+    "placing_prohibited_from": "2026-07-31",
+    "availability_prohibited_from": "2028-07-31"
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 357",
+    "introduced_by": "RG 05.03.2024/32480 (Ek satır)",
+    "verbatim": "357 (Ek satır:RG-5/3/2024-32480) | Jasminum grandiflorum / officinale yağ ve ekstresi (40) | Jasminum Grandiflorum Flower Extract; Jasminum Officinale Oil; Jasminum Officinale Flower Extract | 84776-64-7/ 90045-94-6/ 8022-96-6/ 8024-43-9 90045-94-6 | 283-993-5/ 289-960-1/ -/ - 289-960-1 |  |  | Konsantrasyonunun —durulanmayan ürünlerde % 0,001 —durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Jasmine Oil/Extract’ olarak belirtilmiş olmalıdır. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-357",
+  "footnotes": [
+    {
+      "no": "40",
+      "text": "31 Temmuz 2026 tarihinden itibaren, bu maddeyi içeren ve belirtilen koşullara uygun olmayan ürünler piyasaya arz edilemez. 31 Temmuz 2028 tarihinden itibaren bu maddeyi içeren ve belirtilen koşullara uygun olmayan maddeler piyasada bulundurulamaz.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
+}

@@ -5,7 +5,7 @@
   "entry": "1193",
   "rule_type": "prohibition",
   "substance": {
-    "name": "5-[(4-[(7-amino-1-hidroksi-3-sülfo-2-naftil)azo]-2,5-dietoksifenil)azo]- 2-[(3-fosfonofenil)azo]benzoik asit ve 5-[(4-[(7-amino-1- hidroksi-3- sülfo-2-naftil)azo]-2,5-dietoksifenil)azo]-3-[(3- fosfonofenil)azo]benzoik asit karışımı",
+    "name": "5-[(4-[(7-amino-1-hidroksi-3-sülfo-2-naftil)azo]-2,5-dietoksifenil)azo]-2-[(3-fosfonofenil)azo]benzoik asit ve 5-[(4-[(7-amino-1-hidroksi-3-sülfo-2-naftil)azo]-2,5-dietoksifenil)azo]-3-[(3-fosfonofenil)azo]benzoik asit karışımı",
     "inci": null,
     "cas": [
       "163879-69-4"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1193"
 }

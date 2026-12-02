@@ -1,0 +1,161 @@
+{
+  "reviewer": "Merve Altun",
+  "date": "2026-11-26",
+  "seed": 2026,
+  "results": {
+    "TR-III-50": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "EU-V-23": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "EU-V-12a": {
+      "checks": {
+        "kosul": "err",
+        "kimlik": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": "Güzel olan kısım. Toplam %0,8 kuralı bu sefer grubun üyeleriyle gelmiş (V-12, V-12a) ve \"butil + propilparaben toplamı ≤ %0,14\" koşulu da yazılmış. TR-27'de eksik olan buydu, burada çözülmüş.\n\nSorun 1: \"asit olarak\" ibaresi grup kurallarında görünmüyor. Kaynakta hem %0,14 hem %0,8 için \"(as acid)\" yazıyor. Panel, Sınırlar satırında bunu gösteriyor ama iki grup toplamında göstermiyor. Bu hesabı değiştirir: sodyum ve potasyum tuzları asit eşdeğerine çevrilmeden %0,8 ile karşılaştırılırsa sonuç kayar. Ham JSON'da iki group_total_max öğesinde basis alanına bakın. Yoksa bu bir hata.\n\nSorun 2: aynı koşul iki yerde. \"Bebek bezi bölgesinde kullanılmaz\" koşulu hem Diğer koşullar'ın üçüncü maddesinde yapılandırılmış hem de \"Elle eklenmiş alanlar\" altında \"Yapılandırılamayan koşul\" olarak duruyor. İkisi birden doğru olamaz. Motor ikinci kaydı görürse, koşul zaten yapılandırılmış olsa bile kuralı \"uzman incelemesi gerekli\"ye atabilir."
+    },
+    "EU-V-56": {
+      "checks": {
+        "uyari": "err",
+        "kosul": "err",
+        "kimlik": "ok",
+        "kapsam": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": "Diğer koşullar: (13) dipnotu (\"vücudun büyük bölümüne uygulanan her ürün\") yapılandırılmamış, yalnızca body_lotion/body_cream yazılmış; unrepresentable_conditions içinde yapılandırılmış koşullar tekrar ediyor.\nEtiket: (11) ve (12) dipnotları (\"yalnızca 3 yaş altı çocuklarca kullanılabilecek ürünler\") required_when'de yok; uyarı tüm durulanmayan ürünlere uygulanıyor. structuring \"complete\" fazla iddialı."
+    },
+    "TR-III-43": {
+      "checks": {
+        "uyari": "err",
+        "sinir": "err",
+        "tarih": "ok",
+        "kapsam": "ok",
+        "kimlik": "ok",
+        "kosul": "ok"
+      },
+      "note": "Sınırlar: group_total_max kaydında üye listesi yok (\"Flor bileşikleri\" serbest metin); hangi Ek III kayıtlarının gruba dahil olduğu belirtilmemiş, toplam hesaplanamaz.\nEtiket: üç ayrı hüküm tek label_warning'de birleşmiş. Koşul yapılandırılmamış (diş macunu, F %0,1–0,15, \"kontrendike\" ibaresi varsa muaf). Uyarı tüm ağız ürünlerine uygulanıyor. structuring \"complete\" ile notlardaki \"ELLE KONTROL\" çelişiyor."
+    },
+    "TR-III-292": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "EU-III-305": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": "Kapsam: \"non-oxidative\" yalnızca ham metinde."
+    },
+    "EU-III-61": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "EU-IV-146": {
+      "checks": {
+        "kosul": "ok",
+        "kimlik": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "TR-V-23": {
+      "checks": {
+        "kosul": "err",
+        "kimlik": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": "Diğer koşullar: safsızlık adı satır sonu bölünmesinden bozulmuş (\"Tetrak loroazoksibenzen\" → \"Tetrakloroazoksibenzen\"; \"4'- Tetrakloroazobenzen\" fazla boşluk). Değerler (<1 ppm) doğru. (6) dipnotu (koruyucu dışı kullanım için Ek III-100) kurala bağlanmamış. Kimlik adında \"3,4- diklorofenil\" boşluk artığı."
+    },
+    "TR-V-1": {
+      "checks": {
+        "sinir": "err",
+        "kimlik": "ok",
+        "kosul": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "tarih": "ok"
+      },
+      "note": "Sınırlar: değerler ve \"asit olarak\" esası doğru. \"Ağız bakım ürünleri hariç durulanan ürünler\" için applies_to = unmapped_scope; %2,5 hiçbir ürüne uygulanamaz. rinse_off_products + excludes oral_products olarak eşlenmeli. (Betik partial olarak işaretlemiş.)"
+    },
+    "EU-III-286": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "EU-V-7": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "TR-III-286": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    }
+  }
+}

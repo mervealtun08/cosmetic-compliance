@@ -5,7 +5,7 @@
   "entry": "410",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Nitrozaminler örn.Dimetilnitrosoamin; Nitrosodipropilamin; 2,2'- Nitrosoimino)bisetanol",
+    "name": "Nitrozaminler örn.Dimetilnitrosoamin; Nitrosodipropilamin; 2,2'-Nitrosoimino)bisetanol",
     "inci": null,
     "cas": [
       "62-75-9",
@@ -16,6 +16,32 @@
       "200-549-8",
       "210-698-0",
       "214-237-4"
+    ],
+    "components": [
+      {
+        "cas": [
+          "62-75-9"
+        ],
+        "ec": [
+          "200-549-8"
+        ]
+      },
+      {
+        "cas": [
+          "621-64-7"
+        ],
+        "ec": [
+          "210-698-0"
+        ]
+      },
+      {
+        "cas": [
+          "1116-54-7"
+        ],
+        "ec": [
+          "214-237-4"
+        ]
+      }
     ]
   },
   "scope": {
@@ -38,6 +64,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-410"
 }

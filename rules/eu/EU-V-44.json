@@ -7,13 +7,13 @@
   "substance": {
     "name": "Alkyl (C 12-22 ) trimethyl ammonium bromide and chloride",
     "inci": [
-      "Behentrimonium chloride ( 15 )",
+      "Behentrimonium chloride",
       "cetrimonium bromide",
-      "cetrimonium chloride ( 16 )",
+      "cetrimonium chloride",
       "laurtrimonium bromide",
       "laurtrimonium chloride",
       "steartrimonium bromide",
-      "steartrimonium chloride ( 16 ) ▼B"
+      "steartrimonium chloride"
     ],
     "cas": [
       "17301-53-0",
@@ -32,12 +32,80 @@
       "203-927-0",
       "214-294-5",
       "203-929-1"
+    ],
+    "components": [
+      {
+        "inci": "Behentrimonium chloride",
+        "cas": [
+          "17301-53-0"
+        ],
+        "ec": [
+          "241-327-0"
+        ]
+      },
+      {
+        "inci": "cetrimonium bromide",
+        "cas": [
+          "57-09-0"
+        ],
+        "ec": [
+          "200-311-3"
+        ]
+      },
+      {
+        "inci": "cetrimonium chloride",
+        "cas": [
+          "112-02-7"
+        ],
+        "ec": [
+          "203-928-6"
+        ]
+      },
+      {
+        "inci": "laurtrimonium bromide",
+        "cas": [
+          "1119-94-4"
+        ],
+        "ec": [
+          "214-290-3"
+        ]
+      },
+      {
+        "inci": "laurtrimonium chloride",
+        "cas": [
+          "112-00-5"
+        ],
+        "ec": [
+          "203-927-0"
+        ]
+      },
+      {
+        "inci": "steartrimonium bromide",
+        "cas": [
+          "1120-02-1"
+        ],
+        "ec": [
+          "214-294-5"
+        ]
+      },
+      {
+        "inci": "steartrimonium chloride",
+        "cas": [
+          "112-03-8"
+        ],
+        "ec": [
+          "203-929-1"
+        ]
+      }
     ]
   },
   "scope": {
     "product_types": [
       "all"
     ]
+  },
+  "raw_columns": {
+    "max_concentration": "0,1 %"
   },
   "limits": [
     {
@@ -47,11 +115,13 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "0,1 %"
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2014-08-29",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -60,10 +130,32 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex V, reference number 44",
     "introduced_by": "Commission Regulation (EU) No 866/2014 (M6)",
-    "verbatim": "44 | Alkyl (C 12-22 ) trimethyl ammonium bromide and chloride | Behentrimonium chloride ( 15 ) , cetrimonium bromide, cetrimonium chloride ( 16 ) , laurtrimonium bromide, laurtrimonium chloride, steartrimonium bromide, steartrimonium chloride ( 16 ) ▼B | 17301-53-0, 57-09-0, 112-02-7, 1119-94-4, 112-00-5, 1120-02-1, 112-03-8 | 241-327-0, 200-311-3, 203-928-6, 214-290-3, 203-927-0, 214-294-5, 203-929-1 |  | 0,1 % |  | "
+    "verbatim": "44 | Alkyl (C 12-22 ) trimethyl ammonium bromide and chloride | Behentrimonium chloride ( 15 ) , cetrimonium bromide, cetrimonium chloride ( 16 ) , laurtrimonium bromide, laurtrimonium chloride, steartrimonium bromide, steartrimonium chloride ( 16 ) | 17301-53-0, 57-09-0, 112-02-7, 1119-94-4, 112-00-5, 1120-02-1, 112-03-8 | 241-327-0, 200-311-3, 203-928-6, 214-290-3, 203-927-0, 214-294-5, 203-929-1 |  | 0,1 % |  | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M6 (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "15",
+      "text": "For use other than as a preservative, see Annex III, No 287.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-287"
+      ],
+      "effect": "informative"
+    },
+    {
+      "no": "16",
+      "text": "For use other than as a preservative, see Annex III, No 286.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-286"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

@@ -1,0 +1,67 @@
+{
+  "rule_id": "TR-III-254",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "254",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Disodyum 5-amino-4-hidroksi-3-(fenilazo)naftalen-2,7-disülfonat  ; (CI 17200)",
+    "inci": [
+      "Acid Red 33"
+    ],
+    "cas": [
+      "3567-66-6"
+    ],
+    "ec": [
+      "222-656-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri",
+    "max_concentration": "% 0,5"
+  },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 254",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "254 | Disodyum 5-amino- 4- hidroksi-3- (fenilazo)naftalen- 2,7- disülfonat (17) ; (CI 17200) | Acid Red 33 | 3567-66- 6 | 222-656- 9 | Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri | % 0,5 |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-254",
+  "footnotes": [
+    {
+      "no": "17",
+      "text": "Ek II’de bir kısıtlama olmadıkça, bu saç renklendirici bileşenin serbest baz ve tuzlarının kullanımına izin verilir.",
+      "column": "row",
+      "kind": "salts_permitted",
+      "effect": "informative"
+    }
+  ]
+}

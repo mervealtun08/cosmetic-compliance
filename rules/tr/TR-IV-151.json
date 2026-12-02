@@ -5,9 +5,9 @@
   "entry": "151",
   "rule_type": "permitted_with_conditions",
   "substance": {
-    "name": "Fenol, 4,4'-(3H-2,1-benz oksatiyol-3-iliden)bis[2- bromo- 3-metil-6-(1-metil etil)-, S,S- dioksit",
+    "name": "Fenol, 4,4'-(3H-2,1-benz oksatiyol-3-iliden)bis[2-bromo- 3-metil-6-(1-metil etil)-, S,S- dioksit",
     "inci": [
-      "Bromo thymol blue"
+      "Bromothymol blue"
     ],
     "cas": [
       "76-59-5"
@@ -40,6 +40,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: CI numarasi yok (c sutununda ad var).",
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). ELLE KONTROL: CI numarasi yok (c sutununda ad var).",
   "eu_counterpart": "EU-IV-151"
 }

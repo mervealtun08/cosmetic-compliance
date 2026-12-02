@@ -1,0 +1,66 @@
+{
+  "rule_id": "TR-III-89",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "89",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Metil Okt-2-inoat; Metil heptine karbonat",
+    "inci": [
+      "Methyl 2-Octynoate"
+    ],
+    "cas": [
+      "111-12-6"
+    ],
+    "ec": [
+      "203-836-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Ağız bakım ürünleri (b) Diğer ürünler",
+    "max_concentration": "(b) Tek başına kullanıldığında % 0,01. Metil oktin karbonat ile kombine halde bulunduğunda, bitmiş üründeki toplam düzeyleri % 0,01’i aşmamalıdır. (bileşimde metil oktin karbonat düzeyi % 0,002’den fazla olmamalıdır.)",
+    "other": "(a), (b) Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır."
+  },
+  "requirements": [
+    {
+      "type": "ingredient_list_declaration",
+      "leave_on_above_percent": 0.001,
+      "rinse_off_above_percent": 0.01,
+      "subparts": [
+        "a",
+        "b"
+      ],
+      "source_text": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır."
+    }
+  ],
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: (b) Tek başına kullanıldığında % 0,01. Metil oktin karbonat ile kombine halde bulunduğunda, bitmiş üründeki toplam düzeyleri % 0,01’i aşmamalıdır. (bileşimde metil oktin karbonat düzeyi % 0,002’den fazla olmamalıdır.)"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 89",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "89 | Metil Okt-2- inoat; Metil heptine karbonat | Methyl 2 -Octynoate | 111-12-6 | 203-836- 6 | (a) Ağız bakım ürünleri (b) Diğer ürünler | (b) Tek başına kullanıldığında % 0,01. Metil oktin karbonat ile kombine halde bulunduğunda, bitmiş üründeki toplam düzeyleri % 0,01’i aşmamalıdır. (bileşimde metil oktin karbonat düzeyi % 0,002’den fazla olmamalıdır.) | (a), (b) Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f).",
+  "eu_counterpart": "EU-III-89"
+}

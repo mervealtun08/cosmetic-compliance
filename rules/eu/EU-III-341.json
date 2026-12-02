@@ -1,0 +1,95 @@
+{
+  "rule_id": "EU-III-341",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "341",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "5-(2,3-Dimethyl-tricyclo[2.2.1.02,6]-hept-3-yl)-2-methylpent-2-en-1-ol (alpha-Santalol); (1S-(1a,2a(Z),4a))-2-Methyl-5-(2-methyl-3-methylenebicyclo[2.2.1]hept-2-yl)-2-penten-1-ol (beta-Santalol)",
+    "inci": [
+      "Santalol"
+    ],
+    "cas": [
+      "11031-45-1",
+      "115-71-9",
+      "77-42-9"
+    ],
+    "ec": [
+      "234-262-4",
+      "204-102-8",
+      "201-027-2"
+    ],
+    "components": [
+      {
+        "cas": [
+          "11031-45-1"
+        ],
+        "ec": [
+          "234-262-4"
+        ]
+      },
+      {
+        "cas": [
+          "115-71-9"
+        ],
+        "ec": [
+          "204-102-8"
+        ]
+      },
+      {
+        "cas": [
+          "77-42-9"
+        ],
+        "ec": [
+          "201-027-2"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+  },
+  "requirements": [
+    {
+      "type": "ingredient_list_declaration",
+      "leave_on_above_percent": 0.001,
+      "rinse_off_above_percent": 0.01,
+      "source_text": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2023-08-16",
+    "placing_prohibited_from": "2026-08-01",
+    "availability_prohibited_from": "2028-08-01"
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 341",
+    "introduced_by": "Commission Regulation (EU) 2023/1545 (M49)",
+    "verbatim": "341 | 5-(2,3-Dimethyl-tricyclo[2.2.1.02,6]-hept-3-yl)-2-methylpent-2-en-1-ol (alpha-Santalol); (1S-(1a,2a(Z),4a))-2-Methyl-5-(2-methyl-3-methylenebicyclo[2.2.1]hept-2-yl)-2-penten-1-ol (beta-Santalol) ( 40 ) | Santalol | 11031-45-1/ 115-71-9/ 77-42-9 | 234-262-4/ 204-102-8/ 201-027-2 |  |  | The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M49; dipnot (40) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "40",
+      "text": "Cosmetic products containing that substance that do not comply with the restriction(s) may be placed on the Union market until 31 July 2026 and made available on the Union market until 31 July 2028.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
+}

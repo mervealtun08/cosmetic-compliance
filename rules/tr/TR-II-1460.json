@@ -71,6 +71,282 @@
       "287-592-6",
       "294-302-1",
       "283-972-0"
+    ],
+    "components": [
+      {
+        "name": "Nikel (II) trifloroasetat",
+        "cas": [
+          "16083-14-0"
+        ],
+        "ec": [
+          "240-235-8"
+        ]
+      },
+      {
+        "name": "Nikel (II) propiyonat",
+        "cas": [
+          "3349-08-4"
+        ],
+        "ec": [
+          "222-102-6"
+        ]
+      },
+      {
+        "name": "Nikel bis(benzensülfonat)",
+        "cas": [
+          "39819-65-3"
+        ],
+        "ec": [
+          "254-642-3"
+        ]
+      },
+      {
+        "name": "Nikel (II) hidrojen sitrat",
+        "cas": [
+          "18721-51-2"
+        ],
+        "ec": [
+          "242-533-3"
+        ]
+      },
+      {
+        "name": "Sitrik asit, amonyum nikel tuzu",
+        "cas": [
+          "18283-82-4"
+        ],
+        "ec": [
+          "242-161-1"
+        ]
+      },
+      {
+        "name": "Sitrik asit, nikel tuzu",
+        "cas": [
+          "22605-92-1"
+        ],
+        "ec": [
+          "245-119-0"
+        ]
+      },
+      {
+        "name": "Nikel bis(2-etilhekzanoat)",
+        "cas": [
+          "4454-16-4"
+        ],
+        "ec": [
+          "224-699-9"
+        ]
+      },
+      {
+        "name": "2-Etilhekzanoik asit, nikel tuzu",
+        "cas": [
+          "7580-31-6"
+        ],
+        "ec": [
+          "231-480-1"
+        ]
+      },
+      {
+        "name": "Dimetilhekzanoik asit, nikel tuzu",
+        "cas": [
+          "93983-68-7"
+        ],
+        "ec": [
+          "301-323-2"
+        ]
+      },
+      {
+        "name": "Nikel (II) izooktanoat",
+        "cas": [
+          "29317-63-3"
+        ],
+        "ec": [
+          "249-555-2"
+        ]
+      },
+      {
+        "name": "Nikel izooktanoat",
+        "cas": [
+          "27637-46-3"
+        ],
+        "ec": [
+          "248-585-3"
+        ]
+      },
+      {
+        "name": "Nikel bis(izononanoat)",
+        "cas": [
+          "84852-37-9"
+        ],
+        "ec": [
+          "284-349-6"
+        ]
+      },
+      {
+        "name": "Nikel (II) neononanoat",
+        "cas": [
+          "93920-10-6"
+        ],
+        "ec": [
+          "300-094-6"
+        ]
+      },
+      {
+        "name": "Nikel (II) izodekanoat",
+        "cas": [
+          "85508-43-6"
+        ],
+        "ec": [
+          "287-468-1"
+        ]
+      },
+      {
+        "name": "Nikel (II) neodekanoat",
+        "cas": [
+          "85508-44-7"
+        ],
+        "ec": [
+          "287-469-7"
+        ]
+      },
+      {
+        "name": "Neodekanoik asit, nikel tuzu",
+        "cas": [
+          "51818-56-5"
+        ],
+        "ec": [
+          "257-447-1"
+        ]
+      },
+      {
+        "name": "Nikel (II) neoundekanoat",
+        "cas": [
+          "93920-09-3"
+        ],
+        "ec": [
+          "300-093-0"
+        ]
+      },
+      {
+        "name": "Bis(d.-glukonato-O1,O2)nikel",
+        "cas": [
+          "71957-07-8"
+        ],
+        "ec": [
+          "276-205-6"
+        ]
+      },
+      {
+        "name": "Nikel 3,5-bis(tert-butil)-4-hidroksibenzoat (1:2)",
+        "cas": [
+          "52625-25-9"
+        ],
+        "ec": [
+          "258-051-1"
+        ]
+      },
+      {
+        "name": "Nikel (II)palmitat",
+        "cas": [
+          "13654-40-5"
+        ],
+        "ec": [
+          "237-138-8"
+        ]
+      },
+      {
+        "name": "(2-Etilhekzanoato-O)(izononanoato-O)nikel",
+        "cas": [
+          "85508-45-8"
+        ],
+        "ec": [
+          "287-470-2"
+        ]
+      },
+      {
+        "name": "(İzononanoato-O)(izooktanoato-O)nikel",
+        "cas": [
+          "85508-46-9"
+        ],
+        "ec": [
+          "287-471-8"
+        ]
+      },
+      {
+        "name": "(İzooktanoato-O)(neodekanoato-O)nikel",
+        "cas": [
+          "84852-35-7"
+        ],
+        "ec": [
+          "284-347-5"
+        ]
+      },
+      {
+        "cas": [],
+        "ec": [
+          "284-351-7"
+        ]
+      },
+      {
+        "cas": [
+          "84852-39-1"
+        ],
+        "ec": [
+          "285-698-7"
+        ]
+      },
+      {
+        "cas": [
+          "85135-77-9"
+        ],
+        "ec": [
+          "285-909-2"
+        ]
+      },
+      {
+        "cas": [
+          "85166-19-4"
+        ],
+        "ec": [
+          "284-348-0"
+        ]
+      },
+      {
+        "cas": [
+          "84852-36-8"
+        ],
+        "ec": [
+          "287-592-6"
+        ]
+      },
+      {
+        "cas": [
+          "85551-28-6"
+        ],
+        "ec": [
+          "294-302-1"
+        ]
+      },
+      {
+        "cas": [
+          "91697-41-5"
+        ],
+        "ec": [
+          "283-972-0"
+        ]
+      },
+      {
+        "cas": [
+          "84776-45-4"
+        ],
+        "ec": []
+      },
+      {
+        "name": "2,7-Naftalendisülfonik asit, nikel (II) tuzu",
+        "cas": [
+          "72319-19-8"
+        ],
+        "ec": []
+      }
     ]
   },
   "scope": {
@@ -93,6 +369,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1460"
 }

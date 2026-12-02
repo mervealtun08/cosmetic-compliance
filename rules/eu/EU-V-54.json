@@ -5,7 +5,7 @@
   "entry": "54",
   "rule_type": "restriction",
   "substance": {
-    "name": "Benzalkonium chloride, bromide and saccharinate ( 10 )",
+    "name": "Benzalkonium chloride, bromide and saccharinate",
     "inci": [
       "Benzalkonium chloride",
       "benzalkonium bromide",
@@ -40,6 +40,27 @@
     "max_concentration": "0,1 % (as benzalkonium chloride)",
     "label_warnings": "Avoid contact with eyes"
   },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.1,
+      "basis": "as_equivalent",
+      "equivalent_to": "benzalkonium chloride",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "Avoid contact with eyes",
+      "source_text": "Avoid contact with eyes"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete"
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,
@@ -55,5 +76,17 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2).",
+  "footnotes": [
+    {
+      "no": "10",
+      "text": "For use other than as a preservative, see Annex III, No. 65.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-65"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

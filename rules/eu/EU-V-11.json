@@ -19,20 +19,40 @@
   "scope": {
     "product_types": [
       "all"
+    ],
+    "excluded_product_types": [
+      "inhalation_exposure_products"
     ]
+  },
+  "raw_columns": {
+    "max_concentration": "0,5 %",
+    "other": "Not to be used in aerosol dispensers (sprays)",
+    "label_warnings": "Contains Chlorobutanol"
   },
   "limits": [
     {
       "applies_to": "all",
       "max_percent": 0.5,
       "basis": "as_is",
-      "concentration_in": "ready_for_use_preparation"
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "0,5 %"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "0,5 %",
-    "other": "Not to be used in aerosol dispensers (sprays)",
-    "label_warnings": "Contains Chlorobutanol"
+  "requirements": [
+    {
+      "type": "no_aerosol_spray",
+      "source_text": "Not to be used in aerosol dispensers (sprays)"
+    },
+    {
+      "type": "label_warning",
+      "text": "Contains Chlorobutanol",
+      "source_text": "Contains Chlorobutanol"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2013-07-11",
@@ -49,5 +69,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2)."
 }

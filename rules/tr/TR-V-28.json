@@ -7,8 +7,7 @@
   "substance": {
     "name": "Polihekzametilen biguanid hidroklorür",
     "inci": [
-      "Polyaminopropyl",
-      "biguanide"
+      "Polyaminopropyl biguanide"
     ],
     "cas": [
       "32289-58-0",
@@ -19,24 +18,59 @@
     "ec": [
       "608-723-9",
       "608-042-7"
+    ],
+    "components": [
+      {
+        "cas": [
+          "32289-58-0"
+        ],
+        "ec": [
+          "608-723-9"
+        ]
+      },
+      {
+        "cas": [
+          "27083-27-8",
+          "28757-47-3",
+          "133029-32-0"
+        ],
+        "ec": [
+          "608-042-7"
+        ]
+      }
     ]
   },
   "scope": {
     "product_types": [
       "all"
+    ],
+    "excluded_product_types": [
+      "inhalation_exposure_products"
     ]
+  },
+  "raw_columns": {
+    "max_concentration": "% 0,1",
+    "other": "Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır."
   },
   "limits": [
     {
       "applies_to": "all",
       "max_percent": 0.1,
       "basis": "as_is",
-      "concentration_in": "ready_for_use_preparation"
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "% 0,1"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "% 0,1",
-    "other": "Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır."
+  "requirements": [
+    {
+      "type": "no_inhalation_exposure",
+      "source_text": "Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -53,6 +87,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: diger kosul var (h).",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
   "eu_counterpart": "EU-V-28"
 }

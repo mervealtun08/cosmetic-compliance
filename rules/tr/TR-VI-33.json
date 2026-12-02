@@ -7,7 +7,7 @@
   "substance": {
     "name": "1,1'-(1,4-piperazindiil)bis[1-[2-[4-(dietilamino)-2-hydroksibenzoil]fenil]-methanon",
     "inci": [
-      "Bis-(Diethylaminohy droxybenzoyl Benzoyl) Piperazine"
+      "Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine"
     ],
     "cas": [
       "919803-06-8"
@@ -24,6 +24,33 @@
   "raw_columns": {
     "max_concentration": "10 % (9)"
   },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 10.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "group_total_max",
+      "text": "dipnot (9)",
+      "value": 10.0,
+      "unit": "%",
+      "related_entries": [
+        "VI-33",
+        "VI-34"
+      ],
+      "basis": "as_is",
+      "source_text": "Bis-(Dietilaminohidroksibenzoil Benzoil) Piperazine ve Bis-(Dietilaminohidroksibenzoil Benzoil) Piperazine (nano) kombinasyonu kullanıldığında toplam % 10 u aşmamalıdır."
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,
@@ -39,6 +66,19 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik).",
-  "eu_counterpart": "EU-VI-33"
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
+  "eu_counterpart": "EU-VI-33",
+  "footnotes": [
+    {
+      "no": "9",
+      "text": "Bis-(Dietilaminohidroksibenzoil Benzoil) Piperazine ve Bis-(Dietilaminohidroksibenzoil Benzoil) Piperazine (nano) kombinasyonu kullanıldığında toplam % 10 u aşmamalıdır.",
+      "column": "max_concentration",
+      "kind": "combined_use_sum",
+      "related_entries": [
+        "VI-33",
+        "VI-34"
+      ],
+      "effect": "applied"
+    }
+  ]
 }

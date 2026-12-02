@@ -1,0 +1,109 @@
+{
+  "rule_id": "EU-III-15d",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "15d",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Potassium hydroxide",
+    "inci": [
+      "Potassium hydroxide"
+    ],
+    "cas": [
+      "1310-58-3"
+    ],
+    "ec": [
+      "215-181-3"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "unmapped_scope"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Callosity softener/remover",
+    "max_concentration": "1,5 % ( 4 )",
+    "label_warnings": "Contains alkali Avoid contact with eyes Keep out of reach of children Read directions for use carefully"
+  },
+  "limits": [
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 1.5,
+      "basis": "as_equivalent",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Callosity softener/remover",
+      "source_text": "1,5 % ( 4 )",
+      "equivalent_to": "sodium hydroxide"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "Contains alkali Avoid contact with eyes Keep out of reach of children Read directions for use carefully",
+      "source_text": "Contains alkali Avoid contact with eyes Keep out of reach of children Read directions for use carefully"
+    },
+    {
+      "type": "group_total_max",
+      "text": "dipnot (4)",
+      "value": 1.5,
+      "unit": "%",
+      "related_entries": [
+        "III-15a",
+        "III-15b",
+        "III-15d"
+      ],
+      "basis": "as_equivalent",
+      "equivalent_to": "sodium hydroxide",
+      "source_text": "The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g."
+    }
+  ],
+  "structuring": {
+    "limits": "partial",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete",
+    "unparsed": [
+      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
+    ]
+  },
+  "dates": {
+    "applies_from": "2016-05-12",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 15d",
+    "introduced_by": "Commission Regulation (EU) 2016/622 (M13)",
+    "verbatim": "15d | Potassium hydroxide ( 21 ) | Potassium hydroxide | 1310-58-3 | 215-181-3 | Callosity softener/remover | 1,5 % ( 4 ) |  | Contains alkali Avoid contact with eyes Keep out of reach of children Read directions for use carefully"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M13 (sources/eu_amendment_dates.json). ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'Callosity softener/remover'; sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f).",
+  "footnotes": [
+    {
+      "no": "4",
+      "text": "The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.",
+      "column": "max_concentration",
+      "kind": "hydroxide_basis",
+      "related_entries": [
+        "III-15a",
+        "III-15b",
+        "III-15d"
+      ],
+      "effect": "applied"
+    },
+    {
+      "no": "21",
+      "text": "For other uses of potassium hydroxide, see Annex III, No 15a.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-15a"
+      ],
+      "effect": "informative"
+    }
+  ]
+}

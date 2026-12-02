@@ -13,6 +13,22 @@
     ],
     "ec": [
       "238-373-9"
+    ],
+    "components": [
+      {
+        "cas": [
+          "14402-89-2"
+        ],
+        "ec": [
+          "238-373-9"
+        ]
+      },
+      {
+        "cas": [
+          "13755-38-9"
+        ],
+        "ec": []
+      }
     ]
   },
   "scope": {
@@ -35,5 +51,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

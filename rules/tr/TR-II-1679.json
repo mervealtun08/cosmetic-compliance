@@ -5,7 +5,7 @@
   "entry": "1679",
   "rule_type": "prohibition",
   "substance": {
-    "name": "İmiprotrin (ISO); reaksiyon kütlesi: [2,4-diokso-(2-propin-1- il)imidazolidin-3-il]metil(1R)-cis-krisantem; [2,4-diokso-(2-propin-1- il)imidazolidin-3-il]metil(1R)-trans-krisantem",
+    "name": "İmiprotrin (ISO); reaksiyon kütlesi: [2,4-diokso-(2-propin-1-il)imidazolidin-3-il]metil(1R)-cis-krisantem; [2,4-diokso-(2-propin-1-il)imidazolidin-3-il]metil(1R)-trans-krisantem",
     "inci": null,
     "cas": [
       "72963-72-5"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1679"
 }

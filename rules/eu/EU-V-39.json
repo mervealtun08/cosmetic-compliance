@@ -7,7 +7,7 @@
   "substance": {
     "name": "Mixture of 5-Chloro-2-methyl-isothiazol-3(2H)-one and 2-methylisothiazol-3(2H)-one",
     "inci": [
-      "Methylchloroisothiazolinone (and) Methylisothiazolinone ( 17 )"
+      "Methylchloroisothiazolinone (and) Methylisothiazolinone"
     ],
     "cas": [
       "26172-55-4",
@@ -21,17 +21,42 @@
   },
   "scope": {
     "product_types": [
-      "all"
+      "rinse_off_products"
     ]
   },
   "raw_columns": {
     "product_type_body_parts": "Rinse-off products",
     "max_concentration": "0,0015 % (of a mixture in the ratio 3:1 of 5-chloro-2-methylisothiazol 3(2H)-one and 2-methylisothiazol-3 (2H)-one)"
   },
+  "limits": [
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 0.0015,
+      "basis": "as_equivalent",
+      "equivalent_to": "a mixture in the ratio 3:1 of 5-chloro-2-methylisothiazol 3(2H)-one and 2-methylisothiazol-3 (2H)-one",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Rinse-off products",
+      "source_text": "0,0015 % (of a mixture in the ratio 3:1 of 5-chloro-2-methylisothiazol 3(2H)-one and 2-methylisothiazol-3 (2H)-one)"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "mutually_exclusive_with",
+      "related_entries": [
+        "V-57"
+      ],
+      "source_text": "Methylisothiazolinone is also regulated in entry 57. The two entries are mutually exclusive: the use of the mixture of Methylchloroisothiazolinone (and) Methylisothiazolinone is incompatible with the use of Methylisothiazolinone alone in the same product."
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
-    "applies_from": null,
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "applies_from": "2015-07-16",
+    "placing_prohibited_from": "2015-07-16",
+    "availability_prohibited_from": "2016-04-16"
   },
   "source": {
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
@@ -43,5 +68,17 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M7 (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "17",
+      "text": "Methylisothiazolinone is also regulated in entry 57. The two entries are mutually exclusive: the use of the mixture of Methylchloroisothiazolinone (and) Methylisothiazolinone is incompatible with the use of Methylisothiazolinone alone in the same product.",
+      "column": "row",
+      "kind": "mutually_exclusive",
+      "related_entries": [
+        "V-57"
+      ],
+      "effect": "applied"
+    }
+  ]
 }

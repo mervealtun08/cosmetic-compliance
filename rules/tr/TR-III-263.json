@@ -1,0 +1,61 @@
+{
+  "rule_id": "TR-III-263",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "263",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Etanol, 2,2’-[[4-[(4-aminofenil)azo]fenil]i mino]bis-",
+    "inci": [
+      "Disperse Black 9"
+    ],
+    "cas": [
+      "20721-50-0"
+    ],
+    "ec": [
+      "243-987-5"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri",
+    "max_concentration": "% 0,3 (2,2’-[4-(4- aminofenilazo) fenilimino] dietanol ve lignosülfat’ın 1:1 oranında karışımı)"
+  },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 0.3,
+      "basis": "as_equivalent",
+      "equivalent_to": "2,2’-[4-(4- aminofenilazo) fenilimino] dietanol ve lignosülfat’ın 1:1 oranında karışımı",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri",
+      "source_text": "% 0,3 (2,2’-[4-(4- aminofenilazo) fenilimino] dietanol ve lignosülfat’ın 1:1 oranında karışımı)"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 263",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "263 | Etanol, 2,2’-[[4-[(4- aminofenil)azo]fenil]i mino]bis- | Disperse Black 9 | 20721- 50-0 | 243-987- 5 | Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri | % 0,3 (2,2’-[4-(4- aminofenilazo) fenilimino] dietanol ve lignosülfat’ın 1:1 oranında karışımı) |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-263"
+}

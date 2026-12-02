@@ -21,6 +21,20 @@
     "product_type_body_parts": "Rinse-off products",
     "other": "Maximum 3,3'-dimethylbenzidine concentration in the colouring agent: 5 ppm"
   },
+  "requirements": [
+    {
+      "type": "max_impurity_content",
+      "text": "3,3'-dimethylbenzidine",
+      "value": 5.0,
+      "unit": "ppm",
+      "source_text": "Maximum 3,3'-dimethylbenzidine concentration in the colouring agent: 5 ppm"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,
@@ -36,5 +50,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: diger kosul var (i)."
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2)."
 }

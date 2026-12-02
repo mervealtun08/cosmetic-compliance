@@ -16,7 +16,25 @@
       "242-144-9"
     ],
     "is_group": true,
-    "matching": "manual_review"
+    "matching": "manual_review",
+    "components": [
+      {
+        "cas": [
+          "5307-14-2"
+        ],
+        "ec": [
+          "226-164-5"
+        ]
+      },
+      {
+        "cas": [
+          "18266-52-9"
+        ],
+        "ec": [
+          "242-144-9"
+        ]
+      }
+    ]
   },
   "scope": {
     "product_types": [
@@ -38,5 +56,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

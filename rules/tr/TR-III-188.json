@@ -1,0 +1,84 @@
+{
+  "rule_id": "TR-III-188",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "188",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Etilen glikol monobutil eter (EGBE)",
+    "inci": [
+      "Butoxyethanol"
+    ],
+    "cas": [
+      "111-76-2"
+    ],
+    "ec": [
+      "203-905-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ],
+    "excluded_product_types": [
+      "inhalation_exposure_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Okside edici saç boyalarında kullanılan çözücü (b) Okside edici olmayan saç boyalarında kullanılan çözücü",
+    "max_concentration": "(a)% 4,0 (b) %2,0",
+    "other": "(a) (b) Aerosol dağıtıcılarda (spreylerde) kullanılmaz."
+  },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 4.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Okside edici saç boyalarında kullanılan çözücü",
+      "source_text": "% 4,0"
+    },
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 2.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Okside edici olmayan saç boyalarında kullanılan çözücü",
+      "source_text": "%2,0"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "no_aerosol_spray",
+      "subparts": [
+        "a",
+        "b"
+      ],
+      "source_text": "Aerosol dağıtıcılarda (spreylerde) kullanılmaz"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 188",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "188 | Etilen glikol monobutil eter (EGBE) | Butoxyethanol | 111-76-2 | 203-905- 0 | (a) Okside edici saç boyalarında kullanılan çözücü (b) Okside edici olmayan saç boyalarında kullanılan çözücü | (a)% 4,0 (b) %2,0 | (a) (b) Aerosol dağıtıcılarda (spreylerde) kullanılmaz. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-188"
+}

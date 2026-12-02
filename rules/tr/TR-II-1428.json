@@ -16,6 +16,35 @@
       "222-101-0",
       "239-946-6",
       "268-755-0"
+    ],
+    "components": [
+      {
+        "name": "Nikel diformat",
+        "cas": [
+          "3349-06-2"
+        ],
+        "ec": [
+          "222-101-0"
+        ]
+      },
+      {
+        "name": "Formik asit, nikel tuzu",
+        "cas": [
+          "15843-02-4"
+        ],
+        "ec": [
+          "239-946-6"
+        ]
+      },
+      {
+        "name": "Formik asit, bakır nikel tuzu",
+        "cas": [
+          "68134-59-8"
+        ],
+        "ec": [
+          "268-755-0"
+        ]
+      }
     ]
   },
   "scope": {
@@ -38,6 +67,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1428"
 }

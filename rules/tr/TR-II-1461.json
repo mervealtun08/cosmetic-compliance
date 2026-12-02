@@ -18,6 +18,44 @@
       "239-967-0",
       "239-974-9",
       "268-585-7"
+    ],
+    "components": [
+      {
+        "name": "Nikel (II) sülfit",
+        "cas": [
+          "7757-95-1"
+        ],
+        "ec": [
+          "231-827-7"
+        ]
+      },
+      {
+        "name": "Nikel tellür trioksit",
+        "cas": [
+          "15851-52-2"
+        ],
+        "ec": [
+          "239-967-0"
+        ]
+      },
+      {
+        "name": "Nikel tellür tetraoksit",
+        "cas": [
+          "15852-21-8"
+        ],
+        "ec": [
+          "239-974-9"
+        ]
+      },
+      {
+        "name": "Molibden nikel hidroksit oksit fosfat",
+        "cas": [
+          "68130-36-9"
+        ],
+        "ec": [
+          "268-585-7"
+        ]
+      }
     ]
   },
   "scope": {
@@ -40,6 +78,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1461"
 }

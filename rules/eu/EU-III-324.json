@@ -1,0 +1,217 @@
+{
+  "rule_id": "EU-III-324",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "324",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Methyl 2-hydroxybenzoate",
+    "inci": [
+      "Methyl Salicylate"
+    ],
+    "cas": [
+      "119-36-8"
+    ],
+    "ec": [
+      "204-317-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "mouthwash",
+      "body_lotion",
+      "lip_products",
+      "eye_products",
+      "oral_products",
+      "rinse_off_products",
+      "leave_on_products",
+      "deodorants_antiperspirants",
+      "face_products",
+      "hand_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Leave-on skin products (except face makeup, spray/aerosol body lotion, spray/aerosol deodorant and hydroalcoholic-based fragrances) and leave on hair products (except spray/aerosol products) (b) Face makeup (except lip products, eye makeup and makeup remover) (c) Eye makeup and makeup remover (d) Leave-on hair products (spray/aerosol) (e) Deodorant spray/aerosol (f) Body lotion spray/aerosol (g) Rinse-off skin products (except hand wash) and rinse-off hair products (h) Hand wash (i) Hydroalcoholic-based fragrances (j) Lip products (k) Toothpaste (l) Mouthwash intended for children aged 6–10 years (m) Mouthwash intended for children above 10 years of age and adults (n) Mouth spray",
+    "max_concentration": "(a) 0,06 % (b) 0,05 % (c) 0,002 % (d) 0,009 % (e) 0,003 % (f) 0,04 % (g) 0,06 % (h) 0,6 % (i) 0,6 % (j) 0,03 % (k) 2,52 % (l) 0,1 % (m) 0,6 % (n) 0,65 %",
+    "other": "Not to be used in preparations for children under 6 years of age, with the exception of (k) ‘Toothpaste’. The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+  },
+  "limits": [
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 0.06,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Leave-on skin products (except face makeup, spray/aerosol body lotion, spray/aerosol deodorant and hydroalcoholic-based fragrances) and leave on hair products (except spray/aerosol products)",
+      "source_text": "0,06 %"
+    },
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 0.05,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Face makeup (except lip products, eye makeup and makeup remover)",
+      "source_text": "0,05 %"
+    },
+    {
+      "applies_to": "eye_products",
+      "max_percent": 0.002,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "Eye makeup and makeup remover",
+      "source_text": "0,002 %"
+    },
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 0.009,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "d",
+      "product_text": "Leave-on hair products (spray/aerosol)",
+      "source_text": "0,009 %"
+    },
+    {
+      "applies_to": "deodorants_antiperspirants",
+      "max_percent": 0.003,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "e",
+      "product_text": "Deodorant spray/aerosol",
+      "source_text": "0,003 %"
+    },
+    {
+      "applies_to": "body_lotion",
+      "max_percent": 0.04,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "f",
+      "product_text": "Body lotion spray/aerosol",
+      "source_text": "0,04 %"
+    },
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 0.06,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "g",
+      "product_text": "Rinse-off skin products (except hand wash) and rinse-off hair products",
+      "source_text": "0,06 %"
+    },
+    {
+      "applies_to": "hand_products",
+      "max_percent": 0.6,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "h",
+      "product_text": "Hand wash",
+      "source_text": "0,6 %"
+    },
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 0.6,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "i",
+      "product_text": "Hydroalcoholic-based fragrances",
+      "source_text": "0,6 %"
+    },
+    {
+      "applies_to": "lip_products",
+      "max_percent": 0.03,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "j",
+      "product_text": "Lip products",
+      "source_text": "0,03 %"
+    },
+    {
+      "applies_to": "oral_products",
+      "max_percent": 2.52,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "k",
+      "product_text": "Toothpaste",
+      "source_text": "2,52 %"
+    },
+    {
+      "applies_to": "mouthwash",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "l",
+      "product_text": "Mouthwash intended for children aged 6–10 years",
+      "source_text": "0,1 %"
+    },
+    {
+      "applies_to": "mouthwash",
+      "max_percent": 0.6,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "m",
+      "product_text": "Mouthwash intended for children above 10 years of age and adults",
+      "source_text": "0,6 %"
+    },
+    {
+      "applies_to": "oral_products",
+      "max_percent": 0.65,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "n",
+      "product_text": "Mouth spray",
+      "source_text": "0,65 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "ingredient_list_declaration",
+      "leave_on_above_percent": 0.001,
+      "rinse_off_above_percent": 0.01,
+      "source_text": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+    },
+    {
+      "type": "not_for_children_under_age",
+      "value": 6.0,
+      "unit": "years",
+      "except_product_types": [
+        "toothpaste"
+      ],
+      "source_text": "Not to be used in preparations for children under 6 years of age, with the exception of (k) ‘Toothpaste’"
+    }
+  ],
+  "structuring": {
+    "limits": "partial",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-08-16",
+    "placing_prohibited_from": "2026-08-01",
+    "availability_prohibited_from": "2028-08-01"
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 324",
+    "introduced_by": "Commission Regulation (EU) 2023/1545 (M49)",
+    "verbatim": "324 | Methyl 2-hydroxybenzoate ( 38 ) | Methyl Salicylate | 119-36-8 | 204-317-7 | (a) Leave-on skin products (except face makeup, spray/aerosol body lotion, spray/aerosol deodorant and hydroalcoholic-based fragrances) and leave on hair products (except spray/aerosol products) (b) Face makeup (except lip products, eye makeup and makeup remover) (c) Eye makeup and makeup remover (d) Leave-on hair products (spray/aerosol) (e) Deodorant spray/aerosol (f) Body lotion spray/aerosol (g) Rinse-off skin products (except hand wash) and rinse-off hair products (h) Hand wash (i) Hydroalcoholic-based fragrances (j) Lip products (k) Toothpaste (l) Mouthwash intended for children aged 6–10 years (m) Mouthwash intended for children above 10 years of age and adults (n) Mouth spray | (a) 0,06 % (b) 0,05 % (c) 0,002 % (d) 0,009 % (e) 0,003 % (f) 0,04 % (g) 0,06 % (h) 0,6 % (i) 0,6 % (j) 0,03 % (k) 2,52 % (l) 0,1 % (m) 0,6 % (n) 0,65 % | Not to be used in preparations for children under 6 years of age, with the exception of (k) ‘Toothpaste’. The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M49; dipnot (38) (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f).",
+  "footnotes": [
+    {
+      "no": "38",
+      "text": "Cosmetic products containing that substance that do not comply with the restrictions may, provided that they comply with the restrictions applicable on 15 August 2023, be placed on the Union market until 31 July 2026 and made available on the Union market until 31 July 2028.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
+}

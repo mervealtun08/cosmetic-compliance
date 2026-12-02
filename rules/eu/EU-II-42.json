@@ -5,7 +5,7 @@
   "entry": "42",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Apomorphine ((R) 5,6,6a,7-tetrahydro-6-methyl- 4H-dibenzo[de,g]quinoline-10,11-diol) and its salts",
+    "name": "Apomorphine ((R) 5,6,6a,7-tetrahydro-6-methyl-4H-dibenzo[de,g]quinoline-10,11-diol) and its salts",
     "inci": null,
     "cas": [
       "58-00-4"
@@ -31,10 +31,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 42 (PDF s. 36)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "42 | Apomorphine ((R) 5,6,6a,7-tetrahydro-6-methyl- 4H-dibenzo[de,g]quinoline-10,11-diol) and its salts | 58-00-4 | 200-360-0"
+    "verbatim": "42 | Apomorphine ((R) 5,6,6a,7-tetrahydro-6-methyl-4H-dibenzo[de,g]quinoline-10,11-diol) and its salts | 58-00-4 | 200-360-0"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

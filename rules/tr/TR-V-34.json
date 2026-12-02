@@ -5,7 +5,7 @@
   "entry": "34",
   "rule_type": "restriction",
   "substance": {
-    "name": "Benzil alkol ( 7)",
+    "name": "Benzil alkol",
     "inci": [
       "Benzyl Alcohol"
     ],
@@ -21,6 +21,9 @@
       "all"
     ]
   },
+  "raw_columns": {
+    "max_concentration": "% 1,0"
+  },
   "limits": [
     {
       "applies_to": "all",
@@ -29,8 +32,10 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "% 1,0"
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -47,6 +52,18 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı.",
-  "eu_counterpart": "EU-V-34"
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
+  "eu_counterpart": "EU-V-34",
+  "footnotes": [
+    {
+      "no": "7",
+      "text": "Koruyucu dışındaki kullanımlar için Ek III, No. 45'e bakınız.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-45"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

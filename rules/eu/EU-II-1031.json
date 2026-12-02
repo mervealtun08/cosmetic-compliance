@@ -14,6 +14,24 @@
     "ec": [
       "216-882-7",
       "260-300-4"
+    ],
+    "components": [
+      {
+        "cas": [
+          "1689-84-5"
+        ],
+        "ec": [
+          "216-882-7"
+        ]
+      },
+      {
+        "cas": [
+          "56634-95-8"
+        ],
+        "ec": [
+          "260-300-4"
+        ]
+      }
     ]
   },
   "scope": {
@@ -36,5 +54,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

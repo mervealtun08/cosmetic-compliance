@@ -5,7 +5,7 @@
   "entry": "144",
   "rule_type": "permitted_with_conditions",
   "substance": {
-    "name": "Çinko oksit (2)",
+    "name": "Çinko oksit",
     "inci": null,
     "cas": [
       "1314-13-2"
@@ -19,10 +19,24 @@
   "scope": {
     "product_types": [
       "all"
+    ],
+    "excluded_product_types": [
+      "inhalation_exposure_products"
     ]
   },
   "raw_columns": {
     "other": "Nihai kullanıcının akciğerlerinin solunum yoluyla maruziyetine yol açabilecek uygulamalarda kullanılmamalıdır."
+  },
+  "requirements": [
+    {
+      "type": "no_inhalation_exposure",
+      "source_text": "Nihai kullanıcının akciğerlerinin solunum yoluyla maruziyetine yol açabilecek uygulamalarda kullanılmamalıdır"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -39,6 +53,19 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: diger kosul var (i).",
-  "eu_counterpart": "EU-IV-144"
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2).",
+  "eu_counterpart": "EU-IV-144",
+  "footnotes": [
+    {
+      "no": "2",
+      "text": "UV-filtre olarak kullanım için Ek VI, 30 ve 30a numaralı satırlara bakınız.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "VI-30",
+        "VI-30a"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

@@ -26,6 +26,9 @@
       "all"
     ]
   },
+  "raw_columns": {
+    "max_concentration": "0,1 %"
+  },
   "limits": [
     {
       "applies_to": "all",
@@ -34,11 +37,13 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "0,1 %"
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2013-07-11",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -46,11 +51,11 @@
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex V, reference number 47",
-    "introduced_by": "Commission Regulation (EU) No 866/2014 (M6)",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
     "verbatim": "47 | Benzenecarboximidamide, 4,4'-(1,6-hexanediylbis (oxy))bis- and its salts (including isethionate and p-hydroxybenzoate) | Hexamidine, Hexamidine diisethionate, Hexamidine paraben | 3811-75-4, 659-40-5, 93841-83-9 | 211-533-5, 299-055-3 |  | 0,1 % |  | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2)."
 }

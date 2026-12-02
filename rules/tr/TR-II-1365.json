@@ -5,7 +5,7 @@
   "entry": "1365",
   "rule_type": "prohibition",
   "substance": {
-    "name": "6-Kloro-2-(6-kloro-4-metil-3-oksobenzo[b]tien- 2(3H)-iliden)-4- metilbenzo[b]tiyofen-3(2H)-on (VAT Red 1; CI 73360) saç boyalarında kullanıldığında",
+    "name": "6-Kloro-2-(6-kloro-4-metil-3-oksobenzo[b]tien- 2(3H)-iliden)-4-metilbenzo[b]tiyofen-3(2H)-on (VAT Red 1; CI 73360) saç boyalarında kullanıldığında",
     "inci": null,
     "cas": [
       "2379-74-0"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1365"
 }

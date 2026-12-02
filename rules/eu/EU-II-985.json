@@ -5,7 +5,7 @@
   "entry": "985",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Hydrocarbons, C , arom. rich 26-55",
+    "name": "Hydrocarbons, C26-55, arom. rich",
     "inci": null,
     "cas": [
       "97722-04-8"
@@ -29,10 +29,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 985 (PDF s. 86)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "985 | Hydrocarbons, C , arom. rich 26-55 | 97722-04-8 | 307-753-7"
+    "verbatim": "985 | Hydrocarbons, C26-55, arom. rich | 97722-04-8 | 307-753-7"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

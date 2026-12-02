@@ -7,7 +7,7 @@
   "substance": {
     "name": "Antosiyaninler (Siyanidin, Peonidin Malvidin Delfinidin Petunidin Pelargonidin)",
     "inci": [
-      "Antho cyanins"
+      "Anthocyanins"
     ],
     "cas": [
       "528-58-5",
@@ -33,6 +33,17 @@
   "raw_columns": {
     "other": "E 163(*)"
   },
+  "requirements": [
+    {
+      "type": "purity_criteria_reference",
+      "source_text": "E 163(*)"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,
@@ -48,6 +59,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: CI numarasi yok (c sutununda ad var); diger kosul var (i).",
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). ELLE KONTROL: CI numarasi yok (c sutununda ad var).",
   "eu_counterpart": "EU-IV-149"
 }

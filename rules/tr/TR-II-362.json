@@ -5,7 +5,7 @@
   "entry": "362",
   "rule_type": "prohibition",
   "substance": {
-    "name": "3'-Etil-5',6',7',8'-tetrahidro-5',5',8',8'-tetrametil-2'- asetonafton veya 7- asetil-6-etil-1,1,4,4-tetrametil- 1,2,3,4-tetrahidronaftalen (AETT; Versalid)",
+    "name": "3'-Etil-5',6',7',8'-tetrahidro-5',5',8',8'-tetrametil-2'-asetonafton veya 7-asetil-6-etil-1,1,4,4-tetrametil- 1,2,3,4-tetrahidronaftalen (AETT; Versalid)",
     "inci": null,
     "cas": [
       "88-29-9"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-362"
 }

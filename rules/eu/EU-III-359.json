@@ -1,0 +1,99 @@
+{
+  "rule_id": "EU-III-359",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "359",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Laurus nobilis oil",
+    "inci": [
+      "Laurus Nobilis Leaf Oil"
+    ],
+    "cas": [
+      "8002-41-3",
+      "8007-48-5",
+      "84603-73-6"
+    ],
+    "ec": [
+      "283-272-5"
+    ],
+    "components": [
+      {
+        "cas": [
+          "8002-41-3"
+        ],
+        "ec": []
+      },
+      {
+        "cas": [
+          "8007-48-5"
+        ],
+        "ec": []
+      },
+      {
+        "cas": [
+          "84603-73-6"
+        ],
+        "ec": [
+          "283-272-5"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+  },
+  "requirements": [
+    {
+      "type": "ingredient_list_declaration",
+      "leave_on_above_percent": 0.001,
+      "rinse_off_above_percent": 0.01,
+      "source_text": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2023-08-16",
+    "placing_prohibited_from": "2026-08-01",
+    "availability_prohibited_from": "2028-08-01"
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 359",
+    "introduced_by": "Commission Regulation (EU) 2023/1545 (M49)",
+    "verbatim": "359 | Laurus nobilis oil ( 40 ) ( 42 ) | Laurus Nobilis Leaf Oil | 8002-41-3/ 8007-48-5/ 84603-73-6 | -/ -/ 283-272-5 |  |  | The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M49; dipnot (40) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "40",
+      "text": "Cosmetic products containing that substance that do not comply with the restriction(s) may be placed on the Union market until 31 July 2026 and made available on the Union market until 31 July 2028.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    },
+    {
+      "no": "42",
+      "text": "For use of ‘ Oil from the seeds of Laurus nobilis L. ’, see Annex II, No 359.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "II-359"
+      ],
+      "effect": "informative"
+    }
+  ]
+}

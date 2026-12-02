@@ -1,0 +1,12 @@
+{
+  "description": "Kaynak metindeki kelime içi bölünmeler (Word/PDF satır sonu). enrich_conditions.py bunları YALNIZ yapılandırılmış alanlarda (substance.name, requirements[].text) düzeltir; source.verbatim, raw_columns ve source_text kaynak kaydı olarak aynen kalır. Her düzeltmenin kanıtı (karşı dildeki metin) yazılıdır.",
+  "fixes": [
+    {
+      "jurisdiction": "TR",
+      "wrong": "Tetrak loroazoksibenzen",
+      "right": "Tetrakloroazoksibenzen",
+      "where": "TR-V-23 h sütunu",
+      "evidence": "EU-V-23: \"3,3',4,4'-Tetrachloroazoxybenzene < 1 ppm\"; aynı hücredeki diğer safsızlık \"Tetrakloroazobenzen\" bitişik yazılmış."
+    }
+  ]
+}

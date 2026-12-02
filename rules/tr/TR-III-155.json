@@ -1,0 +1,57 @@
+{
+  "rule_id": "TR-III-155",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "155",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "4-tert.-Butildihidro sinnamaldehit; 3-(4-tert- Butilfenil)propionald ehit",
+    "inci": [
+      "4-tert. -Butyldihydrocinnamaldehyde"
+    ],
+    "cas": [
+      "18127-01-0"
+    ],
+    "ec": [
+      "242-016-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "max_concentration": "%0,6"
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.6,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 155",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "155 | 4-tert.-Butildihidro sinnamaldehit; 3- (4- tert- Butilfenil)propionald ehit | 4-tert.- Butyldihydro cinnamaldehyde | 18127- 01-0 | 242-016- 2 |  | %0,6 |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-155"
+}

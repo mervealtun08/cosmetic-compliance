@@ -5,7 +5,7 @@
   "entry": "1349",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Kalsiyum 3-hidroksi-4-[(1-sülfonato-2-naftil)azo]-2- naftoat (Pigment Red 63:1; CI 15880) saç boyalarında kullanıldığında",
+    "name": "Kalsiyum 3-hidroksi-4-[(1-sülfonato-2-naftil)azo]-2-naftoat (Pigment Red 63:1; CI 15880) saç boyalarında kullanıldığında",
     "inci": null,
     "cas": [
       "6417-83-0"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1349"
 }

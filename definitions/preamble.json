@@ -1,0 +1,227 @@
+{
+  "description": "Ek II-VI on aciklamalari: urun sinifi tanimlari ve tum girislere uygulanan genel kurallar. scripts/build_preamble.py tarafindan kaynaktan birebir uretilir.",
+  "sources": {
+    "EU": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html (Preamble to Annexes II to VI; Annex IV, V preamble)",
+    "TR": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx (Ekler İçin Açıklamalar; Ek IV Giriş; Ek V açıklamaları)"
+  },
+  "definitions": [
+    {
+      "key": "rinse_off",
+      "product_type": "rinse_off_products",
+      "EU": {
+        "term": "Rinse-off product",
+        "text": "‘Rinse-off product’ means a cosmetic product which is intended to be removed after application on the skin, the hair or the mucous membranes"
+      },
+      "TR": {
+        "term": "Durulanan ürün",
+        "text": "Durulanan ürün: Cilt, saç veya mukoz membranlara uygulandıktan sonra uzaklaştırılması amaçlanan kozmetik ürünü ifade eder."
+      }
+    },
+    {
+      "key": "leave_on",
+      "product_type": "leave_on_products",
+      "EU": {
+        "term": "Leave-on product",
+        "text": "‘Leave-on product’ means a cosmetic product which is intended to stay in prolonged contact with the skin, the hair or the mucous membranes"
+      },
+      "TR": {
+        "term": "Durulanmayan ürün",
+        "text": "Durulanmayan ürün: Cilt, saç veya mukoz membranlarla uzun süreli temas sonrası kalıcı olması amaçlanan kozmetik ürünü ifade eder."
+      }
+    },
+    {
+      "key": "hair",
+      "product_type": "hair_products",
+      "EU": {
+        "term": "Hair product",
+        "text": "‘Hair product’ means a cosmetic product which is intended to be applied on the hair of head or face, except eye lashes"
+      },
+      "TR": {
+        "term": "Saç ürünü",
+        "text": "Saç ürünü: Kirpikler hariç olmak üzere, yüz ve baştaki saça/kıla uygulanması amaçlanan kozmetik ürünü ifade eder."
+      }
+    },
+    {
+      "key": "skin",
+      "product_type": null,
+      "EU": {
+        "term": "Skin product",
+        "text": "‘Skin product’ means a cosmetic product which is intended to be applied on the skin"
+      },
+      "TR": {
+        "term": "Cilt bakım ürünü",
+        "text": "Cilt bakım ürünü: Cilde uygulanması amaçlanan kozmetik ürünü ifade eder."
+      }
+    },
+    {
+      "key": "lip",
+      "product_type": "lip_products",
+      "EU": {
+        "term": "Lip product",
+        "text": "‘Lip product’ means a cosmetic product which is intended to be applied on the lips"
+      },
+      "TR": {
+        "term": "Dudak ürünü",
+        "text": "Dudak ürünü: Dudağa uygulanması amaçlanan kozmetik ürünü ifade eder."
+      }
+    },
+    {
+      "key": "face",
+      "product_type": "face_products",
+      "EU": {
+        "term": "Face product",
+        "text": "‘Face product’ means a cosmetic product which is intended to be applied on the skin of the face"
+      },
+      "TR": {
+        "term": "Yüz ürünü",
+        "text": "Yüz ürünü: Yüzün cilt kısmına uygulanması amaçlanan kozmetik ürünü ifade eder."
+      }
+    },
+    {
+      "key": "nail",
+      "product_type": "nail_products",
+      "EU": {
+        "term": "Nail product",
+        "text": "‘Nail product’ means a cosmetic product which is intended to be applied on nails"
+      },
+      "TR": {
+        "term": "Tırnak ürünü",
+        "text": "Tırnak ürünü: Tırnaklara uygulanması amaçlanan kozmetik ürünü ifade eder."
+      }
+    },
+    {
+      "key": "oral",
+      "product_type": "oral_products",
+      "EU": {
+        "term": "Oral product",
+        "text": "‘Oral product’ means a cosmetic product which is intended to be applied on teeth or the mucous membranes of the oral cavity"
+      },
+      "TR": {
+        "term": "Ağız bakım ürünü",
+        "text": "Ağız bakım ürünü: Ağız boşluğundaki dişlere veya mukoz membranlara uygulanması amaçlanan kozmetik ürünü ifade eder."
+      }
+    },
+    {
+      "key": "mucous",
+      "product_type": "mucous_membrane_products",
+      "EU": {
+        "term": "Product applied on mucous membranes",
+        "text": "‘Product applied on mucous membranes’ means a cosmetic product which is intended to be applied on the mucous membranes — of the oral cavity, — on the rim of the eyes, — or of the external genital organs"
+      },
+      "TR": {
+        "term": "Mukoz membranlara uygulanan ürün",
+        "text": "Mukoz membranlara uygulanan ürün: Ağız boşluğu, göz çevresi veya dış genital organların mukoz membranlarına uygulanması amaçlanan kozmetik ürünü ifade eder."
+      }
+    },
+    {
+      "key": "eye",
+      "product_type": "eye_products",
+      "EU": {
+        "term": "Eye product",
+        "text": "‘Eye product’ means a cosmetic product which is intended to be applied in the vicinity of the eyes"
+      },
+      "TR": {
+        "term": "Göz ürünü",
+        "text": "Göz ürünü: Göz çevresine uygulanması amaçlanan kozmetik ürünü ifade eder."
+      }
+    },
+    {
+      "key": "professional_use",
+      "product_type": null,
+      "EU": {
+        "term": "Professional use",
+        "text": "‘Professional use’ means the application and use of cosmetic products by persons in the exercise of their professional activity"
+      },
+      "TR": {
+        "term": "Profesyonel kullanım",
+        "text": "Profesyonel kullanım: Kişilerin kozmetik ürünleri kendi profesyonel faaliyetlerinde kullanımını veya uygulamasını ifade eder. Madde tanımlanmasını kolaylaştırmak için aşağıdaki açıklamalar kullanılır: INN: Dünya Sağlık Örgütünce kabul edilen veya önerilen farmasötik ürünler için kullanılan “International Non-proprietary Names” kelimelerinin kısaltmasıdır."
+      }
+    }
+  ],
+  "general_rules": [
+    {
+      "key": "nano_not_covered",
+      "annexes": [
+        "III",
+        "IV",
+        "V",
+        "VI"
+      ],
+      "effect": "Ek III-VI girisleri, nano formu acikca belirtilmedikce maddenin nano formunu kapsamaz (substance.form = 'nano' olmayan giris nanomateryale izin vermez).",
+      "EU": "Substances listed in Annexes III to VI do not cover nanomaterials, except where specifically mentioned.",
+      "TR": "Spesifik olarak belirtildiği durumlar hariç olmak üzere, Ek III’den Ek VI’ya kadar olan eklerde listelenen maddeler nanomateryalleri kapsamaz."
+    },
+    {
+      "key": "colorant_salts_and_lakes",
+      "annexes": [
+        "IV"
+      ],
+      "effect": "Ek IV girisi renklendiricinin tuzlarini ve laklarini da kapsar.",
+      "EU": "Without prejudice to other provisions in this Regulation, a colorant shall include its salts and lakes and when a colorant is expressed as a specific salt, its other salts and lakes shall also be included.",
+      "TR": "Kozmetik Yönetmeliği hükümleri saklı kalmak koşuluyla, bir boyar madde tuzlarını ve lakelerini de içerir ve bir boyar madde belirli bir tuzu olarak ifade edildiğinde onun diğer tuzları ve lakelerini de içerir."
+    },
+    {
+      "key": "preservative_salts_esters",
+      "annexes": [
+        "V"
+      ],
+      "effect": "Ek V'te 'tuzlari' ve 'esterleri' ifadeleri bu kapali listelere gore yorumlanir.",
+      "salts": {
+        "cations": [
+          "sodium",
+          "potassium",
+          "calcium",
+          "magnesium",
+          "ammonium",
+          "ethanolamines"
+        ],
+        "anions": [
+          "chloride",
+          "bromide",
+          "sulphate",
+          "acetate"
+        ]
+      },
+      "esters": [
+        "methyl",
+        "ethyl",
+        "propyl",
+        "isopropyl",
+        "butyl",
+        "isobutyl",
+        "phenyl"
+      ],
+      "EU": "‘Salts’ is taken to mean: salts of the cations sodium, potassium, calcium, magnesium, ammonium and ethanolamines; salts of the anions chloride, bromide, sulphate, acetate. ‘Esters’ is taken to mean: esters of methyl, ethyl, propyl, isopropyl, butyl, isobutyl, phenyl.",
+      "TR": "\"Tuzlar\" şu anlama gelir: Sodyum, potasyum, kalsiyum, magnezyum, amonyum ve etanolamin katyonlarının tuzları; klorür, bromür, sülfat ve asetat anyonlarının tuzları. \"Esterler\" şu anlama gelir: Metil, etil, propil, izopropil, butil, izobutil, fenil esterleri."
+    },
+    {
+      "key": "formaldehyde_releaser_label",
+      "annexes": [
+        "V"
+      ],
+      "effect": "Ek V'teki formaldehit salan maddeleri iceren bitmis urunde salinan toplam formaldehit %0,001'i (10 ppm) asarsa etiket uyarisi zorunludur.",
+      "requirement": {
+        "type": "label_warning_if_released_formaldehyde_exceeds",
+        "above_percent": 0.001,
+        "warning_text": {
+          "EU": "releases formaldehyde",
+          "TR": "formaldehit içerir"
+        }
+      },
+      "dates": {
+        "EU": {
+          "placing_prohibited_from": "2024-08-01",
+          "availability_prohibited_from": "2026-08-01",
+          "basis": "'may be placed ... until 31 July 2024 and be made available ... until 31 July 2026' -> ertesi gun"
+        },
+        "TR": {
+          "placing_prohibited_from": "2024-07-31",
+          "availability_prohibited_from": "2026-07-31",
+          "basis": "'31 Temmuz 2024 tarihinden itibaren ... piyasaya arz edilemez'"
+        }
+      },
+      "EU": "All finished products containing substances which are listed in this Annex and which release formaldehyde shall be labelled with the warning ‘releases formaldehyde’ where the total concentration of formaldehyde released in the finished product exceeds 0,001 % (10 ppm), irrespective of whether the finished product contains one or more substances releasing formaldehyde. However, all finished products containing substances referred to in the first subparagraph which comply with Regulation (EC) No 1223/2009 as applicable on 30 July 2022 may be placed on the Union market until 31 July 2024 and be made available on the Union market until 31 July 2026.",
+      "TR": "Bu Ek'teki formaldehit salan maddeleri içeren tüm bitmiş ürünler, bitmiş üründeki salınan formaldehit konsantrasyonunun % 0,001'i (10 ppm) aştığı durumlarda, formaldehit salan bir veya daha fazla madde içermesine bakılmaksızın\"formaldehit içerir\" uyarısıyla etiketlenmelidir. Bununla birlikte birinci paragrafta atıfta bulunulan maddeleri içeren tüm bitmiş ürünler 31 Temmuz 2024 tarihinden itibaren piyasaya arz edilemez. 31 Temmuz 2026 tarihinden itibaren piyasada bulundurulamaz."
+    }
+  ]
+}

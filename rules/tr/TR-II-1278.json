@@ -16,7 +16,25 @@
       "235-398-7"
     ],
     "is_group": true,
-    "matching": "manual_review"
+    "matching": "manual_review",
+    "components": [
+      {
+        "cas": [
+          "67905-56-0"
+        ],
+        "ec": [
+          "267-677-4"
+        ]
+      },
+      {
+        "cas": [
+          "12217-43-5"
+        ],
+        "ec": [
+          "235-398-7"
+        ]
+      }
+    ]
   },
   "scope": {
     "product_types": [
@@ -38,6 +56,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1278"
 }

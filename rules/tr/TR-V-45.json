@@ -5,7 +5,7 @@
   "entry": "45",
   "rule_type": "restriction",
   "substance": {
-    "name": "4,4-Dimetil-1,3- oksazolidin",
+    "name": "4,4-Dimetil-1,3-oksazolidin",
     "inci": [
       "Dimethyl Oxazolidine"
     ],
@@ -21,17 +21,31 @@
       "all"
     ]
   },
+  "raw_columns": {
+    "max_concentration": "% 0,1",
+    "other": "pH > 6"
+  },
   "limits": [
     {
       "applies_to": "all",
       "max_percent": 0.1,
       "basis": "as_is",
-      "concentration_in": "ready_for_use_preparation"
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "% 0,1"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "% 0,1",
-    "other": "pH > 6"
+  "requirements": [
+    {
+      "type": "ph_min",
+      "value": 6.0,
+      "inclusive": false,
+      "source_text": "pH > 6"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -48,6 +62,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: diger kosul var (h).",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
   "eu_counterpart": "EU-V-45"
 }

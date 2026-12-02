@@ -1,0 +1,56 @@
+{
+  "rule_id": "TR-III-307",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "307",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Hidrolize buğday proteini",
+    "inci": [
+      "Hydrolyzed Wheat Protein"
+    ],
+    "cas": [
+      "94350-06-8",
+      "222400-28-4",
+      "70084-87-6",
+      "100209-50-5"
+    ],
+    "ec": [
+      "305-225-0",
+      "309-358-5"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Hidrolizatların içindeki peptitlerin maksimum moleküler kütle ağırlık ortalaması: 3,5 kDa"
+  },
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: Hidrolizatların içindeki peptitlerin maksimum moleküler kütle ağırlık ortalaması: 3,5 kDa"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 307",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "307 | Hidrolize buğday proteini | Hydrolyzed Wheat Protein | 94350- 06-8 / 222400- 28-4 / 70084- 87-6 / 100209- 50-5 | 305-225- 0 309-358- 5 |  |  | Hidrolizatların içindeki peptitlerin maksimum moleküler kütle ağırlık ortalaması: 3,5 kDa | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
+  "eu_counterpart": "EU-III-307"
+}

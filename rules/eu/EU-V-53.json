@@ -18,12 +18,41 @@
   },
   "scope": {
     "product_types": [
-      "all"
+      "rinse_off_products",
+      "leave_on_products"
     ]
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Rinse-off products (b) Leave-on products other than oral products",
     "max_concentration": "0,1 %"
+  },
+  "limits": [
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Rinse-off products",
+      "source_text": "0,1 %"
+    },
+    {
+      "applies_to": "leave_on_products",
+      "except_product_types": [
+        "oral_products"
+      ],
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Leave-on products other than oral products",
+      "source_text": "0,1 %"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2013-07-11",
@@ -40,5 +69,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2)."
 }

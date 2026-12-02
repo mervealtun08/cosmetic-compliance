@@ -5,7 +5,7 @@
   "entry": "32",
   "rule_type": "restriction",
   "substance": {
-    "name": "1-(4-Klorofenoksi)-1-(imidazol-1il)-3,3-dimetilbutan-2-on ( 20)",
+    "name": "1-(4-Klorofenoksi)-1-(imidazol-1il)-3,3-dimetilbutan-2-on",
     "inci": [
       "Climbazole"
     ],
@@ -18,12 +18,58 @@
   },
   "scope": {
     "product_types": [
-      "all"
+      "rinse_off_products",
+      "face_products",
+      "foot_products",
+      "hair_products"
     ]
   },
   "raw_columns": {
     "product_type_body_parts": "(a)Saç losyonları (b)Yüz kremleri (c)Ayak bakım ürünleri (d)Durulanan şampuanlar",
     "max_concentration": "(a) % 0,2 (b) % 0,2 (c) % 0,2 (d) % 0,5"
+  },
+  "limits": [
+    {
+      "applies_to": "hair_products",
+      "max_percent": 0.2,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Saç losyonları",
+      "source_text": "% 0,2"
+    },
+    {
+      "applies_to": "face_products",
+      "max_percent": 0.2,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Yüz kremleri",
+      "source_text": "% 0,2"
+    },
+    {
+      "applies_to": "foot_products",
+      "max_percent": 0.2,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "Ayak bakım ürünleri",
+      "source_text": "% 0,2"
+    },
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "d",
+      "product_text": "Durulanan şampuanlar",
+      "source_text": "% 0,5"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -35,11 +81,23 @@
     "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
     "location": "Ek V, referans numarası 32",
     "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
-    "verbatim": "32 | 1-(4-Klorofenoksi)-1-(imidazol-1il)-3,3-dimetilbutan-2-on ( 20) | Climbazole | 38083-17-9 | 253-775-4 | (a)Saç losyonları (b)Yüz kremleri (c)Ayak bakım ürünleri (d)Durulanan şampuanlar | (a) % 0,2 (b) % 0,2 (c) % 0,2 (d) % 0,5 |  | "
+    "verbatim": "32 | 1-(4-Klorofenoksi)-1-(imidazol- 1il)-3,3-dimetilbutan-2-on ( 20) | Climbazole | 38083-17-9 | 253-775-4 | (a)Saç losyonları (b)Yüz kremleri (c)Ayak bakım ürünleri (d)Durulanan şampuanlar | (a) % 0,2 (b) % 0,2 (c) % 0,2 (d) % 0,5 |  | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f).",
-  "eu_counterpart": "EU-V-32"
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
+  "eu_counterpart": "EU-V-32",
+  "footnotes": [
+    {
+      "no": "20",
+      "text": "Koruyucu dışındaki kullanım için Ek III, No. 310'a bakınız.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-310"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

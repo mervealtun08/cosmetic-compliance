@@ -5,7 +5,7 @@
   "entry": "1357",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Benzenmetanaminyum, N-etil-N-(4-((4-(etil((3- sülfofenil)metil)amino)fenil)(4-hidroksi-2-sülfofenil)metilen)-2,5- siklohekzadien-1-iliden)-3-sülfo-, hidroksit, iç tuzu, disodyum tuzu (Fast Green FCF; CI 42053) saç boyalarında kullanıldığında",
+    "name": "Benzenmetanaminyum, N-etil-N-(4-((4-(etil((3-sülfofenil)metil)amino)fenil)(4-hidroksi-2-sülfofenil)metilen)-2,5-siklohekzadien-1-iliden)-3-sülfo-, hidroksit, iç tuzu, disodyum tuzu (Fast Green FCF; CI 42053) saç boyalarında kullanıldığında",
     "inci": null,
     "cas": [
       "2353-45-9"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1357"
 }

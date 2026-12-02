@@ -16,12 +16,31 @@
     ],
     "ec": [
       "223-772-2"
+    ],
+    "components": [
+      {
+        "cas": [
+          "4065-45-6"
+        ],
+        "ec": [
+          "223-772-2"
+        ]
+      },
+      {
+        "cas": [
+          "6628-37-1"
+        ],
+        "ec": []
+      }
     ]
   },
   "scope": {
     "product_types": [
       "all"
     ]
+  },
+  "raw_columns": {
+    "max_concentration": "5 % (as acid)"
   },
   "limits": [
     {
@@ -31,8 +50,10 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "5 % (as acid)"
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2013-07-11",
@@ -49,5 +70,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2)."
 }

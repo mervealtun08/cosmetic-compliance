@@ -1,0 +1,101 @@
+{
+  "rule_id": "EU-III-347",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "347",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Cananga odorata flower oil and extract; Ylang Ylang flower oil and extract",
+    "inci": [
+      "Cananga Odorata Flower Extract",
+      "Cananga Odorata Flower Oil"
+    ],
+    "cas": [
+      "83863-30-3",
+      "8006-81-3",
+      "68606-83-7",
+      "93686-30-7"
+    ],
+    "ec": [
+      "281-092-1",
+      "297-681-1"
+    ],
+    "components": [
+      {
+        "cas": [
+          "83863-30-3"
+        ],
+        "ec": [
+          "281-092-1"
+        ]
+      },
+      {
+        "cas": [
+          "8006-81-3"
+        ],
+        "ec": []
+      },
+      {
+        "cas": [
+          "68606-83-7"
+        ],
+        "ec": []
+      },
+      {
+        "cas": [
+          "93686-30-7"
+        ],
+        "ec": [
+          "297-681-1"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "The presence of the substance or substances shall be indicated as ‘Cananga Odorata Oil/Extract’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration exceeds of the substance or substances: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+  },
+  "requirements": [
+    {
+      "type": "ingredient_list_declaration",
+      "declared_as": "Cananga Odorata Oil/Extract",
+      "leave_on_above_percent": 0.001,
+      "rinse_off_above_percent": 0.01,
+      "source_text": "The presence of the substance or substances shall be indicated as ‘Cananga Odorata Oil/Extract’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration exceeds of the substance or substances: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2023-08-16",
+    "placing_prohibited_from": "2026-08-01",
+    "availability_prohibited_from": "2028-08-01"
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 347",
+    "introduced_by": "Commission Regulation (EU) 2023/1545 (M49)",
+    "verbatim": "347 | Cananga odorata flower oil and extract; Ylang Ylang flower oil and extract ( 40 ) | Cananga Odorata Flower Extract; Cananga Odorata Flower Oil | 83863-30-3/ 8006-81-3/ 68606-83-7/ 93686-30-7 | 281-092-1/ -/ -/ 297-681-1 |  |  | The presence of the substance or substances shall be indicated as ‘Cananga Odorata Oil/Extract’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration exceeds of the substance or substances: — 0,001 % in leave-on products — 0,01 % in rinse-off products. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M49; dipnot (40) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "40",
+      "text": "Cosmetic products containing that substance that do not comply with the restriction(s) may be placed on the Union market until 31 July 2026 and made available on the Union market until 31 July 2028.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
+}

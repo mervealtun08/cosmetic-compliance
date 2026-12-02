@@ -1,0 +1,102 @@
+{
+  "rule_id": "TR-III-347",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "347",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Cananga odorata çiçek yağı ve ekstrakt; Ylang Ylang çiçek yağı and ektrakt",
+    "inci": [
+      "Cananga Odorata Flower Extract",
+      "Cananga Odorata Flower Oil"
+    ],
+    "cas": [
+      "83863-30-3",
+      "8006-81-3",
+      "68606-83-7",
+      "93686-30-7"
+    ],
+    "ec": [
+      "281-092-1",
+      "297-681-1"
+    ],
+    "components": [
+      {
+        "cas": [
+          "83863-30-3"
+        ],
+        "ec": [
+          "281-092-1"
+        ]
+      },
+      {
+        "cas": [
+          "8006-81-3"
+        ],
+        "ec": []
+      },
+      {
+        "cas": [
+          "68606-83-7"
+        ],
+        "ec": []
+      },
+      {
+        "cas": [
+          "93686-30-7"
+        ],
+        "ec": [
+          "297-681-1"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Cananga Odorata Oil/Extract’ olarak belirtilmiş olmalıdır."
+  },
+  "requirements": [
+    {
+      "type": "ingredient_list_declaration",
+      "declared_as": "Cananga Odorata Oil/Extract",
+      "leave_on_above_percent": 0.001,
+      "rinse_off_above_percent": 0.01,
+      "source_text": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Cananga Odorata Oil/Extract’ olarak belirtilmiş olmalıdır."
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2024-03-05",
+    "placing_prohibited_from": "2026-07-31",
+    "availability_prohibited_from": "2028-07-31"
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 347",
+    "introduced_by": "RG 05.03.2024/32480 (Ek satır)",
+    "verbatim": "347 (Ek satır:RG-5/3/2024-32480) | Cananga odorata çiçek yağı ve ekstrakt; Ylang Ylang çiçek yağı and ektrakt (40) | Cananga Odorata Flower Extract; Cananga Odorata Flower Oil | 83863-30-3/ 8006-81-3/ 68606-83-7/ 93686-30-7 | 281-092-1/ -/ -/ 297-681-1 |  |  | Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Cananga Odorata Oil/Extract’ olarak belirtilmiş olmalıdır. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-347",
+  "footnotes": [
+    {
+      "no": "40",
+      "text": "31 Temmuz 2026 tarihinden itibaren, bu maddeyi içeren ve belirtilen koşullara uygun olmayan ürünler piyasaya arz edilemez. 31 Temmuz 2028 tarihinden itibaren bu maddeyi içeren ve belirtilen koşullara uygun olmayan maddeler piyasada bulundurulamaz.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
+}

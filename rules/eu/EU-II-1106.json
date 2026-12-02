@@ -5,7 +5,7 @@
   "entry": "1106",
   "rule_type": "prohibition",
   "substance": {
-    "name": "(4-Hydrazinophenyl)- N-methylmethanesulfonamide hydrochloride",
+    "name": "(4-Hydrazinophenyl)-N-methylmethanesulfonamide hydrochloride",
     "inci": null,
     "cas": [
       "81880-96-8"
@@ -29,10 +29,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1106 (PDF s. 90)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "1106 | (4-Hydrazinophenyl)- N-methylmethanesulfonamide hydrochloride | 81880-96-8 | 406-090-1"
+    "verbatim": "1106 | (4-Hydrazinophenyl)-N-methylmethanesulfonamide hydrochloride | 81880-96-8 | 406-090-1"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

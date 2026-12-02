@@ -1,0 +1,57 @@
+{
+  "rule_id": "TR-III-312",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "312",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2-Furaldehit",
+    "inci": [
+      "Furfural"
+    ],
+    "cas": [
+      "98-01-1"
+    ],
+    "ec": [
+      "202-627-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "max_concentration": "% 0,001"
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.001,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 312",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "312 | 2-Furaldehit | Furfural | 98-01-1 | 202-627- 7 |  | % 0,001 |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-312"
+}

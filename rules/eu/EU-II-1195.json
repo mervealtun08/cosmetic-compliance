@@ -14,6 +14,26 @@
     "ec": [
       "202-765-8",
       "256-960-8"
+    ],
+    "components": [
+      {
+        "name": "5-Nitro- o -toluidine",
+        "cas": [
+          "99-55-8"
+        ],
+        "ec": [
+          "202-765-8"
+        ]
+      },
+      {
+        "name": "5-Nitro- o -toluidine hydrochloride",
+        "cas": [
+          "51085-52-0"
+        ],
+        "ec": [
+          "256-960-8"
+        ]
+      }
     ]
   },
   "scope": {
@@ -36,5 +56,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

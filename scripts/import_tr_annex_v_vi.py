@@ -3,33 +3,38 @@ TR Kozmetik Urunler Yonetmeligi Ek V (koruyucular) ve Ek VI (UV filtreleri) tabl
 Word dosyasindan okuyup her referans numarasi icin rules/tr/TR-V-<no>.json ve
 rules/tr/TR-VI-<no>.json kural dosyasi uretir.
 
-Neyi otomatik yapar, neyi yapmaz:
-- Madde kimligi (ad, INCI, CAS, EC) ve kaynak sutunlari (f, g, h, i) aynen aktarilir.
-- Sinir degeri yalnizca BASIT durumda sayiya cevrilir: urun tipi sutunu (f) bos ve
-  konsantrasyon sutununda (g) tek bir yuzde var. Digerlerinde limits yazilmaz,
-  kaynak metin raw_columns alaninda kalir ve satir elle kontrol listesine duser.
-- Urun tipi kosullari, "Diger" ve etiket uyarisi sutunlari (f, h, i) yapilandirilmaz;
-  bu is bir sonraki adimda (elle / LLM destekli) yapilacak.
-- Elle yazilmis kural dosyalarina DOKUNMAZ, yalnizca karsilastirir.
+Duzeltmeler (v0.2):
+- TR-V-54 INCI bolunmesi duzeltildi: Word hucreleri ONCE birlestirilip SONRA virgulle ayrilir.
+- Madde adindaki dipnot numaralari (orn. "( 10)") temizlenir.
+- "% 0,1 (Benzalkonyum klorür olarak)" gibi esdeger bazli limitler desteklenir.
+- f ve h sutunlari ortak parse_scope(f, h) ile ayristirilir; f doluyken ASLA ["all"] atanmaz.
+- h (other) sutunu doluysa kor `limits` uretilmez.
 
 Calistirma (proje klasorundeyken):  py scripts/import_tr_annex_v_vi.py
 """
 import json
 import re
+from docx_text import cell_text, paragraph_text
 import sys
 from pathlib import Path
+
+from rule_protection import is_protected
 
 try:
     import docx
 except ImportError:
     sys.exit("HATA: python-docx paketi kurulu degil:  py -m pip install python-docx")
 
+try:
+    from scope_parser import parse_scope
+except ImportError:
+    from scripts.scope_parser import parse_scope
+
 SOURCE = Path("sources/raw/tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx")
 OUT_DIR = Path("rules/tr")
 IDENTIFIER = "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480"
-VERSION = "import_tr_annex_v_vi.py v0.1"
+VERSION = "import_tr_annex_v_vi.py v0.2"
 
-# Word dosyasindaki tablo numaralari (0'dan baslayarak). Ek V: 224-236, Ek VI: 237-238.
 ANNEXES = {
     "V": {"tables": range(224, 237), "title": "EK V, İzin Verilen Koruyucuların Listesi"},
     "VI": {"tables": range(237, 239), "title": "EK VI, İzin Verilen UV Filtrelerin Listesi"},
@@ -39,9 +44,10 @@ CAS_RE = re.compile(r"\b\d{2,7}\s*-\s*\d{2}\s*-\s*\d\b")
 EC_RE = re.compile(r"\b\d{3}\s*-\s*\d{3}\s*-\s*\d\b")
 REF_RE = re.compile(r"^(\d+[a-z]?)\b\s*(.*)$")
 ANNOT_RE = re.compile(r"\((Ek satır|Değişik satır|Mülga satır|Mülga)\s*:\s*RG-(\d{1,2})/(\d{1,2})/(\d{4})-(\d+)\)")
-PERCENT_RE = re.compile(r"%\s*(\d+(?:,\d+)?)")
+PERCENT_RE = re.compile(r"%\s*(\d+(?:,\d+)?)|(\d+(?:,\d+)?)\s*%")
 FOOTNOTE_RE = re.compile(r"\(\s*\d{1,2}\s*\)")
 HEADER_FIRST = re.compile(r"^(Referans|Refera|a$)", re.I)
+SUBITEM_RE = re.compile(r"(?:^|\s)\([a-z]\)", re.I)
 
 
 def clean(text):
@@ -54,7 +60,7 @@ def row_cells(row):
         if c._tc is prev:
             continue
         prev = c._tc
-        out.append(clean(c.text))
+        out.append(clean(cell_text(c)))
     return out
 
 
@@ -98,19 +104,30 @@ def read_entries(document, tables):
     return [entries[r] for r in order]
 
 
-def simple_limit(f_text, g_text):
-    """Yalnizca basit durumda sinir degerini sayiya cevirir; olmazsa None."""
-    if f_text:
+def simple_limit(f_text, g_text, h_text, scope):
+    """Yalnizca h (other) bosken ve scope tek bir gecerli kategoriye cozulmusken limit uretir."""
+    if h_text or SUBITEM_RE.search(f_text) or SUBITEM_RE.search(g_text):
         return None
-    g_text = FOOTNOTE_RE.sub("", g_text).strip()
-    found = PERCENT_RE.findall(g_text)
+    ptypes = scope.get("product_types", [])
+    if len(ptypes) != 1 or ptypes[0] == "unmapped_scope":
+        return None
+    g_clean = FOOTNOTE_RE.sub("", g_text).strip()
+    found = PERCENT_RE.findall(g_clean)
     if len(found) != 1:
         return None
-    rest = PERCENT_RE.sub("", g_text).strip()
-    if rest in ("", "(asit)", "(asit olarak)"):
-        basis = "as_acid" if "asit" in rest else "as_is"
-        return {"applies_to": "all", "max_percent": float(found[0].replace(",", ".")),
+    rest = PERCENT_RE.sub("", g_clean).strip()
+    val = float((found[0][0] or found[0][1]).replace(",", "."))
+    applies_to = ptypes[0]
+
+    if rest.lower() in ("", "(asit)", "(asit olarak)", "(acid)", "(as acid)"):
+        basis = "as_acid" if ("asit" in rest.lower() or "acid" in rest.lower()) else "as_is"
+        return {"applies_to": applies_to, "max_percent": val,
                 "basis": basis, "concentration_in": "ready_for_use_preparation"}
+    m_equiv = re.fullmatch(r"\((.+?)\s+olarak\)", rest, re.I)
+    if m_equiv:
+        return {"applies_to": applies_to, "max_percent": val,
+                "basis": "as_equivalent", "equivalent_to": m_equiv.group(1).strip(),
+                "concentration_in": "ready_for_use_preparation"}
     return None
 
 
@@ -133,14 +150,20 @@ def build_rule(annex, e):
     if not b and not c and not d:
         return None, ["bos satir"]
 
-    inci_cells = [re.sub(r"-\s+", "-", x) for x in e["cols"][2]]
-    if len(inci_cells) > 1 or (len(cas) > 1 and "," in c):
-        inci = [x.strip() for cell in inci_cells for x in cell.split(",") if x.strip()]
+    # INCI hucrelerini ONCE birlestir, dipnotu ve tirelemeyi duzelt, SONRA virgul ile bol
+    inci_joined = FOOTNOTE_RE.sub("", " ".join(e["cols"][2]))
+    inci_joined = re.sub(r"-\s+", "-", inci_joined).strip()
+    if inci_joined:
+        if len(cas) > 1 and "," in inci_joined:
+            inci = [x.strip() for x in inci_joined.split(",") if x.strip()]
+        else:
+            inci = [inci_joined]
     else:
-        inci = inci_cells or None
+        inci = None
 
-    b = re.sub(r"(?<=\w)-\s+(?=[\d(])", "-", b)   # satir sonu tirelemesi: "Fenilbenzimidazol- 5" -> "...-5"
-    substance = {"name": b or c, "inci": inci, "cas": cas, "ec": ec}
+    b_clean = FOOTNOTE_RE.sub("", b)
+    b_clean = re.sub(r"(?<=\w)-\s+(?=[\d(])", "-", b_clean).strip()
+    substance = {"name": b_clean or inci_joined, "inci": inci, "cas": cas, "ec": ec}
     if "nano" in c.lower():
         substance["form"] = "nano"
     if not cas:
@@ -151,9 +174,12 @@ def build_rule(annex, e):
     if bad:
         flags.append(f"CAS kontrol hanesi hatali: {', '.join(bad)}")
 
-    limit = simple_limit(f, g)
+    scope, scope_flags = parse_scope(f, h)
+    flags.extend(scope_flags)
+
+    limit = simple_limit(f, g, h, scope)
     if limit is None:
-        flags.append("sinir degeri yapilandirilmadi (g/f sutunu karmasik)")
+        flags.append("sinir degeri yapilandirilmadi (g/f/h sutunu karmasik)")
     if f:
         flags.append("urun tipi kosulu var (f)")
     if h:
@@ -170,7 +196,7 @@ def build_rule(annex, e):
         "entry": e["ref"],
         "rule_type": "restriction",
         "substance": substance,
-        "scope": {"product_types": ["all"]},
+        "scope": scope,
     }
     if limit:
         rule["limits"] = [limit]
@@ -188,7 +214,7 @@ def build_rule(annex, e):
         "status": "draft",
         "verified_by": None,
         "verified_date": None,
-        "notes": f"Otomatik aktarım ({VERSION}). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı."
+        "notes": f"Otomatik aktarım ({VERSION})."
                  + (" ELLE KONTROL: " + "; ".join(flags) + "." if flags else ""),
     })
     return rule, flags
@@ -210,6 +236,7 @@ def compare(manual, auto):
 def main():
     if not SOURCE.exists():
         sys.exit(f"HATA: {SOURCE} bulunamadi. Betigi proje klasorunden calistirin.")
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
     document = docx.Document(str(SOURCE))
     for annex, cfg in ANNEXES.items():
         entries = read_entries(document, cfg["tables"])
@@ -222,7 +249,7 @@ def main():
             path = OUT_DIR / f"{rule['rule_id']}.json"
             if path.exists():
                 manual = json.loads(path.read_text(encoding="utf-8"))
-                if "Otomatik aktarım" not in manual.get("notes", ""):
+                if is_protected(manual):
                     kept += 1
                     comparisons.append((rule["rule_id"], compare(manual, rule)))
                     continue

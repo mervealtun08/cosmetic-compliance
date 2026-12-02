@@ -5,7 +5,7 @@
   "entry": "27",
   "rule_type": "permitted_with_conditions",
   "substance": {
-    "name": "Disodyum 3-hidroksi-4-[(4- metil-2-sülfonatofenil)azo]-2- naftoat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+    "name": "Disodyum 3-hidroksi-4-[(4-metil-2-sülfonatofenil)azo]-2-naftoat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
     "inci": null,
     "cas": [],
     "ec": [
@@ -22,6 +22,17 @@
   "raw_columns": {
     "other": "E 180(*)"
   },
+  "requirements": [
+    {
+      "type": "purity_criteria_reference",
+      "source_text": "E 180(*)"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,
@@ -37,6 +48,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: diger kosul var (i).",
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2).",
   "eu_counterpart": "EU-IV-27"
 }

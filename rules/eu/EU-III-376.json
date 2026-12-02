@@ -11,7 +11,10 @@
     "ec": ["234-328-2", "200-683-7", "204-844-2", "201-228-5"]
   },
   "scope": {
-    "product_types": ["all"]
+    "product_types": [
+      "body_lotion",
+      "other_leave_on_and_rinse_off"
+    ]
   },
   "limits": [
     { "applies_to": "body_lotion", "max_percent": 0.05, "basis": "retinol_equivalent", "concentration_in": "ready_for_use_preparation" },
@@ -24,7 +27,7 @@
     }
   ],
   "dates": {
-    "applies_from": null,
+    "applies_from": "2024-04-24",
     "placing_prohibited_from": "2025-11-01",
     "availability_prohibited_from": "2027-05-01"
   },

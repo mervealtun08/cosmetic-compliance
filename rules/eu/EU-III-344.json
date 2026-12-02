@@ -1,0 +1,105 @@
+{
+  "rule_id": "EU-III-344",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "344",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1-(1,2,3,4,5,6,7,8-octahydro-2,3,8,8-tetramethyl-2-naphthyl)ethan-1-one; 1-(1,2,3,4,5,6,7,8-octahydro-2,3,5,5-tetramethyl-2-naphthyl)ethan-1-one; 1-(1,2,3,5,6,7,8,8a-octahydro-2,3,8,8-tetramethyl-2-naphthyl)ethan-1-one; 1-(1,2,3,4,6,7,8,8a-octahydro-2,3,8,8-tetramethyl-2-naphthyl)ethan-1-one",
+    "inci": [
+      "Tetramethyl acetyloctahydronaphthalenes"
+    ],
+    "cas": [
+      "54464-57-2",
+      "54464-59-4",
+      "68155-66-8",
+      "68155-67-9"
+    ],
+    "ec": [
+      "259-174-3",
+      "259-175-9",
+      "268-978-3",
+      "268-979-9"
+    ],
+    "components": [
+      {
+        "cas": [
+          "54464-57-2"
+        ],
+        "ec": [
+          "259-174-3"
+        ]
+      },
+      {
+        "cas": [
+          "54464-59-4"
+        ],
+        "ec": [
+          "259-175-9"
+        ]
+      },
+      {
+        "cas": [
+          "68155-66-8"
+        ],
+        "ec": [
+          "268-978-3"
+        ]
+      },
+      {
+        "cas": [
+          "68155-67-9"
+        ],
+        "ec": [
+          "268-979-9"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+  },
+  "requirements": [
+    {
+      "type": "ingredient_list_declaration",
+      "leave_on_above_percent": 0.001,
+      "rinse_off_above_percent": 0.01,
+      "source_text": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2023-08-16",
+    "placing_prohibited_from": "2026-08-01",
+    "availability_prohibited_from": "2028-08-01"
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 344",
+    "introduced_by": "Commission Regulation (EU) 2023/1545 (M49)",
+    "verbatim": "344 | 1-(1,2,3,4,5,6,7,8-octahydro-2,3,8,8-tetramethyl-2-naphthyl)ethan-1-one; 1-(1,2,3,4,5,6,7,8-octahydro-2,3,5,5-tetramethyl-2-naphthyl)ethan-1-one; 1-(1,2,3,5,6,7,8,8a-octahydro-2,3,8,8-tetramethyl-2-naphthyl)ethan-1-one; 1-(1,2,3,4,6,7,8,8a-octahydro-2,3,8,8-tetramethyl-2-naphthyl)ethan-1-one ( 40 ) | Tetramethyl acetyloctahydronaphthalenes | 54464-57-2/ 54464-59-4/ 68155-66-8/ 68155-67-9/ | 259-174-3/ 259-175-9/ 268-978-3/ 268-979-9/ |  |  | The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M49; dipnot (40) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "40",
+      "text": "Cosmetic products containing that substance that do not comply with the restriction(s) may be placed on the Union market until 31 July 2026 and made available on the Union market until 31 July 2028.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
+}

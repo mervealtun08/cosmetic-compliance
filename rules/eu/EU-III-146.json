@@ -1,0 +1,56 @@
+{
+  "rule_id": "EU-III-146",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "146",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Allyl cyclohexyloxyacetate",
+    "inci": [
+      "Allyl cyclohexyloxyacetate"
+    ],
+    "cas": [
+      "68901-15-5"
+    ],
+    "ec": [
+      "272-657-3"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Level of free allyl alcohol in the ester shall be less than 0,1 %"
+  },
+  "requirements": [
+    {
+      "type": "max_free_allyl_alcohol_in_ester",
+      "value": 0.1,
+      "unit": "%",
+      "source_text": "Level of free allyl alcohol in the ester shall be less than 0,1 %"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 146",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "146 | Allyl cyclohexyloxyacetate | Allyl cyclohexyloxyacetate | 68901-15-5 | 272-657-3 |  |  | Level of free allyl alcohol in the ester shall be less than 0,1 % | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json)."
+}

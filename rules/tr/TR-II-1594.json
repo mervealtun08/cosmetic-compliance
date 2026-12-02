@@ -5,7 +5,7 @@
   "entry": "1594",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Spiroksamin (ISO); 8-tert-butil-1,4-dioksaspirol[4.5]dekan-2- ilmetil(etil)(propil)amin",
+    "name": "Spiroksamin (ISO); 8-tert-butil-1,4-dioksaspirol[4.5]dekan-2-ilmetil(etil)(propil)amin",
     "inci": null,
     "cas": [
       "118134-30-8"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1594"
 }

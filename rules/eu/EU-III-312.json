@@ -1,0 +1,56 @@
+{
+  "rule_id": "EU-III-312",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "312",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2-Furaldehyde",
+    "inci": [
+      "Furfural"
+    ],
+    "cas": [
+      "98-01-1"
+    ],
+    "ec": [
+      "202-627-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "max_concentration": "0,001 %"
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.001,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2019-06-12",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 312",
+    "introduced_by": "Commission Regulation (EU) 2019/831 (M32)",
+    "verbatim": "312 | 2-Furaldehyde | Furfural | 98-01-1 | 202-627-7 |  | 0,001 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M32 (sources/eu_amendment_dates.json)."
+}

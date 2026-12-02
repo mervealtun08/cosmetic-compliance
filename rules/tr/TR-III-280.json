@@ -1,0 +1,102 @@
+{
+  "rule_id": "TR-III-280",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "280",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2-Amino-4,6-dinitro fenol ve 2-amino-4,6-dinitrofenol, sodyumtuzu",
+    "inci": [
+      "Picramic Acid and Sodium Picramate"
+    ],
+    "cas": [
+      "96-91-3",
+      "831-52-7"
+    ],
+    "ec": [
+      "202-544-6",
+      "212-603-8"
+    ],
+    "components": [
+      {
+        "cas": [
+          "96-91-3"
+        ],
+        "ec": [
+          "202-544-6"
+        ]
+      },
+      {
+        "cas": [
+          "831-52-7"
+        ],
+        "ec": [
+          "212-603-8"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Okside edici saç boyalarında kullanılan saç boya maddeleri (b) Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri",
+    "max_concentration": "(b) % 0,6",
+    "other": "(a) Oksidatif koşullar altında karıştırıldıktan sonra saça uygulanan maksimum konsantrasyon % 0,6’yı aşmamalıdır.",
+    "label_warnings": "(a) Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “ Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”"
+  },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 0.6,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri",
+      "source_text": "% 0,6"
+    },
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 0.6,
+      "basis": "as_is",
+      "concentration_in": "after_mixing_oxidative",
+      "subpart": "a",
+      "product_text": "Okside edici saç boyalarında kullanılan saç boya maddeleri",
+      "source_text": "Oksidatif koşullar altında karıştırıldıktan sonra saça uygulanan maksimum konsantrasyon % 0,6’yı aşmamalıdır"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a"
+      ],
+      "text": "Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “ Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”",
+      "source_text": "Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “ Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 280",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "280 | 2-Amino-4,6-dinitro fenol ve 2-amino- 4,6-dinitrofenol, sodyumtuzu | Picramic Acid and Sodium Picramate | 96-91-3 831-52-7 | 202-544- 6 212- 603-8 | (a) Okside edici saç boyalarında kullanılan saç boya maddeleri (b) Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri | (b) % 0,6 | (a) Oksidatif koşullar altında karıştırıldıktan sonra saça uygulanan maksimum konsantrasyon % 0,6’yı aşmamalıdır. | (a) Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “ Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-280"
+}

@@ -1,0 +1,93 @@
+{
+  "rule_id": "EU-III-6",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "6",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Chlorates of alkali metals",
+    "inci": [
+      "Sodium chlorate",
+      "Potassium chlorate"
+    ],
+    "cas": [
+      "7775-09-9",
+      "3811-04-9"
+    ],
+    "ec": [
+      "231-887-4",
+      "223-289-7"
+    ],
+    "components": [
+      {
+        "name": "Chlorates of alkali metals",
+        "inci": "Sodium chlorate",
+        "cas": [
+          "7775-09-9"
+        ],
+        "ec": [
+          "231-887-4"
+        ]
+      },
+      {
+        "inci": "Potassium chlorate",
+        "cas": [
+          "3811-04-9"
+        ],
+        "ec": [
+          "223-289-7"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Toothpaste (b) Other products",
+    "max_concentration": "(a) 5 % (b) 3 %"
+  },
+  "limits": [
+    {
+      "applies_to": "oral_products",
+      "max_percent": 5.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Toothpaste",
+      "source_text": "5 %"
+    },
+    {
+      "applies_to": "other_products",
+      "max_percent": 3.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Other products",
+      "source_text": "3 %"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 6",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "6 | Chlorates of alkali metals | Sodium chlorate Potassium chlorate | 7775-09-9 3811-04-9 | 231-887-4 223-289-7 | (a) Toothpaste (b) Other products | (a) 5 % (b) 3 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta."
+}

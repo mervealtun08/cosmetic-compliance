@@ -5,7 +5,7 @@
   "entry": "1487",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Diamonyum 1-hidroksi-2-(4-(4-karboksifenilazo)- 2,5- dimetoksifenilazo)-7-amino-3-naftalensülfonat",
+    "name": "Diamonyum 1-hidroksi-2-(4-(4-karboksifenilazo)-2,5-dimetoksifenilazo)-7-amino-3-naftalensülfonat",
     "inci": null,
     "cas": [
       "150202-11-2"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1487"
 }

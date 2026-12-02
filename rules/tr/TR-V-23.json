@@ -5,7 +5,7 @@
   "entry": "23",
   "rule_type": "restriction",
   "substance": {
-    "name": "1-(4-Klorofenil)-3-(3,4- diklorofenil) üre (6)",
+    "name": "1-(4-Klorofenil)-3-(3,4-diklorofenil) üre",
     "inci": [
       "Triclocarban"
     ],
@@ -21,17 +21,41 @@
       "all"
     ]
   },
+  "raw_columns": {
+    "max_concentration": "% 0,2",
+    "other": "Saflık kriteri: 3,3',4,4'- Tetrakloroazobenzen <1 ppm 3,3',4,4'-Tetrak loroazoksibenzen <1 ppm"
+  },
   "limits": [
     {
       "applies_to": "all",
       "max_percent": 0.2,
       "basis": "as_is",
-      "concentration_in": "ready_for_use_preparation"
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "% 0,2"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "% 0,2",
-    "other": "Saflık kriteri: 3,3',4,4'- Tetrakloroazobenzen <1 ppm 3,3',4,4'-Tetrak loroazoksibenzen <1 ppm"
+  "requirements": [
+    {
+      "type": "max_impurity_content",
+      "text": "3,3',4,4'-Tetrakloroazobenzen",
+      "value": 1.0,
+      "unit": "ppm",
+      "inclusive": false,
+      "source_text": "3,3',4,4'- Tetrakloroazobenzen <1 ppm"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "3,3',4,4'-Tetrakloroazoksibenzen",
+      "value": 1.0,
+      "unit": "ppm",
+      "inclusive": false,
+      "source_text": "3,3',4,4'-Tetrak loroazoksibenzen <1 ppm"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -43,11 +67,23 @@
     "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
     "location": "Ek V, referans numarası 23",
     "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
-    "verbatim": "23 | 1-(4-Klorofenil)-3-(3,4- diklorofenil) üre (6) | Triclocarban | 101-20-2 | 202-924-1 |  | % 0,2 | Saflık kriteri: 3,3',4,4'- Tetrakloroazobenzen <1 ppm 3,3',4,4'-Tetrak loroazoksibenzen <1 ppm | "
+    "verbatim": "23 | 1-(4-Klorofenil)-3- (3,4- diklorofenil) üre (6) | Triclocarban | 101-20-2 | 202-924-1 |  | % 0,2 | Saflık kriteri: 3,3',4,4'- Tetrakloroazobenzen <1 ppm 3,3',4,4'-Tetrak loroazoksibenzen <1 ppm | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: diger kosul var (h).",
-  "eu_counterpart": "EU-V-23"
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
+  "eu_counterpart": "EU-V-23",
+  "footnotes": [
+    {
+      "no": "6",
+      "text": "Koruyucu dışındaki kullanım için Ek III, No. 100'e bakınız.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-100"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

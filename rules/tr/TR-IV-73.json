@@ -5,7 +5,7 @@
   "entry": "73",
   "rule_type": "permitted_with_conditions",
   "substance": {
-    "name": "Hidrojen 9-(2,4-disülfon atofenil)- 3,6-bis(etilamino)-2,7- dimetilksantilyum, monosodyum tuzu",
+    "name": "Hidrojen 9-(2,4-disülfon atofenil)-3,6-bis(etilamino)-2,7-dimetilksantilyum, monosodyum tuzu",
     "inci": null,
     "cas": [],
     "ec": [],
@@ -35,6 +35,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1).",
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2).",
   "eu_counterpart": "EU-IV-73"
 }

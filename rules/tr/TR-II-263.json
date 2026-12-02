@@ -16,7 +16,25 @@
       "224-523-0"
     ],
     "is_group": true,
-    "matching": "manual_review"
+    "matching": "manual_review",
+    "components": [
+      {
+        "cas": [
+          "2858-66-4"
+        ],
+        "ec": [
+          "220-673-6"
+        ]
+      },
+      {
+        "cas": [
+          "4396-01-4"
+        ],
+        "ec": [
+          "224-523-0"
+        ]
+      }
+    ]
   },
   "scope": {
     "product_types": [
@@ -38,6 +56,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-263"
 }

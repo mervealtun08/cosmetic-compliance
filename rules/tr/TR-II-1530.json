@@ -5,7 +5,7 @@
   "entry": "1530",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Potasyum 1-metil-3-morfolinokarbonil-4-[3-(1-metil-3- morfolinokarbonil-5-okso-2-pirazolin-4- iliden)-1-propenil]pirazol- 5-olat",
+    "name": "Potasyum 1-metil-3-morfolinokarbonil-4-[3-(1-metil-3-morfolinokarbonil-5-okso-2-pirazolin-4-iliden)-1-propenil]pirazol- 5-olat",
     "inci": null,
     "cas": [
       "183196-57-8"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1530"
 }

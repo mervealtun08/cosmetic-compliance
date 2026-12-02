@@ -1,0 +1,203 @@
+{
+  "rule_id": "EU-III-98",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "98",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Benzoic acid, 2-hydroxy-",
+    "inci": [
+      "Salicylic acid"
+    ],
+    "cas": [
+      "69-72-7"
+    ],
+    "ec": [
+      "200-712-3"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ],
+    "excluded_product_types": [
+      "children_under_3_products",
+      "inhalation_exposure_products",
+      "oral_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Rinse-off hair products (b) Other products except body lotion, eye shadow, mascara, eyeliner, lipstick, roll-on deodorant (c) Body lotion, eye shadow, mascara, eyeliner, lipstick, roll-on deodorant",
+    "max_concentration": "(a) 3,0 % (b) 2,0 % (c) 0,5 %",
+    "other": "(a) (b) (c) Not to be used in preparations for children under 3 years of age. Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation. Not to be used in oral products. For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product. These levels are inclusive of any use of salicylic acid.",
+    "label_warnings": "(a) (b) (c) Not to be used for children under 3 years of age ( 10 )"
+  },
+  "limits": [
+    {
+      "applies_to": "intersection",
+      "applies_to_all_of": [
+        "rinse_off_products",
+        "hair_products"
+      ],
+      "max_percent": 3.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Rinse-off hair products",
+      "source_text": "3,0 %"
+    },
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 2.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Other products except body lotion, eye shadow, mascara, eyeliner, lipstick, roll-on deodorant",
+      "source_text": "2,0 %"
+    },
+    {
+      "applies_to": "body_lotion",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "Body lotion, eye shadow, mascara, eyeliner, lipstick, roll-on deodorant",
+      "source_text": "0,5 %"
+    },
+    {
+      "applies_to": "lip_products",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "Body lotion, eye shadow, mascara, eyeliner, lipstick, roll-on deodorant",
+      "source_text": "0,5 %"
+    },
+    {
+      "applies_to": "eye_products",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "Body lotion, eye shadow, mascara, eyeliner, lipstick, roll-on deodorant",
+      "source_text": "0,5 %"
+    },
+    {
+      "applies_to": "deodorants_antiperspirants",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "Body lotion, eye shadow, mascara, eyeliner, lipstick, roll-on deodorant",
+      "source_text": "0,5 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "no_inhalation_exposure",
+      "subparts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "source_text": "Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation"
+    },
+    {
+      "type": "not_for_children_under_age",
+      "value": 3.0,
+      "unit": "years",
+      "subparts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "source_text": "Not to be used in preparations for children under 3 years of age"
+    },
+    {
+      "type": "purpose_not_preservative",
+      "subparts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "source_text": "For purposes other than inhibiting the development of micro-organisms in the product"
+    },
+    {
+      "type": "purpose_apparent_from_presentation",
+      "subparts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "source_text": "This purpose has to be apparent from the presentation of the product"
+    },
+    {
+      "type": "excluded_product_types",
+      "product_types": [
+        "oral_products"
+      ],
+      "subparts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "source_text": "Not to be used in oral products"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a",
+        "b",
+        "c"
+      ],
+      "text": "Not to be used for children under 3 years of age",
+      "source_text": "Not to be used for children under 3 years of age ( 10 )",
+      "children_under_age": 3.0,
+      "children_relation": "may_be_used_by"
+    }
+  ],
+  "structuring": {
+    "limits": "partial",
+    "other_conditions": "partial",
+    "label_warnings": "complete",
+    "unparsed": [
+      "h: (a,b,c) These levels are inclusive of any use of salicylic acid",
+      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
+    ]
+  },
+  "dates": {
+    "applies_from": "2021-06-17",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 98",
+    "introduced_by": "Commission Regulation (EU) 2021/850 (M40)",
+    "verbatim": "98 | Benzoic acid, 2-hydroxy- ( 9 ) | Salicylic acid | 69-72-7 | 200-712-3 | (a) Rinse-off hair products (b) Other products except body lotion, eye shadow, mascara, eyeliner, lipstick, roll-on deodorant (c) Body lotion, eye shadow, mascara, eyeliner, lipstick, roll-on deodorant | (a) 3,0 % (b) 2,0 % (c) 0,5 % | (a) (b) (c) Not to be used in preparations for children under 3 years of age. Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation. Not to be used in oral products. For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product. These levels are inclusive of any use of salicylic acid. | (a) (b) (c) Not to be used for children under 3 years of age ( 10 )"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M40; maddeye özgü hüküm (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f); diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "footnotes": [
+    {
+      "no": "9",
+      "text": "For use as a preservative see Annex V, No 3.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "V-3"
+      ],
+      "effect": "informative"
+    },
+    {
+      "no": "10",
+      "text": "Solely for products which might be used for children under 3 years of age.",
+      "column": "label_warnings",
+      "kind": "children_products_only",
+      "effect": "applied"
+    }
+  ]
+}

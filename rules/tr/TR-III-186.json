@@ -1,0 +1,63 @@
+{
+  "rule_id": "TR-III-186",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "186",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2,2′-oksidietanol Dietilen glikol (DEG)",
+    "inci": [
+      "Diethylene glycol"
+    ],
+    "cas": [
+      "111-46-6"
+    ],
+    "ec": [
+      "203-872-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "unmapped_scope"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Ürün bileşeninde iz (eser) olarak",
+    "max_concentration": "%0,1"
+  },
+  "limits": [
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Ürün bileşeninde iz (eser) olarak",
+      "source_text": "%0,1"
+    }
+  ],
+  "structuring": {
+    "limits": "partial",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 186",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "186 | 2,2′-oksidietanol Dietilen glikol (DEG) | Diethylene glycol | 111-46-6 | 203-872- 2 | Ürün bileşeninde iz (eser) olarak | %0,1 |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'Ürün bileşeninde iz (eser) olarak'; sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f).",
+  "eu_counterpart": "EU-III-186"
+}

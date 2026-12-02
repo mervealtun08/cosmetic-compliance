@@ -7,7 +7,8 @@
   "substance": {
     "name": "Biphenyl-2-ol; 2-phenylphenol; 2-hydroxybiphenyl Sodium 2-biphenylate",
     "inci": [
-      "o-Phenylphenol Sodium o-Phenylphenate"
+      "o-Phenylphenol",
+      "Sodium o-Phenylphenate"
     ],
     "cas": [
       "90-43-7",
@@ -16,11 +17,36 @@
     "ec": [
       "201-993-5",
       "205-055-6"
+    ],
+    "components": [
+      {
+        "inci": "o-Phenylphenol",
+        "cas": [
+          "90-43-7"
+        ],
+        "ec": [
+          "201-993-5"
+        ]
+      },
+      {
+        "inci": "Sodium o-Phenylphenate",
+        "cas": [
+          "132-27-4"
+        ],
+        "ec": [
+          "205-055-6"
+        ]
+      }
     ]
   },
   "scope": {
     "product_types": [
-      "all"
+      "rinse_off_products",
+      "leave_on_products"
+    ],
+    "excluded_product_types": [
+      "inhalation_exposure_products",
+      "oral_products"
     ]
   },
   "raw_columns": {
@@ -29,8 +55,83 @@
     "other": "When o-Phenylphenol and Sodium o-Phenylphenate are used together, the combined concentration (as phenol) shall not exceed 0,2 % in rinse-off and 0,15 % in leave-on products. Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation. Not to be used in oral products.",
     "label_warnings": "Avoid contact with eyes"
   },
+  "limits": [
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 0.2,
+      "basis": "as_equivalent",
+      "equivalent_to": "phenol",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Rinse-off products",
+      "source_text": "0,2 % (as phenol"
+    },
+    {
+      "applies_to": "leave_on_products",
+      "max_percent": 0.15,
+      "basis": "as_equivalent",
+      "equivalent_to": "phenol",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Leave-on products",
+      "source_text": "0,15 % (as phenol)"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "group_total_max",
+      "text": "o-Phenylphenol and Sodium o-Phenylphenate combined (as phenol)",
+      "value": 0.15,
+      "unit": "%",
+      "product_types": [
+        "leave_on_products"
+      ],
+      "source_text": "When o-Phenylphenol and Sodium o-Phenylphenate are used together, the combined concentration (as phenol) shall not exceed 0,2 % in rinse-off and 0,15 % in leave-on products",
+      "related_entries": [
+        "V-7"
+      ],
+      "basis": "as_equivalent",
+      "equivalent_to": "phenol"
+    },
+    {
+      "type": "group_total_max",
+      "text": "o-Phenylphenol and Sodium o-Phenylphenate combined (as phenol)",
+      "value": 0.2,
+      "unit": "%",
+      "product_types": [
+        "rinse_off_products"
+      ],
+      "source_text": "When o-Phenylphenol and Sodium o-Phenylphenate are used together, the combined concentration (as phenol) shall not exceed 0,2 % in rinse-off and 0,15 % in leave-on products",
+      "related_entries": [
+        "V-7"
+      ],
+      "basis": "as_equivalent",
+      "equivalent_to": "phenol"
+    },
+    {
+      "type": "no_inhalation_exposure",
+      "source_text": "Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation"
+    },
+    {
+      "type": "excluded_product_types",
+      "product_types": [
+        "oral_products"
+      ],
+      "source_text": "Not to be used in oral products"
+    },
+    {
+      "type": "label_warning",
+      "text": "Avoid contact with eyes",
+      "source_text": "Avoid contact with eyes"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
+  },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2026-05-01",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -44,5 +145,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M53 (sources/eu_amendment_dates.json)."
 }

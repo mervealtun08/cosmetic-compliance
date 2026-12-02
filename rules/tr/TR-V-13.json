@@ -8,7 +8,7 @@
     "name": "3-Asetil-6-metil piran-2,4 (3H)-dion ve tuzları",
     "inci": [
       "Dehydroacetic acid",
-      "Sodium dehydroacetate"
+      "sodium dehydroacetate"
     ],
     "cas": [
       "520-45-6",
@@ -23,19 +23,34 @@
   "scope": {
     "product_types": [
       "all"
+    ],
+    "excluded_product_types": [
+      "inhalation_exposure_products"
     ]
+  },
+  "raw_columns": {
+    "max_concentration": "%0,6 (asit olarak)",
+    "other": "Aerosol dağıtıcılarda (spreylerde) kullanılmamalıdır."
   },
   "limits": [
     {
       "applies_to": "all",
       "max_percent": 0.6,
       "basis": "as_acid",
-      "concentration_in": "ready_for_use_preparation"
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "%0,6 (asit olarak)"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "%0,6 (asit olarak)",
-    "other": "Aerosol dağıtıcılarda (spreylerde) kullanılmamalıdır."
+  "requirements": [
+    {
+      "type": "no_aerosol_spray",
+      "source_text": "Aerosol dağıtıcılarda (spreylerde) kullanılmamalıdır"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -52,6 +67,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: diger kosul var (h).",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
   "eu_counterpart": "EU-V-13"
 }

@@ -1,0 +1,89 @@
+{
+  "rule_id": "EU-III-189",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "189",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Trisodium 5-hydroxy-1-(4-sulphophenyl)-4-(4-sulphophenylazo)pyrazole-3-carboxylate and aluminium lake  ; (CI 19140)",
+    "inci": [
+      "Acid Yellow 23",
+      "Acid Yellow 23 Aluminum lake"
+    ],
+    "cas": [
+      "1934-21-0",
+      "12225-21-7"
+    ],
+    "ec": [
+      "217-699-5",
+      "235-428-9"
+    ],
+    "components": [
+      {
+        "inci": "Acid Yellow 23",
+        "cas": [
+          "1934-21-0"
+        ],
+        "ec": [
+          "217-699-5"
+        ]
+      },
+      {
+        "inci": "Acid Yellow 23 Aluminum lake",
+        "cas": [
+          "12225-21-7"
+        ],
+        "ec": [
+          "235-428-9"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Hair dye substance in non-oxidative hair dye products",
+    "max_concentration": "0,5 %"
+  },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 189",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "189 | Trisodium 5-hydroxy-1-(4-sulphophenyl)-4-(4-sulphophenylazo)pyrazole-3-carboxylate and aluminium lake ( 17 ) ; (CI 19140) | Acid Yellow 23; Acid Yellow 23 Aluminum lake | 1934-21-0 / 12225-21-7 | 217-699-5 / 235-428-9 | Hair dye substance in non-oxidative hair dye products | 0,5 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "17",
+      "text": "The free base and salts of this hair colouring ingredient, unless prohibited under Annex II, are permitted for use.",
+      "column": "row",
+      "kind": "salts_permitted",
+      "effect": "informative"
+    }
+  ]
+}

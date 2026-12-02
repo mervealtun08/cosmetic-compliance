@@ -20,7 +20,41 @@
       "247-096-2"
     ],
     "is_group": true,
-    "matching": "manual_review"
+    "matching": "manual_review",
+    "components": [
+      {
+        "cas": [
+          "51-28-5"
+        ],
+        "ec": [
+          "200-087-7"
+        ]
+      },
+      {
+        "cas": [
+          "329-71-5"
+        ],
+        "ec": [
+          "206-348-1"
+        ]
+      },
+      {
+        "cas": [
+          "573-56-8"
+        ],
+        "ec": [
+          "209-357-9"
+        ]
+      },
+      {
+        "cas": [
+          "25550-58-7"
+        ],
+        "ec": [
+          "247-096-2"
+        ]
+      }
+    ]
   },
   "scope": {
     "product_types": [
@@ -42,6 +76,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-151"
 }

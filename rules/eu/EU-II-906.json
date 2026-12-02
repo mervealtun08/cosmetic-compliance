@@ -19,6 +19,17 @@
       "all"
     ]
   },
+  "requirements": [
+    {
+      "type": "exception_known_refining_history_non_carcinogen",
+      "source_text": "except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "label_warnings": "not_applicable",
+    "other_conditions": "complete"
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,
@@ -34,5 +45,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: istisna/kosul."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). ELLE KONTROL: istisna/kosul."
 }

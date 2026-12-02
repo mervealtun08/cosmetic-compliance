@@ -5,7 +5,7 @@
   "entry": "369",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Pyrithione sodium (INNM) ( 2 )",
+    "name": "Pyrithione sodium (INNM) ( 2)",
     "inci": null,
     "cas": [
       "3811-73-2"
@@ -29,10 +29,19 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 369 (PDF s. 49)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "369 | Pyrithione sodium (INNM) ( 2 ) | 3811-73-2 | 223-296-5"
+    "verbatim": "369 | Pyrithione sodium (INNM) ( 2) | 3811-73-2 | 223-296-5"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2).",
+  "footnotes": [
+    {
+      "no": "2",
+      "text": "Modified INNM-name.",
+      "column": "name",
+      "kind": "informative",
+      "effect": "informative"
+    }
+  ]
 }

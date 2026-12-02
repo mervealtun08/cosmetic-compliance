@@ -1,0 +1,99 @@
+{
+  "rule_id": "EU-III-363",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "363",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Narcissus poeticus/pseudonarcissus/jonquilla/tazetta extract",
+    "inci": [
+      "Narcissus Poeticus Extract",
+      "Narcissus Pseudonarcissus Flower Extract",
+      "Narcissus Jonquilla Extract",
+      "Narcissus Tazetta Extract"
+    ],
+    "cas": [
+      "90064-26-9",
+      "68917-12-4",
+      "90064-27-0",
+      "90064-25-8"
+    ],
+    "ec": [
+      "290-087-3",
+      "290-088-9",
+      "290-086-8"
+    ],
+    "components": [
+      {
+        "name": "Narcissus poeticus/pseudonarcissus/jonquilla/tazetta extract Narcissus poeticus/pseudonarcissus/jonquilla/tazetta extract",
+        "inci": "Narcissus Poeticus Extract Narcissus Pseudonarcissus Flower Extract",
+        "cas": [
+          "90064-26-9",
+          "68917-12-4",
+          "90064-27-0"
+        ],
+        "ec": [
+          "290-087-3",
+          "290-088-9"
+        ]
+      },
+      {
+        "name": "Narcissus poeticus/pseudonarcissus/jonquilla/tazetta extract",
+        "inci": "Narcissus Jonquilla Extract Narcissus Tazetta Extract",
+        "cas": [
+          "90064-25-8"
+        ],
+        "ec": [
+          "290-086-8"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "The presence of the substance or substances shall be indicated as ‘Narcissus Extract’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+  },
+  "requirements": [
+    {
+      "type": "ingredient_list_declaration",
+      "declared_as": "Narcissus Extract",
+      "leave_on_above_percent": 0.001,
+      "rinse_off_above_percent": 0.01,
+      "source_text": "The presence of the substance or substances shall be indicated as ‘Narcissus Extract’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2023-08-16",
+    "placing_prohibited_from": "2026-08-01",
+    "availability_prohibited_from": "2028-08-01"
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 363",
+    "introduced_by": "Commission Regulation (EU) 2023/1545 (M49)",
+    "verbatim": "363 | Narcissus poeticus/pseudonarcissus/jonquilla/tazetta extract ( 40 ) | Narcissus Poeticus Extract Narcissus Pseudonarcissus Flower Extract Narcissus Jonquilla Extract Narcissus Tazetta Extract | 90064-26-9/ 68917-12-4 90064-27-0 90064-25-8 | 290-087-3/ - 290-088-9 290-086-8 |  |  | The presence of the substance or substances shall be indicated as ‘Narcissus Extract’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M49; dipnot (40) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "40",
+      "text": "Cosmetic products containing that substance that do not comply with the restriction(s) may be placed on the Union market until 31 July 2026 and made available on the Union market until 31 July 2028.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
+}

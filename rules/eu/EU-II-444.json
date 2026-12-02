@@ -5,7 +5,7 @@
   "entry": "444",
   "rule_type": "prohibition",
   "substance": {
-    "name": "1-(4-Methoxyphenyl)-1-penten-3-one (alpha- Methylanisylideneacetone), when used as a fragrance ingredient",
+    "name": "1-(4-Methoxyphenyl)-1-penten-3-one (alpha-Methylanisylideneacetone), when used as a fragrance ingredient",
     "inci": null,
     "cas": [
       "104-27-8"
@@ -29,10 +29,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 444 (PDF s. 53)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "444 | 1-(4-Methoxyphenyl)-1-penten-3-one (alpha- Methylanisylideneacetone), when used as a fragrance ingredient | 104-27-8 | 203-190-5"
+    "verbatim": "444 | 1-(4-Methoxyphenyl)-1-penten-3-one (alpha-Methylanisylideneacetone), when used as a fragrance ingredient | 104-27-8 | 203-190-5"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: kullanim baglami."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). ELLE KONTROL: kullanim baglami."
 }

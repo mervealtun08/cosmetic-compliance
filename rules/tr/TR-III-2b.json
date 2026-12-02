@@ -1,0 +1,108 @@
+{
+  "rule_id": "TR-III-2b",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "2b",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Tiyoglikolik asit esterleri",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Saç dalgalandırıcı veya düzleştirici ürünler",
+    "max_concentration": "(a) % 8 (b) % 11 Yukarıda belirtilen yüzdeler tiyoglikolik asit olarak hesaplanmıştır.",
+    "other": "Genel kullanım kullanıma hazır üründe pH 6 – 9,5 Profesyonel kullanım kullanıma hazır üründe pH 6 – 9,5",
+    "label_warnings": "Kullanım koşulları: (a), (b) Cilde temas etmesi halinde hassasiyete neden olabilir. Göz ile temasından kaçınınız. Gözle temas halinde derhal bol su ile durulayınız ve doktora başvurunuz. Uygun eldiven kullanınız. Uyarılar: Tiyoglikolat içerir. Kullanım talimatlarına uyunuz. Çocukların erişebileceği yerlerden uzak tutunuz. (b) Sadece profesyonel kullanım içindir."
+  },
+  "limits": [
+    {
+      "applies_to": "hair_products",
+      "max_percent": 8.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "tiyoglikolik asit",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Saç dalgalandırıcı veya düzleştirici ürünler",
+      "source_text": "% 8"
+    },
+    {
+      "applies_to": "hair_products",
+      "max_percent": 11.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "tiyoglikolik asit",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Saç dalgalandırıcı veya düzleştirici ürünler",
+      "source_text": "% 11"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "ph_range",
+      "value": 6.0,
+      "value_max": 9.5,
+      "source_text": "kullanıma hazır üründe pH 6 – 9,5"
+    },
+    {
+      "type": "professional_use_only",
+      "source_text": "Profesyonel kullanım"
+    },
+    {
+      "type": "general_use",
+      "source_text": "Genel kullanım"
+    },
+    {
+      "type": "label_warning",
+      "text": "Kullanım koşulları",
+      "source_text": "Kullanım koşulları"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a",
+        "b"
+      ],
+      "text": "Cilde temas etmesi halinde hassasiyete neden olabilir. Göz ile temasından kaçınınız. Gözle temas halinde derhal bol su ile durulayınız ve doktora başvurunuz. Uygun eldiven kullanınız. Uyarılar: Tiyoglikolat içerir. Kullanım talimatlarına uyunuz. Çocukların erişebileceği yerlerden uzak tutunuz.",
+      "source_text": "Cilde temas etmesi halinde hassasiyete neden olabilir. Göz ile temasından kaçınınız. Gözle temas halinde derhal bol su ile durulayınız ve doktora başvurunuz. Uygun eldiven kullanınız. Uyarılar: Tiyoglikolat içerir. Kullanım talimatlarına uyunuz. Çocukların erişebileceği yerlerden uzak tutunuz."
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "b"
+      ],
+      "text": "Sadece profesyonel kullanım içindir.",
+      "source_text": "Sadece profesyonel kullanım içindir."
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 2b",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "2b | Tiyoglikolik asit esterleri |  |  |  | Saç dalgalandırıcı veya düzleştirici ürünler | (a) % 8 (b) % 11 Yukarıda belirtilen yüzdeler tiyoglikolik asit olarak hesaplanmıştır. | Genel kullanım kullanıma hazır üründe pH 6 – 9,5 Profesyonel kullanım kullanıma hazır üründe pH 6 – 9,5 | Kullanım koşulları: (a), (b) Cilde temas etmesi halinde hassasiyete neden olabilir. Göz ile temasından kaçınınız. Gözle temas halinde derhal bol su ile durulayınız ve doktora başvurunuz. Uygun eldiven kullanınız. Uyarılar: Tiyoglikolat içerir. Kullanım talimatlarına uyunuz. Çocukların erişebileceği yerlerden uzak tutunuz. (b) Sadece profesyonel kullanım içindir."
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-2b"
+}

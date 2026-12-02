@@ -5,7 +5,7 @@
   "entry": "1077",
   "rule_type": "prohibition",
   "substance": {
-    "name": "N-Cyclohexyl-N-methoxy-2,5-dimethyl-3- furamide (Furmecyclox - ISO)",
+    "name": "N-Cyclohexyl-N-methoxy-2,5-dimethyl-3-furamide (Furmecyclox - ISO)",
     "inci": null,
     "cas": [
       "60568-05-0"
@@ -29,10 +29,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1077 (PDF s. 89)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "1077 | N-Cyclohexyl-N-methoxy-2,5-dimethyl-3- furamide (Furmecyclox - ISO) | 60568-05-0 | 262-302-0"
+    "verbatim": "1077 | N-Cyclohexyl-N-methoxy-2,5-dimethyl-3-furamide (Furmecyclox - ISO) | 60568-05-0 | 262-302-0"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

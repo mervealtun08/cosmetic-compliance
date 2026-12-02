@@ -5,7 +5,7 @@
   "entry": "1269",
   "rule_type": "prohibition",
   "substance": {
-    "name": "3-[(4-(Asetilamino)fenil)azo]-4-hidroksi-7-[[[[5- hidroksi-6-(fenilazo)- 7-sülfo-2-naftalenil]amino]karbonil]amino]-2-naftalensülfonik asit ve tuzları, saç boyalarında kullanıldığında",
+    "name": "3-[(4-(Asetilamino)fenil)azo]-4-hidroksi-7-[[[[5-hidroksi-6-(fenilazo)-7-sülfo-2-naftalenil]amino]karbonil]amino]-2-naftalensülfonik asit ve tuzları, saç boyalarında kullanıldığında",
     "inci": null,
     "cas": [
       "3441-14-3"
@@ -36,6 +36,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1269"
 }

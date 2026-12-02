@@ -5,7 +5,7 @@
   "entry": "25",
   "rule_type": "permitted_with_conditions",
   "substance": {
-    "name": "Sodyum 2-[(2- hidroksinaftil)azo]naftalensülfon at ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
+    "name": "Sodyum 2-[(2-hidroksinaftil)azo]naftalensülfon at ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri",
     "inci": null,
     "cas": [],
     "ec": [],
@@ -17,6 +17,9 @@
       "all"
     ]
   },
+  "raw_columns": {
+    "max_concentration": "%3"
+  },
   "limits": [
     {
       "applies_to": "all",
@@ -25,8 +28,10 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "%3"
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -43,6 +48,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1).",
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2).",
   "eu_counterpart": "EU-IV-25"
 }

@@ -14,6 +14,26 @@
     "ec": [
       "247-148-4",
       "221-695-9"
+    ],
+    "components": [
+      {
+        "name": "Hexabromocyclododecane",
+        "cas": [
+          "25637-99-4"
+        ],
+        "ec": [
+          "247-148-4"
+        ]
+      },
+      {
+        "name": "1,2,5,6,9,10-Hexabromocyclododecane",
+        "cas": [
+          "3194-55-6"
+        ],
+        "ec": [
+          "221-695-9"
+        ]
+      }
     ]
   },
   "scope": {
@@ -22,7 +42,7 @@
     ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2019-06-12",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -36,5 +56,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M32 (sources/eu_amendment_dates.json)."
 }

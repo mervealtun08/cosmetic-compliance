@@ -5,7 +5,7 @@
   "entry": "144",
   "rule_type": "permitted_with_conditions",
   "substance": {
-    "name": "Zinc oxide ( 2 )",
+    "name": "Zinc oxide",
     "inci": null,
     "cas": [
       "1314-13-2"
@@ -19,15 +19,29 @@
   "scope": {
     "product_types": [
       "all"
+    ],
+    "excluded_product_types": [
+      "inhalation_exposure_products"
     ]
   },
   "raw_columns": {
     "other": "Not to be used in applications that may lead to exposure of the end-user's lungs by inhalation."
   },
+  "requirements": [
+    {
+      "type": "no_inhalation_exposure",
+      "source_text": "Not to be used in applications that may lead to exposure of the end-user's lungs by inhalation"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
-    "applies_from": null,
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "applies_from": "2017-08-24",
+    "placing_prohibited_from": "2018-02-24",
+    "availability_prohibited_from": "2018-05-24"
   },
   "source": {
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
@@ -39,5 +53,18 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (i)."
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). Tarihler: M24 (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "2",
+      "text": "For use as a UV-filter, see Annex VI, No 30 and No 30a.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "VI-30",
+        "VI-30a"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

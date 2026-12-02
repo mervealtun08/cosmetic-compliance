@@ -1,0 +1,66 @@
+{
+  "rule_id": "EU-III-128",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "128",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Terpene hydrocarbons",
+    "inci": [
+      "Terpene hydrocarbons"
+    ],
+    "cas": [
+      "68956-56-9"
+    ],
+    "ec": [
+      "273-309-3"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Peroxide value less than 10 mmoles/L ( 15 )"
+  },
+  "requirements": [
+    {
+      "type": "max_peroxide_value",
+      "value": 10.0,
+      "unit": "mmol/L",
+      "source_text": "Peroxide value less than 10 mmoles/L",
+      "applies_to_raw_materials": true
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 128",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "128 | Terpene hydrocarbons | Terpene hydrocarbons | 68956-56-9 | 273-309-3 |  |  | Peroxide value less than 10 mmoles/L ( 15 ) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "15",
+      "text": "This limit applies to the substance and not to the finished cosmetic product.",
+      "column": "other",
+      "kind": "substance_not_product",
+      "effect": "applied"
+    }
+  ]
+}

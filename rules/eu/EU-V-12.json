@@ -38,9 +38,9 @@
     }
   ],
   "dates": {
-    "applies_from": null,
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "applies_from": "2015-04-16",
+    "placing_prohibited_from": "2015-04-16",
+    "availability_prohibited_from": "2015-10-16"
   },
   "source": {
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",

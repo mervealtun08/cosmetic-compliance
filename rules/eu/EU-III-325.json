@@ -1,0 +1,99 @@
+{
+  "rule_id": "EU-III-325",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "325",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2,6-Di-tert-butyl-p-cresol; 2,6-Di-tert-butyl-4-methylphenol",
+    "inci": [
+      "BHT"
+    ],
+    "cas": [
+      "128-37-0"
+    ],
+    "ec": [
+      "204-881-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "mouthwash",
+      "oral_products",
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "a) Mouthwash b) Toothpaste c) Other leave-on and rinse-off products",
+    "max_concentration": "a) 0,001 % b) 0,1 % c) 0,8 %"
+  },
+  "limits": [
+    {
+      "applies_to": "mouthwash",
+      "max_percent": 0.001,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Mouthwash",
+      "source_text": "0,001 %"
+    },
+    {
+      "applies_to": "oral_products",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Toothpaste",
+      "source_text": "0,1 %"
+    },
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 0.8,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "Other leave-on and rinse-off products",
+      "source_text": "0,8 %"
+    },
+    {
+      "applies_to": "leave_on_products",
+      "max_percent": 0.8,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "Other leave-on and rinse-off products",
+      "source_text": "0,8 %"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2022-12-01",
+    "placing_prohibited_from": "2023-07-01",
+    "availability_prohibited_from": "2024-01-01"
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 325",
+    "introduced_by": "Commission Regulation (EU) 2022/2195 (M47), düzeltme C12 (OJ L 90869, 6.11.2025, p. 1)",
+    "verbatim": "325 | 2,6-Di-tert-butyl-p-cresol; 2,6-Di-tert-butyl-4- methylphenol ( 34 ) | BHT | 128-37-0 | 204-881-4 | a) Mouthwash b) Toothpaste c) Other leave-on and rinse-off products | a) 0,001 % b) 0,1 % c) 0,8 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M47; dipnot (34) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "34",
+      "text": "From 1 July 2023 cosmetic products containing that substance and not complying with the restrictions shall not be placed on the Union market. From 1 January 2024 cosmetic products containing that substance and not complying with the restrictions shall not be made available on the Union market.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
+}

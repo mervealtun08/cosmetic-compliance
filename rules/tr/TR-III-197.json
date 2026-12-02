@@ -1,0 +1,104 @@
+{
+  "rule_id": "TR-III-197",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "197",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Etil-N- alfadodekanoil-L- arginat hidroklorür",
+    "inci": [
+      "Ethyl Lauroyl Arginate HCl"
+    ],
+    "cas": [
+      "60372-77-2"
+    ],
+    "ec": [
+      "434-630-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "antidandruff_shampoo",
+      "soap",
+      "deodorants_antiperspirants"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Sabun (b) Kepek önleyici şampuanlar (c) Sprey formunda olmayan deodorantlar",
+    "max_concentration": "% 0,8",
+    "other": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır."
+  },
+  "limits": [
+    {
+      "applies_to": "soap",
+      "max_percent": 0.8,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Sabun",
+      "source_text": "% 0,8"
+    },
+    {
+      "applies_to": "antidandruff_shampoo",
+      "max_percent": 0.8,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Kepek önleyici şampuanlar",
+      "source_text": "% 0,8"
+    },
+    {
+      "applies_to": "deodorants_antiperspirants",
+      "max_percent": 0.8,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "Sprey formunda olmayan deodorantlar",
+      "source_text": "% 0,8"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "purpose_not_preservative",
+      "source_text": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır"
+    },
+    {
+      "type": "purpose_apparent_from_presentation",
+      "source_text": "Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 197",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "197 | Etil-N- alfadodekanoil-L- arginat hidroklorür (18) | Ethyl Lauroyl Arginate HCl | 60372- 77-2 | 434-630- 6 | (a) Sabun (b) Kepek önleyici şampuanlar (c) Sprey formunda olmayan deodorantlar | % 0,8 | Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-197",
+  "footnotes": [
+    {
+      "no": "18",
+      "text": "Koruyucu olarak kullanımı için Ek V, 58 inci satıra bakınız.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "V-58"
+      ],
+      "effect": "informative"
+    }
+  ]
+}

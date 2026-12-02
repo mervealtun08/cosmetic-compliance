@@ -23,6 +23,40 @@
       "200-302-4",
       "242-354-0",
       "223-026-6"
+    ],
+    "components": [
+      {
+        "cas": [
+          "55-56-1"
+        ],
+        "ec": [
+          "200-238-7"
+        ]
+      },
+      {
+        "cas": [
+          "56-95-1"
+        ],
+        "ec": [
+          "200-302-4"
+        ]
+      },
+      {
+        "cas": [
+          "18472-51-0"
+        ],
+        "ec": [
+          "242-354-0"
+        ]
+      },
+      {
+        "cas": [
+          "3697-42-5"
+        ],
+        "ec": [
+          "223-026-6"
+        ]
+      }
     ]
   },
   "scope": {
@@ -32,6 +66,20 @@
   },
   "raw_columns": {
     "max_concentration": "0,3 % (as chlorhexidine)"
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.3,
+      "basis": "as_equivalent",
+      "equivalent_to": "chlorhexidine",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2013-07-11",
@@ -48,5 +96,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2)."
 }

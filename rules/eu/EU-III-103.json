@@ -1,0 +1,71 @@
+{
+  "rule_id": "EU-III-103",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "103",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Abies alba oil and extract",
+    "inci": [
+      "Abies Alba Cone Oil",
+      "Abies Alba Cone Extract",
+      "Abies Alba Leaf Oil",
+      "Abies Alba Leaf Cera",
+      "Abies Alba Needle Extract",
+      "Abies Alba Needle Oil"
+    ],
+    "cas": [
+      "90028-76-5"
+    ],
+    "ec": [
+      "289-870-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Peroxide value less than 10 mmoles/L ( 15 )"
+  },
+  "requirements": [
+    {
+      "type": "max_peroxide_value",
+      "value": 10.0,
+      "unit": "mmol/L",
+      "source_text": "Peroxide value less than 10 mmoles/L",
+      "applies_to_raw_materials": true
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 103",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "103 | Abies alba oil and extract | Abies Alba Cone Oil; Abies Alba Cone Extract; Abies Alba Leaf Oil; Abies Alba Leaf Cera; Abies Alba Needle Extract; Abies Alba Needle Oil | 90028-76-5 | 289-870-2 |  |  | Peroxide value less than 10 mmoles/L ( 15 ) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "15",
+      "text": "This limit applies to the substance and not to the finished cosmetic product.",
+      "column": "other",
+      "kind": "substance_not_product",
+      "effect": "applied"
+    }
+  ]
+}

@@ -21,6 +21,15 @@
     "max_concentration": "1 %, when used in lip products",
     "other": "Only in free acid form, when used in lip products"
   },
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: 1 %, when used in lip products",
+      "h: Only in free acid form, when used in lip products"
+    ]
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,
@@ -36,5 +45,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: sinir degeri yapilandirilmadi (h); diger kosul var (i)."
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). ELLE KONTROL: sinir degeri yapilandirilmadi (h); diger kosul var (i)."
 }

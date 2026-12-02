@@ -28,8 +28,63 @@
   "raw_columns": {
     "other": "Purity > 97 %, with the following impurity profile: Ash content ≤ 0,15 %, total sulphur ≤ 0,65 %, total PAH ≤ 500 ppb and benzo(a)pyrene ≤ 5 ppb, dibenz(a,h)anthracene ≤ 5 ppb, total As ≤ 3 ppm, total Pb ≤ 10 ppm, total Hg ≤ 1 ppm."
   },
+  "requirements": [
+    {
+      "type": "max_impurity_content",
+      "text": "Ash",
+      "value": 0.15,
+      "unit": "%",
+      "source_text": "Ash content ≤ 0,15 %"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "total sulphur",
+      "value": 0.65,
+      "unit": "%",
+      "source_text": "total sulphur ≤ 0,65 %"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "5 ppb, total As",
+      "value": 3.0,
+      "unit": "ppm",
+      "subparts": [
+        "h"
+      ],
+      "source_text": "5 ppb, total As ≤ 3 ppm"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "total Pb",
+      "value": 10.0,
+      "unit": "ppm",
+      "subparts": [
+        "h"
+      ],
+      "source_text": "total Pb ≤ 10 ppm"
+    },
+    {
+      "type": "max_impurity_content",
+      "text": "total Hg",
+      "value": 1.0,
+      "unit": "ppm",
+      "subparts": [
+        "h"
+      ],
+      "source_text": "total Hg ≤ 1 ppm"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "partial",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: Purity > 97 %, with the following impurity profile: , , total PAH ≤ 500 ppb and benzo(a)pyrene ≤ 5 ppb, dibenz(a",
+      "h: (h) anthracene ≤"
+    ]
+  },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2016-08-01",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -43,5 +98,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (i)."
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). Tarihler: M14 (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed)."
 }

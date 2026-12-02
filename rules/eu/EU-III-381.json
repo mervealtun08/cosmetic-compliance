@@ -1,0 +1,235 @@
+{
+  "rule_id": "EU-III-381",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "381",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Aluminium-containing ingredients with the exception of those listed in entries 34, 50, 189, 190 and 192 of Annex III, in entries 117, 118, 119, 121, 131, 150 of Annex IV, in entry 61 in Annex V, and entry 27a of Annex VI.",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "soap",
+      "lip_products",
+      "eye_products",
+      "oral_products",
+      "nail_products",
+      "rinse_off_products",
+      "leave_on_products",
+      "deodorants_antiperspirants",
+      "face_products",
+      "hand_products",
+      "body_products",
+      "hair_products"
+    ],
+    "excluded_product_types": [
+      "inhalation_exposure_products",
+      "sunscreen_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Non-aerosol antiperspirants or deodorants (b) Aerosol antiperspirants or deodorants (c) Toothpaste (d) Lip products (e) Body and face rinse-off products (f) Bar soap (g) Hair rinse-off products (h) Hair leave-on products that may lead to the exposure of the end user’s lungs by inhalation (i) All other hair leave-on products (j) Make-up products (except lip products, eye liner products, eye shadow, nail varnish and mascara) (k) Eye liner products (l) Eye shadow (m) Nail varnish (n) Mascara (o) Face leave-on products (except make-up products, eye liner products, eye shadow and mascara) (p) Hand leave-on products (q) Other leave-on skin products (except non-aerosol antiperspirants or deodorants, aerosol antiperspirants or deodorants, face leave-on products, hand leave-on products and talcum powder) (r) Talcum powder",
+    "max_concentration": "(a) 7,73 % (as Al) (b) 3,24 % (as Al) (c) 3,18 % (as Al) (d) 14,62 % (as Al) (e) 0,89 % (as Al) (f) 4 % (As AI) (g) 7,14 % (as Al) (h) 0,15 % (as Al) (i) 6,7 % (as Al) (j) 23 % (as Al) (k) 15,76 % (as Al) (l) 43,31 % (as Al) (m) 3,61 % (as Al) (n) 3,13 % (As Al) (o) 10,59 % (as Al) (p) 0,86 % (as Al) (q) 3,81 % (as Al) (r) 2,0 % (as Al)",
+    "other": "For (q): Not to be used in sunscreen products that may lead to exposure of the end user’s lungs by inhalation.",
+    "label_warnings": "For (r): Keep powder away from children’s nose and mouth"
+  },
+  "limits": [
+    {
+      "applies_to": "deodorants_antiperspirants",
+      "max_percent": 7.73,
+      "basis": "as_equivalent",
+      "equivalent_to": "Al",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Non-aerosol antiperspirants or deodorants",
+      "source_text": "7,73 % (as Al)"
+    },
+    {
+      "applies_to": "deodorants_antiperspirants",
+      "max_percent": 3.24,
+      "basis": "as_equivalent",
+      "equivalent_to": "Al",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Aerosol antiperspirants or deodorants",
+      "source_text": "3,24 % (as Al)"
+    },
+    {
+      "applies_to": "oral_products",
+      "max_percent": 3.18,
+      "basis": "as_equivalent",
+      "equivalent_to": "Al",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "Toothpaste",
+      "source_text": "3,18 % (as Al)"
+    },
+    {
+      "applies_to": "lip_products",
+      "max_percent": 14.62,
+      "basis": "as_equivalent",
+      "equivalent_to": "Al",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "d",
+      "product_text": "Lip products",
+      "source_text": "14,62 % (as Al)"
+    },
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 0.89,
+      "basis": "as_equivalent",
+      "equivalent_to": "Al",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "e",
+      "product_text": "Body and face rinse-off products",
+      "source_text": "0,89 % (as Al)"
+    },
+    {
+      "applies_to": "soap",
+      "max_percent": 4.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "AI",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "f",
+      "product_text": "Bar soap",
+      "source_text": "4 % (As AI)"
+    },
+    {
+      "applies_to": "intersection",
+      "applies_to_all_of": [
+        "rinse_off_products",
+        "hair_products"
+      ],
+      "max_percent": 7.14,
+      "basis": "as_equivalent",
+      "equivalent_to": "Al",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "g",
+      "product_text": "Hair rinse-off products",
+      "source_text": "7,14 % (as Al)"
+    },
+    {
+      "applies_to": "intersection",
+      "applies_to_all_of": [
+        "leave_on_products",
+        "hair_products"
+      ],
+      "max_percent": 0.15,
+      "basis": "as_equivalent",
+      "equivalent_to": "Al",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "h",
+      "product_text": "Hair leave-on products that may lead to the exposure of the end user’s lungs by inhalation",
+      "source_text": "0,15 % (as Al)"
+    },
+    {
+      "applies_to": "intersection",
+      "applies_to_all_of": [
+        "leave_on_products",
+        "hair_products"
+      ],
+      "max_percent": 6.7,
+      "basis": "as_equivalent",
+      "equivalent_to": "Al",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "i",
+      "product_text": "All other hair leave-on products",
+      "source_text": "6,7 % (as Al)"
+    },
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 23.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "Al",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "j",
+      "product_text": "Make-up products (except lip products, eye liner products, eye shadow, nail varnish and mascara)",
+      "source_text": "23 % (as Al)"
+    },
+    {
+      "applies_to": "eye_products",
+      "max_percent": 15.76,
+      "basis": "as_equivalent",
+      "equivalent_to": "Al",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "k",
+      "product_text": "Eye liner products",
+      "source_text": "15,76 % (as Al)"
+    },
+    {
+      "applies_to": "eye_products",
+      "max_percent": 43.31,
+      "basis": "as_equivalent",
+      "equivalent_to": "Al",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "l",
+      "product_text": "Eye shadow",
+      "source_text": "43,31 % (as Al)"
+    },
+    {
+      "applies_to": "nail_products",
+      "max_percent": 3.61,
+      "basis": "as_equivalent",
+      "equivalent_to": "Al",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "m",
+      "product_text": "Nail varnish",
+      "source_text": "3,61 % (as Al)"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "excluded_product_types",
+      "product_types": [
+        "inhalation_exposure_products",
+        "sunscreen_products"
+      ],
+      "source_text": "Not to be used in sunscreen products that may lead to exposure of the end user’s lungs by inhalation"
+    },
+    {
+      "type": "label_warning",
+      "text": "For (r): Keep powder away from children’s nose and mouth",
+      "source_text": "For (r): Keep powder away from children’s nose and mouth"
+    }
+  ],
+  "structuring": {
+    "limits": "partial",
+    "other_conditions": "partial",
+    "label_warnings": "complete",
+    "unparsed": [
+      "g: (n) 3,13 % (As Al) (o) 10,59 % (as Al) (p) 0,86 % (as Al) (q) 3,81 % (as Al) (r) 2,0 % (as Al)",
+      "h: For (q):",
+      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
+    ]
+  },
+  "dates": {
+    "applies_from": "2026-05-18",
+    "placing_prohibited_from": "2027-01-01",
+    "availability_prohibited_from": "2028-07-01"
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 381",
+    "introduced_by": "Commission Regulation (EU) 2026/909 (M54)",
+    "verbatim": "381 | Aluminium-containing ingredients with the exception of those listed in entries 34, 50, 189, 190 and 192 of Annex III, in entries 117, 118, 119, 121, 131, 150 of Annex IV, in entry 61 in Annex V, and entry 27a of Annex VI. ( 46 ) |  |  |  | (a) Non-aerosol antiperspirants or deodorants (b) Aerosol antiperspirants or deodorants (c) Toothpaste (d) Lip products (e) Body and face rinse-off products (f) Bar soap (g) Hair rinse-off products (h) Hair leave-on products that may lead to the exposure of the end user’s lungs by inhalation (i) All other hair leave-on products (j) Make-up products (except lip products, eye liner products, eye shadow, nail varnish and mascara) (k) Eye liner products (l) Eye shadow (m) Nail varnish (n) Mascara (o) Face leave-on products (except make-up products, eye liner products, eye shadow and mascara) (p) Hand leave-on products (q) Other leave-on skin products (except non-aerosol antiperspirants or deodorants, aerosol antiperspirants or deodorants, face leave-on products, hand leave-on products and talcum powder) (r) Talcum powder | (a) 7,73 % (as Al) (b) 3,24 % (as Al) (c) 3,18 % (as Al) (d) 14,62 % (as Al) (e) 0,89 % (as Al) (f) 4 % (As AI) (g) 7,14 % (as Al) (h) 0,15 % (as Al) (i) 6,7 % (as Al) (j) 23 % (as Al) (k) 15,76 % (as Al) (l) 43,31 % (as Al) (m) 3,61 % (as Al) (n) 3,13 % (As Al) (o) 10,59 % (as Al) (p) 0,86 % (as Al) (q) 3,81 % (as Al) (r) 2,0 % (as Al) | For (q): Not to be used in sunscreen products that may lead to exposure of the end user’s lungs by inhalation. | For (r): Keep powder away from children’s nose and mouth"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M54; dipnot (46) (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f); diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "footnotes": [
+    {
+      "no": "46",
+      "text": "From 1 January 2027 cosmetic products containing these substances and not complying with the restrictions shall not be placed on the Union market. From 1 July 2028 cosmetic products containing these substances and not complying with the restrictions shall not be made available on the Union market.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
+}

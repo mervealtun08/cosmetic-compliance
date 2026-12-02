@@ -5,9 +5,9 @@
   "entry": "11",
   "rule_type": "restriction",
   "substance": {
-    "name": "N-{(2 ve 4)-[(2-oksoborn-3- iliden)metil]benzil} akrilamid’in polimeri",
+    "name": "N-{(2 ve 4)-[(2-oksoborn-3-iliden)metil]benzil} akrilamid’in polimeri",
     "inci": [
-      "Polyacrylamidome thyl Benzylidene Camphor"
+      "Polyacrylamidomethyl Benzylidene Camphor"
     ],
     "cas": [
       "113783-61-2"
@@ -19,6 +19,9 @@
       "all"
     ]
   },
+  "raw_columns": {
+    "max_concentration": "%6"
+  },
   "limits": [
     {
       "applies_to": "all",
@@ -27,8 +30,10 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "%6"
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -45,6 +50,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı.",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
   "eu_counterpart": "EU-VI-11"
 }

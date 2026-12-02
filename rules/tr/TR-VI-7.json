@@ -5,9 +5,9 @@
   "entry": "7",
   "rule_type": "restriction",
   "substance": {
-    "name": "3,3'-(1,4-Fenilendi metilen) bis(7, 7- dimetil-2-oksobisiklo- [2.2.1]hept-1-il- metansülfonik asit) ve tuzları/Ekamsül",
+    "name": "3,3'-(1,4-Fenilendi metilen) bis(7, 7-dimetil-2-oksobisiklo- [2.2.1]hept-1-il- metansülfonik asit) ve tuzları/Ekamsül",
     "inci": [
-      "Terephthalyli dene Dicamphor Sulfonic Acid"
+      "Terephthalylidene Dicamphor Sulfonic Acid"
     ],
     "cas": [
       "92761-26-7",
@@ -22,6 +22,9 @@
       "all"
     ]
   },
+  "raw_columns": {
+    "max_concentration": "%10 (asit olarak)"
+  },
   "limits": [
     {
       "applies_to": "all",
@@ -30,8 +33,10 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "%10 (asit olarak)"
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -48,6 +53,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı.",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
   "eu_counterpart": "EU-VI-7"
 }

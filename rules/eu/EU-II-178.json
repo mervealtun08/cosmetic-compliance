@@ -14,6 +14,24 @@
     "ec": [
       "203-083-3",
       "210-748-1"
+    ],
+    "components": [
+      {
+        "cas": [
+          "103-16-2"
+        ],
+        "ec": [
+          "203-083-3"
+        ]
+      },
+      {
+        "cas": [
+          "622-62-8"
+        ],
+        "ec": [
+          "210-748-1"
+        ]
+      }
     ]
   },
   "scope": {
@@ -36,5 +54,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

@@ -5,9 +5,9 @@
   "entry": "152",
   "rule_type": "permitted_with_conditions",
   "substance": {
-    "name": "Fenol, 4,4'-(3H-2,1-benz oksatiyol-3-iliden)bis[2,6- dibromo-3-metil-,S,S-dioksit",
+    "name": "Fenol, 4,4'-(3H-2,1-benz oksatiyol-3-iliden)bis[2,6-dibromo-3-metil-,S,S-dioksit",
     "inci": [
-      "Bromo cresol green"
+      "Bromocresol green"
     ],
     "cas": [
       "76-60-8"
@@ -40,6 +40,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: CI numarasi yok (c sutununda ad var).",
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). ELLE KONTROL: CI numarasi yok (c sutununda ad var).",
   "eu_counterpart": "EU-IV-152"
 }

@@ -5,7 +5,7 @@
   "entry": "116",
   "rule_type": "permitted_with_conditions",
   "substance": {
-    "name": "Trisodyum (2S-trans)-[18- karboksi-20-(karboksimetil)- 13- etil-2,3-dihidro-3,7,12,17- tetrametil-8-vinil-21H,23H- porfin-2-propiyonato (5-)-N21,N22,N23,N24]ku prat(3-) (Klorofiller)",
+    "name": "Trisodyum (2S-trans)-[18-karboksi-20-(karboksimetil)-13-etil-2,3-dihidro-3,7,12,17-tetrametil-8-vinil-21H,23H- porfin-2-propiyonato (5-)-N21,N22,N23,N24]ku prat(3-) (Klorofiller)",
     "inci": null,
     "cas": [],
     "ec": [
@@ -27,6 +27,21 @@
   "raw_columns": {
     "other": "E 140(*), E 141(*)"
   },
+  "requirements": [
+    {
+      "type": "purity_criteria_reference",
+      "source_text": "E 140(*)"
+    },
+    {
+      "type": "purity_criteria_reference",
+      "source_text": "E 141(*)"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,
@@ -42,6 +57,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: diger kosul var (i).",
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2).",
   "eu_counterpart": "EU-IV-116"
 }

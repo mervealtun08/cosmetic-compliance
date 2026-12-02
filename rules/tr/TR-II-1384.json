@@ -16,6 +16,32 @@
       "210-441-2",
       "262-915-3",
       "210-427-6"
+    ],
+    "components": [
+      {
+        "cas": [
+          "615-66-7"
+        ],
+        "ec": [
+          "210-441-2"
+        ]
+      },
+      {
+        "cas": [
+          "61702-44-1"
+        ],
+        "ec": [
+          "262-915-3"
+        ]
+      },
+      {
+        "cas": [
+          "615-46-3"
+        ],
+        "ec": [
+          "210-427-6"
+        ]
+      }
     ]
   },
   "scope": {
@@ -39,6 +65,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1384"
 }

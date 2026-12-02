@@ -1,0 +1,105 @@
+{
+  "rule_id": "TR-III-102",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "102",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1,2-Dimetoksi-4-(2-propenil)-benzen",
+    "inci": [
+      "Methyl eugenol"
+    ],
+    "cas": [
+      "93-15-2"
+    ],
+    "ec": [
+      "202-223-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "fine_fragrance",
+      "eau_de_toilette",
+      "fragrance_cream",
+      "oral_products",
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Saf kokularda Tuvalet suyu (eau de toilette) Kokulu krem Diğer durulanmayan ürünler ve ağız bakım ürünlerinde Durulanan ürünler",
+    "max_concentration": "% 0,01 % 0,004 % 0,002 % 0,0002 % 0,001"
+  },
+  "limits": [
+    {
+      "applies_to": "fine_fragrance",
+      "max_percent": 0.01,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Saf kokularda",
+      "source_text": "% 0,01"
+    },
+    {
+      "applies_to": "eau_de_toilette",
+      "max_percent": 0.004,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Tuvalet suyu (eau de toilette)",
+      "source_text": "% 0,004"
+    },
+    {
+      "applies_to": "fragrance_cream",
+      "max_percent": 0.002,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Kokulu krem",
+      "source_text": "% 0,002"
+    },
+    {
+      "applies_to": "oral_products",
+      "max_percent": 0.0002,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Diğer durulanmayan ürünler ve ağız bakım ürünlerinde",
+      "source_text": "% 0,0002"
+    },
+    {
+      "applies_to": "leave_on_products",
+      "max_percent": 0.0002,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Diğer durulanmayan ürünler ve ağız bakım ürünlerinde",
+      "source_text": "% 0,0002"
+    },
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 0.001,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Durulanan ürünler",
+      "source_text": "% 0,001"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 102",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "102 | 1,2-Dimetoksi-4-(2- propenil)-benzen | Methyl eugenol | 93-15-2 | 202-223- 0 | Saf kokularda Tuvalet suyu (eau de toilette) Kokulu krem Diğer durulanmayan ürünler ve ağız bakım ürünlerinde Durulanan ürünler | % 0,01 % 0,004 % 0,002 % 0,0002 % 0,001 |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-102"
+}

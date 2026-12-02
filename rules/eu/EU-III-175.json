@@ -1,0 +1,81 @@
+{
+  "rule_id": "EU-III-175",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "175",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "3-Propylidene-1(3H)-isobenzofuranone; 3-Propylidenephthalide",
+    "inci": [
+      "3-Propylidenephthalide"
+    ],
+    "cas": [
+      "17369-59-4"
+    ],
+    "ec": [
+      "241-402-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Oral products (b) Other products",
+    "max_concentration": "b) 0,01 %",
+    "other": "(a) The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+  },
+  "limits": [
+    {
+      "applies_to": "other_products",
+      "max_percent": 0.01,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Other products",
+      "source_text": "0,01 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "ingredient_list_declaration",
+      "leave_on_above_percent": 0.001,
+      "rinse_off_above_percent": 0.01,
+      "subparts": [
+        "a"
+      ],
+      "source_text": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2023-08-16",
+    "placing_prohibited_from": "2026-08-01",
+    "availability_prohibited_from": "2028-08-01"
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 175",
+    "introduced_by": "Commission Regulation (EU) 2023/1545 (M49)",
+    "verbatim": "175 | 3-Propylidene-1(3H)-isobenzofuranone; 3-Propylidenephthalide ( 38 ) | 3-Propylidenephthalide | 17369-59-4 | 241-402-8 | (a) Oral products (b) Other products | b) 0,01 % | (a) The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M49; dipnot (38) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "38",
+      "text": "Cosmetic products containing that substance that do not comply with the restrictions may, provided that they comply with the restrictions applicable on 15 August 2023, be placed on the Union market until 31 July 2026 and made available on the Union market until 31 July 2028.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "rule_id": "TR-III-96",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "96",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "5-tert-Butil-2,4,6-trinitro-m-ksilen",
+    "inci": [
+      "Musk xylene"
+    ],
+    "cas": [
+      "81-15-2"
+    ],
+    "ec": [
+      "201-329-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ],
+    "excluded_product_types": [
+      "oral_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Ağız bakım ürünleri hariç, tüm kozmetik ürünler",
+    "max_concentration": "%1,0 saf kokularda %0,4 tuvalet sularında (eau de toilette) (c) %0,03 diğer ürünlerde"
+  },
+  "limits": [
+    {
+      "applies_to": "fine_fragrance",
+      "max_percent": 1.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "saf kokularda",
+      "source_text": "%1,0 saf kokularda"
+    },
+    {
+      "applies_to": "eau_de_toilette",
+      "max_percent": 0.4,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "tuvalet sularında (eau de toilette)",
+      "source_text": "%0,4 tuvalet sularında (eau de toilette)"
+    },
+    {
+      "applies_to": "other_products",
+      "max_percent": 0.03,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "diğer ürünlerde",
+      "source_text": "%0,03 diğer ürünlerde"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 96",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "96 | 5-tert-Butil-2,4,6- trinitro-m-ksilen | Musk xylene | 81-15-2 | 201-329- 4 | Ağız bakım ürünleri hariç, tüm kozmetik ürünler | %1,0 saf kokularda %0,4 tuvalet sularında (eau de toilette) (c) %0,03 diğer ürünlerde |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-96"
+}

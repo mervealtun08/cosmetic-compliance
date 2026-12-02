@@ -5,7 +5,7 @@
   "entry": "1580",
   "rule_type": "prohibition",
   "substance": {
-    "name": "cymoxanil (ISO); 2-cyano-N-[(ethylamino) carbonyl]-2-(methoxyimino)acetamide; [1] (2E)-2-cyano-N-[(ethylamino)carbonyl]-2- (methoxyimino)acetamide; [2]",
+    "name": "cymoxanil (ISO); 2-cyano-N-[(ethylamino)carbonyl]-2-(methoxyimino)acetamide; [1] (2E)-2-cyano-N-[(ethylamino)carbonyl]-2-(methoxyimino)acetamide; [2]",
     "inci": null,
     "cas": [
       "57966-95-7",
@@ -13,6 +13,22 @@
     ],
     "ec": [
       "261-043-0"
+    ],
+    "components": [
+      {
+        "cas": [
+          "57966-95-7"
+        ],
+        "ec": [
+          "261-043-0"
+        ]
+      },
+      {
+        "cas": [
+          "166900-80-7"
+        ],
+        "ec": []
+      }
     ]
   },
   "scope": {
@@ -21,7 +37,7 @@
     ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2025-09-01",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -30,10 +46,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1580 (PDF s. 128)",
     "introduced_by": "Commission Regulation (EU) 2025/877 (M52)",
-    "verbatim": "1580 | cymoxanil (ISO); 2-cyano-N-[(ethylamino) carbonyl]-2-(methoxyimino)acetamide; [1] (2E)-2-cyano-N-[(ethylamino)carbonyl]-2- (methoxyimino)acetamide; [2] | 57966-95-7; [1] 166900-80-7; [2] | 261-043-0; [1] - [2]"
+    "verbatim": "1580 | cymoxanil (ISO); 2-cyano-N-[(ethylamino)carbonyl]-2-(methoxyimino)acetamide; [1] (2E)-2-cyano-N-[(ethylamino)carbonyl]-2-(methoxyimino)acetamide; [2] | 57966-95-7; [1] 166900-80-7; [2] | 261-043-0; [1] - [2]"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M52 (sources/eu_amendment_dates.json)."
 }

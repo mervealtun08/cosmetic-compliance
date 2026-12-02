@@ -5,7 +5,7 @@
   "entry": "23",
   "rule_type": "permitted_with_conditions",
   "substance": {
-    "name": "Baryum bis[4-[(2-hidroksi-1- naftil)azo]-2-metilben zensülfonat]",
+    "name": "Baryum bis[4-[(2-hidroksi-1-naftil)azo]-2-metilben zensülfonat]",
     "inci": null,
     "cas": [],
     "ec": [],
@@ -33,6 +33,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1).",
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2).",
   "eu_counterpart": "EU-IV-23"
 }

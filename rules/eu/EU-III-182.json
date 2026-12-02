@@ -1,0 +1,76 @@
+{
+  "rule_id": "EU-III-182",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "182",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1-(5,6,7,8-Tetrahydro-3,5,5,6,8,8,-hexamethyl-2-naphthyl)ethan-1-one (AHTN)",
+    "inci": [
+      "Acetyl hexamethyl tetralin"
+    ],
+    "cas": [
+      "21145-77-7",
+      "1506-02-1"
+    ],
+    "ec": [
+      "244-240-6",
+      "216-133-4"
+    ],
+    "components": [
+      {
+        "cas": [
+          "21145-77-7"
+        ],
+        "ec": [
+          "244-240-6"
+        ]
+      },
+      {
+        "cas": [
+          "1506-02-1"
+        ],
+        "ec": [
+          "216-133-4"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ],
+    "excluded_product_types": [
+      "oral_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "All cosmetic products with the exception of oral products",
+    "max_concentration": "(a) leave-on products: 0,1 % except: hydroalcoholic products: 1 % fine fragrance: 2,5 % fragrance cream: 0,5 % (b) rinse-off products: 0,2 %"
+  },
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: (a) leave-on products: 0,1 % except: hydroalcoholic products: 1 % fine fragrance: 2,5 % fragrance cream: 0,5 %",
+      "g: (b) rinse-off products: 0,2 %"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 182",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "182 | 1-(5,6,7,8-Tetrahydro-3,5,5,6,8,8,-hexamethyl-2-naphthyl)ethan-1-one (AHTN) | Acetyl hexamethyl tetralin | 21145-77-7 / 1506-02-1 | 244-240-6 / 216-133-4 | All cosmetic products with the exception of oral products | (a) leave-on products: 0,1 % except: hydroalcoholic products: 1 % fine fragrance: 2,5 % fragrance cream: 0,5 % (b) rinse-off products: 0,2 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f)."
+}

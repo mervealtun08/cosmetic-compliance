@@ -1,0 +1,80 @@
+{
+  "rule_id": "TR-III-51",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "51",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Bis(8-hidroksikinolinyum) sülfat",
+    "inci": [
+      "Oxyqui-noline sulphate"
+    ],
+    "cas": [
+      "134-31-6"
+    ],
+    "ec": [
+      "205-137-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Durulanan saç ürünlerinde hidrojen peroksidin stabilize edilmesi için Durulanmayan saç ürünlerinde hidrojen peroksidin stabilize edilmesi için",
+    "max_concentration": "%0,3 (baz olarak) %0,03 (baz olarak)"
+  },
+  "limits": [
+    {
+      "applies_to": "intersection",
+      "applies_to_all_of": [
+        "rinse_off_products",
+        "hair_products"
+      ],
+      "max_percent": 0.3,
+      "basis": "as_equivalent",
+      "equivalent_to": "baz",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Durulanan saç ürünlerinde hidrojen peroksidin stabilize edilmesi için",
+      "source_text": "%0,3 (baz olarak)"
+    },
+    {
+      "applies_to": "intersection",
+      "applies_to_all_of": [
+        "leave_on_products",
+        "hair_products"
+      ],
+      "max_percent": 0.03,
+      "basis": "as_equivalent",
+      "equivalent_to": "baz",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Durulanmayan saç ürünlerinde hidrojen peroksidin stabilize edilmesi için",
+      "source_text": "%0,03 (baz olarak)"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 51",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "51 | Bis(8- hidroksikinolinyum) sülfat | Oxyquinoline sulphate | 134-31-6 | 205-137- 1 | Durulanan saç ürünlerinde hidrojen peroksidin stabilize edilmesi için Durulanmayan saç ürünlerinde hidrojen peroksidin stabilize edilmesi için | %0,3 (baz olarak) %0,03 (baz olarak) |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-51"
+}

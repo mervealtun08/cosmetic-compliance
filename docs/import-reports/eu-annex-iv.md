@@ -1,6 +1,6 @@
 # EU Ek IV otomatik aktarım raporu
 
-- Program: import_annex_iv.py v0.1
+- Program: import_annex_iv.py v0.2
 - Okunan referans numarası: **154**
 - Kaldırılmış/boş: **0** 
 - Yazılan dosya: **153**  |  Korunan (elle yazılmış): **1**
@@ -52,7 +52,7 @@
 | EU-IV-117 | Aluminium | diger kosul var (i) |
 | EU-IV-124 | Calcium carbonate | diger kosul var (i) |
 | EU-IV-126 | Carbon black | diger kosul var (i) |
-| EU-IV-126a | Carbon black | diger kosul var (i) |
+| EU-IV-126a | Carbon black | sinir degeri yapilandirilmadi (h); diger kosul var (i) |
 | EU-IV-129 | Chromium (III) oxide | diger kosul var (i) |
 | EU-IV-130 | Chromium (III) hydroxide | diger kosul var (i) |
 | EU-IV-133 | Gold | diger kosul var (i) |
@@ -60,9 +60,9 @@
 | EU-IV-136 | Iron Oxide Yellow | diger kosul var (i) |
 | EU-IV-137 | Iron Oxide Black | diger kosul var (i) |
 | EU-IV-138 | Ferric Ammonium Ferrocyanide | diger kosul var (i) |
-| EU-IV-142 | Silver (powder) [100 nm < particle diameter < 1 mm] | urun tipi ifadesi taninmadi: '(a) Lip products (b) Eye shadow'; sinir degeri yapilandirilmadi (h) |
-| EU-IV-143 | Titanium dioxide ( 1 ) | diger kosul var (i) |
-| EU-IV-144 | Zinc oxide ( 2 ) | diger kosul var (i) |
+| EU-IV-142 | Silver (powder) [100 nm < particle diameter < 1 mm] | sinir degeri yapilandirilmadi (h) |
+| EU-IV-143 | Titanium dioxide | diger kosul var (i) |
+| EU-IV-144 | Zinc oxide | diger kosul var (i) |
 | EU-IV-145 | Riboflavin | CI numarasi yok (c sutununda ad var); diger kosul var (i) |
 | EU-IV-146 | Caramel | CI numarasi yok (c sutununda ad var); diger kosul var (i) |
 | EU-IV-147 | Paprika extract, Capsanthin, capsorubin | CI numarasi yok (c sutununda ad var); diger kosul var (i) |

@@ -1,0 +1,414 @@
+{
+  "reviewer": "Merve Altun",
+  "date": "2026-11-26",
+  "seed": 2026,
+  "results": {
+    "EU-II-1226": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "EU-II-1197": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "EU-II-532": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "EU-II-570": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "TR-II-522": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "TR-II-477": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "TR-II-824": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "TR-II-909": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "TR-II-894": {
+      "checks": {
+        "kosul": "ok",
+        "kimlik": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "TR-II-862": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "TR-II-902": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "EU-III-102": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "EU-III-49": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "EU-III-157": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "EU-III-151a": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "EU-III-320": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "TR-III-209": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "TR-III-286": {
+      "checks": {
+        "sinir": "err",
+        "tarih": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "kimlik": "ok",
+        "kosul": "ok"
+      },
+      "note": "(a), (b) ve (c) alt bentlerinin sınır oranları (%2,5, %1, %0,5) ve grup toplamları çıkarılmış ancak alt bent ürün tipleri (Durulanan saç ürünleri, Durulanmayan saç ürünleri, Durulanmayan yüz ürünleri) eşleştirilemeyip applies_to=unmapped_scope (Sınırlar: KISMİ) kalmış."
+    },
+    "TR-III-73": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "EU-IV-130": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "TR-V-44": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "TR-III-27": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "TR-III-245": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "TR-V-39": {
+      "checks": {
+        "kosul": "ok",
+        "kimlik": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "TR-V-16": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "TR-VI-32": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "TR-VI-6": {
+      "checks": {
+        "kimlik": "ok",
+        "kapsam": "ok",
+        "sinir": "ok",
+        "tarih": "ok",
+        "uyari": "ok",
+        "kosul": "ok"
+      },
+      "note": ""
+    },
+    "TR-VI-8": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "TR-III-50": {
+      "checks": {
+        "kosul": "err",
+        "sinir": "err",
+        "kimlik": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "tarih": "ok"
+      },
+      "note": "Sınır değerleri (%20 ve %5,4) ile atom oranı koşulları ve aerosol kısıtlamaları otomatik ayrıştırılamayıp unparsed listesine düştüğü için Sınırlar ve Diğer koşullar eksik kaldı."
+    },
+    "EU-III-17": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "TR-III-197": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "EU-III-375": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "TR-III-322": {
+      "checks": {
+        "kimlik": "ok",
+        "kapsam": "ok",
+        "sinir": "ok",
+        "tarih": "ok",
+        "uyari": "ok",
+        "kosul": "ok"
+      },
+      "note": ""
+    },
+    "TR-III-306": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "err"
+      },
+      "note": ""
+    },
+    "EU-V-23": {
+      "checks": {
+        "kosul": "err",
+        "kimlik": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": "6 yaş altı çocuk diş macunlarında kullanım yasağı koşulu (h sütunu) otomatik ayrıştırılamayıp unparsed listesine düştüğü için Diğer koşullar kısmı KISMİ kaldı."
+    },
+    "EU-V-12a": {
+      "checks": {
+        "sinir": "err",
+        "kosul": "err",
+        "kimlik": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok"
+      },
+      "note": "Tekil/karışım toplam sınır oranları (g sütunu) ile bebek bezi bölgesine yönelik kullanım yasağı koşulu (h sütunu) otomatik ayrıştırılamayıp unparsed listesine düştüğü ve structuring alanında YOK olarak kaldığı için Sınırlar ve Diğer koşullar eksik/yapılandırılmamış durumda."
+    },
+    "EU-V-56": {
+      "checks": {
+        "kosul": "err",
+        "kimlik": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": "İstisnai 3 yaş altı çocuk ürünleri koşulları ile vücut kremi kısıtlamaları tam otomatik işlenemeyip unparsed listesine düştüğü için Diğer koşullar KISMİ kaldı."
+    }
+  }
+}

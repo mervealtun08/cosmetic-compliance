@@ -5,7 +5,7 @@
   "entry": "77",
   "rule_type": "permitted_with_conditions",
   "substance": {
-    "name": "3',6'-Dihidroksi-4',5'-dinitro spiro[izobenzofuran-1(3H),9'- [9H]ksanten]-3-on",
+    "name": "3',6'-Dihidroksi-4',5'-dinitro spiro[izobenzofuran-1(3H),9'-[9H]ksanten]-3-on",
     "inci": null,
     "cas": [],
     "ec": [],
@@ -20,6 +20,15 @@
   "raw_columns": {
     "max_concentration": "Dudak ürünlerinde kullanıldığında %1",
     "other": "Dudak ürünlerinde kullanıldığında yalnızca serbest asit formunda"
+  },
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: Dudak ürünlerinde kullanıldığında %1",
+      "h: Dudak ürünlerinde kullanıldığında yalnızca serbest asit formunda"
+    ]
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -36,6 +45,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: sinir degeri yapilandirilmadi (h); diger kosul var (i).",
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). ELLE KONTROL: sinir degeri yapilandirilmadi (h); diger kosul var (i).",
   "eu_counterpart": "EU-IV-77"
 }

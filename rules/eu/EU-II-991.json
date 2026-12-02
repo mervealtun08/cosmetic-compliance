@@ -5,7 +5,7 @@
   "entry": "991",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Disodium[5-[[4′-[[2,6-dihydroxy-3-[(2-hydroxy- 5-sulphophenyl)azo]phenyl]azo][1,1 ′-biphenyl]- 4-yl]azo]salicylato(4-)]cuprate(2-)",
+    "name": "Disodium[5-[[4′-[[2,6-dihydroxy-3-[(2-hydroxy-5-sulphophenyl)azo]phenyl]azo][1,1′-biphenyl]-4-yl]azo]salicylato(4-)]cuprate(2-)",
     "inci": null,
     "cas": [
       "16071-86-6"
@@ -29,10 +29,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 991 (PDF s. 86)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "991 | Disodium[5-[[4′-[[2,6-dihydroxy-3-[(2-hydroxy- 5-sulphophenyl)azo]phenyl]azo][1,1 ′-biphenyl]- 4-yl]azo]salicylato(4-)]cuprate(2-) | 16071-86-6 | 240-221-1"
+    "verbatim": "991 | Disodium[5-[[4′-[[2,6-dihydroxy-3-[(2-hydroxy-5-sulphophenyl)azo]phenyl]azo][1,1′-biphenyl]-4-yl]azo]salicylato(4-)]cuprate(2-) | 16071-86-6 | 240-221-1"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

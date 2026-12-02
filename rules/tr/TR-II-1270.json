@@ -5,7 +5,7 @@
   "entry": "1270",
   "rule_type": "prohibition",
   "substance": {
-    "name": "2-Naftalensülfonik asit, 7,7'-(karbonildiimino)bis(4- hidroksi-3-[[2-sülfo- 4-[(4-sülfofenil)azo]fenil]azo]-, ve tuzları, saç boyalarında kullanıldığında",
+    "name": "2-Naftalensülfonik asit, 7,7'-(karbonildiimino)bis(4-hidroksi-3-[[2-sülfo- 4-[(4-sülfofenil)azo]fenil]azo]-, ve tuzları, saç boyalarında kullanıldığında",
     "inci": null,
     "cas": [
       "2610-10-8",
@@ -37,6 +37,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1270"
 }

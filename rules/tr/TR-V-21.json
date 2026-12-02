@@ -7,7 +7,7 @@
   "substance": {
     "name": "Bronopol",
     "inci": [
-      "2-Bromo-2-nitro propane-1,3-diol"
+      "2-Bromo-2-nitropropane-1,3-diol"
     ],
     "cas": [
       "52-51-7"
@@ -21,17 +21,29 @@
       "all"
     ]
   },
+  "raw_columns": {
+    "max_concentration": "% 0,1",
+    "other": "Nitrözamin oluşumundan kaçınılmalıdır."
+  },
   "limits": [
     {
       "applies_to": "all",
       "max_percent": 0.1,
       "basis": "as_is",
-      "concentration_in": "ready_for_use_preparation"
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "% 0,1"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "% 0,1",
-    "other": "Nitrözamin oluşumundan kaçınılmalıdır."
+  "requirements": [
+    {
+      "type": "avoid_nitrosamine_formation",
+      "source_text": "Nitrözamin oluşumundan kaçınılmalıdır"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -48,6 +60,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: diger kosul var (h).",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
   "eu_counterpart": "EU-V-21"
 }

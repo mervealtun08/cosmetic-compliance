@@ -18,7 +18,33 @@
       "218-130-3"
     ],
     "is_group": true,
-    "matching": "manual_review"
+    "matching": "manual_review",
+    "components": [
+      {
+        "cas": [
+          "148-71-0"
+        ],
+        "ec": [
+          "205-722-1"
+        ]
+      },
+      {
+        "cas": [
+          "24828-38-4"
+        ],
+        "ec": [
+          "246-484-9"
+        ]
+      },
+      {
+        "cas": [
+          "2051-79-8"
+        ],
+        "ec": [
+          "218-130-3"
+        ]
+      }
+    ]
   },
   "scope": {
     "product_types": [
@@ -40,5 +66,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

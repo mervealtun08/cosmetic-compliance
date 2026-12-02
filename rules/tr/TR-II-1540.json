@@ -26,12 +26,85 @@
       "274-566-4"
     ],
     "is_group": true,
-    "matching": "manual_review"
+    "matching": "manual_review",
+    "components": [
+      {
+        "cas": [
+          "90640-85-0"
+        ],
+        "ec": [
+          "292-606-9"
+        ]
+      },
+      {
+        "cas": [
+          "92061-93-3"
+        ],
+        "ec": [
+          "295-506-3"
+        ]
+      },
+      {
+        "cas": [
+          "90640-84-9"
+        ],
+        "ec": [
+          "292-605-3"
+        ]
+      },
+      {
+        "cas": [
+          "61789-28-4"
+        ],
+        "ec": [
+          "263-047-8"
+        ]
+      },
+      {
+        "cas": [
+          "70321-79-8"
+        ],
+        "ec": [
+          "274-565-9"
+        ]
+      },
+      {
+        "cas": [
+          "122384-77-4"
+        ],
+        "ec": [
+          "310-189-4"
+        ]
+      },
+      {
+        "cas": [
+          "70321-80-1"
+        ],
+        "ec": [
+          "274-566-4"
+        ]
+      }
+    ]
   },
   "scope": {
     "product_types": [
       "all"
     ]
+  },
+  "requirements": [
+    {
+      "type": "prohibited_if_content_above",
+      "text": "benzo[a]piren",
+      "value": 0.005,
+      "unit": "%",
+      "inclusive": true,
+      "source_text": "% 0,005’e eşit ve fazla benzo[a]piren"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "label_warnings": "not_applicable",
+    "other_conditions": "complete"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -48,6 +121,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1). ELLE KONTROL: sinir degeri.",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2). ELLE KONTROL: sinir degeri.",
   "eu_counterpart": "EU-II-1540"
 }

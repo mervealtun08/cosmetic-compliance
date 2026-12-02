@@ -1,0 +1,56 @@
+{
+  "rule_id": "EU-III-176",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "176",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Isocyclogeraniol; 2,4,6-Trimethyl-3-cyclohexene-1-methanol",
+    "inci": [
+      "Isocyclogeraniol"
+    ],
+    "cas": [
+      "68527-77-5"
+    ],
+    "ec": [
+      "271-282-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "max_concentration": "0,5 %"
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 176",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "176 | Isocyclogeraniol; 2,4,6-Trimethyl-3-cyclohexene-1-methanol | Isocyclogeraniol | 68527-77-5 | 271-282-2 |  | 0,5 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json)."
+}

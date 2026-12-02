@@ -5,7 +5,7 @@
   "entry": "1620",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Spirodiclofen (ISO); 3-(2,4-dichlorophenyl)-2-oxo- 1-oxaspiro[4.5] dec-3-en-4-yl 2,2-dimethylbutyrate",
+    "name": "Spirodiclofen (ISO); 3-(2,4-dichlorophenyl)-2-oxo- 1-oxaspiro[4.5]dec-3-en-4-yl 2,2-dimethylbutyrate",
     "inci": null,
     "cas": [
       "148477-71-8"
@@ -20,7 +20,7 @@
     ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2020-05-01",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -28,11 +28,11 @@
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1620 (PDF s. 131)",
-    "introduced_by": "Commission Regulation (EU) 2019/1966 (M36)",
-    "verbatim": "1620 | Spirodiclofen (ISO); 3-(2,4-dichlorophenyl)-2-oxo- 1-oxaspiro[4.5] dec-3-en-4-yl 2,2-dimethylbutyrate | 148477-71-8 | 604-636-5"
+    "introduced_by": "Commission Regulation (EU) 2019/1966 (M36), düzeltme C6 (OJ L 324, 13.12.2019, p. 80)",
+    "verbatim": "1620 | Spirodiclofen (ISO); 3-(2,4-dichlorophenyl)-2-oxo- 1-oxaspiro[4.5]dec-3-en-4-yl 2,2-dimethylbutyrate | 148477-71-8 | 604-636-5"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M36 (sources/eu_amendment_dates.json)."
 }

@@ -1,0 +1,19 @@
+{
+  "reviewer": "Merve Altun",
+  "date": "2026-11-26",
+  "seed": 2026,
+  "description": "Elle duzeltme kaydi: kullanicinin sohbette verdigi teyit. Kart sonucu degil.",
+  "results": {
+    "TR-III-306": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": "2. turda Sinirlar yanlislikla isaretlendi (kullanici sohbette teyit etti, 2026-11-26). Kaynakta g sutunu bos; limits uygulanamaz dogru. TR INCI yazim hatasi (Peanutamid) acik not olarak kalir."
+    }
+  }
+}

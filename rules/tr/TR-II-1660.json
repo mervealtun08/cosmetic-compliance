@@ -16,7 +16,27 @@
       "293-901-5"
     ],
     "is_group": true,
-    "matching": "manual_review"
+    "matching": "manual_review",
+    "components": [
+      {
+        "name": "Dioktilin dilaurat",
+        "cas": [
+          "3648-18-8"
+        ],
+        "ec": [
+          "222-883-3"
+        ]
+      },
+      {
+        "name": "stannan, dioktil-, bis (coco asiloksi) türevleri.",
+        "cas": [
+          "91648-39-4"
+        ],
+        "ec": [
+          "293-901-5"
+        ]
+      }
+    ]
   },
   "scope": {
     "product_types": [
@@ -38,6 +58,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1660"
 }

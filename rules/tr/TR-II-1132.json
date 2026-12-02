@@ -5,7 +5,7 @@
   "entry": "1132",
   "rule_type": "prohibition",
   "substance": {
-    "name": "4-allil-2,6-bis(2,3-epoksipropil)fenol, 4- allil-6-(3-(6-(3-(6-(3-(4-allil-2,6- bis(2,3-epoksipropil)-fenoksi)2-hidroksipropil)-4-allil-2-(2,3- epoksipropil)fenoksi)-2-hidroksipropil)-4-allil-2-(2,3-epoksipropil)- fenoksi-2-hidroksipropil-2-(2,3-epoksipropil)fenol, 4-allil-6-(3-(4-allil-2,6- bis(2,3-epoksipropil)fenoksi)-2-hidroksipropil)-2-(2,3- epoksipropil)fenoksi)fenol ve 4-allil-6-(3-(6-(3-(4-allil-2,6- bis(2,3- epoksipropil)-fenoksi)-2-hidroksipropil)-4-allil-2-(2,3- epoksipropil)fenoksi)2-hidroksipropil)-2- (2,3-epoksipropil)fenol karışımı",
+    "name": "4-allil-2,6-bis(2,3-epoksipropil)fenol, 4-allil-6-(3-(6-(3-(6-(3-(4-allil-2,6-bis(2,3-epoksipropil)-fenoksi)2-hidroksipropil)-4-allil-2-(2,3-epoksipropil)fenoksi)-2-hidroksipropil)-4-allil-2-(2,3-epoksipropil)-fenoksi-2-hidroksipropil-2-(2,3-epoksipropil)fenol, 4-allil-6-(3-(4-allil-2,6-bis(2,3-epoksipropil)fenoksi)-2-hidroksipropil)-2-(2,3-epoksipropil)fenoksi)fenol ve 4-allil-6-(3-(6-(3-(4-allil-2,6-bis(2,3-epoksipropil)-fenoksi)-2-hidroksipropil)-4-allil-2-(2,3-epoksipropil)fenoksi)2-hidroksipropil)-2-(2,3-epoksipropil)fenol karışımı",
     "inci": null,
     "cas": [],
     "ec": [
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1132"
 }

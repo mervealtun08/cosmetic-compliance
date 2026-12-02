@@ -5,7 +5,7 @@
   "entry": "441",
   "rule_type": "prohibition",
   "substance": {
-    "name": "6-İzopropil-2- dekahidronaftalenol, koku bileşeni olarak kullanıldığında",
+    "name": "6-İzopropil-2-dekahidronaftalenol, koku bileşeni olarak kullanıldığında",
     "inci": null,
     "cas": [
       "34131-99-2"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1). ELLE KONTROL: kullanim baglami.",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2). ELLE KONTROL: kullanim baglami.",
   "eu_counterpart": "EU-II-441"
 }

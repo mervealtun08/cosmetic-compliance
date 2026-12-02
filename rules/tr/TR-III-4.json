@@ -1,0 +1,87 @@
+{
+  "rule_id": "TR-III-4",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "4",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Amonyak",
+    "inci": [
+      "Ammonia"
+    ],
+    "cas": [
+      "7664-41-7",
+      "1336-21-6"
+    ],
+    "ec": [
+      "231-635-3",
+      "215-647-6"
+    ],
+    "components": [
+      {
+        "cas": [
+          "7664-41-7"
+        ],
+        "ec": [
+          "231-635-3"
+        ]
+      },
+      {
+        "cas": [
+          "1336-21-6"
+        ],
+        "ec": [
+          "215-647-6"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "max_concentration": "%6 (NH3 olarak)",
+    "label_warnings": "%2’nin üzerindeki konsantrasyonlar için: Amonyak içerir."
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 6.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "NH3",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "Amonyak içerir.",
+      "source_text": "%2’nin üzerindeki konsantrasyonlar için: Amonyak içerir.",
+      "above_percent": 2.0
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 4",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "4 | Amonyak | Ammonia | 7664-41- 7/ 1336-21- 6 | 231-635- 3/ 215-647- 6 |  | %6 (NH3 olarak) |  | %2’nin üzerindeki konsantrasyonlar için: Amonyak içerir."
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-4"
+}

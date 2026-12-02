@@ -1,0 +1,80 @@
+{
+  "rule_id": "EU-III-61",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "61",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Monoalkylamines, monoalkanolamines and their salts",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "max_concentration": "Maximum secondary amine content: 0,5 %",
+    "other": "— Not to be used with nitrosating systems- Minimum purity: 99 % — Maximum secondary amine content: 0,5 % (applies to raw materials) — Maximum nitrosamine content: 50 μg/kg — Keep in nitrite-free containers"
+  },
+  "requirements": [
+    {
+      "type": "max_secondary_amine_content",
+      "value": 0.5,
+      "unit": "%",
+      "source_text": "Maximum secondary amine content: 0,5 %"
+    },
+    {
+      "type": "no_nitrosating_agents",
+      "source_text": "Not to be used with nitrosating systems"
+    },
+    {
+      "type": "nitrite_free_container",
+      "source_text": "Keep in nitrite-free containers"
+    },
+    {
+      "type": "max_secondary_amine_content",
+      "value": 0.5,
+      "unit": "%",
+      "applies_to_raw_materials": true,
+      "source_text": "Maximum secondary amine content: 0,5 % (applies to raw materials)"
+    },
+    {
+      "type": "max_nitrosamine_content",
+      "value": 50.0,
+      "unit": "μg/kg",
+      "source_text": "Maximum nitrosamine content: 50 μg/kg"
+    },
+    {
+      "type": "min_purity",
+      "value": 99.0,
+      "unit": "%",
+      "source_text": "Minimum purity: 99 %"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 61",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "61 | Monoalkylamines, monoalkanolamines and their salts |  |  |  |  | Maximum secondary amine content: 0,5 % | — Not to be used with nitrosating systems- Minimum purity: 99 % — Maximum secondary amine content: 0,5 % (applies to raw materials) — Maximum nitrosamine content: 50 μg/kg — Keep in nitrite-free containers | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta."
+}

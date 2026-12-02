@@ -5,7 +5,7 @@
   "entry": "1528",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Ketokonazol; 1-[4-[4-[[(2SR,4RS)-2-(2,4-diklorofenil)-2-(imidazol-1- ilmetil)-1,3-dioksolan-4-il]metoksi]fenil]piperazin-1-il]etanon",
+    "name": "Ketokonazol; 1-[4-[4-[[(2SR,4RS)-2-(2,4-diklorofenil)-2-(imidazol-1-ilmetil)-1,3-dioksolan-4-il]metoksi]fenil]piperazin-1-il]etanon",
     "inci": null,
     "cas": [
       "65277-42-1"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1528"
 }

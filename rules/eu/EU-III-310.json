@@ -1,0 +1,98 @@
+{
+  "rule_id": "EU-III-310",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "310",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1-(4-Chlorophenoxy)-1-(imidazol-1-yl)-3,3-dimethylbutan-2-one",
+    "inci": [
+      "Climbazole"
+    ],
+    "cas": [
+      "38083-17-9"
+    ],
+    "ec": [
+      "253-775-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "antidandruff_shampoo",
+      "rinse_off_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Rinse-off anti-dandruff shampoo ( 29 )",
+    "max_concentration": "2,0 % ( 29 )",
+    "other": "For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product. ( 29 )"
+  },
+  "limits": [
+    {
+      "applies_to": "antidandruff_shampoo",
+      "max_percent": 2.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Rinse-off anti-dandruff shampoo ( 29 )",
+      "source_text": "2,0 % ( 29 )"
+    },
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 2.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Rinse-off anti-dandruff shampoo ( 29 )",
+      "source_text": "2,0 % ( 29 )"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "purpose_not_preservative",
+      "source_text": "For purposes other than inhibiting the development of micro-organisms in the product"
+    },
+    {
+      "type": "purpose_apparent_from_presentation",
+      "source_text": "This purpose has to be apparent from the presentation of the product"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2019-05-27",
+    "placing_prohibited_from": "2019-11-27",
+    "availability_prohibited_from": "2020-02-27"
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 310",
+    "introduced_by": "Commission Regulation (EU) 2019/698 (M31)",
+    "verbatim": "310 | 1-(4-Chlorophenoxy)- 1-(imidazol-1-yl)-3,3- dimethylbutan-2-one ( 28 ) | Climbazole | 38083-17-9 | 253-775-4 | Rinse-off anti-dandruff shampoo ( 29 ) | 2,0 % ( 29 ) | For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product. ( 29 ) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M31; dipnot (29) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "28",
+      "text": "For use as a preservative, see Annex V, entry 32.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "V-32"
+      ],
+      "effect": "informative"
+    },
+    {
+      "no": "29",
+      "text": "From 27 November 2019 cosmetic products containing 1-(4-Chlorophenoxy)-1-(imidazol-1-yl)-3,3-dimethylbutan-2-one and not complying with those restrictions shall not be placed on the Union market. From 27 February 2020 cosmetic products containing 1-(4-Chlorophenoxy)-1-(imidazol-1-yl)-3,3-dimethylbutan-2-one and not complying with those restrictions shall not be made available on the Union market.",
+      "column": "other",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
+}

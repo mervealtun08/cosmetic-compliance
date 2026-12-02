@@ -5,7 +5,7 @@
   "entry": "1155",
   "rule_type": "prohibition",
   "substance": {
-    "name": "(Metilenbis(4,1-fenilenazo(1-(3-(dimetil­ amino)propil)-1,2-dihidro-6- hidroksi-4-metil-2- oksopiridin-5,3-diil)))-1,1′-dipiridinyum diklorür dihidroklorür",
+    "name": "(Metilenbis(4,1-fenilenazo(1-(3-(dimetil­ amino)propil)-1,2-dihidro-6-hidroksi-4-metil-2-oksopiridin-5,3-diil)))-1,1′-dipiridinyum diklorür dihidroklorür",
     "inci": null,
     "cas": [],
     "ec": [
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1155"
 }

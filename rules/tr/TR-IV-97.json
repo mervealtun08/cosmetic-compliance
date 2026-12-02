@@ -5,7 +5,7 @@
   "entry": "97",
   "rule_type": "permitted_with_conditions",
   "substance": {
-    "name": "Bisbenzimidazo[2,1-b:2',1'- i]benzo[lmn][3,8]fenan trolin-8,17-dion",
+    "name": "Bisbenzimidazo[2,1-b:2',1'-i]benzo[lmn][3,8]fenan trolin-8,17-dion",
     "inci": null,
     "cas": [],
     "ec": [],
@@ -38,6 +38,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1).",
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2).",
   "eu_counterpart": "EU-IV-97"
 }

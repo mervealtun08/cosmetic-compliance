@@ -1,0 +1,70 @@
+{
+  "rule_id": "EU-III-313",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "313",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2-Hydroxyethyl Methacrylate",
+    "inci": [
+      "HEMA"
+    ],
+    "cas": [
+      "868-77-9"
+    ],
+    "ec": [
+      "212-782-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "nail_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Nail products",
+    "other": "Professional use only",
+    "label_warnings": "For professional use only Can cause an allergic reaction"
+  },
+  "requirements": [
+    {
+      "type": "professional_use_only",
+      "source_text": "Professional use only"
+    },
+    {
+      "type": "label_warning",
+      "text": "For professional use only Can cause an allergic reaction",
+      "source_text": "For professional use only Can cause an allergic reaction"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
+  },
+  "dates": {
+    "applies_from": "2020-12-03",
+    "placing_prohibited_from": "2021-06-03",
+    "availability_prohibited_from": "2021-09-03"
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 313",
+    "introduced_by": "Commission Regulation (EU) 2020/1682 (M37)",
+    "verbatim": "313 | 2-Hydroxyethyl Methacrylate ( 30 ) | HEMA | 868-77-9 | 212-782-2 | Nail products |  | Professional use only | For professional use only Can cause an allergic reaction"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M37; dipnot (30) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "30",
+      "text": "From 3 June 2021 products containing that substance and not complying with those conditions shall not be placed on the Union market. From 3 September 2021 products containing that substance and not complying with those conditions shall not be made available on the Union market.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
+}

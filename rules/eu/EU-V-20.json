@@ -18,13 +18,34 @@
   },
   "scope": {
     "product_types": [
-      "all"
+      "rinse_off_products"
     ]
   },
   "raw_columns": {
     "product_type_body_parts": "Rinse-off products",
     "max_concentration": "0,1 %",
     "other": "Avoid formation of nitrosamines"
+  },
+  "limits": [
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Rinse-off products",
+      "source_text": "0,1 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "avoid_nitrosamine_formation",
+      "source_text": "Avoid formation of nitrosamines"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2013-07-11",
@@ -41,5 +62,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2)."
 }

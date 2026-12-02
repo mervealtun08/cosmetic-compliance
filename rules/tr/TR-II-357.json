@@ -5,7 +5,7 @@
   "entry": "357",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Kullanılan doğal esanslardaki normal içerik hariç 4-hidroksi-3- metoksisinamil alkol (koniferil alkol) benzoatları",
+    "name": "Kullanılan doğal esanslardaki normal içerik hariç 4-hidroksi-3-metoksisinamil alkol (koniferil alkol) benzoatları",
     "inci": null,
     "cas": [],
     "ec": [],
@@ -32,6 +32,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1). ELLE KONTROL: istisna/kosul.",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2). ELLE KONTROL: istisna/kosul.",
   "eu_counterpart": "EU-II-357"
 }

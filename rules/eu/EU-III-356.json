@@ -1,0 +1,123 @@
+{
+  "rule_id": "EU-III-356",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "356",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Eugenia caryophyllus oil",
+    "inci": [
+      "Eugenia Caryophyllus Leaf Oil",
+      "Eugenia Caryophyllus Flower Oil",
+      "Eugenia Caryophyllus Stem oil",
+      "Eugenia Caryophyllus Bud oil"
+    ],
+    "cas": [
+      "8000-34-8",
+      "8015-97-2",
+      "84961-50-2"
+    ],
+    "ec": [
+      "616-772-2",
+      "284-638-7"
+    ],
+    "components": [
+      {
+        "cas": [
+          "8000-34-8"
+        ],
+        "ec": [
+          "616-772-2"
+        ]
+      },
+      {
+        "cas": [
+          "8015-97-2"
+        ],
+        "ec": []
+      },
+      {
+        "cas": [
+          "84961-50-2"
+        ],
+        "ec": [
+          "284-638-7"
+        ]
+      },
+      {
+        "inci": "Eugenia Caryophyllus Flower Oil",
+        "cas": [
+          "84961-50-2"
+        ],
+        "ec": [
+          "284-638-7"
+        ]
+      },
+      {
+        "inci": "Eugenia Caryophyllus Stem oil",
+        "cas": [
+          "84961-50-2"
+        ],
+        "ec": [
+          "284-638-7"
+        ]
+      },
+      {
+        "inci": "Eugenia Caryophyllus Bud oil",
+        "cas": [
+          "84961-50-2"
+        ],
+        "ec": [
+          "284-638-7"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "The presence of the substance or substances shall be indicated as ‘Eugenia Caryophyllus Oil’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+  },
+  "requirements": [
+    {
+      "type": "ingredient_list_declaration",
+      "declared_as": "Eugenia Caryophyllus Oil",
+      "leave_on_above_percent": 0.001,
+      "rinse_off_above_percent": 0.01,
+      "source_text": "The presence of the substance or substances shall be indicated as ‘Eugenia Caryophyllus Oil’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2023-08-16",
+    "placing_prohibited_from": "2026-08-01",
+    "availability_prohibited_from": "2028-08-01"
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 356",
+    "introduced_by": "Commission Regulation (EU) 2023/1545 (M49)",
+    "verbatim": "356 | Eugenia caryophyllus oil ( 40 ) | Eugenia Caryophyllus Leaf Oil Eugenia Caryophyllus Flower Oil Eugenia Caryophyllus Stem oil Eugenia Caryophyllus Bud oil | 8000-34-8 / 8015-97-2/ 84961-50-2 84961-50-2 | 616-772-2/ -/ 284-638-7 284-638-7 |  |  | The presence of the substance or substances shall be indicated as ‘Eugenia Caryophyllus Oil’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M49; dipnot (40) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "40",
+      "text": "Cosmetic products containing that substance that do not comply with the restriction(s) may be placed on the Union market until 31 July 2026 and made available on the Union market until 31 July 2028.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
+}

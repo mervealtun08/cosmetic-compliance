@@ -5,7 +5,7 @@
   "entry": "1662",
   "rule_type": "prohibition",
   "substance": {
-    "name": "İpkonazol (ISO); (1RS,2SR,5RS;1RS,2SR,5SR)-2-(4-klorobenzil)-5- izopropil-1-(1H-1,2,4-triazol-1-ilmetil)siklopentanol",
+    "name": "İpkonazol (ISO); (1RS,2SR,5RS;1RS,2SR,5SR)-2-(4-klorobenzil)-5-izopropil-1-(1H-1,2,4-triazol-1-ilmetil)siklopentanol",
     "inci": null,
     "cas": [
       "125225-28-7",
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1662"
 }

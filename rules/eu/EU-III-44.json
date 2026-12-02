@@ -1,0 +1,95 @@
+{
+  "rule_id": "EU-III-44",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "44",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1,3-Bis (hydroxymethyl)imidazolidine-2-thione",
+    "inci": [
+      "Dimethylol ethylene thiourea"
+    ],
+    "cas": [
+      "15534-95-9"
+    ],
+    "ec": [
+      "239-579-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "nail_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Hair- products (b) Nail- products",
+    "max_concentration": "(a) 2 % (b) 2 %",
+    "other": "(a) Not to be used in aerosol dispensers (sprays) (b) pH < 4",
+    "label_warnings": "Contains Dimethylol ethylene thiourea"
+  },
+  "limits": [
+    {
+      "applies_to": "hair_products",
+      "max_percent": 2.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Hair- products",
+      "source_text": "2 %"
+    },
+    {
+      "applies_to": "nail_products",
+      "max_percent": 2.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Nail- products",
+      "source_text": "2 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "no_aerosol_spray",
+      "subparts": [
+        "a"
+      ],
+      "source_text": "Not to be used in aerosol dispensers (sprays)"
+    },
+    {
+      "type": "ph_max",
+      "value": 4.0,
+      "inclusive": false,
+      "subparts": [
+        "b"
+      ],
+      "source_text": "pH < 4"
+    },
+    {
+      "type": "label_warning",
+      "text": "Contains Dimethylol ethylene thiourea",
+      "source_text": "Contains Dimethylol ethylene thiourea"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 44",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "44 | 1,3-Bis (hydroxymethyl)imidazolidine-2-thione | Dimethylol ethylene thiourea | 15534-95-9 | 239-579-1 | (a) Hair- products (b) Nail- products | (a) 2 % (b) 2 % | (a) Not to be used in aerosol dispensers (sprays) (b) pH < 4 | Contains Dimethylol ethylene thiourea"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta."
+}

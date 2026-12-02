@@ -5,7 +5,7 @@
   "entry": "1672",
   "rule_type": "prohibition",
   "substance": {
-    "name": "3-(difluoromethyl)-1- methyl-N-(3',4',5'-trifluorobiphenyl-2-yl) pyrazole-4-carboxamide; fluxapyroxad",
+    "name": "3-(difluoromethyl)-1-methyl-N-(3',4',5'-trifluorobiphenyl-2-yl) pyrazole-4-carboxamide; fluxapyroxad",
     "inci": null,
     "cas": [
       "907204-31-3"
@@ -18,7 +18,7 @@
     ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2022-03-01",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -32,5 +32,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M42 (sources/eu_amendment_dates.json)."
 }

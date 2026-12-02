@@ -1,0 +1,86 @@
+{
+  "rule_id": "EU-III-64",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "64",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Strontium peroxide",
+    "inci": [
+      "Strontium peroxide"
+    ],
+    "cas": [
+      "1314-18-7"
+    ],
+    "ec": [
+      "215-224-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Rinse-off hair products",
+    "max_concentration": "4,5 % (as strontium)",
+    "other": "All products must meet the hydrogen peroxide release requirements Professional use",
+    "label_warnings": "Avoid contact with eyes Rinse eyes immediately if product comes into contact with them For professional use only Wear suitable gloves"
+  },
+  "limits": [
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 4.5,
+      "basis": "as_equivalent",
+      "equivalent_to": "strontium",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Rinse-off hair products",
+      "source_text": "4,5 % (as strontium)"
+    },
+    {
+      "applies_to": "hair_products",
+      "max_percent": 4.5,
+      "basis": "as_equivalent",
+      "equivalent_to": "strontium",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Rinse-off hair products",
+      "source_text": "4,5 % (as strontium)"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "professional_use_only",
+      "source_text": "Professional use"
+    },
+    {
+      "type": "label_warning",
+      "text": "Avoid contact with eyes Rinse eyes immediately if product comes into contact with them For professional use only Wear suitable gloves",
+      "source_text": "Avoid contact with eyes Rinse eyes immediately if product comes into contact with them For professional use only Wear suitable gloves"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "partial",
+    "label_warnings": "complete",
+    "unparsed": [
+      "h: All products must meet the hydrogen peroxide release requirements"
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 64",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "64 | Strontium peroxide | Strontium peroxide | 1314-18-7 | 215-224-6 | Rinse-off hair products | 4,5 % (as strontium) | All products must meet the hydrogen peroxide release requirements Professional use | Avoid contact with eyes Rinse eyes immediately if product comes into contact with them For professional use only Wear suitable gloves"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed)."
+}

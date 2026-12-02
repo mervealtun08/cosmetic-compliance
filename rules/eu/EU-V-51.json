@@ -21,20 +21,39 @@
       "all"
     ]
   },
+  "raw_columns": {
+    "max_concentration": "0,5 %",
+    "other": "Not to be used unless it can be shown that the maximum theoretical concentration of releasable formaldehyde, irrespective of the source, in the mixture as placed on the market is < 0,1 % w/w"
+  },
   "limits": [
     {
       "applies_to": "all",
       "max_percent": 0.5,
       "basis": "as_is",
-      "concentration_in": "ready_for_use_preparation"
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "0,5 %"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "0,5 %",
-    "other": "Not to be used unless it can be shown that the maximum theoretical concentration of releasable formaldehyde, irrespective of the source, in the mixture as placed on the market is < 0,1 % w/w"
+  "requirements": [
+    {
+      "type": "max_impurity_content",
+      "text": "easable formaldehyde, irrespective of the source, in the mixture as placed on the market is",
+      "value": 0.1,
+      "unit": "%",
+      "inclusive": false,
+      "source_text": "easable formaldehyde, irrespective of the source, in the mixture as placed on the market is < 0,1 %"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "partial",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: Not to be used unless it can be shown that the maximum theoretical concentration of rel w/w"
+    ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2022-10-06",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -48,5 +67,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M46; maddeye özgü hüküm (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed)."
 }

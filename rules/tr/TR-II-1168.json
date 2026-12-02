@@ -14,6 +14,26 @@
     "ec": [
       "246-672-0",
       "284-325-5"
+    ],
+    "components": [
+      {
+        "name": "Nonilfenol",
+        "cas": [
+          "25154-52-3"
+        ],
+        "ec": [
+          "246-672-0"
+        ]
+      },
+      {
+        "name": "4-Nonilfenol, dallı yapıda",
+        "cas": [
+          "84852-15-3"
+        ],
+        "ec": [
+          "284-325-5"
+        ]
+      }
     ]
   },
   "scope": {
@@ -36,6 +56,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1168"
 }

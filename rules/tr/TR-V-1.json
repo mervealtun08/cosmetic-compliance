@@ -7,7 +7,8 @@
   "substance": {
     "name": "Benzoik asit ve onun sodyum tuzu",
     "inci": [
-      "Benzoic acid Sodium Benzoate"
+      "Benzoic acid",
+      "Sodium Benzoate"
     ],
     "cas": [
       "65-85-0",
@@ -16,16 +17,70 @@
     "ec": [
       "200-618-2",
       "208-534-8"
+    ],
+    "components": [
+      {
+        "cas": [
+          "65-85-0"
+        ],
+        "ec": [
+          "200-618-2"
+        ]
+      },
+      {
+        "cas": [
+          "532-32-1"
+        ],
+        "ec": [
+          "208-534-8"
+        ]
+      }
     ]
   },
   "scope": {
     "product_types": [
-      "all"
+      "oral_products",
+      "rinse_off_products",
+      "leave_on_products"
     ]
   },
   "raw_columns": {
     "product_type_body_parts": "Ağız bakım ürünleri hariç durulanan ürünler Ağız bakım ürünleri Durulanmayan ürünler",
     "max_concentration": "% 2,5 (asit) % 1,7 (asit) % 0,5 (asit)"
+  },
+  "limits": [
+    {
+      "applies_to": "rinse_off_products",
+      "except_product_types": [
+        "oral_products"
+      ],
+      "max_percent": 2.5,
+      "basis": "as_acid",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Ağız bakım ürünleri hariç durulanan ürünler",
+      "source_text": "% 2,5 (asit)"
+    },
+    {
+      "applies_to": "oral_products",
+      "max_percent": 1.7,
+      "basis": "as_acid",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Ağız bakım ürünleri",
+      "source_text": "% 1,7 (asit)"
+    },
+    {
+      "applies_to": "leave_on_products",
+      "max_percent": 0.5,
+      "basis": "as_acid",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Durulanmayan ürünler",
+      "source_text": "% 0,5 (asit)"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -42,6 +97,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
   "eu_counterpart": "EU-V-1"
 }

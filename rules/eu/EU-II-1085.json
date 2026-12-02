@@ -5,7 +5,7 @@
   "entry": "1085",
   "rule_type": "prohibition",
   "substance": {
-    "name": "(3-Chlorophenyl)-(4-methoxy-3-nitrophenyl) methanone",
+    "name": "(3-Chlorophenyl)-(4-methoxy-3-nitrophenyl)methanone",
     "inci": null,
     "cas": [
       "66938-41-8"
@@ -29,10 +29,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1085 (PDF s. 90)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "1085 | (3-Chlorophenyl)-(4-methoxy-3-nitrophenyl) methanone | 66938-41-8 | 423-290-4"
+    "verbatim": "1085 | (3-Chlorophenyl)-(4-methoxy-3-nitrophenyl)methanone | 66938-41-8 | 423-290-4"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

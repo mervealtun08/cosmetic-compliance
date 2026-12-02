@@ -14,6 +14,26 @@
     "ec": [
       "222-883-3",
       "293-901-5"
+    ],
+    "components": [
+      {
+        "name": "Dioctyltin dilaurate",
+        "cas": [
+          "3648-18-8"
+        ],
+        "ec": [
+          "222-883-3"
+        ]
+      },
+      {
+        "name": "stannane, dioctyl-, bis (coco acyloxy) derivs.",
+        "cas": [
+          "91648-39-4"
+        ],
+        "ec": [
+          "293-901-5"
+        ]
+      }
     ]
   },
   "scope": {
@@ -22,7 +42,7 @@
     ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2022-03-01",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -36,5 +56,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M42 (sources/eu_amendment_dates.json)."
 }

@@ -1,0 +1,80 @@
+{
+  "rule_id": "EU-III-287",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "287",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "C 22 -alkyltrimethylammonium chloride",
+    "inci": [
+      "Behentrimonium chloride"
+    ],
+    "cas": [
+      "17301-53-0"
+    ],
+    "ec": [
+      "241-327-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products",
+      "face_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Rinse-off hair products (b) Leave-on hair products (c) Leave-on face products",
+    "max_concentration": "(a) 5,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride and steartrimonium chloride set out in entry 286. (b) 3,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride and steartrimonium chloride set out in entry 286. (c) 3,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride and steartrimonium chloride set out in entry 286.",
+    "other": "For purposes other than inhibiting the development of micro-organisms in the product. The purpose has to be apparent from the presentation of the product."
+  },
+  "requirements": [
+    {
+      "type": "purpose_not_preservative",
+      "source_text": "For purposes other than inhibiting the development of micro-organisms in the product"
+    },
+    {
+      "type": "purpose_apparent_from_presentation",
+      "source_text": "The purpose has to be apparent from the presentation of the product"
+    }
+  ],
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: (a) 5,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride and steartrimonium chloride set out in entry 286.",
+      "g: (b) 3,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride and steartrimonium chloride set out in entry 286.",
+      "g: (c) 3,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride and steartrimonium chloride set out in entry 286."
+    ]
+  },
+  "dates": {
+    "applies_from": "2014-08-29",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 287",
+    "introduced_by": "Commission Regulation (EU) No 866/2014 (M6), düzeltme C2 (OJ L 254, 28.8.2014, p. 39)",
+    "verbatim": "287 | C 22 -alkyltrimethylammonium chloride | Behentrimonium chloride ( 19 ) | 17301-53-0 | 241-327-0 | (a) Rinse-off hair products (b) Leave-on hair products (c) Leave-on face products | (a) 5,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride and steartrimonium chloride set out in entry 286. (b) 3,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride and steartrimonium chloride set out in entry 286. (c) 3,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride and steartrimonium chloride set out in entry 286. | For purposes other than inhibiting the development of micro-organisms in the product. The purpose has to be apparent from the presentation of the product. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M6 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f).",
+  "footnotes": [
+    {
+      "no": "19",
+      "text": "For use as a preservative, see Annex V, entry No 44.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "V-44"
+      ],
+      "effect": "informative"
+    }
+  ]
+}

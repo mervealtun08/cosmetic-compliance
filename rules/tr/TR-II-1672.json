@@ -5,7 +5,7 @@
   "entry": "1672",
   "rule_type": "prohibition",
   "substance": {
-    "name": "3-(diflorometil)-1-metil-N-(3',4',5'-triflorobifenil-2-il)pirazol-4- karboksamit; fluksapiroksad",
+    "name": "3-(diflorometil)-1-metil-N-(3',4',5'-triflorobifenil-2-il)pirazol-4-karboksamit; fluksapiroksad",
     "inci": null,
     "cas": [
       "907204-31-3"
@@ -32,6 +32,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1672"
 }

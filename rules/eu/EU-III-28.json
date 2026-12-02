@@ -1,0 +1,136 @@
+{
+  "rule_id": "EU-III-28",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "28",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Dipotassium fluorophosphate",
+    "inci": [
+      "Potassium Monofluorophosphate"
+    ],
+    "cas": [
+      "14104-28-0"
+    ],
+    "ec": [
+      "237-957-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "oral_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Oral products",
+    "max_concentration": "0,15 % calculated as F. When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %",
+    "label_warnings": "Contains potassium monofluorophosphate. For any toothpaste with compounds containing fluorine in a concentration of 0,1 to 0,15 % calculated as F unless it is already labelled as contra-indicated for children (e.g. ‘for adult use only’) the following labelling is obligatory: ‘Children of 6 years and younger: use a pea-sized amount for supervised brushing to minimise swallowing. In case of intake of fluoride from other sources consult a dentist or doctor.’"
+  },
+  "limits": [
+    {
+      "applies_to": "oral_products",
+      "max_percent": 0.15,
+      "basis": "as_equivalent",
+      "equivalent_to": "F",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Oral products",
+      "source_text": "0,15 % calculated as F. When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "group_total_max",
+      "text": "fluorine compounds",
+      "value": 0.15,
+      "unit": "%",
+      "source_text": "When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %",
+      "related_entries": [
+        "III-26",
+        "III-27",
+        "III-28",
+        "III-29",
+        "III-30",
+        "III-31",
+        "III-32",
+        "III-33",
+        "III-34",
+        "III-35",
+        "III-36",
+        "III-37",
+        "III-38",
+        "III-39",
+        "III-40",
+        "III-41",
+        "III-42",
+        "III-43",
+        "III-47",
+        "III-56"
+      ],
+      "basis": "as_equivalent",
+      "equivalent_to": "F"
+    },
+    {
+      "type": "label_warning",
+      "text": "Contains potassium monofluorophosphate",
+      "source_text": "Contains potassium monofluorophosphate"
+    },
+    {
+      "type": "label_warning",
+      "text": "Children of 6 years and younger: use a pea-sized amount for supervised brushing to minimise swallowing. In case of intake of fluoride from other sources consult a dentist or doctor.",
+      "product_types": [
+        "toothpaste"
+      ],
+      "concentration_range": {
+        "min_percent": 0.1,
+        "max_percent": 0.15,
+        "equivalent_to": "F",
+        "of": "group_total"
+      },
+      "related_entries": [
+        "III-26",
+        "III-27",
+        "III-28",
+        "III-29",
+        "III-30",
+        "III-31",
+        "III-32",
+        "III-33",
+        "III-34",
+        "III-35",
+        "III-36",
+        "III-37",
+        "III-38",
+        "III-39",
+        "III-40",
+        "III-41",
+        "III-42",
+        "III-43",
+        "III-47",
+        "III-56"
+      ],
+      "exempt_if_labelled_as": "contra-indicated for children (e.g. ‘for adult use only’)",
+      "source_text": "For any toothpaste with compounds containing fluorine in a concentration of 0,1 to 0,15 % calculated as F unless it is already labelled as contra-indicated for children (e.g. ‘for adult use only’) the following labelling is obligatory: ‘Children of 6 years and younger: use a pea-sized amount for supervised brushing to minimise swallowing. In case of intake of fluoride from other sources consult a dentist or doctor.’"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 28",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "28 | Dipotassium fluorophosphate | Potassium Monofluorophosphate | 14104-28-0 | 237-957-0 | Oral products | 0,15 % calculated as F. When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 % |  | Contains potassium monofluorophosphate. For any toothpaste with compounds containing fluorine in a concentration of 0,1 to 0,15 % calculated as F unless it is already labelled as contra-indicated for children (e.g. ‘for adult use only’) the following labelling is obligatory: ‘Children of 6 years and younger: use a pea-sized amount for supervised brushing to minimise swallowing. In case of intake of fluoride from other sources consult a dentist or doctor.’"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json)."
+}

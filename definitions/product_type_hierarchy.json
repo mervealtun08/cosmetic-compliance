@@ -1,0 +1,60 @@
+{
+  "description": "Urun tiplerinin ust tipleri. Bir urun alt tipe aitse ust tiplerine de aittir (or. mouthwash -> oral_products). Motor kapsam ve sinir eslestirmesinde bunu kullanir. Tanimlar: definitions/preamble.json.",
+  "parents": {
+    "mouthwash": [
+      "oral_products",
+      "rinse_off_products"
+    ],
+    "toothpaste_children": [
+      "toothpaste",
+      "oral_products",
+      "rinse_off_products"
+    ],
+    "soap": [
+      "rinse_off_products"
+    ],
+    "shampoo": [
+      "hair_products",
+      "rinse_off_products"
+    ],
+    "antidandruff_shampoo": [
+      "shampoo",
+      "hair_products",
+      "rinse_off_products"
+    ],
+    "fine_fragrance": [
+      "leave_on_products"
+    ],
+    "eau_de_toilette": [
+      "leave_on_products"
+    ],
+    "fragrance_cream": [
+      "leave_on_products"
+    ],
+    "self_tanning_products": [
+      "leave_on_products"
+    ],
+    "body_lotion": [
+      "body_products",
+      "leave_on_products"
+    ],
+    "hair_dye_products": [
+      "hair_products"
+    ],
+    "eyelash_dye_products": [
+      "eye_products"
+    ],
+    "toothpaste": [
+      "oral_products",
+      "rinse_off_products"
+    ],
+    "bath_shower_products": [
+      "rinse_off_products",
+      "body_products"
+    ],
+    "body_cream": [
+      "body_products",
+      "leave_on_products"
+    ]
+  }
+}

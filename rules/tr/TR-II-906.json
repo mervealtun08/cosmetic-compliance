@@ -19,6 +19,17 @@
       "all"
     ]
   },
+  "requirements": [
+    {
+      "type": "exception_known_refining_history_non_carcinogen",
+      "source_text": "tüm rafine edilme geçmişi bilinen ve ürünün üretildiği maddelerin karsinojen olmadığının gösterildiği durumlar hariç"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "label_warnings": "not_applicable",
+    "other_conditions": "complete"
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,
@@ -34,6 +45,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1). ELLE KONTROL: istisna/kosul.",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2). ELLE KONTROL: istisna/kosul.",
   "eu_counterpart": "EU-II-906"
 }

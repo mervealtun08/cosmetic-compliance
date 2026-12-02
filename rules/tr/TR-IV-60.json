@@ -5,7 +5,7 @@
   "entry": "60",
   "rule_type": "permitted_with_conditions",
   "substance": {
-    "name": "Etanaminyum, N-(4-((4-(die tillamino)fenil)(5-hidroksi- 2,4- disülfofenil)metilen)- 2,5- siklohekzadien-1-iliden)- N-etil-, hidroksit, iç tuzu, kalsiyum tuzu(2:1) ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeler, tuzları ve pigmentleri",
+    "name": "Etanaminyum, N-(4-((4-(die tillamino)fenil)(5-hidroksi- 2,4-disülfofenil)metilen)-2,5-siklohekzadien-1-iliden)-N-etil-, hidroksit, iç tuzu, kalsiyum tuzu(2:1) ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeler, tuzları ve pigmentleri",
     "inci": null,
     "cas": [],
     "ec": [
@@ -22,6 +22,17 @@
   "raw_columns": {
     "other": "E 131(*)"
   },
+  "requirements": [
+    {
+      "type": "purity_criteria_reference",
+      "source_text": "E 131(*)"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,
@@ -37,6 +48,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: diger kosul var (i).",
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2).",
   "eu_counterpart": "EU-IV-60"
 }

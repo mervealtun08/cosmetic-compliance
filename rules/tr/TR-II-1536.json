@@ -5,7 +5,7 @@
   "entry": "1536",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Dimoksistrobin (ISO); (E)-2-(metoksiimino)-N-metil- 2-[α-(2,5- ksililoksi)-o-tolil]asetamid",
+    "name": "Dimoksistrobin (ISO); (E)-2-(metoksiimino)-N-metil- 2-[α-(2,5-ksililoksi)-o-tolil]asetamid",
     "inci": null,
     "cas": [
       "149961-52-4"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1536"
 }

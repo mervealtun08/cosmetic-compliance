@@ -1,0 +1,57 @@
+{
+  "rule_id": "TR-III-138",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "138",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Allil sikloheksilpro pionat; 2-Propenil 3-Siklohekzanpro panoat",
+    "inci": [
+      "Allyl cyclohexylpropionate"
+    ],
+    "cas": [
+      "2705-87-5"
+    ],
+    "ec": [
+      "220-292-5"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Esterdeki serbest allil alkol düzeyi % 0,1’den az olmalıdır"
+  },
+  "requirements": [
+    {
+      "type": "max_free_allyl_alcohol_in_ester",
+      "value": 0.1,
+      "unit": "%",
+      "source_text": "Esterdeki serbest allil alkol düzeyi % 0,1’den az olmalıdır"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 138",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "138 | Allil sikloheksilpro pionat; 2-Propenil 3- Siklohekzanpro panoat | Allyl cyclo- Hexylpropionate | 2705-87- 5 | 220-292- 5 |  |  | Esterdeki serbest allil alkol düzeyi % 0,1’den az olmalıdır | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-138"
+}

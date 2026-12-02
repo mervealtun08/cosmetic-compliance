@@ -5,7 +5,7 @@
   "entry": "1300",
   "rule_type": "prohibition",
   "substance": {
-    "name": "9,10-Anthracenedione, 1-[(2-hydroxyethyl) amino]-4-(methylamino)-, and its derivatives and salts, when used as a substance in hair dye products",
+    "name": "9,10-Anthracenedione, 1-[(2-hydroxyethyl)amino]-4-(methylamino)-, and its derivatives and salts, when used as a substance in hair dye products",
     "inci": null,
     "cas": [
       "2475-46-9",
@@ -16,7 +16,25 @@
       "289-276-3"
     ],
     "is_group": true,
-    "matching": "manual_review"
+    "matching": "manual_review",
+    "components": [
+      {
+        "cas": [
+          "2475-46-9"
+        ],
+        "ec": [
+          "219-604-2"
+        ]
+      },
+      {
+        "cas": [
+          "86722-66-9"
+        ],
+        "ec": [
+          "289-276-3"
+        ]
+      }
+    ]
   },
   "scope": {
     "product_types": [
@@ -33,10 +51,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1300 (PDF s. 102)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "1300 | 9,10-Anthracenedione, 1-[(2-hydroxyethyl) amino]-4-(methylamino)-, and its derivatives and salts, when used as a substance in hair dye products | 2475-46-9/ 86722-66-9 | 219-604-2/ 289-276-3"
+    "verbatim": "1300 | 9,10-Anthracenedione, 1-[(2-hydroxyethyl)amino]-4-(methylamino)-, and its derivatives and salts, when used as a substance in hair dye products | 2475-46-9/ 86722-66-9 | 219-604-2/ 289-276-3"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

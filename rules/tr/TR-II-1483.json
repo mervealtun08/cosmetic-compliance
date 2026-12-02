@@ -5,7 +5,7 @@
   "entry": "1483",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Androsta-1,4,9(11)-trien-3,17-dion",
+    "name": "Androsta-1,4,9-trien-3,17-dion",
     "inci": null,
     "cas": [
       "15375-21-0"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1483"
 }

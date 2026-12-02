@@ -1,0 +1,101 @@
+{
+  "rule_id": "EU-III-280",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "280",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2-Amino-4,6-dinitrophenol and 2-amino-4,6-dinitrophenol, sodium salt",
+    "inci": [
+      "Picramic Acid and Sodium Picramate"
+    ],
+    "cas": [
+      "96-91-3",
+      "831-52-7"
+    ],
+    "ec": [
+      "202-544-6",
+      "212-603-8"
+    ],
+    "components": [
+      {
+        "cas": [
+          "96-91-3"
+        ],
+        "ec": [
+          "202-544-6"
+        ]
+      },
+      {
+        "cas": [
+          "831-52-7"
+        ],
+        "ec": [
+          "212-603-8"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Hair dye substance in oxidative hair dye products (b) Hair dye substance in non-oxidative hair dye products",
+    "max_concentration": "(b) 0,6 %",
+    "other": "(a) After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 0,6 %",
+    "label_warnings": "(a) To be printed on the label: The mixing ratio. ‘ Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’"
+  },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 0.6,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Hair dye substance in non-oxidative hair dye products",
+      "source_text": "0,6 %"
+    },
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 0.6,
+      "basis": "as_is",
+      "concentration_in": "after_mixing_oxidative",
+      "subpart": "a",
+      "product_text": "Hair dye substance in oxidative hair dye products",
+      "source_text": "After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 0,6 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a"
+      ],
+      "text": "To be printed on the label: The mixing ratio. ‘ Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’",
+      "source_text": "To be printed on the label: The mixing ratio. ‘ Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
+  },
+  "dates": {
+    "applies_from": "2014-07-01",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 280",
+    "introduced_by": "Commission Regulation (EU) No 1197/2013 (M4)",
+    "verbatim": "280 | 2-Amino-4,6-dinitrophenol and 2-amino-4,6-dinitrophenol, sodium salt | Picramic Acid and Sodium Picramate | 96-91-3 831-52-7 | 202-544-6 212-603-8 | (a) Hair dye substance in oxidative hair dye products (b) Hair dye substance in non-oxidative hair dye products | (b) 0,6 % | (a) After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 0,6 % | (a) To be printed on the label: The mixing ratio. ‘ Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M4; maddeye özgü hüküm (sources/eu_amendment_dates.json)."
+}

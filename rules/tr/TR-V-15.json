@@ -5,7 +5,7 @@
   "entry": "15",
   "rule_type": "restriction",
   "substance": {
-    "name": "3,3'-Dibromo-4,4'- hekzametilen dioksidi- benzamidine ve tuzları (including isetiyonat)",
+    "name": "3,3'-Dibromo-4,4'-hekzametilen dioksidi- benzamidine ve tuzları (including isetiyonat)",
     "inci": [
       "Dibromohexamidine Isethionate"
     ],
@@ -21,6 +21,9 @@
       "all"
     ]
   },
+  "raw_columns": {
+    "max_concentration": "%0,1"
+  },
   "limits": [
     {
       "applies_to": "all",
@@ -29,8 +32,10 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "%0,1"
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -47,6 +52,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı.",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
   "eu_counterpart": "EU-V-15"
 }

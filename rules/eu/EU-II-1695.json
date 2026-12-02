@@ -14,7 +14,7 @@
     "product_types": ["all"]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2023-12-01",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },

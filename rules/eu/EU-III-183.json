@@ -1,0 +1,56 @@
+{
+  "rule_id": "EU-III-183",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "183",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Commiphora erythrea Engler var. glabrescens Engler gum extract and oil",
+    "inci": [
+      "Opoponax oil"
+    ],
+    "cas": [
+      "93686-00-1"
+    ],
+    "ec": [
+      "297-649-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "max_concentration": "0,6 %"
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.6,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 183",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "183 | Commiphora erythrea Engler var. glabrescens Engler gum extract and oil | Opoponax oil | 93686-00-1 | 297-649-7 |  | 0,6 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json)."
+}

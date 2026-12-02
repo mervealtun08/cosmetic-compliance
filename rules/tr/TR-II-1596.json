@@ -5,7 +5,7 @@
   "entry": "1596",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Siprokonazol (ISO); (2RS,3RS;2RS,3SR)-2-(4-klorofenil)-3-siklopropil- 1-(1H-1,2,4-triazol-1-il)butan-2- ol",
+    "name": "Siprokonazol (ISO); (2RS,3RS;2RS,3SR)-2-(4-klorofenil)-3-siklopropil- 1-(1H-1,2,4-triazol-1-il)butan-2-ol",
     "inci": null,
     "cas": [
       "94361-06-5"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1596"
 }

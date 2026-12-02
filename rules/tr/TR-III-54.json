@@ -1,0 +1,86 @@
+{
+  "rule_id": "TR-III-54",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "54",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1-Fenoksipropan-2-ol",
+    "inci": [
+      "Phenoxyisopropanol"
+    ],
+    "cas": [
+      "770-35-4"
+    ],
+    "ec": [
+      "212-222-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products"
+    ],
+    "excluded_product_types": [
+      "oral_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Sadece durulanan ürünlerde kullanılmalıdır. Ağız bakım ürünlerinde kullanılmamalıdır.",
+    "max_concentration": "%2",
+    "other": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır."
+  },
+  "limits": [
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 2.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Sadece durulanan ürünlerde kullanılmalıdır. Ağız bakım ürünlerinde kullanılmamalıdır.",
+      "source_text": "%2"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "purpose_not_preservative",
+      "source_text": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır"
+    },
+    {
+      "type": "purpose_apparent_from_presentation",
+      "source_text": "Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 54",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "54 | 1-Fenoksipropan-2- ol ( 7) | Phenoxyiso propanol | 770-35-4 | 212-222- 7 | Sadece durulanan ürünlerde kullanılmalıdır. Ağız bakım ürünlerinde kullanılmamalıdır. | %2 | Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-54",
+  "footnotes": [
+    {
+      "no": "7",
+      "text": "Koruyucu olarak kullanım için Ek V, 43 üncü satıra bakınız.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "V-43"
+      ],
+      "effect": "informative"
+    }
+  ]
+}

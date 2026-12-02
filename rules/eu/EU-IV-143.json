@@ -5,7 +5,7 @@
   "entry": "143",
   "rule_type": "permitted_with_conditions",
   "substance": {
-    "name": "Titanium dioxide ( 1 )",
+    "name": "Titanium dioxide",
     "inci": null,
     "cas": [],
     "ec": [
@@ -22,8 +22,22 @@
   "raw_columns": {
     "other": "— Purity criteria as set out in Commission Directive 95/45/E (E 171) — Titanium dioxide in powder form containing 1 % or more of particles with aerodynamic diameter ≤ 10 μm, to be used in compliance with Annex III, No 321"
   },
+  "requirements": [
+    {
+      "type": "purity_criteria_reference",
+      "source_text": "Purity criteria as set out in Commission Directive 95/45/E (E 171)"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "partial",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: — — Titanium dioxide in powder form containing 1 % or more of particles with aerodynamic diameter ≤ 10 μm, to be used in compliance with Annex III, No 321"
+    ]
+  },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2021-10-01",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -37,5 +51,17 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (i)."
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). Tarihler: M40 (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "footnotes": [
+    {
+      "no": "1",
+      "text": "For use as a UV filter, see Annex VI, No 27",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "VI-27"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

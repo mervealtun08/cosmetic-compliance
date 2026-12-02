@@ -5,7 +5,7 @@
   "entry": "483",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Alkanes, C , if they contain > 0,1 % w/w 2-3 Butadiene",
+    "name": "Alkanes, C2-3, if they contain > 0,1 % w/w Butadiene",
     "inci": null,
     "cas": [
       "68475-58-1"
@@ -19,6 +19,21 @@
       "all"
     ]
   },
+  "requirements": [
+    {
+      "type": "prohibited_if_content_above",
+      "text": "Butadiene",
+      "value": 0.1,
+      "unit": "%",
+      "inclusive": false,
+      "source_text": "if they contain > 0,1 % w/w Butadiene"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "label_warnings": "not_applicable",
+    "other_conditions": "complete"
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,
@@ -29,10 +44,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 483 (PDF s. 55)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "483 | Alkanes, C , if they contain > 0,1 % w/w 2-3 Butadiene | 68475-58-1 | 270-652-0"
+    "verbatim": "483 | Alkanes, C2-3, if they contain > 0,1 % w/w Butadiene | 68475-58-1 | 270-652-0"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: sinir degeri."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). ELLE KONTROL: sinir degeri."
 }

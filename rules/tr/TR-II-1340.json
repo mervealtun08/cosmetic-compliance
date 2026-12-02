@@ -5,7 +5,7 @@
   "entry": "1340",
   "rule_type": "prohibition",
   "substance": {
-    "name": "[4-[[4-Anilino-1-naftil][4-(dimetilamino)fenil]metilen]siklohekza-2,5- dien-1-iliden]dimetil­ amonyum klorür (Basic Blue 26; CI 44045) saç boyalarında kullanıldığında",
+    "name": "[4-[[4-Anilino-1-naftil][4-(dimetilamino)fenil]metilen]siklohekza-2,5-dien-1-iliden]dimetil­ amonyum klorür (Basic Blue 26; CI 44045) saç boyalarında kullanıldığında",
     "inci": null,
     "cas": [
       "2580-56-5"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1340"
 }

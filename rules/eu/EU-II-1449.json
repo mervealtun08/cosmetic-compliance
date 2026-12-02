@@ -16,6 +16,35 @@
       "269-051-6",
       "261-346-8",
       "620-395-9"
+    ],
+    "components": [
+      {
+        "name": "Cobalt nickel gray periclase; C.I. Pigment Black 25; C.I. 77332",
+        "cas": [
+          "68186-89-0"
+        ],
+        "ec": [
+          "269-051-6"
+        ]
+      },
+      {
+        "name": "Cobalt nickel dioxide",
+        "cas": [
+          "58591-45-0"
+        ],
+        "ec": [
+          "261-346-8"
+        ]
+      },
+      {
+        "name": "Cobalt nickel oxide",
+        "cas": [
+          "12737-30-3"
+        ],
+        "ec": [
+          "620-395-9"
+        ]
+      }
     ]
   },
   "scope": {
@@ -24,7 +53,7 @@
     ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2019-06-12",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -38,5 +67,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M32 (sources/eu_amendment_dates.json)."
 }

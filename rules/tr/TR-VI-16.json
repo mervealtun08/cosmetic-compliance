@@ -5,7 +5,7 @@
   "entry": "16",
   "rule_type": "restriction",
   "substance": {
-    "name": "Fenol,2-(2H-benzo triazol-2-il)-4- metil-6-(2-metil-3-(1,3,3,3- tetrametil-1-(trimetilsilil)oksi)- disiloksanil)propil)",
+    "name": "Fenol,2-(2H-benzo triazol-2-il)-4-metil-6-(2-metil-3-(1,3,3,3-tetrametil-1-(trimetilsilil)oksi)-disiloksanil)propil)",
     "inci": [
       "Drometrizole Trisiloxane"
     ],
@@ -19,6 +19,9 @@
       "all"
     ]
   },
+  "raw_columns": {
+    "max_concentration": "%15"
+  },
   "limits": [
     {
       "applies_to": "all",
@@ -27,8 +30,10 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "%15"
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -40,11 +45,11 @@
     "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
     "location": "Ek VI, referans numarası 16",
     "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
-    "verbatim": "16 | Fenol,2-(2H-benzo triazol-2-il)-4- metil-6-(2-metil-3-(1,3,3,3- tetrametil-1-(trimetilsilil)oksi)- disiloksanil)propil) | Drometrizole Trisiloxane | 155633- 54-8 |  |  | %15 |  | "
+    "verbatim": "16 | Fenol,2-(2H-benzo triazol-2-il)-4- metil-6- (2-metil-3-(1,3,3,3- tetrametil-1-(trimetilsilil)oksi)- disiloksanil)propil) | Drometrizole Trisiloxane | 155633- 54-8 |  |  | %15 |  | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı.",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
   "eu_counterpart": "EU-VI-16"
 }

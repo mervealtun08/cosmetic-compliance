@@ -29,12 +29,65 @@
       "209-166-0",
       "206-323-5",
       "205-290-4"
+    ],
+    "components": [
+      {
+        "cas": [
+          "79-09-4"
+        ],
+        "ec": [
+          "201-176-3"
+        ]
+      },
+      {
+        "cas": [
+          "17496-08-1"
+        ],
+        "ec": [
+          "241-503-7"
+        ]
+      },
+      {
+        "cas": [
+          "4075-81-4"
+        ],
+        "ec": [
+          "223-795-8"
+        ]
+      },
+      {
+        "cas": [
+          "557-27-7"
+        ],
+        "ec": [
+          "209-166-0"
+        ]
+      },
+      {
+        "cas": [
+          "327-62-8"
+        ],
+        "ec": [
+          "206-323-5"
+        ]
+      },
+      {
+        "cas": [
+          "137-40-6"
+        ],
+        "ec": [
+          "205-290-4"
+        ]
+      }
     ]
   },
   "scope": {
     "product_types": [
       "all"
     ]
+  },
+  "raw_columns": {
+    "max_concentration": "2 % (acid)"
   },
   "limits": [
     {
@@ -44,8 +97,10 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "2 % (acid)"
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2013-07-11",
@@ -62,5 +117,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2)."
 }

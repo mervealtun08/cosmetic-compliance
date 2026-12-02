@@ -20,6 +20,53 @@
       "274-460-8",
       "249-415-0",
       "249-644-6"
+    ],
+    "components": [
+      {
+        "name": "Perfluorooctane sulfonic acid; heptadecafluorooctane-1-sulfonic acid",
+        "cas": [
+          "1763-23-1"
+        ],
+        "ec": [
+          "217-179-8"
+        ]
+      },
+      {
+        "name": "Potassium perfluorooctanesulfonate; potassium heptadecafluorooctane-1-sulfonate",
+        "cas": [
+          "2795-39-3"
+        ],
+        "ec": [
+          "220-527-1"
+        ]
+      },
+      {
+        "name": "Diethanolamine perfluorooctane sulfonate",
+        "cas": [
+          "70225-14-8"
+        ],
+        "ec": [
+          "274-460-8"
+        ]
+      },
+      {
+        "name": "Ammonium perfluorooctane sulfonate; ammonium heptadecafluorooctanesulfonate",
+        "cas": [
+          "29081-56-9"
+        ],
+        "ec": [
+          "249-415-0"
+        ]
+      },
+      {
+        "name": "Lithium perfluorooctane sulfonate; lithium heptadecafluorooctanesulfonate",
+        "cas": [
+          "29457-72-5"
+        ],
+        "ec": [
+          "249-644-6"
+        ]
+      }
     ]
   },
   "scope": {
@@ -28,7 +75,7 @@
     ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2019-06-12",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -42,5 +89,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M32 (sources/eu_amendment_dates.json)."
 }

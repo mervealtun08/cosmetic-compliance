@@ -5,7 +5,7 @@
   "entry": "1186",
   "rule_type": "prohibition",
   "substance": {
-    "name": "4-(7-hidroksi-2,4,4-trimetil-2-kromanil)rezorsinol-4-il-tris(6-diazo- 5,6-dihidro-5- oksonaftalen-1-sülfonat) ve 4-(7-hidroksi-2,4,4- trimetil-2-kromanil)rezorsinolbis(6-diazo-5,6- dihidro-5- oksonaftalen-1-sülfonat)’ın 2:1 oranında karışımı",
+    "name": "4-(7-hidroksi-2,4,4-trimetil-2-kromanil)rezorsinol-4-il-tris(6-diazo- 5,6-dihidro-5-oksonaftalen-1-sülfonat) ve 4-(7-hidroksi-2,4,4-trimetil-2-kromanil)rezorsinolbis(6-diazo-5,6-dihidro-5-oksonaftalen-1-sülfonat)’ın 2:1 oranında karışımı",
     "inci": null,
     "cas": [
       "140698-96-0"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1186"
 }

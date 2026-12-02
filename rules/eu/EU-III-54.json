@@ -1,0 +1,85 @@
+{
+  "rule_id": "EU-III-54",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "54",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1-Phenoxypropan-2-ol",
+    "inci": [
+      "Phenoxyisopropanol"
+    ],
+    "cas": [
+      "770-35-4"
+    ],
+    "ec": [
+      "212-222-7"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products"
+    ],
+    "excluded_product_types": [
+      "oral_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Use only in rinse-off products Not to be used in oral products",
+    "max_concentration": "2 %",
+    "other": "For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product"
+  },
+  "limits": [
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 2.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Use only in rinse-off products Not to be used in oral products",
+      "source_text": "2 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "purpose_not_preservative",
+      "source_text": "For purposes other than inhibiting the development of micro-organisms in the product"
+    },
+    {
+      "type": "purpose_apparent_from_presentation",
+      "source_text": "This purpose has to be apparent from the presentation of the product"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 54",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "54 | 1-Phenoxypropan-2-ol ( 7 ) | Phenoxyisopropanol | 770-35-4 | 212-222-7 | Use only in rinse-off products Not to be used in oral products | 2 % | For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "footnotes": [
+    {
+      "no": "7",
+      "text": "For use as a preservative, see Annex V, No 43.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "V-43"
+      ],
+      "effect": "informative"
+    }
+  ]
+}

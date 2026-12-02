@@ -1,0 +1,33 @@
+{
+  "description": "Grup toplami (group_total_max) metinlerinde adi gecen madde gruplarinin uyeleri. enrich_conditions.py, kaynakta 'diger X bilesikleri ile karistirildiginda toplam ...' diyen kurallarin related_entries ve esas (basis) alanlarini buradan doldurur. Uyelik bir yorumdur; gerekce her grupta yazilidir (DECISIONS 2026-11-27).",
+  "groups": [
+    {
+      "id": "fluorine_compounds",
+      "match": "^(?:fluorine compounds|Flor bileşikleri)$",
+      "annex": "III",
+      "members": ["III-26", "III-27", "III-28", "III-29", "III-30", "III-31", "III-32", "III-33", "III-34", "III-35",
+                  "III-36", "III-37", "III-38", "III-39", "III-40", "III-41", "III-42", "III-43", "III-47", "III-56"],
+      "basis": "as_equivalent",
+      "equivalent_to": {"EU": "F", "TR": "F"},
+      "rationale": "Kaynak: 'other fluorine compounds permitted under this Annex' / 'Bu ekte izin verilen diğer Flor bileşikleri'. Ek III'te bu hükmü taşıyan ve F olarak sınırlanan maddelerin tamamı (26-43, 47, 56)."
+    },
+    {
+      "id": "strontium_compounds",
+      "match": "^(?:strontium compounds|stronsiyum ürünleri)$",
+      "annex": "III",
+      "members": ["III-57", "III-58", "III-63", "III-64"],
+      "basis": "as_equivalent",
+      "equivalent_to": {"EU": "strontium", "TR": "stronsiyum"},
+      "rationale": "Kaynak: 'other permitted strontium compounds'. Ek III'te stronsiyum olarak sınırlanan tüm maddeler (57, 58, 63, 64); hükmü yalnız 57 ve 58 taşıyor ama 'izin verilen diğer stronsiyum bileşikleri' 63 ve 64'ü de kapsar (ihtiyatlı okuma). Ek IV'teki çözünmez stronsiyum lakları renklendiricidir, stronsiyum sınırı yoktur; dahil edilmedi."
+    },
+    {
+      "id": "mercurial_compounds",
+      "match": "^(?:mercurial compounds|civa bileşikleri)$",
+      "annex": "V",
+      "members": ["V-16", "V-17"],
+      "basis": "as_equivalent",
+      "equivalent_to": {"EU": "Hg", "TR": "Hg"},
+      "rationale": "Kaynak: 'other mercurial compounds authorised by this Regulation'. Tüzükte izin verilen civa bileşikleri yalnız Ek V-16 (tiyomersal) ve V-17 (fenilmerkürik tuzlar)."
+    }
+  ]
+}

@@ -17,17 +17,73 @@
     "ec": [
       "200-532-5",
       "202-331-8"
+    ],
+    "components": [
+      {
+        "inci": "Phenyl Mercuric Acetate,",
+        "cas": [
+          "62-38-4"
+        ],
+        "ec": [
+          "200-532-5"
+        ]
+      },
+      {
+        "inci": "Phenyl Mercuric Benzoate",
+        "cas": [
+          "94-43-9"
+        ],
+        "ec": [
+          "202-331-8"
+        ]
+      }
     ]
   },
   "scope": {
     "product_types": [
-      "all"
+      "eye_products"
     ]
   },
   "raw_columns": {
     "product_type_body_parts": "Göz ürünleri",
     "max_concentration": "% 0,007 (Civa- Hg). Bu Yönetmelikte izin verilen başka civa bileşikleriyle karıştırılırsa, maksimum civa konsantrasyonu% 0,007’de sabit olmalıdır.",
     "label_warnings": "Fenilmerkürik bileşikler içerir."
+  },
+  "limits": [
+    {
+      "applies_to": "eye_products",
+      "max_percent": 0.007,
+      "basis": "as_equivalent",
+      "equivalent_to": "Hg",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Göz ürünleri",
+      "source_text": "% 0,007 (Civa- Hg). Bu Yönetmelikte izin verilen başka civa bileşikleriyle karıştırılırsa, maksimum civa konsantrasyonu% 0,007’de sabit olmalıdır."
+    }
+  ],
+  "requirements": [
+    {
+      "type": "group_total_max",
+      "text": "civa bileşikleri",
+      "value": 0.007,
+      "unit": "%",
+      "source_text": "Bu Yönetmelikte izin verilen başka civa bileşikleriyle karıştırılırsa, maksimum civa konsantrasyonu% 0,007’de sabit olmalıdır",
+      "related_entries": [
+        "V-16",
+        "V-17"
+      ],
+      "basis": "as_equivalent",
+      "equivalent_to": "Hg"
+    },
+    {
+      "type": "label_warning",
+      "text": "Fenilmerkürik bileşikler içerir.",
+      "source_text": "Fenilmerkürik bileşikler içerir."
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -44,6 +100,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f); etiket uyarisi var (i).",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
   "eu_counterpart": "EU-V-17"
 }

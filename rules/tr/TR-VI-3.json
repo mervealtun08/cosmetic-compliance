@@ -5,7 +5,7 @@
   "entry": "3",
   "rule_type": "restriction",
   "substance": {
-    "name": "Benzoik asit, 2-hidroksi-, 3,3,5- trimetilsiklohekzil ester/Homosalat (8)",
+    "name": "Benzoik asit, 2-hidroksi-, 3,3,5-trimetilsiklohekzil ester/Homosalat",
     "inci": [
       "Homosalate"
     ],
@@ -18,17 +18,33 @@
   },
   "scope": {
     "product_types": [
-      "all"
+      "face_products"
+    ],
+    "excluded_product_types": [
+      "inhalation_exposure_products"
     ]
   },
   "raw_columns": {
     "product_type_body_parts": "İtici sprey ürünleri hariç yüz ürünleri",
     "max_concentration": "% 7,34"
   },
+  "limits": [
+    {
+      "applies_to": "face_products",
+      "max_percent": 7.34,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
     "applies_from": "2023-11-08",
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "placing_prohibited_from": "2025-01-01",
+    "availability_prohibited_from": "2025-07-01"
   },
   "source": {
     "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
@@ -40,6 +56,15 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f).",
-  "eu_counterpart": "EU-VI-3"
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
+  "eu_counterpart": "EU-VI-3",
+  "footnotes": [
+    {
+      "no": "8",
+      "text": "1 Ocak 2025 tarihinden itibaren bu maddeyi içeren ve belirtilen koşullara uygun olmayan ürünler piyasaya arz edilemez. 1 Temmuz 2025 tarihinden itibaren bu maddeyi içeren ve belirtilen koşullara uygun olmayan maddeler piyasada bulundurulamaz.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

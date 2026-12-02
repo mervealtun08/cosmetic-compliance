@@ -1,0 +1,165 @@
+{
+  "rule_id": "EU-III-24",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "24",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Water-soluble zinc salts with the exception of zinc 4-hydroxy-benzene sulphonate (entry 25 of Annex III)",
+    "inci": [
+      "Zinc Acetate",
+      "Zinc Chloride",
+      "Zinc Gluconate",
+      "Zinc Glutamate",
+      "Zinc Citrate",
+      "Zinc Sulphate"
+    ],
+    "cas": [
+      "557-34-6",
+      "5970-45-6",
+      "7646-85-7",
+      "4468-02-4",
+      "1949-15-1",
+      "546-46-3",
+      "7733-02-0",
+      "7446-19-7",
+      "7446-20-0"
+    ],
+    "ec": [
+      "209-170-2",
+      "231-592-0",
+      "224-736-9",
+      "208-901-2",
+      "231-793-3"
+    ],
+    "components": [
+      {
+        "name": "Water-soluble zinc salts with the exception of zinc 4- hydroxy-benzene sulphonate (entry 25 of Annex III) Water-soluble zinc salts with the exception of zinc 4- hydroxy-benzene sulphonate (entry 25 of Annex III)",
+        "inci": "Zinc Acetate Zinc Chloride",
+        "cas": [
+          "557-34-6",
+          "5970-45-6",
+          "7646-85-7"
+        ],
+        "ec": [
+          "209-170-2",
+          "231-592-0"
+        ]
+      },
+      {
+        "name": "Water-soluble zinc salts with the exception of zinc 4- hydroxy-benzene sulphonate (entry 25 of Annex III)",
+        "inci": "Zinc Gluconate",
+        "cas": [
+          "4468-02-4"
+        ],
+        "ec": [
+          "224-736-9"
+        ]
+      },
+      {
+        "name": "Water-soluble zinc salts with the exception of zinc 4- hydroxy-benzene sulphonate (entry 25 of Annex III) Water-soluble zinc salts with the exception of zinc 4- hydroxy-benzene sulphonate (entry 25 of Annex III)",
+        "inci": "Zinc Glutamate Zinc Citrate",
+        "cas": [
+          "1949-15-1",
+          "546-46-3"
+        ],
+        "ec": [
+          "208-901-2"
+        ]
+      },
+      {
+        "name": "Water-soluble zinc salts with the exception of zinc 4- hydroxy-benzene sulphonate (entry 25 of Annex III)",
+        "inci": "Zinc Sulphate",
+        "cas": [
+          "7733-02-0",
+          "7446-19-7",
+          "7446-20-0"
+        ],
+        "ec": [
+          "231-793-3"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Toothpaste intended for users above 1 year of age (b) Toothpaste intended for children between 6 months and 1 year of age (c) Mouthwash intended for users above 6 years of age (d) Other products",
+    "max_concentration": "(a) 1 % (as zinc) (b) 0,72 % (as zinc) (c) 0,1 % (as zinc) (d) 1 % (as zinc)"
+  },
+  "limits": [
+    {
+      "applies_to": "oral_products",
+      "max_percent": 1.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "zinc",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Toothpaste intended for users above 1 year of age",
+      "source_text": "1 % (as zinc)"
+    },
+    {
+      "applies_to": "oral_products",
+      "max_percent": 0.72,
+      "basis": "as_equivalent",
+      "equivalent_to": "zinc",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Toothpaste intended for children between 6 months and 1 year of age",
+      "source_text": "0,72 % (as zinc)"
+    },
+    {
+      "applies_to": "mouthwash",
+      "max_percent": 0.1,
+      "basis": "as_equivalent",
+      "equivalent_to": "zinc",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "Mouthwash intended for users above 6 years of age",
+      "source_text": "0,1 % (as zinc)"
+    },
+    {
+      "applies_to": "other_products",
+      "max_percent": 1.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "zinc",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "d",
+      "product_text": "Other products",
+      "source_text": "1 % (as zinc)"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2026-05-18",
+    "placing_prohibited_from": "2027-01-01",
+    "availability_prohibited_from": "2028-07-01"
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 24",
+    "introduced_by": "Commission Regulation (EU) 2026/909 (M54)",
+    "verbatim": "24 | Water-soluble zinc salts with the exception of zinc 4- hydroxy-benzene sulphonate (entry 25 of Annex III) ( 46 ) | Zinc Acetate Zinc Chloride Zinc Gluconate Zinc Glutamate Zinc Citrate Zinc Sulphate | 557-34-6/ 5970-45-6 7646-85-7 4468-02-4 1949-15-1 546-46-3 7733-02-0/ 7446-19-7/ 7446-20-0 | 209-170-2/ - 231-592-0 224-736-9 - 208-901-2 231-793-3 | (a) Toothpaste intended for users above 1 year of age (b) Toothpaste intended for children between 6 months and 1 year of age (c) Mouthwash intended for users above 6 years of age (d) Other products | (a) 1 % (as zinc) (b) 0,72 % (as zinc) (c) 0,1 % (as zinc) (d) 1 % (as zinc) |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M54; dipnot (46) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "46",
+      "text": "From 1 January 2027 cosmetic products containing these substances and not complying with the restrictions shall not be placed on the Union market. From 1 July 2028 cosmetic products containing these substances and not complying with the restrictions shall not be made available on the Union market.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
+}

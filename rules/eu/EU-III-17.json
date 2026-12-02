@@ -1,0 +1,71 @@
+{
+  "rule_id": "EU-III-17",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "17",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Sodium nitrite",
+    "inci": [
+      "Sodium nitrite"
+    ],
+    "cas": [
+      "7632-00-0"
+    ],
+    "ec": [
+      "231-555-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Rust inhibitor",
+    "max_concentration": "0,2 %",
+    "other": "Not to be used with secondary and/or tertiary amines or other substances forming nitrosamines"
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.2,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Rust inhibitor",
+      "source_text": "0,2 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "permitted_use_purpose",
+      "text": "Rust inhibitor",
+      "source_text": "Rust inhibitor"
+    },
+    {
+      "type": "no_nitrosating_agents",
+      "source_text": "Not to be used with secondary and/or tertiary amines or other substances forming nitrosamines"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 17",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "17 | Sodium nitrite | Sodium nitrite | 7632-00-0 | 231-555-9 | Rust inhibitor | 0,2 % | Not to be used with secondary and/or tertiary amines or other substances forming nitrosamines | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta."
+}

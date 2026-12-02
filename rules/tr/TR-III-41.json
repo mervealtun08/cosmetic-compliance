@@ -1,0 +1,137 @@
+{
+  "rule_id": "TR-III-41",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "41",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Dipotasyum hekzaflorosilikat",
+    "inci": [
+      "Potassium Fluorosilicate"
+    ],
+    "cas": [
+      "16871-90-2"
+    ],
+    "ec": [
+      "240-896-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "oral_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Ağız bakım ürünleri",
+    "max_concentration": "F olarak hesaplandığında % 0,15. Bu ekte izin verilen diğer Flor bileşikleri ile karışım halinde kullanıldığında toplam F konsantrasyonu % 0,15’i geçmemeli",
+    "label_warnings": "Potasyum florosilikat içerir. F olarak hesaplandığında % 0,1 ile % 0,15 arasında flor içeren diş macunlarının çocukların kullanımı için kontrendike olduğu etikette belirtilmedikçe (örn: “Sadece yetişkinler içindir”) aşağıdaki şekilde etiketleme yapılması zorunludur. “6 yaş ve daha küçük çocuklarda: yutmayı en aza indirgemek amacıyla yetişkin gözetiminde fırçanın üzerine bezelye büyüklüğünde sürülmelidir. Diğer yollardan florür alınması durumunda bir diş hekimine veya doktora danışınız.”"
+  },
+  "limits": [
+    {
+      "applies_to": "oral_products",
+      "max_percent": 0.15,
+      "basis": "as_equivalent",
+      "equivalent_to": "F",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Ağız bakım ürünleri",
+      "source_text": "F olarak hesaplandığında % 0,15. Bu ekte izin verilen diğer Flor bileşikleri ile karışım halinde kullanıldığında toplam F konsantrasyonu % 0,15’i geçmemeli"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "group_total_max",
+      "text": "Flor bileşikleri",
+      "value": 0.15,
+      "unit": "%",
+      "source_text": "Bu ekte izin verilen diğer Flor bileşikleri ile karışım halinde kullanıldığında toplam F konsantrasyonu % 0,15’i geçmemeli",
+      "related_entries": [
+        "III-26",
+        "III-27",
+        "III-28",
+        "III-29",
+        "III-30",
+        "III-31",
+        "III-32",
+        "III-33",
+        "III-34",
+        "III-35",
+        "III-36",
+        "III-37",
+        "III-38",
+        "III-39",
+        "III-40",
+        "III-41",
+        "III-42",
+        "III-43",
+        "III-47",
+        "III-56"
+      ],
+      "basis": "as_equivalent",
+      "equivalent_to": "F"
+    },
+    {
+      "type": "label_warning",
+      "text": "Potasyum florosilikat içerir",
+      "source_text": "Potasyum florosilikat içerir"
+    },
+    {
+      "type": "label_warning",
+      "text": "6 yaş ve daha küçük çocuklarda: yutmayı en aza indirgemek amacıyla yetişkin gözetiminde fırçanın üzerine bezelye büyüklüğünde sürülmelidir. Diğer yollardan florür alınması durumunda bir diş hekimine veya doktora danışınız.",
+      "product_types": [
+        "toothpaste"
+      ],
+      "concentration_range": {
+        "min_percent": 0.1,
+        "max_percent": 0.15,
+        "equivalent_to": "F",
+        "of": "group_total"
+      },
+      "related_entries": [
+        "III-26",
+        "III-27",
+        "III-28",
+        "III-29",
+        "III-30",
+        "III-31",
+        "III-32",
+        "III-33",
+        "III-34",
+        "III-35",
+        "III-36",
+        "III-37",
+        "III-38",
+        "III-39",
+        "III-40",
+        "III-41",
+        "III-42",
+        "III-43",
+        "III-47",
+        "III-56"
+      ],
+      "exempt_if_labelled_as": "çocukların kullanımı için kontrendike olduğu (“Sadece yetişkinler içindir”)",
+      "source_text": "F olarak hesaplandığında % 0,1 ile % 0,15 arasında flor içeren diş macunlarının çocukların kullanımı için kontrendike olduğu etikette belirtilmedikçe (örn: “Sadece yetişkinler içindir”) aşağıdaki şekilde etiketleme yapılması zorunludur. “6 yaş ve daha küçük çocuklarda: yutmayı en aza indirgemek amacıyla yetişkin gözetiminde fırçanın üzerine bezelye büyüklüğünde sürülmelidir. Diğer yollardan florür alınması durumunda bir diş hekimine veya doktora danışınız.”"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 41",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "41 | Dipotasyum hekzaflorosilikat | Potassium Fluorosilicate | 16871- 90-2 | 240-896- 2 | Ağız bakım ürünleri | F olarak hesaplandığında % 0,15. Bu ekte izin verilen diğer Flor bileşikleri ile karışım halinde kullanıldığında toplam F konsantrasyonu % 0,15’i geçmemeli |  | Potasyum florosilikat içerir. F olarak hesaplandığında % 0,1 ile % 0,15 arasında flor içeren diş macunlarının çocukların kullanımı için kontrendike olduğu etikette belirtilmedikçe (örn: “Sadece yetişkinler içindir”) aşağıdaki şekilde etiketleme yapılması zorunludur. “6 yaş ve daha küçük çocuklarda: yutmayı en aza indirgemek amacıyla yetişkin gözetiminde fırçanın üzerine bezelye büyüklüğünde sürülmelidir. Diğer yollardan florür alınması durumunda bir diş hekimine veya doktora danışınız.”"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-41"
+}

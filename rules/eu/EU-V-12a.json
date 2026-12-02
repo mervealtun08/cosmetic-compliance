@@ -7,7 +7,12 @@
   "substance": {
     "name": "Butyl 4-hydroxybenzoate and its salts Propyl 4-hydroxybenzoate and its salts",
     "inci": [
-      "Butylparaben propylparaben sodium propylparaben sodium butylparaben potassium butylparaben potassium propylparaben"
+      "Butylparaben",
+      "propylparaben",
+      "sodium propylparaben",
+      "sodium butylparaben",
+      "potassium butylparaben",
+      "potassium propylparaben"
     ],
     "cas": [
       "94-26-8",
@@ -24,11 +29,70 @@
       "253-049-7",
       "254-009-1",
       "284-597-5"
+    ],
+    "components": [
+      {
+        "inci": "Butylparaben",
+        "cas": [
+          "94-26-8"
+        ],
+        "ec": [
+          "202-318-7"
+        ]
+      },
+      {
+        "inci": "propylparaben",
+        "cas": [
+          "94-13-3"
+        ],
+        "ec": [
+          "202-307-7"
+        ]
+      },
+      {
+        "inci": "sodium propylparaben",
+        "cas": [
+          "35285-69-9"
+        ],
+        "ec": [
+          "252-488-1"
+        ]
+      },
+      {
+        "inci": "sodium butylparaben",
+        "cas": [
+          "36457-20-2"
+        ],
+        "ec": [
+          "253-049-7"
+        ]
+      },
+      {
+        "inci": "potassium butylparaben",
+        "cas": [
+          "38566-94-8"
+        ],
+        "ec": [
+          "254-009-1"
+        ]
+      },
+      {
+        "inci": "potassium propylparaben",
+        "cas": [
+          "84930-16-5"
+        ],
+        "ec": [
+          "284-597-5"
+        ]
+      }
     ]
   },
   "scope": {
     "product_types": [
       "all"
+    ],
+    "excluded_product_types": [
+      "children_under_3_products"
     ]
   },
   "raw_columns": {
@@ -36,10 +100,70 @@
     "other": "Not to be used in leave-on products designed for application on the nappy area of children under three years of age.",
     "label_warnings": "For leave-on products designed for children under three years of age: ‘Do not use on the nappy area’"
   },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.14,
+      "basis": "as_acid",
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "0,14 % (as acid) for the sum of the individual concentrations 0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0,14 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "group_total_max",
+      "text": "sum of the individual concentrations of the substances of this entry",
+      "value": 0.14,
+      "unit": "%",
+      "source_text": "0,14 % (as acid) for the sum of the individual concentrations 0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0,14 %",
+      "related_entries": [
+        "V-12a"
+      ],
+      "basis": "as_acid"
+    },
+    {
+      "type": "group_total_max",
+      "text": "mixtures of substances of entries 12 and 12a",
+      "value": 0.8,
+      "unit": "%",
+      "related_entries": [
+        "V-12",
+        "V-12a"
+      ],
+      "condition": "butyl- and propylparaben and their salts <= 0,14 %",
+      "source_text": "0,14 % (as acid) for the sum of the individual concentrations 0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0,14 %",
+      "basis": "as_acid"
+    },
+    {
+      "type": "not_for_children_under_age",
+      "value": 3.0,
+      "unit": "years",
+      "product_types": [
+        "leave_on_products"
+      ],
+      "body_area": "nappy_area",
+      "source_text": "Not to be used in leave-on products designed for application on the nappy area of children under three years of age"
+    },
+    {
+      "type": "label_warning",
+      "text": "Do not use on the nappy area",
+      "source_text": "For leave-on products designed for children under three years of age: ‘Do not use on the nappy area’",
+      "product_types": [
+        "leave_on_products"
+      ],
+      "children_under_age": 3.0,
+      "children_relation": "designed_for"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
+  },
   "dates": {
-    "applies_from": null,
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "applies_from": "2015-04-16",
+    "placing_prohibited_from": "2015-04-16",
+    "availability_prohibited_from": "2015-10-16"
   },
   "source": {
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
@@ -51,5 +175,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); diger kosul var (h); etiket uyarisi var (i)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M8 (sources/eu_amendment_dates.json)."
 }

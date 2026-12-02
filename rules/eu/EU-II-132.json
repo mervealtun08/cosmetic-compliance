@@ -5,7 +5,7 @@
   "entry": "132",
   "rule_type": "prohibition",
   "substance": {
-    "name": "[Oxalylbis(iminoethylene)]bis[( o-chlorobenzyl) diethylammonium] salts, e. g. ambenonium chloride (INN)",
+    "name": "[Oxalylbis(iminoethylene)]bis[(o-chlorobenzyl)diethylammonium] salts, e. g. ambenonium chloride (INN)",
     "inci": null,
     "cas": [
       "115-79-7"
@@ -29,10 +29,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 132 (PDF s. 40)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "132 | [Oxalylbis(iminoethylene)]bis[( o-chlorobenzyl) diethylammonium] salts, e. g. ambenonium chloride (INN) | 115-79-7 | 204-107-5"
+    "verbatim": "132 | [Oxalylbis(iminoethylene)]bis[(o-chlorobenzyl)diethylammonium] salts, e. g. ambenonium chloride (INN) | 115-79-7 | 204-107-5"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

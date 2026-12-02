@@ -5,7 +5,7 @@
   "entry": "1300",
   "rule_type": "prohibition",
   "substance": {
-    "name": "9,10-Antrasendion, 1-[(2-hidroksietil)amino]-4- (metilamino)-, ve türevleri ve tuzları, saç boyalarında kullanıldığında",
+    "name": "9,10-Antrasendion, 1-[(2-hidroksietil)amino]-4-(metilamino)-, ve türevleri ve tuzları, saç boyalarında kullanıldığında",
     "inci": null,
     "cas": [
       "2475-46-9",
@@ -16,7 +16,25 @@
       "289-276-3"
     ],
     "is_group": true,
-    "matching": "manual_review"
+    "matching": "manual_review",
+    "components": [
+      {
+        "cas": [
+          "2475-46-9"
+        ],
+        "ec": [
+          "219-604-2"
+        ]
+      },
+      {
+        "cas": [
+          "86722-66-9"
+        ],
+        "ec": [
+          "289-276-3"
+        ]
+      }
+    ]
   },
   "scope": {
     "product_types": [
@@ -38,6 +56,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1300"
 }

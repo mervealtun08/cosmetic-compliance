@@ -19,6 +19,21 @@
       "all"
     ]
   },
+  "requirements": [
+    {
+      "type": "prohibited_if_content_above",
+      "text": "Butadien",
+      "value": 0.1,
+      "unit": "%",
+      "inclusive": false,
+      "source_text": "% 0,1’den fazla Butadien"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "label_warnings": "not_applicable",
+    "other_conditions": "complete"
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,
@@ -34,6 +49,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1). ELLE KONTROL: sinir degeri.",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2). ELLE KONTROL: sinir degeri.",
   "eu_counterpart": "EU-II-512"
 }

@@ -5,7 +5,7 @@
   "entry": "1582",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Tembotrion (ISO); 2-{2-kloro-4-(metilsülfonil)-3- [(2,2,2- trifloroetoksi)metil]benzoil}siklohekzan-1,3- dion",
+    "name": "Tembotrion (ISO); 2-{2-kloro-4-(metilsülfonil)-3-[(2,2,2-trifloroetoksi)metil]benzoil}siklohekzan-1,3-dion",
     "inci": null,
     "cas": [
       "335104-84-2"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1582"
 }

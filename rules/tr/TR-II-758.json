@@ -5,7 +5,7 @@
   "entry": "758",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Trisodyum[4′-(8-asetilamino-3,6-disüfonato-2-naftilazo)-4″-(6- benzoilamino-3-Sülfonato-2-naftilazo)-bifenil-1,3′,3″,1′′′-tetraolato- O,O′,O″,O′′′]bakır(II)",
+    "name": "Trisodyum[4′-(8-asetilamino-3,6-disüfonato-2-naftilazo)-4″-(6-benzoilamino-3-Sülfonato-2-naftilazo)-bifenil-1,3′,3″,1′′′-tetraolato- O,O′,O″,O′′′]bakır(II)",
     "inci": null,
     "cas": [],
     "ec": [
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-758"
 }

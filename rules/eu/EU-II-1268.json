@@ -5,7 +5,7 @@
   "entry": "1268",
   "rule_type": "prohibition",
   "substance": {
-    "name": "(μ-((7,7'-Iminobis(4-hydroxy-3-((2-hydroxy-5- (N-methylsulphamoyl)phenyl)azo)naphthalene-2- sulphonato))(6-)))dicuprate(2-) and its salts, when used as a substance in hair dye products",
+    "name": "(μ-((7,7'-Iminobis(4-hydroxy-3-((2-hydroxy-5-(N-methylsulphamoyl)phenyl)azo)naphthalene-2-sulphonato))(6-)))dicuprate(2-) and its salts, when used as a substance in hair dye products",
     "inci": null,
     "cas": [
       "37279-54-2"
@@ -31,10 +31,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1268 (PDF s. 100)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "1268 | (μ-((7,7'-Iminobis(4-hydroxy-3-((2-hydroxy-5- (N-methylsulphamoyl)phenyl)azo)naphthalene-2- sulphonato))(6-)))dicuprate(2-) and its salts, when used as a substance in hair dye products | 37279-54-2 | 253-441-8"
+    "verbatim": "1268 | (μ-((7,7'-Iminobis(4-hydroxy-3-((2-hydroxy-5-(N-methylsulphamoyl)phenyl)azo)naphthalene-2-sulphonato))(6-)))dicuprate(2-) and its salts, when used as a substance in hair dye products | 37279-54-2 | 253-441-8"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

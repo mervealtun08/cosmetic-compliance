@@ -1,0 +1,167 @@
+{
+  "rule_id": "TR-III-65",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "65",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Benzalkonyum klorür, bromür ve sakkarinat",
+    "inci": [
+      "Benzalkonium bromide",
+      "Benzalkonium chloride",
+      "Benzalkonium saccharinate"
+    ],
+    "cas": [
+      "91080-29-4",
+      "63449-41-2",
+      "68391-01-5",
+      "68424-85-1",
+      "85409-22-9",
+      "68989-01-5"
+    ],
+    "ec": [
+      "293-522-5",
+      "264-151-6",
+      "269-919-4",
+      "270-325-2",
+      "287-089-1",
+      "273-545-7"
+    ],
+    "components": [
+      {
+        "inci": "Benzalkonium bromide",
+        "cas": [
+          "91080-29-4"
+        ],
+        "ec": [
+          "293-522-5"
+        ]
+      },
+      {
+        "cas": [
+          "63449-41-2"
+        ],
+        "ec": [
+          "264-151-6"
+        ]
+      },
+      {
+        "cas": [
+          "68391-01-5"
+        ],
+        "ec": [
+          "269-919-4"
+        ]
+      },
+      {
+        "cas": [
+          "68424-85-1"
+        ],
+        "ec": [
+          "270-325-2"
+        ]
+      },
+      {
+        "cas": [
+          "85409-22-9"
+        ],
+        "ec": [
+          "287-089-1"
+        ]
+      },
+      {
+        "inci": "Benzalkonium saccharinate",
+        "cas": [
+          "68989-01-5"
+        ],
+        "ec": [
+          "273-545-7"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Durulanan saç (kafa) ürünleri",
+    "max_concentration": "%3 (benzalkonyum klorür olarak)",
+    "other": "Bitmiş üründe C14 veya daha az uzunlukta alkil zinciri olan benzalkonyum klorür, bromür ve sakkarinat konsantrasyonları % 0,1’i geçmemelidir (benzalkonyum klorür olarak) Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır.",
+    "label_warnings": "Gözle temasından kaçınınız."
+  },
+  "limits": [
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 3.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "benzalkonyum klorür",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Durulanan saç (kafa) ürünleri",
+      "source_text": "%3 (benzalkonyum klorür olarak)"
+    },
+    {
+      "applies_to": "hair_products",
+      "max_percent": 3.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "benzalkonyum klorür",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Durulanan saç (kafa) ürünleri",
+      "source_text": "%3 (benzalkonyum klorür olarak)"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "purpose_not_preservative",
+      "source_text": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır"
+    },
+    {
+      "type": "purpose_apparent_from_presentation",
+      "source_text": "Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır"
+    },
+    {
+      "type": "label_warning",
+      "text": "Gözle temasından kaçınınız.",
+      "source_text": "Gözle temasından kaçınınız."
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "partial",
+    "label_warnings": "complete",
+    "unparsed": [
+      "h: Bitmiş üründe C14 veya daha az uzunlukta alkil zinciri olan benzalkonyum klorür, bromür ve sakkarinat konsantrasyonları % 0,1’i geçmemelidir (benzalkonyum klorür olarak)"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 65",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "65 | Benzalkonyum klorür, bromür ve sakkarinat ( 8) | Benzalkonium bromide Benzalkonium chloride Benzalkonium saccharinate | 91080- 29-4 63449- 41-2/ 68391- 01-5/ 68424- 85-1/ 85409- 22-9 68989- 01-5 | 293-522- 5 264-151- 6/ 269-919- 4/ 270-325- 2/ 287-089- 1 273-545- 7 | Durulanan saç (kafa) ürünleri | %3 (benzalkonyum klorür olarak) | Bitmiş üründe C14 veya daha az uzunlukta alkil zinciri olan benzalkonyum klorür, bromür ve sakkarinat konsantrasyonları % 0,1’i geçmemelidir (benzalkonyum klorür olarak) Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır. | Gözle temasından kaçınınız."
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "eu_counterpart": "EU-III-65",
+  "footnotes": [
+    {
+      "no": "8",
+      "text": "Koruyucu olarak kullanımı için Ek V, 54 üncü satıra bakınız.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "V-54"
+      ],
+      "effect": "informative"
+    }
+  ]
+}

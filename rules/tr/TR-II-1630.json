@@ -5,7 +5,7 @@
   "entry": "1630",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Flokumafen (ISO); cis-4- hidroksi-3- (1,2,3,4-tetrahidro-3-(4-(4- triflorometilbenziloksi)fenil)-1-naftil)kumarin ve trans-4-hidroksi- 3- (1,2,3,4-tetrahidro-3-(4-(4-triflorometilbenziloksi)fenil)-1- naftil)kumarin’in reaksiyon kütlesi",
+    "name": "Flokumafen (ISO); cis-4-hidroksi-3-(1,2,3,4-tetrahidro-3-(4-(4-triflorometilbenziloksi)fenil)-1-naftil)kumarin ve trans-4-hidroksi- 3-(1,2,3,4-tetrahidro-3-(4-(4-triflorometilbenziloksi)fenil)-1-naftil)kumarin’in reaksiyon kütlesi",
     "inci": null,
     "cas": [
       "90035-08-8"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1630"
 }

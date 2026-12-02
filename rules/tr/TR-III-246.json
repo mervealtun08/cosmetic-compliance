@@ -1,0 +1,82 @@
+{
+  "rule_id": "TR-III-246",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "246",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Hidroksietil-3,4-metilendioksianilin ve onun hidroklorürü",
+    "inci": [
+      "Hydroxyetyl-3,4-methylene-dioxyaniline HCl"
+    ],
+    "cas": [
+      "94158-14-2"
+    ],
+    "ec": [
+      "303-085-5"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Okside edici saç boyalarında kullanılan saç boya maddeleri",
+    "other": "Oksidatif koşullar altında karıştırıldıktan sonra saça uygulanan maksimum konsantrasyon % 1,5’i aşmamalıdır. — Nitroza edici madde/maddelerle kullanmayınız. — Maksimum nitrozamin içeriği 50 μg/kg — Nitrit içermeyen kaplarda saklayınız.",
+    "label_warnings": "Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “ Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”"
+  },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 1.5,
+      "basis": "as_is",
+      "concentration_in": "after_mixing_oxidative",
+      "product_text": "Okside edici saç boyalarında kullanılan saç boya maddeleri",
+      "source_text": "Oksidatif koşullar altında karıştırıldıktan sonra saça uygulanan maksimum konsantrasyon % 1,5’i aşmamalıdır"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "no_nitrosating_agents",
+      "source_text": "Nitroza edici madde/maddelerle kullanmayınız"
+    },
+    {
+      "type": "nitrite_free_container",
+      "source_text": "Nitrit içermeyen kaplarda saklayınız"
+    },
+    {
+      "type": "max_nitrosamine_content",
+      "value": 50.0,
+      "unit": "μg/kg",
+      "source_text": "Maksimum nitrozamin içeriği 50 μg/kg"
+    },
+    {
+      "type": "label_warning",
+      "text": "Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “ Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”",
+      "source_text": "Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “ Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 246",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "246 | Hidroksietil-3,4- metilendioksianilin ve onun hidroklorürü | Hydroxyetyl- 3,4- methylene- dioxyaniline HCl | 94158- 14-2 | 303- 085-5 | Okside edici saç boyalarında kullanılan saç boya maddeleri |  | Oksidatif koşullar altında karıştırıldıktan sonra saça uygulanan maksimum konsantrasyon % 1,5’i aşmamalıdır. — Nitroza edici madde/maddelerle kullanmayınız. — Maksimum nitrozamin içeriği 50 μg/kg — Nitrit içermeyen kaplarda saklayınız. | Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “ Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-246"
+}

@@ -1,0 +1,50 @@
+{
+  "rule_id": "TR-III-66",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "66",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Poliakrilamidler",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Durulanmayan vücut bakım ürünleri (b) Diğer ürünler",
+    "other": "(a) Maksimum akrilamid kalıntı içeriği 0,1 mg/kg (b) Maksimum akrilamid kalıntı içeriği 0,5 mg/kg"
+  },
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: (a) Maksimum akrilamid kalıntı içeriği 0,1 mg/kg",
+      "h: (b) Maksimum akrilamid kalıntı içeriği 0,5 mg/kg"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 66",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "66 | Poliakrilamidler |  |  |  | (a) Durulanmayan vücut bakım ürünleri (b) Diğer ürünler |  | (a) Maksimum akrilamid kalıntı içeriği 0,1 mg/kg (b) Maksimum akrilamid kalıntı içeriği 0,5 mg/kg | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
+  "eu_counterpart": "EU-III-66"
+}

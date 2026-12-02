@@ -5,7 +5,7 @@
   "entry": "1567",
   "rule_type": "prohibition",
   "substance": {
-    "name": "2-Ethylhexyl 10-ethyl-4,4-dimethyl-7-oxo-8-oxa- 3,5-dithia-4-stannatetradecanoate",
+    "name": "2-Ethylhexyl 10-ethyl-4,4-dimethyl-7-oxo-8-oxa-3,5-dithia-4-stannatetradecanoate",
     "inci": null,
     "cas": [
       "57583-35-4"
@@ -20,7 +20,7 @@
     ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2019-06-12",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -29,10 +29,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1567 (PDF s. 128)",
     "introduced_by": "Commission Regulation (EU) 2019/831 (M32)",
-    "verbatim": "1567 | 2-Ethylhexyl 10-ethyl-4,4-dimethyl-7-oxo-8-oxa- 3,5-dithia-4-stannatetradecanoate | 57583-35-4 | 260-829-0"
+    "verbatim": "1567 | 2-Ethylhexyl 10-ethyl-4,4-dimethyl-7-oxo-8-oxa-3,5-dithia-4-stannatetradecanoate | 57583-35-4 | 260-829-0"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M32 (sources/eu_amendment_dates.json)."
 }

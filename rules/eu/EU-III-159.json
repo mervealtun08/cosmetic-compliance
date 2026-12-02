@@ -1,0 +1,85 @@
+{
+  "rule_id": "EU-III-159",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "159",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "trans-Rose ketone-5  ; (E)-1-(2,4,4-Trimethyl-2-cyclohexen-1-yl)-2-buten-1-one (Isodamascone)",
+    "inci": [
+      "trans-Rose ketone-5"
+    ],
+    "cas": [
+      "39872-57-6"
+    ],
+    "ec": [
+      "254-663-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "max_concentration": "0,02 %"
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.02,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "group_total_max",
+      "text": "dipnot (16)",
+      "value": 0.02,
+      "unit": "%",
+      "related_entries": [
+        "III-157",
+        "III-159",
+        "III-164"
+      ],
+      "basis": "as_is",
+      "source_text": "The sum of those substances used in combination should not exceed the limits given as ‘Maximum concentration in ready for use preparation’."
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 159",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "159 | trans-Rose ketone-5 ( 16 ) ; (E)-1-(2,4,4-Trimethyl-2-cyclohexen-1-yl)-2-buten-1-one (Isodamascone) | trans-Rose ketone-5 | 39872-57-6 | 254-663-8 |  | 0,02 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "16",
+      "text": "The sum of those substances used in combination should not exceed the limits given as ‘Maximum concentration in ready for use preparation’.",
+      "column": "row",
+      "kind": "combined_use_sum",
+      "related_entries": [
+        "III-157",
+        "III-159",
+        "III-164"
+      ],
+      "effect": "applied"
+    }
+  ]
+}

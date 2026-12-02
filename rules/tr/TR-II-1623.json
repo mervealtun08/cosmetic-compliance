@@ -5,7 +5,7 @@
   "entry": "1623",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Amisulbrom (ISO)3-(3-bromo-6-floro-2-metilindol-1-ilsülfonil)-N,N- dimetil-1H-1,2,4-triazol-1- sulfonamid",
+    "name": "Amisulbrom (ISO)3-(3-bromo-6-floro-2-metilindol-1-ilsülfonil)-N,N- dimetil-1H-1,2,4-triazol-1-sulfonamid",
     "inci": null,
     "cas": [
       "348635-87-0"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1623"
 }

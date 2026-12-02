@@ -16,7 +16,25 @@
       "228-292-7"
     ],
     "is_group": true,
-    "matching": "manual_review"
+    "matching": "manual_review",
+    "components": [
+      {
+        "cas": [
+          "99-98-9"
+        ],
+        "ec": [
+          "202-807-5"
+        ]
+      },
+      {
+        "cas": [
+          "6219-73-4"
+        ],
+        "ec": [
+          "228-292-7"
+        ]
+      }
+    ]
   },
   "scope": {
     "product_types": [
@@ -38,6 +56,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1312"
 }

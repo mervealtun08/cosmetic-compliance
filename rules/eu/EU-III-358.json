@@ -1,0 +1,86 @@
+{
+  "rule_id": "EU-III-358",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "358",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Juniperus virginiana oil",
+    "inci": [
+      "Juniperus Virginiana Oil",
+      "Juniperus Virginiana Wood Oil"
+    ],
+    "cas": [
+      "8000-27-9",
+      "85085-41-2"
+    ],
+    "ec": [
+      "285-370-3"
+    ],
+    "components": [
+      {
+        "inci": "Juniperus Virginiana Oil",
+        "cas": [
+          "8000-27-9"
+        ],
+        "ec": []
+      },
+      {
+        "inci": "Juniperus Virginiana Wood Oil",
+        "cas": [
+          "85085-41-2"
+        ],
+        "ec": [
+          "285-370-3"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "The presence of the substance or substances shall be indicated as ‘Juniperus Virginiana Oil’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+  },
+  "requirements": [
+    {
+      "type": "ingredient_list_declaration",
+      "declared_as": "Juniperus Virginiana Oil",
+      "leave_on_above_percent": 0.001,
+      "rinse_off_above_percent": 0.01,
+      "source_text": "The presence of the substance or substances shall be indicated as ‘Juniperus Virginiana Oil’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2023-08-16",
+    "placing_prohibited_from": "2026-08-01",
+    "availability_prohibited_from": "2028-08-01"
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 358",
+    "introduced_by": "Commission Regulation (EU) 2023/1545 (M49)",
+    "verbatim": "358 | Juniperus virginiana oil ( 40 ) | Juniperus Virginiana Oil; Juniperus Virginiana Wood Oil | 8000-27-9 / 85085-41-2 | -/ 285-370-3 |  |  | The presence of the substance or substances shall be indicated as ‘Juniperus Virginiana Oil’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M49; dipnot (40) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "40",
+      "text": "Cosmetic products containing that substance that do not comply with the restriction(s) may be placed on the Union market until 31 July 2026 and made available on the Union market until 31 July 2028.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
+}

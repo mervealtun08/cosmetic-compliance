@@ -5,13 +5,11 @@
   "entry": "54",
   "rule_type": "restriction",
   "substance": {
-    "name": "Benzalkonyum klorür, bromür ve sakkarinat ( 10)",
+    "name": "Benzalkonyum klorür, bromür ve sakkarinat",
     "inci": [
       "Benzalkonium chloride",
-      "benzalkonium",
-      "bromide",
-      "benzalkonium",
-      "saccharinate"
+      "benzalkonium bromide",
+      "benzalkonium saccharinate"
     ],
     "cas": [
       "8001-54-5",
@@ -31,6 +29,59 @@
       "269-919-4",
       "263-080-8",
       "287-089-1"
+    ],
+    "components": [
+      {
+        "cas": [
+          "8001-54-5"
+        ],
+        "ec": [
+          "264-151-6"
+        ]
+      },
+      {
+        "cas": [
+          "63449-41-2"
+        ],
+        "ec": [
+          "293-522-5"
+        ]
+      },
+      {
+        "cas": [
+          "91080-29-4"
+        ],
+        "ec": [
+          "273-545-7"
+        ]
+      },
+      {
+        "cas": [
+          "68989-01-5"
+        ],
+        "ec": [
+          "270-325-2"
+        ]
+      },
+      {
+        "cas": [
+          "68424-85-1"
+        ],
+        "ec": [
+          "269-919-4"
+        ]
+      },
+      {
+        "cas": [
+          "68391-01-5",
+          "61789-71-7",
+          "85409-22-9"
+        ],
+        "ec": [
+          "263-080-8",
+          "287-089-1"
+        ]
+      }
     ]
   },
   "scope": {
@@ -41,6 +92,27 @@
   "raw_columns": {
     "max_concentration": "% 0,1 (Benzalkonyum klorür olarak)",
     "label_warnings": "Göz ile temasından kaçınınız."
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.1,
+      "basis": "as_equivalent",
+      "equivalent_to": "Benzalkonyum klorür",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "Göz ile temasından kaçınınız.",
+      "source_text": "Göz ile temasından kaçınınız."
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -57,6 +129,18 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); etiket uyarisi var (i).",
-  "eu_counterpart": "EU-V-54"
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
+  "eu_counterpart": "EU-V-54",
+  "footnotes": [
+    {
+      "no": "10",
+      "text": "Koruyucu dışındaki kullanım için Ek III, No. 65'e bakınız.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-65"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

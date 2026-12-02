@@ -5,7 +5,7 @@
   "entry": "986",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Disodyum 3,3′-[[1,1′-bifenil]-4,4′-diilbis(azo)]bis(4- aminonaftalen-1- sülfonat)",
+    "name": "Disodyum 3,3′-[[1,1′-bifenil]-4,4′-diilbis(azo)]bis(4-aminonaftalen-1-sülfonat)",
     "inci": null,
     "cas": [
       "573-58-0"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-986"
 }

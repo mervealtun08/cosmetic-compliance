@@ -5,7 +5,7 @@
   "entry": "1640",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Triflumizol (ISO); (1E)-N-[4-kloro-2-(triflorometil)fenil]-1- (1H- imidazol-1-il)-2- propoksietanimin",
+    "name": "Triflumizol (ISO); (1E)-N-[4-kloro-2-(triflorometil)fenil]-1-(1H- imidazol-1-il)-2-propoksietanimin",
     "inci": null,
     "cas": [
       "68694-11-1"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1640"
 }

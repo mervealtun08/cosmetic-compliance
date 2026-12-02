@@ -1,0 +1,59 @@
+{
+  "rule_id": "EU-III-318",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "318",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Sodium 4-[(2-hydroxy-1-naphthyl)azo]benzene sulfonate",
+    "inci": [
+      "Acid Orange 7"
+    ],
+    "cas": [
+      "633-96-5"
+    ],
+    "ec": [
+      "211-199-0"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Hair dye substance in non-oxidative hair dye products",
+    "max_concentration": "As from 3 June 2021: 0,5 %"
+  },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Hair dye substance in non-oxidative hair dye products",
+      "source_text": "As from 3 June 2021: 0,5 %"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2020-12-03",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 318",
+    "introduced_by": "Commission Regulation (EU) 2020/1683 (M38), düzeltme C8 (OJ L 397, 26.11.2020, p. 30)",
+    "verbatim": "318 | Sodium 4-[(2-hydroxy-1-naphthyl)azo]benzene sulfonate | Acid Orange 7 | 633-96-5 | 211-199-0 | Hair dye substance in non-oxidative hair dye products | As from 3 June 2021: 0,5 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M38 (sources/eu_amendment_dates.json)."
+}

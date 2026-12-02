@@ -20,6 +20,53 @@
       "250-788-7",
       "253-461-7",
       "235-688-3"
+    ],
+    "components": [
+      {
+        "name": "Nikel (II) silikat",
+        "cas": [
+          "21784-78-1"
+        ],
+        "ec": [
+          "244-578-4"
+        ]
+      },
+      {
+        "name": "Dinikel ortosilikat",
+        "cas": [
+          "13775-54-7"
+        ],
+        "ec": [
+          "237-411-1"
+        ]
+      },
+      {
+        "name": "Nikel silikat (3:4)",
+        "cas": [
+          "31748-25-1"
+        ],
+        "ec": [
+          "250-788-7"
+        ]
+      },
+      {
+        "name": "Silisik asit, nikel tuzu",
+        "cas": [
+          "37321-15-6"
+        ],
+        "ec": [
+          "253-461-7"
+        ]
+      },
+      {
+        "name": "trinikelat(3-)",
+        "cas": [
+          "12519-85-6"
+        ],
+        "ec": [
+          "235-688-3"
+        ]
+      }
     ]
   },
   "scope": {
@@ -42,6 +89,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1442"
 }

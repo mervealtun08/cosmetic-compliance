@@ -5,7 +5,7 @@
   "entry": "419",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Category 1 material and Category 2 material as defined in Articles 4 and 5 respectively of Regulation (EC) No 1774/2002 of the European Parliament and of the Council ( 3 ), and ingredients derived therefrom",
+    "name": "Category 1 material and Category 2 material as defined in Articles 4 and 5 respectively of Regulation (EC) No 1774/2002 of the European Parliament and of the Council ( 3), and ingredients derived therefrom",
     "inci": null,
     "cas": [],
     "ec": [],
@@ -27,10 +27,19 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 419 (PDF s. 51)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "419 | Category 1 material and Category 2 material as defined in Articles 4 and 5 respectively of Regulation (EC) No 1774/2002 of the European Parliament and of the Council ( 3 ), and ingredients derived therefrom |  | "
+    "verbatim": "419 | Category 1 material and Category 2 material as defined in Articles 4 and 5 respectively of Regulation (EC) No 1774/2002 of the European Parliament and of the Council ( 3), and ingredients derived therefrom |  | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2).",
+  "footnotes": [
+    {
+      "no": "3",
+      "text": "OJ L 273, 10.10.2002, p. 1.",
+      "column": "row",
+      "kind": "informative",
+      "effect": "informative"
+    }
+  ]
 }

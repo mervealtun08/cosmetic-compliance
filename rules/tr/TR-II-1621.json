@@ -5,7 +5,7 @@
   "entry": "1621",
   "rule_type": "prohibition",
   "substance": {
-    "name": "1-[2-(2-aminobutoksi)etoksi]but-2-ilamin ve 1-({[2-(2- aminobutoksi)etoksi]metil}propoksi) but-2-ilamin’in reaksiyon kütlesi",
+    "name": "1-[2-(2-aminobutoksi)etoksi]but-2-ilamin ve 1-({[2-(2-aminobutoksi)etoksi]metil}propoksi) but-2-ilamin’in reaksiyon kütlesi",
     "inci": null,
     "cas": [
       "897393-42-9"
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1621"
 }

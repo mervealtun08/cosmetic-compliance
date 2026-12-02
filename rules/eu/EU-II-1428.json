@@ -16,6 +16,35 @@
       "222-101-0",
       "239-946-6",
       "268-755-0"
+    ],
+    "components": [
+      {
+        "name": "Nickel diformate",
+        "cas": [
+          "3349-06-2"
+        ],
+        "ec": [
+          "222-101-0"
+        ]
+      },
+      {
+        "name": "Formic acid, nickel salt",
+        "cas": [
+          "15843-02-4"
+        ],
+        "ec": [
+          "239-946-6"
+        ]
+      },
+      {
+        "name": "Formic acid, copper nickel salt",
+        "cas": [
+          "68134-59-8"
+        ],
+        "ec": [
+          "268-755-0"
+        ]
+      }
     ]
   },
   "scope": {
@@ -24,7 +53,7 @@
     ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2019-06-12",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -38,5 +67,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M32 (sources/eu_amendment_dates.json)."
 }

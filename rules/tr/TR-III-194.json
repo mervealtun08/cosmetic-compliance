@@ -1,0 +1,52 @@
+{
+  "rule_id": "TR-III-194",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "194",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Glioksal",
+    "inci": [
+      "Glyoxal"
+    ],
+    "cas": [
+      "107-22-2"
+    ],
+    "ec": [
+      "203-474-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "max_concentration": "100 mg/kg"
+  },
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "g: 100 mg/kg"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 194",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "194 | Glioksal | Glyoxal | 107-22-2 | 203-474- 9 |  | 100 mg/kg |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g).",
+  "eu_counterpart": "EU-III-194"
+}

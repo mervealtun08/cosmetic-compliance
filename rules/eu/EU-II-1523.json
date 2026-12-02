@@ -5,7 +5,7 @@
   "entry": "1523",
   "rule_type": "prohibition",
   "substance": {
-    "name": "3-Amino-9-ethyl carbazole; 9-ethylcarbazol-3- ylamine",
+    "name": "3-Amino-9-ethyl carbazole; 9-ethylcarbazol-3-ylamine",
     "inci": null,
     "cas": [
       "132-32-1"
@@ -20,7 +20,7 @@
     ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2019-06-12",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -29,10 +29,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1523 (PDF s. 119)",
     "introduced_by": "Commission Regulation (EU) 2019/831 (M32)",
-    "verbatim": "1523 | 3-Amino-9-ethyl carbazole; 9-ethylcarbazol-3- ylamine | 132-32-1 | 205-057-7"
+    "verbatim": "1523 | 3-Amino-9-ethyl carbazole; 9-ethylcarbazol-3-ylamine | 132-32-1 | 205-057-7"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M32 (sources/eu_amendment_dates.json)."
 }

@@ -17,12 +17,33 @@
     "ec": [
       "200-579-1",
       "205-488-0"
+    ],
+    "components": [
+      {
+        "cas": [
+          "64-18-6"
+        ],
+        "ec": [
+          "200-579-1"
+        ]
+      },
+      {
+        "cas": [
+          "141-53-7"
+        ],
+        "ec": [
+          "205-488-0"
+        ]
+      }
     ]
   },
   "scope": {
     "product_types": [
       "all"
     ]
+  },
+  "raw_columns": {
+    "max_concentration": "% 0,5 (asit olarak)"
   },
   "limits": [
     {
@@ -32,8 +53,10 @@
       "concentration_in": "ready_for_use_preparation"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "% 0,5 (asit olarak)"
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -50,6 +73,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı.",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
   "eu_counterpart": "EU-V-14"
 }

@@ -1,0 +1,98 @@
+{
+  "rule_id": "EU-III-206",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "206",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "3-(2-Hydroxyethyl)-p-phenylenediammonium sulphate",
+    "inci": [
+      "Hydroxyethyl-p-Phenylenediamine Sulfate"
+    ],
+    "cas": [
+      "93841-25-9"
+    ],
+    "ec": [
+      "298-995-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products",
+      "eyelash_dye_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Hair dye substance in oxidative hair dye products (b) Products intended for colouring eyelashes",
+    "other": "(a) After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 2,0 % (calculated as sulphate) (b) After mixing under oxidative conditions the maximum concentration applied to eyelashes must not exceed 1,75 % (calculated as free base) (b) Professional use",
+    "label_warnings": "(a) To be printed on the label: The mixing ratio. ‘ Hair colourants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’ (b) As from 3 March 2018, to be printed on the label: The mixing ratio. ‘ This product can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase the risk of allergy. Eyelashes shall not be coloured if the consumer: — has a rash on the face or sensitive, irritated and damaged scalp, — has experienced any reaction after colouring hair or eyelashes, — has experienced a reaction to a temporary “black henna” tattoo in the past. For professional use only. Rinse eyes immediately if product comes into contact with them’."
+  },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 2.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "sulphate",
+      "concentration_in": "after_mixing_oxidative",
+      "subpart": "a",
+      "product_text": "Hair dye substance in oxidative hair dye products",
+      "source_text": "After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 2,0 % (calculated as sulphate)"
+    },
+    {
+      "applies_to": "eyelash_dye_products",
+      "max_percent": 1.75,
+      "basis": "as_equivalent",
+      "equivalent_to": "free base",
+      "concentration_in": "after_mixing_oxidative",
+      "subpart": "b",
+      "product_text": "Products intended for colouring eyelashes",
+      "source_text": "After mixing under oxidative conditions the maximum concentration applied to eyelashes must not exceed 1,75 % (calculated as free base)"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "professional_use_only",
+      "subparts": [
+        "b"
+      ],
+      "source_text": "Professional use"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a"
+      ],
+      "text": "To be printed on the label: The mixing ratio. ‘ Hair colourants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’",
+      "source_text": "To be printed on the label: The mixing ratio. ‘ Hair colourants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "b"
+      ],
+      "text": "As from 3 March 2018, to be printed on the label: The mixing ratio. ‘ This product can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase the risk of allergy. Eyelashes shall not be coloured if the consumer: — has a rash on the face or sensitive, irritated and damaged scalp, — has experienced any reaction after colouring hair or eyelashes, — has experienced a reaction to a temporary “black henna” tattoo in the past. For professional use only. Rinse eyes immediately if product comes into contact with them’.",
+      "source_text": "As from 3 March 2018, to be printed on the label: The mixing ratio. ‘ This product can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase the risk of allergy. Eyelashes shall not be coloured if the consumer: — has a rash on the face or sensitive, irritated and damaged scalp, — has experienced any reaction after colouring hair or eyelashes, — has experienced a reaction to a temporary “black henna” tattoo in the past. For professional use only. Rinse eyes immediately if product comes into contact with them’."
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
+  },
+  "dates": {
+    "applies_from": "2017-03-03",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 206",
+    "introduced_by": "Commission Regulation (EU) 2017/237 (M18)",
+    "verbatim": "206 | 3-(2-Hydroxyethyl)- p-phenylenediammonium sulphate | Hydroxyethyl-p- Phenylenediamine Sulfate | 93841-25-9 | 298-995-1 | (a) Hair dye substance in oxidative hair dye products (b) Products intended for colouring eyelashes |  | (a) After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 2,0 % (calculated as sulphate) (b) After mixing under oxidative conditions the maximum concentration applied to eyelashes must not exceed 1,75 % (calculated as free base) (b) Professional use | (a) To be printed on the label: The mixing ratio. ‘ Hair colourants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’ (b) As from 3 March 2018, to be printed on the label: The mixing ratio. ‘ This product can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase the risk of allergy. Eyelashes shall not be coloured if the consumer: — has a rash on the face or sensitive, irritated and damaged scalp, — has experienced any reaction after colouring hair or eyelashes, — has experienced a reaction to a temporary “black henna” tattoo in the past. For professional use only. Rinse eyes immediately if product comes into contact with them’."
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M18 (sources/eu_amendment_dates.json)."
+}

@@ -17,6 +17,42 @@
       "233-071-3",
       "236-665-0",
       "236-666-6"
+    ],
+    "components": [
+      {
+        "name": "Nikel diflorür",
+        "cas": [
+          "10028-18-9"
+        ],
+        "ec": [
+          "233-071-3"
+        ]
+      },
+      {
+        "name": "Nikel dibromür",
+        "cas": [
+          "13462-88-9"
+        ],
+        "ec": [
+          "236-665-0"
+        ]
+      },
+      {
+        "name": "Nikel diiyodür",
+        "cas": [
+          "13462-90-3"
+        ],
+        "ec": [
+          "236-666-6"
+        ]
+      },
+      {
+        "name": "Nikel potasyum florür",
+        "cas": [
+          "11132-10-8"
+        ],
+        "ec": []
+      }
     ]
   },
   "scope": {
@@ -39,6 +75,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1435"
 }

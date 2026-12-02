@@ -14,6 +14,24 @@
     "ec": [
       "225-935-3",
       "218-248-5"
+    ],
+    "components": [
+      {
+        "cas": [
+          "5160-02-1"
+        ],
+        "ec": [
+          "225-935-3"
+        ]
+      },
+      {
+        "cas": [
+          "2092-56-0"
+        ],
+        "ec": [
+          "218-248-5"
+        ]
+      }
     ]
   },
   "scope": {
@@ -36,5 +54,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

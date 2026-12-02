@@ -1,0 +1,102 @@
+{
+  "rule_id": "EU-III-271",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "271",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Mixture of ,  &  in dispersing agent (lignosulphate):  9,10-Anthracenedione-1,4-bis[(2-Hydroxyethyl)amino]  9,10-Anthracenedione-1-[(2-Hydroxyethyl)amino]-4-[(3-Hydroxypropyl)amino]  9,10-anthracenedione-1,4-bis[(3-hydroxypropyl)amino",
+    "inci": [
+      "Disperse Blue 377 is a mixture of three dyes:",
+      "1,4-bis[(2-hydroxyethyl)amino]anthra-9,10-quinone",
+      "1-[(2-hydroxyethyl)amino]-4-[(3-hydroxypropyl)amino]anthra-9,10-quinone",
+      "1,4-bis[(3-hydroxypropyl)amino]anthra-9,10-quinone"
+    ],
+    "cas": [
+      "4471-41-4",
+      "67674-26-4",
+      "67701-36-4"
+    ],
+    "ec": [
+      "224-743-7",
+      "266-865-3",
+      "266-954-7"
+    ],
+    "components": [
+      {
+        "name": "Mixture of , & in dispersing agent (lignosulphate):",
+        "inci": "Disperse Blue 377 is a mixture of three dyes:",
+        "cas": [],
+        "ec": []
+      },
+      {
+        "name": "9,10-Anthracenedione-1,4-bis[(2-Hydroxyethyl)amino]",
+        "inci": "1,4-bis[(2-hydroxyethyl)amino]anthra-9,10-quinone",
+        "cas": [
+          "4471-41-4"
+        ],
+        "ec": [
+          "224-743-7"
+        ]
+      },
+      {
+        "name": "9,10-Anthracenedione-1-[(2-Hydroxyethyl)amino]-4-[(3-Hydroxypropyl)amino]",
+        "inci": "1-[(2-hydroxyethyl)amino]-4-[(3-hydroxypropyl)amino]anthra-9,10-quinone",
+        "cas": [
+          "67674-26-4"
+        ],
+        "ec": [
+          "266-865-3"
+        ]
+      },
+      {
+        "name": "9,10-anthracenedione-1,4-bis[(3-hydroxypropyl)amino",
+        "inci": "1,4-bis[(3-hydroxypropyl)amino]anthra-9,10-quinone",
+        "cas": [
+          "67701-36-4"
+        ],
+        "ec": [
+          "266-954-7"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Hair dye substance in non-oxidative hair dye products",
+    "max_concentration": "2,0 %"
+  },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 2.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2014-07-01",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 271",
+    "introduced_by": "Commission Regulation (EU) No 1197/2013 (M4)",
+    "verbatim": "271 | Mixture of (1), (2) & (3) in dispersing agent (lignosulphate): (1) 9,10-Anthracenedione-1,4-bis[(2-Hydroxyethyl)amino] (2) 9,10-Anthracenedione-1-[(2-Hydroxyethyl)amino]-4-[(3-Hydroxypropyl)amino] (3) 9,10-anthracenedione-1,4-bis[(3-hydroxypropyl)amino | Disperse Blue 377 is a mixture of three dyes: (1) 1,4-bis[(2-hydroxyethyl)amino]anthra-9,10-quinone (2) 1-[(2-hydroxyethyl)amino]-4-[(3-hydroxypropyl)amino]anthra-9,10-quinone (3) 1,4-bis[(3-hydroxypropyl)amino]anthra-9,10-quinone | (1) 4471-41-4 (2) 67674-26-4 (3) 67701-36-4 | (1) 224-743-7 (2) 266-865-3 (3) 266-954-7 | Hair dye substance in non-oxidative hair dye products | 2,0 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M4; maddeye özgü hüküm (sources/eu_amendment_dates.json)."
+}

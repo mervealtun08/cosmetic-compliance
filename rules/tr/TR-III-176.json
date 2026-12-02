@@ -1,0 +1,57 @@
+{
+  "rule_id": "TR-III-176",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "176",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "İzosiklogeraniol; 2,4,6-Trimetil-3-siklohekzene-1-metanol",
+    "inci": [
+      "İsocyclo geraniol"
+    ],
+    "cas": [
+      "68527-77-5"
+    ],
+    "ec": [
+      "271-282-2"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "max_concentration": "% 0,5"
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 176",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "176 | İzosiklogeraniol; 2,4,6-Trimetil-3- siklohekzene-1- metanol | İsocyclo geraniol | 68527- 77-5 | 271-282- 2 |  | % 0,5 |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-176"
+}

@@ -5,11 +5,9 @@
   "entry": "39",
   "rule_type": "restriction",
   "substance": {
-    "name": "5-Kloro2-metil-izotiyazol-3(2H)-on ve 2- metilizotiyazol-3(2H)-on karışımı",
+    "name": "5-Kloro2-metil-izotiyazol-3(2H)-on ve 2-metilizotiyazol-3(2H)-on karışımı",
     "inci": [
-      "Methylchloroisothiazo",
-      "linone and",
-      "Methylisothiazolinone ( 17)"
+      "Methylchloroisothiazolinone (and) Methylisothiazolinone"
     ],
     "cas": [
       "26172-55-4",
@@ -19,16 +17,65 @@
     "ec": [
       "247-500-7",
       "220-239-6"
+    ],
+    "components": [
+      {
+        "cas": [
+          "26172-55-4"
+        ],
+        "ec": [
+          "247-500-7"
+        ]
+      },
+      {
+        "cas": [
+          "2682-20-4"
+        ],
+        "ec": [
+          "220-239-6"
+        ]
+      },
+      {
+        "cas": [
+          "55965-84-9"
+        ],
+        "ec": []
+      }
     ]
   },
   "scope": {
     "product_types": [
-      "all"
+      "rinse_off_products"
     ]
   },
   "raw_columns": {
     "product_type_body_parts": "Durulanan ürünler",
     "max_concentration": "% 0,0015 (5- kloro-2- metilizotiyazol 3(2H)-on ve 2- metilizotiyazol-3 (2H)-on)’un 3:1 oranında karışımı)"
+  },
+  "limits": [
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 0.0015,
+      "basis": "as_equivalent",
+      "equivalent_to": "5- kloro-2- metilizotiyazol 3(2H)-on ve 2- metilizotiyazol-3 (2H)-on (3:1 oranında karışımı)",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Durulanan ürünler",
+      "source_text": "% 0,0015 (5- kloro-2- metilizotiyazol 3(2H)-on ve 2- metilizotiyazol-3 (2H)-on)’un 3:1 oranında karışımı)"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "mutually_exclusive_with",
+      "related_entries": [
+        "V-57"
+      ],
+      "source_text": "Metilizotiyazolinon aynı zamanda 57 numaralı satırda da düzenlenmiştir. Metilkloroizotiyazolinon ve Metilizotiyazolinon karışımının aynı üründe tek başına Metilizotiyazolinon ile birlikte kullanımı uygun değildir."
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -40,11 +87,23 @@
     "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
     "location": "Ek V, referans numarası 39",
     "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
-    "verbatim": "39 | 5-Kloro2-metil-izotiyazol-3(2H)-on ve 2- metilizotiyazol-3(2H)-on karışımı | Methylchloroisothiazo linone and Methylisothiazolinone ( 17) | 26172-55-4, 2682-20-4, 55965-84-9 | 247-500-7, 220-239-6 | Durulanan ürünler | % 0,0015 (5- kloro-2- metilizotiyazol 3(2H)-on ve 2- metilizotiyazol-3 (2H)-on)’un 3:1 oranında karışımı) |  | "
+    "verbatim": "39 | 5-Kloro2-metil-izotiyazol- 3(2H)-on ve 2- metilizotiyazol- 3(2H)-on karışımı | Methylchloroisothiazo linone and Methylisothiazolinone ( 17) | 26172-55-4, 2682-20-4, 55965-84-9 | 247-500-7, 220-239-6 | Durulanan ürünler | % 0,0015 (5- kloro-2- metilizotiyazol 3(2H)-on ve 2- metilizotiyazol-3 (2H)-on)’un 3:1 oranında karışımı) |  | "
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f).",
-  "eu_counterpart": "EU-V-39"
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
+  "eu_counterpart": "EU-V-39",
+  "footnotes": [
+    {
+      "no": "17",
+      "text": "Metilizotiyazolinon aynı zamanda 57 numaralı satırda da düzenlenmiştir. Metilkloroizotiyazolinon ve Metilizotiyazolinon karışımının aynı üründe tek başına Metilizotiyazolinon ile birlikte kullanımı uygun değildir.",
+      "column": "row",
+      "kind": "mutually_exclusive",
+      "related_entries": [
+        "V-57"
+      ],
+      "effect": "applied"
+    }
+  ]
 }

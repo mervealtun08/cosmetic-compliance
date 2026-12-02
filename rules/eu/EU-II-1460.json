@@ -5,7 +5,7 @@
   "entry": "1460",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Nickel(II) trifluoroacetate [1] Nickel(II) propionate [2] Nickel bis(benzenesulfonate) [3] Nickel(II) hydrogen citrate [4] Citric acid, ammonium nickel salt [5] Citric acid, nickel salt [6] Nickel bis(2-ethylhexanoate) [7] 2-Ethylhexanoic acid, nickel salt [8] Dimethylhexanoic acid, nickel salt [9] Nickel(II) isooctanoate [10] Nickel isooctanoate [11] Nickel bis(isononanoate) [12] Nickel(II) neononanoate [13] Nickel(II) isodecanoate [14] Nickel(II) neodecanoate [15] Neodecanoic acid, nickel salt [16] Nickel(II) neoundecanoate [17] 1 2 Bis(d.-gluconato- O ,O )nickel [18] Nickel 3,5-bis(tert-butyl)-4-hydroxybenzoate (1:2) [19] Nickel(II) palmitate [20] (2-Ethylhexanoato- O)(isononanoato-O)nickel [21] (Isononanoato-O)(isooctanoato-O)nickel [22] (Isooctanoato-O)(neodecanoato- O)nickel [23] (2-Ethylhexanoato- O)(isodecanoato-O)nickel [24] (2-Ethylhexanoato- O)(neodecanoato- O)nickel [25] (Isodecanoato-O)(isooctanoato-O)nickel [26] (Isodecanoato-O)(isononanoato-O)nickel [27] (Isononanoato-O)(neodecanoato- O)nickel [28] Fatty acids, C -branched, nickel salts [29] 6-19 Fatty acids, C - and C -unsaturated, nickel 8 18 18 salts [30] 2,7-Naphthalenedisulfonic acid, nickel(II) salt [31]",
+    "name": "Nickel(II) trifluoroacetate [1] Nickel(II) propionate [2] Nickel bis(benzenesulfonate) [3] Nickel(II) hydrogen citrate [4] Citric acid, ammonium nickel salt [5] Citric acid, nickel salt [6] Nickel bis(2-ethylhexanoate) [7] 2-Ethylhexanoic acid, nickel salt [8] Dimethylhexanoic acid, nickel salt [9] Nickel(II) isooctanoate [10] Nickel isooctanoate [11] Nickel bis(isononanoate) [12] Nickel(II) neononanoate [13] Nickel(II) isodecanoate [14] Nickel(II) neodecanoate [15] Neodecanoic acid, nickel salt [16] Nickel(II) neoundecanoate [17] Bis(d.-gluconato-O 1,O 2)nickel [18] Nickel 3,5-bis(tert-butyl)-4-hydroxybenzoate (1:2) [19] Nickel(II) palmitate [20] (2-Ethylhexanoato-O)(isononanoato-O)nickel [21] (Isononanoato-O)(isooctanoato-O)nickel [22] (Isooctanoato-O)(neodecanoato-O)nickel [23] (2-Ethylhexanoato-O)(isodecanoato-O)nickel [24] (2-Ethylhexanoato-O)(neodecanoato-O)nickel [25] (Isodecanoato-O)(isooctanoato-O)nickel [26] (Isodecanoato-O)(isononanoato-O)nickel [27] (Isononanoato-O)(neodecanoato-O)nickel [28] Fatty acids, C6-19-branched, nickel salts [29] Fatty acids, C8-18 and C18-unsaturated, nickel salts [30] 2,7-Naphthalenedisulfonic acid, nickel(II) salt [31]",
     "inci": null,
     "cas": [
       "16083-14-0",
@@ -71,6 +71,285 @@
       "287-592-6",
       "294-302-1",
       "283-972-0"
+    ],
+    "components": [
+      {
+        "name": "Nickel(II) trifluoroacetate",
+        "cas": [
+          "16083-14-0"
+        ],
+        "ec": [
+          "240-235-8"
+        ]
+      },
+      {
+        "name": "Nickel(II) propionate",
+        "cas": [
+          "3349-08-4"
+        ],
+        "ec": [
+          "222-102-6"
+        ]
+      },
+      {
+        "name": "Nickel bis(benzenesulfonate)",
+        "cas": [
+          "39819-65-3"
+        ],
+        "ec": [
+          "254-642-3"
+        ]
+      },
+      {
+        "name": "Nickel(II) hydrogen citrate",
+        "cas": [
+          "18721-51-2"
+        ],
+        "ec": [
+          "242-533-3"
+        ]
+      },
+      {
+        "name": "Citric acid, ammonium nickel salt",
+        "cas": [
+          "18283-82-4"
+        ],
+        "ec": [
+          "242-161-1"
+        ]
+      },
+      {
+        "name": "Citric acid, nickel salt",
+        "cas": [
+          "22605-92-1"
+        ],
+        "ec": [
+          "245-119-0"
+        ]
+      },
+      {
+        "name": "Nickel bis(2-ethylhexanoate)",
+        "cas": [
+          "4454-16-4"
+        ],
+        "ec": [
+          "224-699-9"
+        ]
+      },
+      {
+        "name": "2-Ethylhexanoic acid, nickel salt",
+        "cas": [
+          "7580-31-6"
+        ],
+        "ec": [
+          "231-480-1"
+        ]
+      },
+      {
+        "name": "Dimethylhexanoic acid, nickel salt",
+        "cas": [
+          "93983-68-7"
+        ],
+        "ec": [
+          "301-323-2"
+        ]
+      },
+      {
+        "name": "Nickel(II) isooctanoate",
+        "cas": [
+          "29317-63-3"
+        ],
+        "ec": [
+          "249-555-2"
+        ]
+      },
+      {
+        "name": "Nickel isooctanoate",
+        "cas": [
+          "27637-46-3"
+        ],
+        "ec": [
+          "248-585-3"
+        ]
+      },
+      {
+        "name": "Nickel bis(isononanoate)",
+        "cas": [
+          "84852-37-9"
+        ],
+        "ec": [
+          "284-349-6"
+        ]
+      },
+      {
+        "name": "Nickel(II) neononanoate",
+        "cas": [
+          "93920-10-6"
+        ],
+        "ec": [
+          "300-094-6"
+        ]
+      },
+      {
+        "name": "Nickel(II) isodecanoate",
+        "cas": [
+          "85508-43-6"
+        ],
+        "ec": [
+          "287-468-1"
+        ]
+      },
+      {
+        "name": "Nickel(II) neodecanoate",
+        "cas": [
+          "85508-44-7"
+        ],
+        "ec": [
+          "287-469-7"
+        ]
+      },
+      {
+        "name": "Neodecanoic acid, nickel salt",
+        "cas": [
+          "51818-56-5"
+        ],
+        "ec": [
+          "257-447-1"
+        ]
+      },
+      {
+        "name": "Nickel(II) neoundecanoate",
+        "cas": [
+          "93920-09-3"
+        ],
+        "ec": [
+          "300-093-0"
+        ]
+      },
+      {
+        "name": "Bis(d.-gluconato- O 1 , O 2 )nickel",
+        "cas": [
+          "71957-07-8"
+        ],
+        "ec": [
+          "276-205-6"
+        ]
+      },
+      {
+        "name": "Nickel 3,5-bis(tert-butyl)-4-hydroxybenzoate (1:2)",
+        "cas": [
+          "52625-25-9"
+        ],
+        "ec": [
+          "258-051-1"
+        ]
+      },
+      {
+        "name": "Nickel(II) palmitate",
+        "cas": [
+          "13654-40-5"
+        ],
+        "ec": [
+          "237-138-8"
+        ]
+      },
+      {
+        "name": "(2-Ethylhexanoato- O )(isononanoato- O )nickel",
+        "cas": [
+          "85508-45-8"
+        ],
+        "ec": [
+          "287-470-2"
+        ]
+      },
+      {
+        "name": "(Isononanoato- O )(isooctanoato- O )nickel",
+        "cas": [
+          "85508-46-9"
+        ],
+        "ec": [
+          "287-471-8"
+        ]
+      },
+      {
+        "name": "(Isooctanoato- O )(neodecanoato- O )nickel",
+        "cas": [
+          "84852-35-7"
+        ],
+        "ec": [
+          "284-347-5"
+        ]
+      },
+      {
+        "name": "(2-Ethylhexanoato- O )(isodecanoato- O )nickel",
+        "cas": [
+          "84852-39-1"
+        ],
+        "ec": [
+          "284-351-7"
+        ]
+      },
+      {
+        "name": "(2-Ethylhexanoato- O )(neodecanoato- O )nickel",
+        "cas": [
+          "85135-77-9"
+        ],
+        "ec": [
+          "285-698-7"
+        ]
+      },
+      {
+        "name": "(Isodecanoato- O )(isooctanoato- O )nickel",
+        "cas": [
+          "85166-19-4"
+        ],
+        "ec": [
+          "285-909-2"
+        ]
+      },
+      {
+        "name": "(Isodecanoato- O )(isononanoato- O )nickel",
+        "cas": [
+          "84852-36-8"
+        ],
+        "ec": [
+          "284-348-0"
+        ]
+      },
+      {
+        "name": "(Isononanoato- O )(neodecanoato- O )nickel",
+        "cas": [
+          "85551-28-6"
+        ],
+        "ec": [
+          "287-592-6"
+        ]
+      },
+      {
+        "name": "Fatty acids, C 6-19 -branched, nickel salts",
+        "cas": [
+          "91697-41-5"
+        ],
+        "ec": [
+          "294-302-1"
+        ]
+      },
+      {
+        "name": "Fatty acids, C 8 - 18 and C 18 -unsaturated, nickel salts",
+        "cas": [
+          "84776-45-4"
+        ],
+        "ec": [
+          "283-972-0"
+        ]
+      },
+      {
+        "name": "2,7-Naphthalenedisulfonic acid, nickel(II) salt",
+        "cas": [
+          "72319-19-8"
+        ],
+        "ec": []
+      }
     ]
   },
   "scope": {
@@ -79,7 +358,7 @@
     ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2019-06-12",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -88,10 +367,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1460 (PDF s. 114, 115)",
     "introduced_by": "Commission Regulation (EU) 2019/831 (M32)",
-    "verbatim": "1460 | Nickel(II) trifluoroacetate [1] Nickel(II) propionate [2] Nickel bis(benzenesulfonate) [3] Nickel(II) hydrogen citrate [4] Citric acid, ammonium nickel salt [5] Citric acid, nickel salt [6] Nickel bis(2-ethylhexanoate) [7] 2-Ethylhexanoic acid, nickel salt [8] Dimethylhexanoic acid, nickel salt [9] Nickel(II) isooctanoate [10] Nickel isooctanoate [11] Nickel bis(isononanoate) [12] Nickel(II) neononanoate [13] Nickel(II) isodecanoate [14] Nickel(II) neodecanoate [15] Neodecanoic acid, nickel salt [16] Nickel(II) neoundecanoate [17] 1 2 Bis(d.-gluconato- O ,O )nickel [18] Nickel 3,5-bis(tert-butyl)-4-hydroxybenzoate (1:2) [19] Nickel(II) palmitate [20] (2-Ethylhexanoato- O)(isononanoato-O)nickel [21] (Isononanoato-O)(isooctanoato-O)nickel [22] (Isooctanoato-O)(neodecanoato- O)nickel [23] (2-Ethylhexanoato- O)(isodecanoato-O)nickel [24] (2-Ethylhexanoato- O)(neodecanoato- O)nickel [25] (Isodecanoato-O)(isooctanoato-O)nickel [26] (Isodecanoato-O)(isononanoato-O)nickel [27] (Isononanoato-O)(neodecanoato- O)nickel [28] Fatty acids, C -branched, nickel salts [29] 6-19 Fatty acids, C - and C -unsaturated, nickel 8 18 18 salts [30] 2,7-Naphthalenedisulfonic acid, nickel(II) salt [31] | 16083-14-0 [1] 3349-08-4 [2] 39819-65-3 [3] 18721-51-2 [4] 18283-82-4 [5] 22605-92-1 [6] 4454-16-4 [7] 7580-31-6 [8] 93983-68-7 [9] 29317-63-3 [10] 27637-46-3 [11] 84852-37-9 [12] 93920-10-6 [13] 85508-43-6 [14] 85508-44-7 [15] 51818-56-5 [16] 93920-09-3 [17] 71957-07-8 [18] 52625-25-9 [19] 13654-40-5 [20] 85508-45-8 [21] 85508-46-9 [22] 84852-35-7 [23] 84852-39-1 [24] 85135-77-9 [25] 85166-19-4 [26] 84852-36-8 [27] 85551-28-6 [28] 91697-41-5 [29] 84776-45-4 [30] 72319-19-8 [31] | 240-235-8 [1] 222-102-6 [2] 254-642-3 [3] 242-533-3 [4] 242-161-1 [5] 245-119-0 [6] 224-699-9 [7] 231-480-1 [8] 301-323-2 [9] 249-555-2 [10] 248-585-3 [11] 284-349-6 [12] 300-094-6 [13] 287-468-1 [14] 287-469-7 [15] 257-447-1 [16] 300-093-0 [17] 276-205-6 [18] 258-051-1 [19] 237-138-8 [20] 287-470-2 [21] 287-471-8 [22] 284-347-5 [23] 284-351-7 [24] 285-698-7 [25] 285-909-2 [26] 284-348-0 [27] 287-592-6 [28] 294-302-1 [29] 283-972-0 [30] [31]"
+    "verbatim": "1460 | Nickel(II) trifluoroacetate [1] Nickel(II) propionate [2] Nickel bis(benzenesulfonate) [3] Nickel(II) hydrogen citrate [4] Citric acid, ammonium nickel salt [5] Citric acid, nickel salt [6] Nickel bis(2-ethylhexanoate) [7] 2-Ethylhexanoic acid, nickel salt [8] Dimethylhexanoic acid, nickel salt [9] Nickel(II) isooctanoate [10] Nickel isooctanoate [11] Nickel bis(isononanoate) [12] Nickel(II) neononanoate [13] Nickel(II) isodecanoate [14] Nickel(II) neodecanoate [15] Neodecanoic acid, nickel salt [16] Nickel(II) neoundecanoate [17] Bis(d.-gluconato-O 1,O 2)nickel [18] Nickel 3,5-bis(tert-butyl)-4-hydroxybenzoate (1:2) [19] Nickel(II) palmitate [20] (2-Ethylhexanoato-O)(isononanoato-O)nickel [21] (Isononanoato-O)(isooctanoato-O)nickel [22] (Isooctanoato-O)(neodecanoato-O)nickel [23] (2-Ethylhexanoato-O)(isodecanoato-O)nickel [24] (2-Ethylhexanoato-O)(neodecanoato-O)nickel [25] (Isodecanoato-O)(isooctanoato-O)nickel [26] (Isodecanoato-O)(isononanoato-O)nickel [27] (Isononanoato-O)(neodecanoato-O)nickel [28] Fatty acids, C6-19-branched, nickel salts [29] Fatty acids, C8-18 and C18-unsaturated, nickel salts [30] 2,7-Naphthalenedisulfonic acid, nickel(II) salt [31] | 16083-14-0 [1] 3349-08-4 [2] 39819-65-3 [3] 18721-51-2 [4] 18283-82-4 [5] 22605-92-1 [6] 4454-16-4 [7] 7580-31-6 [8] 93983-68-7 [9] 29317-63-3 [10] 27637-46-3 [11] 84852-37-9 [12] 93920-10-6 [13] 85508-43-6 [14] 85508-44-7 [15] 51818-56-5 [16] 93920-09-3 [17] 71957-07-8 [18] 52625-25-9 [19] 13654-40-5 [20] 85508-45-8 [21] 85508-46-9 [22] 84852-35-7 [23] 84852-39-1 [24] 85135-77-9 [25] 85166-19-4 [26] 84852-36-8 [27] 85551-28-6 [28] 91697-41-5 [29] 84776-45-4 [30] 72319-19-8 [31] | 240-235-8 [1] 222-102-6 [2] 254-642-3 [3] 242-533-3 [4] 242-161-1 [5] 245-119-0 [6] 224-699-9 [7] 231-480-1 [8] 301-323-2 [9] 249-555-2 [10] 248-585-3 [11] 284-349-6 [12] 300-094-6 [13] 287-468-1 [14] 287-469-7 [15] 257-447-1 [16] 300-093-0 [17] 276-205-6 [18] 258-051-1 [19] 237-138-8 [20] 287-470-2 [21] 287-471-8 [22] 284-347-5 [23] 284-351-7 [24] 285-698-7 [25] 285-909-2 [26] 284-348-0 [27] 287-592-6 [28] 294-302-1 [29] 283-972-0 [30] [31]"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M32 (sources/eu_amendment_dates.json)."
 }

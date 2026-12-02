@@ -5,7 +5,7 @@
   "entry": "32",
   "rule_type": "restriction",
   "substance": {
-    "name": "1-(4-Chlorophenoxy)-1-(imidazol-1-yl)-3,3-dimethylbutan-2-one ( 20 )",
+    "name": "1-(4-Chlorophenoxy)-1-(imidazol-1-yl)-3,3-dimethylbutan-2-one",
     "inci": [
       "Climbazole"
     ],
@@ -18,17 +18,63 @@
   },
   "scope": {
     "product_types": [
-      "all"
+      "rinse_off_products",
+      "face_products",
+      "foot_products",
+      "hair_products"
     ]
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Hair lotions ( 21 ) (b) Face creams ( 21 ) (c) Foot care products ( 21 ) (d) Rinse-off shampoo ( 21 )",
     "max_concentration": "(a) 0,2 % ( 21 ) (b) 0,2 % ( 21 ) (c) 0,2 % ( 21 ) (d) 0,5 % ( 21 )"
   },
+  "limits": [
+    {
+      "applies_to": "hair_products",
+      "max_percent": 0.2,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Hair lotions ( 21 )",
+      "source_text": "0,2 % ( 21 )"
+    },
+    {
+      "applies_to": "face_products",
+      "max_percent": 0.2,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Face creams ( 21 )",
+      "source_text": "0,2 % ( 21 )"
+    },
+    {
+      "applies_to": "foot_products",
+      "max_percent": 0.2,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "Foot care products ( 21 )",
+      "source_text": "0,2 % ( 21 )"
+    },
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "d",
+      "product_text": "Rinse-off shampoo ( 21 )",
+      "source_text": "0,5 % ( 21 )"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
   "dates": {
-    "applies_from": null,
-    "placing_prohibited_from": null,
-    "availability_prohibited_from": null
+    "applies_from": "2019-11-27",
+    "placing_prohibited_from": "2019-11-27",
+    "availability_prohibited_from": "2020-02-27"
   },
   "source": {
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
@@ -40,5 +86,24 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M31; maddeye özgü hüküm; dipnot (21) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "20",
+      "text": "For use other than as a preservative, see Annex III, entry 310.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "III-310"
+      ],
+      "effect": "informative"
+    },
+    {
+      "no": "21",
+      "text": "From 27 November 2019 cosmetic products containing 1-(4-Chlorophenoxy)-1-(imidazol-1-yl)-3,3-dimethylbutan-2-one and not complying with those conditions shall not be placed on the Union market. From 27 February 2020 cosmetic products containing 1-(4-Chlorophenoxy)-1-(imidazol-1-yl)-3,3-dimethylbutan-2-one and not complying with those conditions shall not be made available on the Union market.",
+      "column": "max_concentration",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
 }

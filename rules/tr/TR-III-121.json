@@ -1,0 +1,65 @@
+{
+  "rule_id": "TR-III-121",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "121",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "3-Caren; 3,7,7-Trimetilbisiklo[4.1.0] hept-3-en (izodipiren)",
+    "inci": null,
+    "cas": [
+      "13466-78-9"
+    ],
+    "ec": [
+      "236-719-3"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Peroksit değeri 10 mmol /L’den az (15)"
+  },
+  "requirements": [
+    {
+      "type": "max_peroxide_value",
+      "value": 10.0,
+      "unit": "mmol/L",
+      "source_text": "Peroksit değeri 10 mmol /L’den az",
+      "applies_to_raw_materials": true
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 121",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "121 | 3-Caren; 3,7,7- Trimetilbisiklo[4.1.0] hept-3- en (izodipiren) |  | 13466- 78-9 | 236-719- 3 |  |  | Peroksit değeri 10 mmol /L’den az (15) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-121",
+  "footnotes": [
+    {
+      "no": "15",
+      "text": "Bu limit maddeye uygulanır, bitmiş kozmetik ürüne uygulanmaz.",
+      "column": "other",
+      "kind": "substance_not_product",
+      "effect": "applied"
+    }
+  ]
+}

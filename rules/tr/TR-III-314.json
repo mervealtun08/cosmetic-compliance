@@ -1,0 +1,82 @@
+{
+  "rule_id": "TR-III-314",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "314",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "11,14-Dioksa-2,9-diazaheptadek-16-enoik Asit,4,4,6,16-tetrametil-10,15-diokso, 2-[(2-metil-1-okso-2-propenil) oksi]etil ester",
+    "inci": [
+      "DI-HEMA TRIMETHYLHEXYL DICARBAMATE"
+    ],
+    "cas": [
+      "41137-60-4",
+      "72869-86-4"
+    ],
+    "ec": [
+      "255-239-5",
+      "276-957-5"
+    ],
+    "components": [
+      {
+        "cas": [
+          "41137-60-4"
+        ],
+        "ec": [
+          "255-239-5"
+        ]
+      },
+      {
+        "cas": [
+          "72869-86-4"
+        ],
+        "ec": [
+          "276-957-5"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "nail_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Tırnak ürünleri",
+    "other": "Yalnızca profesyonel kullanım",
+    "label_warnings": "Yalnızca profesyonel kullanım için Alerjik reaksiyona sebep olabilir"
+  },
+  "requirements": [
+    {
+      "type": "professional_use_only",
+      "source_text": "Yalnızca profesyonel kullanım"
+    },
+    {
+      "type": "label_warning",
+      "text": "Yalnızca profesyonel kullanım için Alerjik reaksiyona sebep olabilir",
+      "source_text": "Yalnızca profesyonel kullanım için Alerjik reaksiyona sebep olabilir"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 314",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "314 | 11,14-Dioksa-2,9- diazaheptadek-16- enoik Asit,4,4,6,16- tetrametil-10,15- diokso, 2-[(2-metil- 1-okso-2-propenil) oksi]etil ester | DI-HEMATRI METHYLHEXY L DICARBAMATE | 41137- 60- 4/72869- 86-4 | 255-239- 5/276- 957-5 | Tırnak ürünleri |  | Yalnızca profesyonel kullanım | Yalnızca profesyonel kullanım için Alerjik reaksiyona sebep olabilir"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-314"
+}

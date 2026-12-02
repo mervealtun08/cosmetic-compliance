@@ -13,6 +13,24 @@
     ],
     "ec": [
       "205-282-0"
+    ],
+    "components": [
+      {
+        "name": "2,4,5-Trimethylaniline",
+        "cas": [
+          "137-17-7"
+        ],
+        "ec": [
+          "205-282-0"
+        ]
+      },
+      {
+        "name": "2,4,5-Trimethylaniline hydrochloride",
+        "cas": [
+          "21436-97-5"
+        ],
+        "ec": []
+      }
     ]
   },
   "scope": {
@@ -35,5 +53,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

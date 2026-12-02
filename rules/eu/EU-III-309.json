@@ -1,0 +1,139 @@
+{
+  "rule_id": "EU-III-309",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "309",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Tagetes patula flower extract  Tagetes patula flower oil",
+    "inci": [
+      "Tagetes patula flower extract",
+      "Tagetes patula flower oil"
+    ],
+    "cas": [
+      "91722-29-1",
+      "8016-84-0"
+    ],
+    "ec": [
+      "294-431-3"
+    ],
+    "components": [
+      {
+        "cas": [
+          "91722-29-1"
+        ],
+        "ec": [
+          "294-431-3"
+        ]
+      },
+      {
+        "cas": [
+          "91722-29-1"
+        ],
+        "ec": [
+          "294-431-3"
+        ]
+      },
+      {
+        "cas": [
+          "8016-84-0"
+        ],
+        "ec": []
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Leave-on products (b) Rinse-off products",
+    "max_concentration": "(a) 0,01 % (b) 0,1 %",
+    "other": "For (a) and (b): Alpha terthienyl (terthiophen) content in the extract/oil ≤ 0,35 %. For (a): Not to be used in sunscreen products and products marketed for exposure to natural/artificial UV light. For (a) and (b): In case of combined use with Tagetes minuta (entry 308), the total combined content of Tagetes in ready for use preparation shall not exceed the maximum concentration limits set out in column (g)."
+  },
+  "limits": [
+    {
+      "applies_to": "leave_on_products",
+      "max_percent": 0.01,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Leave-on products",
+      "source_text": "0,01 %"
+    },
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Rinse-off products",
+      "source_text": "0,1 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "max_impurity_content",
+      "text": "Alpha terthienyl (terthiophen)",
+      "value": 0.35,
+      "unit": "%",
+      "subparts": [
+        "a",
+        "b"
+      ],
+      "source_text": "Alpha terthienyl (terthiophen) content in the extract/oil ≤ 0,35 %"
+    },
+    {
+      "type": "excluded_product_types",
+      "product_types": [
+        "sunscreen_products"
+      ],
+      "subparts": [
+        "a"
+      ],
+      "source_text": "Not to be used in sunscreen products and products marketed for exposure to natural/artificial UV light"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "partial",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: (a,b) In case of combined use with Tagetes minuta (entry 308), the total combined content of Tagetes in ready for use preparation shall not exceed the maximum concentration limits set out in column"
+    ]
+  },
+  "dates": {
+    "applies_from": "2018-08-01",
+    "placing_prohibited_from": "2019-05-01",
+    "availability_prohibited_from": "2019-08-01"
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 309",
+    "introduced_by": "Commission Regulation (EU) 2018/978 (M27)",
+    "verbatim": "309 | Tagetes patula flower extract ( 26 ) Tagetes patula flower oil ( 27 ) | Tagetes patula flower extract Tagetes patula flower oil | 91722-29-1; 91722-29-1/8016-84-0 | 294-431-3; 294-431-3/- | (a) Leave-on products (b) Rinse-off products | (a) 0,01 % (b) 0,1 % | For (a) and (b): Alpha terthienyl (terthiophen) content in the extract/oil ≤ 0,35 %. For (a): Not to be used in sunscreen products and products marketed for exposure to natural/artificial UV light. For (a) and (b): In case of combined use with Tagetes minuta (entry 308), the total combined content of Tagetes in ready for use preparation shall not exceed the maximum concentration limits set out in column (g). | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M27; dipnot (26), (27) (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "footnotes": [
+    {
+      "no": "26",
+      "text": "From 1 May 2019 cosmetic products containing that substance and not complying with the restrictions shall not be placed on the Union market. From 1 August 2019 cosmetic products containing that substance and not complying with the restrictions shall not be made available on the Union market.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    },
+    {
+      "no": "27",
+      "text": "From 1 May 2019 cosmetic products containing that substance and not complying with the restrictions shall not be placed on the Union market. From 1 August 2019 cosmetic products containing that substance and not complying with the restrictions shall not be made available on the Union market.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
+}

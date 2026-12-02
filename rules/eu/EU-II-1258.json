@@ -5,7 +5,7 @@
   "entry": "1258",
   "rule_type": "prohibition",
   "substance": {
-    "name": "3,3'-(Sulfonylbis(2-nitro-4,1-phenylene)imino)bis (6-(phenylamino)) benzenesulfonic acid and its salts, when used as a substance in hair dye products",
+    "name": "3,3'-(Sulfonylbis(2-nitro-4,1-phenylene)imino)bis(6-(phenylamino)) benzenesulfonic acid and its salts, when used as a substance in hair dye products",
     "inci": null,
     "cas": [
       "6373-79-1"
@@ -31,10 +31,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1258 (PDF s. 99)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "1258 | 3,3'-(Sulfonylbis(2-nitro-4,1-phenylene)imino)bis (6-(phenylamino)) benzenesulfonic acid and its salts, when used as a substance in hair dye products | 6373-79-1 | 228-922-0"
+    "verbatim": "1258 | 3,3'-(Sulfonylbis(2-nitro-4,1-phenylene)imino)bis(6-(phenylamino)) benzenesulfonic acid and its salts, when used as a substance in hair dye products | 6373-79-1 | 228-922-0"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

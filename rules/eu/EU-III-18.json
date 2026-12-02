@@ -1,0 +1,64 @@
+{
+  "rule_id": "EU-III-18",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "18",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Nitromethane",
+    "inci": [
+      "Nitromethane"
+    ],
+    "cas": [
+      "75-52-5"
+    ],
+    "ec": [
+      "200-876-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Rust inhibitor",
+    "max_concentration": "0,3 %"
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.3,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "permitted_use_purpose",
+      "text": "Rust inhibitor",
+      "source_text": "Rust inhibitor"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 18",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "18 | Nitromethane | Nitromethane | 75-52-5 | 200-876-6 | Rust inhibitor | 0,3 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta."
+}

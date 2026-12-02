@@ -1,0 +1,78 @@
+{
+  "rule_id": "TR-III-46",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "46",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "6-Metilkumarin",
+    "inci": [
+      "6-Methyl Coumarin"
+    ],
+    "cas": [
+      "92-48-8"
+    ],
+    "ec": [
+      "202-158-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "oral_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Ağız ürünleri",
+    "max_concentration": "%0,003",
+    "other": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır."
+  },
+  "limits": [
+    {
+      "applies_to": "oral_products",
+      "max_percent": 0.003,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Ağız ürünleri",
+      "source_text": "%0,003"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "ingredient_list_declaration",
+      "leave_on_above_percent": 0.001,
+      "rinse_off_above_percent": 0.01,
+      "source_text": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır."
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2024-03-05",
+    "placing_prohibited_from": "2026-07-31",
+    "availability_prohibited_from": "2028-07-31"
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 46",
+    "introduced_by": "RG 05.03.2024/32480 (Değişik satır)",
+    "verbatim": "46 (Değişik satır:RG-5/3/2024-32480) | 6-Metilkumarin (38) | 6-Methyl Coumarin | 92-48-8 | 202-158-8 | Ağız ürünleri | %0,003 | Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-46",
+  "footnotes": [
+    {
+      "no": "38",
+      "text": "Bu maddeyi içeren ve kısıtlamalara uymayan kozmetik ürünler, 15 Ağustos 2023 tarihinde geçerli olan kısıtlamalara uymak kaydıyla 31 Temmuz 2026 tarihinden itibaren piyasaya arz edilemez. 31 Temmuz 2028 tarihinden itibaren bu maddeyi içeren ve belirtilen koşullara uymayan maddeler piyasada bulundurulamaz.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
+}

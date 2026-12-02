@@ -24,6 +24,76 @@
       "238-426-6",
       "238-511-8",
       "252-840-4"
+    ],
+    "components": [
+      {
+        "name": "Nickel hydrogen phosphate",
+        "cas": [
+          "14332-34-4"
+        ],
+        "ec": [
+          "238-278-2"
+        ]
+      },
+      {
+        "name": "Nickel bis(dihydrogen phosphate)",
+        "cas": [
+          "18718-11-1"
+        ],
+        "ec": [
+          "242-522-3"
+        ]
+      },
+      {
+        "name": "Trinickel bis(orthophosphate)",
+        "cas": [
+          "10381-36-9"
+        ],
+        "ec": [
+          "233-844-5"
+        ]
+      },
+      {
+        "name": "Dinickel diphosphate",
+        "cas": [
+          "14448-18-1"
+        ],
+        "ec": [
+          "238-426-6"
+        ]
+      },
+      {
+        "name": "Nickel bis(phosphinate)",
+        "cas": [
+          "14507-36-9"
+        ],
+        "ec": [
+          "238-511-8"
+        ]
+      },
+      {
+        "name": "Nickel phosphinate",
+        "cas": [
+          "36026-88-7"
+        ],
+        "ec": [
+          "252-840-4"
+        ]
+      },
+      {
+        "name": "Phosphoric acid, calcium nickel salt",
+        "cas": [
+          "17169-61-8"
+        ],
+        "ec": []
+      },
+      {
+        "name": "Diphosphoric acid, nickel(II) salt",
+        "cas": [
+          "19372-20-4"
+        ],
+        "ec": []
+      }
     ]
   },
   "scope": {
@@ -32,7 +102,7 @@
     ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2019-06-12",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -46,5 +116,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M32 (sources/eu_amendment_dates.json)."
 }

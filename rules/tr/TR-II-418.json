@@ -14,6 +14,24 @@
     "ec": [
       "203-258-4",
       "248-515-1"
+    ],
+    "components": [
+      {
+        "cas": [
+          "104-98-3"
+        ],
+        "ec": [
+          "203-258-4"
+        ]
+      },
+      {
+        "cas": [
+          "27538-35-8"
+        ],
+        "ec": [
+          "248-515-1"
+        ]
+      }
     ]
   },
   "scope": {
@@ -36,6 +54,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-418"
 }

@@ -15,6 +15,33 @@
     "ec": [
       "206-400-3",
       "221-470-5"
+    ],
+    "components": [
+      {
+        "name": "Nonadekaflorodekanoik asit",
+        "cas": [
+          "335-76-2"
+        ],
+        "ec": [
+          "206-400-3"
+        ]
+      },
+      {
+        "name": "Amonyum nonadekaflorodekanoat",
+        "cas": [
+          "3108-42-7"
+        ],
+        "ec": [
+          "221-470-5"
+        ]
+      },
+      {
+        "name": "Sodyum nonadekaflorodekanoat",
+        "cas": [
+          "3830-45-3"
+        ],
+        "ec": []
+      }
     ]
   },
   "scope": {
@@ -37,6 +64,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1604"
 }

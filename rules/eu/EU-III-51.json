@@ -1,0 +1,79 @@
+{
+  "rule_id": "EU-III-51",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "51",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Bis(8-hydroxyquinolinium) sulphate",
+    "inci": [
+      "Oxyqui-noline sulphate"
+    ],
+    "cas": [
+      "134-31-6"
+    ],
+    "ec": [
+      "205-137-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Stabilizer for hydrogen peroxidein rinse-off hair products Stabilizer for hydrogen peroxide in leave-on hair products",
+    "max_concentration": "(0,3 % as base) (0,03 % as base)"
+  },
+  "limits": [
+    {
+      "applies_to": "intersection",
+      "applies_to_all_of": [
+        "rinse_off_products",
+        "hair_products"
+      ],
+      "max_percent": 0.3,
+      "basis": "as_equivalent",
+      "equivalent_to": "base",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Stabilizer for hydrogen peroxidein rinse-off hair products",
+      "source_text": "(0,3 % as base)"
+    },
+    {
+      "applies_to": "intersection",
+      "applies_to_all_of": [
+        "leave_on_products",
+        "hair_products"
+      ],
+      "max_percent": 0.03,
+      "basis": "as_equivalent",
+      "equivalent_to": "base",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Stabilizer for hydrogen peroxide in leave-on hair products",
+      "source_text": "(0,03 % as base)"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2019-06-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 51",
+    "introduced_by": "Commission Regulation (EU) 2019/1966 (M36)",
+    "verbatim": "51 | Bis(8-hydroxyquinolinium) sulphate | Oxyqui-noline sulphate | 134-31-6 | 205-137-1 | Stabilizer for hydrogen peroxidein rinse-off hair products Stabilizer for hydrogen peroxide in leave-on hair products | (0,3 % as base) (0,03 % as base) |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M36; maddeye özgü hüküm (sources/eu_amendment_dates.json)."
+}

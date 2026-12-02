@@ -1,0 +1,62 @@
+{
+  "rule_id": "TR-III-152",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "152",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Allil heptin karbonat (allil okt-2-inoat)",
+    "inci": [
+      "Allyl heptine carbonate"
+    ],
+    "cas": [
+      "73157-43-4"
+    ],
+    "ec": [
+      "277-303-1"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "max_concentration": "%0,002",
+    "other": "Bu materyal, herhangi bir başka 2-alkinoik asit ester (örn, metil heptin karbonat) ile kombine halde kullanılmamalıdır."
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.002,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "%0,002"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: Bu materyal, herhangi bir başka 2-alkinoik asit ester (örn, metil heptin karbonat) ile kombine halde kullanılmamalıdır"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 152",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "152 | Allil heptin karbonat (allil okt- 2-inoat) | Allyl heptine carbonate | 73157- 43-4 | 277-303- 1 |  | %0,002 | Bu materyal, herhangi bir başka 2-alkinoik asit ester (örn, metil heptin karbonat) ile kombine halde kullanılmamalıdır. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul var (h).",
+  "eu_counterpart": "EU-III-152"
+}

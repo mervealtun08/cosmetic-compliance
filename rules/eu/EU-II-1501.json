@@ -5,7 +5,7 @@
   "entry": "1501",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Reaction mass of: triammonium 6-amino-3-((2,5- diethoxy-4-(3-phosphonophenyl)azo)phenyl)azo- 4-hydroxy-2-naphthalenesulfonate; diammonium 3-((4-((7-amino-1-hydroxy-3-sulfo-naphthalen-2- yl)azo)-2,5-diethoxyphenyl)azo)benzoate",
+    "name": "Reaction mass of: triammonium 6-amino-3-((2,5-diethoxy-4-(3-phosphonophenyl)azo)phenyl)azo-4-hydroxy-2-naphthalenesulfonate; diammonium 3-((4-((7-amino-1-hydroxy-3-sulfo-naphthalen-2-yl)azo)-2,5-diethoxyphenyl)azo)benzoate",
     "inci": null,
     "cas": [
       "163879-69-4"
@@ -20,7 +20,7 @@
     ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2019-06-12",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -29,10 +29,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1501 (PDF s. 118)",
     "introduced_by": "Commission Regulation (EU) 2019/831 (M32)",
-    "verbatim": "1501 | Reaction mass of: triammonium 6-amino-3-((2,5- diethoxy-4-(3-phosphonophenyl)azo)phenyl)azo- 4-hydroxy-2-naphthalenesulfonate; diammonium 3-((4-((7-amino-1-hydroxy-3-sulfo-naphthalen-2- yl)azo)-2,5-diethoxyphenyl)azo)benzoate | 163879-69-4 | 438-310-7"
+    "verbatim": "1501 | Reaction mass of: triammonium 6-amino-3-((2,5-diethoxy-4-(3-phosphonophenyl)azo)phenyl)azo-4-hydroxy-2-naphthalenesulfonate; diammonium 3-((4-((7-amino-1-hydroxy-3-sulfo-naphthalen-2-yl)azo)-2,5-diethoxyphenyl)azo)benzoate | 163879-69-4 | 438-310-7"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M32 (sources/eu_amendment_dates.json)."
 }

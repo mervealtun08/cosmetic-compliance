@@ -7,7 +7,7 @@
   "substance": {
     "name": "5-Etil-3,7-dioksa-1-azabisiklo [3.3.0] oktan",
     "inci": [
-      "7-Ethylbicyclo oxazolidine"
+      "7-Ethylbicyclooxazolidine"
     ],
     "cas": [
       "7747-35-5"
@@ -19,19 +19,39 @@
   "scope": {
     "product_types": [
       "all"
+    ],
+    "excluded_product_types": [
+      "mucous_membrane_products",
+      "oral_products"
     ]
+  },
+  "raw_columns": {
+    "max_concentration": "% 0,3",
+    "other": "Ağız bakım ürünlerinde ve mukoz membrana uygulanan ürünlerde kullanılmamalıdır."
   },
   "limits": [
     {
       "applies_to": "all",
       "max_percent": 0.3,
       "basis": "as_is",
-      "concentration_in": "ready_for_use_preparation"
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "% 0,3"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "% 0,3",
-    "other": "Ağız bakım ürünlerinde ve mukoz membrana uygulanan ürünlerde kullanılmamalıdır."
+  "requirements": [
+    {
+      "type": "excluded_product_types",
+      "product_types": [
+        "mucous_membrane_products",
+        "oral_products"
+      ],
+      "source_text": "Ağız bakım ürünlerinde ve mukoz membrana uygulanan ürünlerde kullanılmamalıdır"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -48,6 +68,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: diger kosul var (h).",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
   "eu_counterpart": "EU-V-49"
 }

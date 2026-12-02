@@ -1,0 +1,119 @@
+{
+  "rule_id": "TR-III-323",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "323",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Metil-N- metillantranilat",
+    "inci": [
+      "Methyl N Methyl anthranilate"
+    ],
+    "cas": [
+      "85-91-6"
+    ],
+    "ec": [
+      "201-642-6"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "leave_on_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Durulanmayan ürünler (b) Durulanan ürünler",
+    "max_concentration": "(a) %0,1 (b) %0,2",
+    "other": "(a) için: Güneşten koruyucu ürünlerde ve doğal veya yapay UV ışığına maruz kalmak üzere pazarlanan ürünlerde kullanılmamalıdır. (a) ve (b) için: - Nitroza edici madde/maddelerle kullanmayınız. -Maksimum nitrözamin içeriği: 50 μg / kg -Nitrit içermeyen kaplarda saklanmalıdır."
+  },
+  "limits": [
+    {
+      "applies_to": "leave_on_products",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Durulanmayan ürünler",
+      "source_text": "%0,1"
+    },
+    {
+      "applies_to": "rinse_off_products",
+      "max_percent": 0.2,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Durulanan ürünler",
+      "source_text": "%0,2"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "excluded_product_types",
+      "product_types": [
+        "sunscreen_products"
+      ],
+      "subparts": [
+        "a"
+      ],
+      "source_text": "Güneşten koruyucu ürünlerde ve doğal veya yapay UV ışığına maruz kalmak üzere pazarlanan ürünlerde kullanılmamalıdır"
+    },
+    {
+      "type": "no_nitrosating_agents",
+      "subparts": [
+        "a",
+        "b"
+      ],
+      "source_text": "Nitroza edici madde/maddelerle kullanmayınız"
+    },
+    {
+      "type": "nitrite_free_container",
+      "subparts": [
+        "a",
+        "b"
+      ],
+      "source_text": "Nitrit içermeyen kaplarda saklanmalıdır"
+    },
+    {
+      "type": "max_nitrosamine_content",
+      "value": 50.0,
+      "unit": "μg/kg",
+      "subparts": [
+        "a",
+        "b"
+      ],
+      "source_text": "Maksimum nitrözamin içeriği: 50 μg / kg"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": "2022-08-21",
+    "availability_prohibited_from": "2022-11-21"
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 323",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "323 | Metil-N- metillantranilat (33) | Methyl N Methyl anthranilate | 85-91-6 | 201-642- 6 | (a) Durulanmayan ürünler (b) Durulanan ürünler | (a) %0,1 (b) %0,2 | (a) için: Güneşten koruyucu ürünlerde ve doğal veya yapay UV ışığına maruz kalmak üzere pazarlanan ürünlerde kullanılmamalıdır. (a) ve (b) için: - Nitroza edici madde/maddelerle kullanmayınız. -Maksimum nitrözamin içeriği: 50 μg / kg -Nitrit içermeyen kaplarda saklanmalıdır. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-323",
+  "footnotes": [
+    {
+      "no": "33",
+      "text": "21 Ağustos 2022 tarihinden itibaren, bu maddeyi içeren ve belirtilen koşullara uygun olmayan ürünler piyasaya arz edilemez. 21 Kasım 2022 tarihinden itibaren bu maddeyi içeren ve belirtilen koşullara uygun olmayan maddeler piyasada bulundurulamaz.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
+}

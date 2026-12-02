@@ -5,7 +5,7 @@
   "entry": "754",
   "rule_type": "prohibition",
   "substance": {
-    "name": "4-[[bis-(4-Fluorofenil) metil-silil]metil]-4H-1,2,4-triazol ve 1-[[bis-(4- florofenil) metilsilil]metil]-1H-1,2,4-triazol karışımı",
+    "name": "4-[[bis-(4-Fluorofenil) metil-silil]metil]-4H-1,2,4-triazol ve 1-[[bis-(4-florofenil) metilsilil]metil]-1H-1,2,4-triazol karışımı",
     "inci": null,
     "cas": [],
     "ec": [
@@ -34,6 +34,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-754"
 }

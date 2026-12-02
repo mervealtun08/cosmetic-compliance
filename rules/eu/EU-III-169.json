@@ -1,0 +1,60 @@
+{
+  "rule_id": "EU-III-169",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "169",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "p-Mentha-1,8-dien-7-al",
+    "inci": [
+      "Perillaldehyde"
+    ],
+    "cas": [
+      "2111-75-3"
+    ],
+    "ec": [
+      "218-302-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Oral products (b) Other products",
+    "max_concentration": "(b) 0,1 %"
+  },
+  "limits": [
+    {
+      "applies_to": "other_products",
+      "max_percent": 0.1,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Other products",
+      "source_text": "0,1 %"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 169",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "169 | p-Mentha-1,8-dien-7-al | Perillaldehyde | 2111-75-3 | 218-302-8 | (a) Oral products (b) Other products | (b) 0,1 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json)."
+}

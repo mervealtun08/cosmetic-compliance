@@ -19,11 +19,52 @@
   "scope": {
     "product_types": [
       "all"
+    ],
+    "excluded_product_types": [
+      "children_under_3_products",
+      "oral_products",
+      "eye_products",
+      "lip_products"
     ]
   },
   "raw_columns": {
     "max_concentration": "% 0,004 ( AgCl olarak)",
     "other": "TiO2 üzerinde % 20 (a/a) AgCl. 3 yaşın altındaki çocuklara yönelik ürünlerde, ağız bakım ürünlerinde, göz ve dudak ürünlerinde kullanılmamalıdır."
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.004,
+      "basis": "as_equivalent",
+      "equivalent_to": "AgCl",
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "% 0,004 ( AgCl olarak)"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "not_for_children_under_age",
+      "value": 3.0,
+      "unit": "years",
+      "source_text": "3 yaşın altındaki çocuklara yönelik ürünlerde, ağız bakım ürünlerinde, göz ve dudak ürünlerinde kullanılmamalıdır"
+    },
+    {
+      "type": "excluded_product_types",
+      "product_types": [
+        "oral_products",
+        "eye_products",
+        "lip_products"
+      ],
+      "source_text": "3 yaşın altındaki çocuklara yönelik ürünlerde, ağız bakım ürünlerinde, göz ve dudak ürünlerinde kullanılmamalıdır"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "partial",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: TiO2 üzerinde % 20 (a/a) AgCl"
+    ]
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -40,6 +81,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); diger kosul var (h).",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
   "eu_counterpart": "EU-V-52"
 }

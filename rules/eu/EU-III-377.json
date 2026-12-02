@@ -1,0 +1,83 @@
+{
+  "rule_id": "EU-III-377",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "377",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "4-Hydroxyphenyl-alpha-D-glucopyranoside",
+    "inci": [
+      "Alpha-Arbutin"
+    ],
+    "cas": [
+      "84380-01-8"
+    ],
+    "ec": [
+      "617-561-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "body_lotion",
+      "face_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Face cream (b) Body lotion",
+    "max_concentration": "(a) 2 % (b) 0,5 %",
+    "other": "Hydroquinone levels shall remain as low as possible in formulations containing alpha-Arbutin and shall not be higher than the unavoidable trace level."
+  },
+  "limits": [
+    {
+      "applies_to": "face_products",
+      "max_percent": 2.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Face cream",
+      "source_text": "2 %"
+    },
+    {
+      "applies_to": "body_lotion",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Body lotion",
+      "source_text": "0,5 %"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "none",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: Hydroquinone levels shall remain as low as possible in formulations containing alpha-Arbutin and shall not be higher than the unavoidable trace level"
+    ]
+  },
+  "dates": {
+    "applies_from": "2024-04-24",
+    "placing_prohibited_from": "2025-02-01",
+    "availability_prohibited_from": "2025-11-01"
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 377",
+    "introduced_by": "Commission Regulation (EU) 2024/996 (M51)",
+    "verbatim": "377 | 4-Hydroxyphenyl-alpha-D-glucopyranoside ( 44 ) | Alpha-Arbutin | 84380-01-8 | 617-561-8 | (a) Face cream (b) Body lotion | (a) 2 % (b) 0,5 % | Hydroquinone levels shall remain as low as possible in formulations containing alpha-Arbutin and shall not be higher than the unavoidable trace level. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M51; dipnot (44) (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul var (h).",
+  "footnotes": [
+    {
+      "no": "44",
+      "text": "From 1 February 2025 cosmetic products containing that substance and not complying with the conditions shall not be placed on the Union market. From 1 November 2025 cosmetic products containing that substance and not complying with the conditions shall not be made available on the Union market.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
+}

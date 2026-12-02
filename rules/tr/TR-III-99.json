@@ -1,0 +1,117 @@
+{
+  "rule_id": "TR-III-99",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "99",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "İnorganik sülfitler ve bisülfitler",
+    "inci": null,
+    "cas": [],
+    "ec": [],
+    "is_group": true,
+    "matching": "manual_review"
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products",
+      "self_tanning_products",
+      "face_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Oksidatif saç boyaları (b) Saç düzleştirici ürünler (c) Otobronzan yüz ürünleri (d) Diğer otobronzan ürünler",
+    "max_concentration": "(a) % 0,67 (serbest SO2 olarak) (b) % 6,7 (serbest SO2 olarak ) (c) % 0,45 (serbest SO2 olarak) (d) % 0,40 (serbest SO2 olarak )",
+    "other": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır."
+  },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 0.67,
+      "basis": "as_equivalent",
+      "equivalent_to": "serbest SO2",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Oksidatif saç boyaları",
+      "source_text": "% 0,67 (serbest SO2 olarak)"
+    },
+    {
+      "applies_to": "hair_products",
+      "max_percent": 6.7,
+      "basis": "as_equivalent",
+      "equivalent_to": "serbest SO2",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Saç düzleştirici ürünler",
+      "source_text": "% 6,7 (serbest SO2 olarak )"
+    },
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 0.45,
+      "basis": "as_equivalent",
+      "equivalent_to": "serbest SO2",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "Otobronzan yüz ürünleri",
+      "source_text": "% 0,45 (serbest SO2 olarak)"
+    },
+    {
+      "applies_to": "self_tanning_products",
+      "max_percent": 0.4,
+      "basis": "as_equivalent",
+      "equivalent_to": "serbest SO2",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "d",
+      "product_text": "Diğer otobronzan ürünler",
+      "source_text": "% 0,40 (serbest SO2 olarak )"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "purpose_not_preservative",
+      "source_text": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır"
+    },
+    {
+      "type": "purpose_apparent_from_presentation",
+      "source_text": "Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır"
+    }
+  ],
+  "structuring": {
+    "limits": "partial",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
+    ]
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 99",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "99 | İnorganik sülfitler ve bisülfitler (11) |  |  |  | (a) Oksidatif saç boyaları (b) Saç düzleştirici ürünler (c) Otobronzan yüz ürünleri (d) Diğer otobronzan ürünler | (a) % 0,67 (serbest SO2 olarak) (b) % 6,7 (serbest SO2 olarak ) (c) % 0,45 (serbest SO2 olarak) (d) % 0,40 (serbest SO2 olarak ) | Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f).",
+  "eu_counterpart": "EU-III-99",
+  "footnotes": [
+    {
+      "no": "11",
+      "text": "Koruyucu olarak kullanımı için Ek V, 9 uncu satıra bakınız.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "V-9"
+      ],
+      "effect": "informative"
+    }
+  ]
+}

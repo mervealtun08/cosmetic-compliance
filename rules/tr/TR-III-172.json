@@ -1,0 +1,57 @@
+{
+  "rule_id": "TR-III-172",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "172",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "3-Metilnon-2-enenitril",
+    "inci": [
+      "3-Methylnon-2-enenitrile"
+    ],
+    "cas": [
+      "53153-66-5"
+    ],
+    "ec": [
+      "258-398-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "max_concentration": "% 0,2"
+  },
+  "limits": [
+    {
+      "applies_to": "all",
+      "max_percent": 0.2,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 172",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "172 | 3-Metilnon-2- enenitril | 3-Methylnon--2- enenitrile | 53153- 66-5 | 258-398- 9 |  | % 0,2 |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-172"
+}

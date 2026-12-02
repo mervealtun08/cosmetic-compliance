@@ -1,0 +1,126 @@
+{
+  "rule_id": "EU-III-225",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "225",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "1-(beta-Hydroxyethyl)amino-2-nitro-4-N-ethyl-N-(.beta.-hydroxyethyl)aminobenzene and its hydrochloride",
+    "inci": [
+      "HC Blue No 12"
+    ],
+    "cas": [
+      "104516-93-0",
+      "132885-85-9"
+    ],
+    "ec": [
+      "407-020-2"
+    ],
+    "components": [
+      {
+        "cas": [
+          "104516-93-0"
+        ],
+        "ec": []
+      },
+      {
+        "cas": [
+          "132885-85-9"
+        ],
+        "ec": [
+          "407-020-2"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Hair dye substance in oxidative hair dye products (b) Hair dye substance in non-oxidative hair dye products",
+    "max_concentration": "(b) 1,5 % (as hydrochloride)",
+    "other": "(a) After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 0,75 % (as hydrochloride) For (a) and (b): — Do not use with nitrosating agents — Maximum nitrosamine content: 50 μg /kg — Keep in nitrite-free containers",
+    "label_warnings": "(a) To be printed on the label: The mixing ratio. ‘ Hair colourants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’"
+  },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 1.5,
+      "basis": "as_equivalent",
+      "equivalent_to": "hydrochloride",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Hair dye substance in non-oxidative hair dye products",
+      "source_text": "1,5 % (as hydrochloride)"
+    },
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 0.75,
+      "basis": "as_equivalent",
+      "equivalent_to": "hydrochloride",
+      "concentration_in": "after_mixing_oxidative",
+      "subpart": "a",
+      "product_text": "Hair dye substance in oxidative hair dye products",
+      "source_text": "After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 0,75 % (as hydrochloride)"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "no_nitrosating_agents",
+      "subparts": [
+        "a",
+        "b"
+      ],
+      "source_text": "Do not use with nitrosating agents"
+    },
+    {
+      "type": "nitrite_free_container",
+      "subparts": [
+        "a",
+        "b"
+      ],
+      "source_text": "Keep in nitrite-free containers"
+    },
+    {
+      "type": "max_nitrosamine_content",
+      "value": 50.0,
+      "unit": "μg/kg",
+      "subparts": [
+        "a",
+        "b"
+      ],
+      "source_text": "Maximum nitrosamine content: 50 μg /kg"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a"
+      ],
+      "text": "To be printed on the label: The mixing ratio. ‘ Hair colourants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’",
+      "source_text": "To be printed on the label: The mixing ratio. ‘ Hair colourants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 225",
+    "introduced_by": "Commission Regulation (EU) No 344/2013 (M1)",
+    "verbatim": "225 | 1-(beta-Hydroxyethyl)amino-2-nitro-4-N-ethyl-N-(.beta.-hydroxyethyl)aminobenzene and its hydrochloride | HC Blue No 12 | 104516-93-0/ 132885-85-9 (HCl) | — / 407-020-2 | (a) Hair dye substance in oxidative hair dye products (b) Hair dye substance in non-oxidative hair dye products | (b) 1,5 % (as hydrochloride) | (a) After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 0,75 % (as hydrochloride) For (a) and (b): — Do not use with nitrosating agents — Maximum nitrosamine content: 50 μg /kg — Keep in nitrite-free containers | (a) To be printed on the label: The mixing ratio. ‘ Hair colourants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M1 (sources/eu_amendment_dates.json)."
+}

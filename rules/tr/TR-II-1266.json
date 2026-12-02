@@ -5,7 +5,7 @@
   "entry": "1266",
   "rule_type": "prohibition",
   "substance": {
-    "name": "3(veya5)-[[4-[(7-amino-1-hidroksi-3-sülfonato-2-naftil)azo]-1- naftil]azo]salisilik asit ve tuzları, saç boyalarında kullanıldığında",
+    "name": "3(veya5)-[[4-[(7-amino-1-hidroksi-3-sülfonato-2-naftil)azo]-1-naftil]azo]salisilik asit ve tuzları, saç boyalarında kullanıldığında",
     "inci": null,
     "cas": [
       "3442-21-5",
@@ -16,7 +16,25 @@
       "252-305-5"
     ],
     "is_group": true,
-    "matching": "manual_review"
+    "matching": "manual_review",
+    "components": [
+      {
+        "cas": [
+          "3442-21-5"
+        ],
+        "ec": [
+          "222-351-0"
+        ]
+      },
+      {
+        "cas": [
+          "34977-63-4"
+        ],
+        "ec": [
+          "252-305-5"
+        ]
+      }
+    ]
   },
   "scope": {
     "product_types": [
@@ -38,6 +56,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1266"
 }

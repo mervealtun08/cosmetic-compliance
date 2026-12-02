@@ -5,7 +5,7 @@
   "entry": "34",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Imperatorin (9-(3-methylbut-2-enyloxy)furo[3,2- g]chromen-7-one)",
+    "name": "Imperatorin (9-(3-methylbut-2-enyloxy)furo[3,2-g]chromen-7-one)",
     "inci": null,
     "cas": [
       "482-44-0"
@@ -29,10 +29,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 34 (PDF s. 36)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "34 | Imperatorin (9-(3-methylbut-2-enyloxy)furo[3,2- g]chromen-7-one) | 482-44-0 | 207-581-1"
+    "verbatim": "34 | Imperatorin (9-(3-methylbut-2-enyloxy)furo[3,2-g]chromen-7-one) | 482-44-0 | 207-581-1"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

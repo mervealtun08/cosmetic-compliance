@@ -1,0 +1,175 @@
+{
+  "rule_id": "TR-III-306",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "306",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Yer fıstığı yağı, ekstresi ve türevleri",
+    "inci": [
+      "Arachis Hypogaea Oil Arachis Hypogaea Seedcoat Extract Arachis Hypogaea Flour Arachis Hypogaea Fruit Extract Arachis Hypogaea Sprout Extract Hydrogenated Peanut Oil Peanut Acid Peanut Glycerides Peanut Oil PEG-6 Esters Peanutamid MEA Peanutamide MIPA Potassium Peanutate Sodium Peanutamphoacet ate Sodium Peanutate Sulfated Peanut Oil"
+    ],
+    "cas": [
+      "8002-03-7",
+      "68425-36-5",
+      "91051-35-3",
+      "91744-77-3",
+      "68440-49-3",
+      "93572-05-5",
+      "61789-56-8",
+      "61789-57-9",
+      "73138-79-1"
+    ],
+    "ec": [
+      "232-296-4",
+      "270-350-9",
+      "293-087-1",
+      "294-643-6",
+      "297-433-2",
+      "263-069-8",
+      "263-070-3",
+      "277-298-6"
+    ],
+    "components": [
+      {
+        "cas": [
+          "8002-03-7"
+        ],
+        "ec": [
+          "232-296-4"
+        ]
+      },
+      {
+        "cas": [
+          "8002-03-7"
+        ],
+        "ec": [
+          "232-296-4"
+        ]
+      },
+      {
+        "cas": [
+          "8002-03-7"
+        ],
+        "ec": [
+          "232-296-4"
+        ]
+      },
+      {
+        "cas": [
+          "8002-03-7"
+        ],
+        "ec": [
+          "232-296-4"
+        ]
+      },
+      {
+        "inci": "Hydrogenated Peanut Oil",
+        "cas": [
+          "68425-36-5"
+        ],
+        "ec": [
+          "270-350-9"
+        ]
+      },
+      {
+        "inci": "Peanut Acid",
+        "cas": [
+          "91051-35-3"
+        ],
+        "ec": [
+          "293-087-1"
+        ]
+      },
+      {
+        "inci": "Peanut Glycerides",
+        "cas": [
+          "91744-77-3"
+        ],
+        "ec": [
+          "294-643-6"
+        ]
+      },
+      {
+        "inci": "Peanut Oil PEG-6 Esters",
+        "cas": [
+          "68440-49-3"
+        ],
+        "ec": []
+      },
+      {
+        "cas": [
+          "93572-05-5"
+        ],
+        "ec": [
+          "297-433-2"
+        ]
+      },
+      {
+        "cas": [
+          "61789-56-8"
+        ],
+        "ec": [
+          "263-069-8"
+        ]
+      },
+      {
+        "inci": "Sodium Peanutate",
+        "cas": [
+          "61789-57-9"
+        ],
+        "ec": [
+          "263-070-3"
+        ]
+      },
+      {
+        "inci": "Sulfated Peanut Oil",
+        "cas": [
+          "73138-79-1"
+        ],
+        "ec": [
+          "277-298-6"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Yer fıstığı proteini konsantrasyonu maksimum 0,5 ppm"
+  },
+  "requirements": [
+    {
+      "type": "max_impurity_content",
+      "text": "Yer fıstığı proteini",
+      "value": 0.5,
+      "unit": "ppm",
+      "source_text": "Yer fıstığı proteini konsantrasyonu maksimum 0,5 ppm"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 306",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "306 | Yer fıstığı yağı, ekstresi ve türevleri | Arachis Hypogaea Oil Arachis Hypogaea Seedcoat Extract Arachis Hypogaea Flour Arachis Hypogaea Fruit Extract Arachis Hypogaea Sprout Extract Hydrogenated Peanut Oil Peanut Acid Peanut Glycerides Peanut Oil PEG-6 Esters Peanutamid MEA Peanutamide MIPA Potassium Peanutate Sodium Peanutamphoacet ate Sodium Peanutate Sulfated Peanut Oil | 8002-03- 7 8002-03- 7 8002-03- 7 8002-03- 7 68425- 36-5 91051- 35-3 91744- 77-3 68440- 49-3 93572- 05-5 61789- 56-8 61789- 57-9 73138- 79-1 | 232-296- 4 232-296- 4 232-296- 4 232-296- 4 270-350- 9 293-087- 1 294-643- 6 297-433- 2 263-069- 8 263-070- 3 277-298- 6 |  |  | Yer fıstığı proteini konsantrasyonu maksimum 0,5 ppm | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-306"
+}

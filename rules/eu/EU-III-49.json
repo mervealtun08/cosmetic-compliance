@@ -1,0 +1,65 @@
+{
+  "rule_id": "EU-III-49",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "49",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Selenium sulfide",
+    "inci": [
+      "Selenium disulphide"
+    ],
+    "cas": [
+      "7488-56-4"
+    ],
+    "ec": [
+      "231-303-8"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "antidandruff_shampoo"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "Antidandruff shampoos",
+    "max_concentration": "1 %",
+    "label_warnings": "Contains selenium disulphide Avoid contact with eyes or damaged skin"
+  },
+  "limits": [
+    {
+      "applies_to": "antidandruff_shampoo",
+      "max_percent": 1.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "label_warning",
+      "text": "Contains selenium disulphide Avoid contact with eyes or damaged skin",
+      "source_text": "Contains selenium disulphide Avoid contact with eyes or damaged skin"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "complete"
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 49",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "49 | Selenium sulfide | Selenium disulphide | 7488-56-4 | 231-303-8 | Antidandruff shampoos | 1 % |  | Contains selenium disulphide Avoid contact with eyes or damaged skin"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta."
+}

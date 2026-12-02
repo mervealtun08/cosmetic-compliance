@@ -1,0 +1,83 @@
+{
+  "rule_id": "TR-III-319",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "319",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Fenol, 4,4'-(4,5,6,7-tetrabromo-1,1-dioksido-3H-2,1-benzoksatiyol-3-iliden)bis[2,6-dibromo-",
+    "inci": [
+      "Tetrabromophenol Blue"
+    ],
+    "cas": [
+      "4430-25-5"
+    ],
+    "ec": [
+      "224-622-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "hair_dye_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Okside edici saç boyalarında kullanılan saç boya maddeleri (b) Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri",
+    "max_concentration": "b) %0,2",
+    "other": "a) Oksidatif koşullar altında karıştırıldığında saça uygulanan maksimum konsantrasyon %0,2’yi aşmamalıdır (serbest baz olarak hesaplandığında",
+    "label_warnings": "(a) Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”"
+  },
+  "limits": [
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 0.2,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri",
+      "source_text": "%0,2"
+    },
+    {
+      "applies_to": "hair_dye_products",
+      "max_percent": 0.2,
+      "basis": "as_equivalent",
+      "equivalent_to": "serbest baz",
+      "concentration_in": "after_mixing_oxidative",
+      "subpart": "a",
+      "product_text": "Okside edici saç boyalarında kullanılan saç boya maddeleri",
+      "source_text": "Oksidatif koşullar altında karıştırıldığında saça uygulanan maksimum konsantrasyon %0,2’yi aşmamalıdır (serbest baz olarak hesaplandığında"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a"
+      ],
+      "text": "Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”",
+      "source_text": "Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
+  },
+  "dates": {
+    "applies_from": "2023-11-08",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 319",
+    "introduced_by": "RG 08.05.2023/32184 mük. (asıl metin)",
+    "verbatim": "319 | Fenol, 4,4'- (4,5,6,7- tetrabromo-1,1- dioksido-3H-2,1- benzoksatiyol-3- iliden)bis[2,6- dibromo- | Tetrabromophenol Blue | 4430-25- 5 | 224-622- 9 | (a) Okside edici saç boyalarında kullanılan saç boya maddeleri (b) Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri | b) %0,2 | a) Oksidatif koşullar altında karıştırıldığında saça uygulanan maksimum konsantrasyon %0,2’yi aşmamalıdır (serbest baz olarak hesaplandığında | (a) Aşağıdakiler etikette belirtilmelidir: Karışım oranı. “Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki hususlara dikkat ediniz. Bu ürün 16 yaşın altındaki kişilerin kullanımına uygun değildir. Geçici “kara kına” dövmesi alerji riskini arttırabilir. Şu durumlarda saçınızı boyamayınız. — Yüzünüzde bir kızarıklık varsa veya saç deriniz hassas, tahriş olmuş ve hasarlı ise, — Saç boyaları nedeniyle daha önce bir reaksiyon yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-319"
+}

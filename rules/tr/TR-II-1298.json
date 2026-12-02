@@ -5,7 +5,7 @@
   "entry": "1298",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Benzenaminyum, 3-[[4-[[diamino(fenilazo)fenil]azo]-1-naftalenil]azo]- N,N,N-trimetil-, ve tuzları, saç boyalarında kullanıldığında",
+    "name": "Benzenaminyum, 3-[[4-[[diamino(fenilazo)fenil]azo]-1-naftalenil]azo]-N,N,N-trimetil-, ve tuzları, saç boyalarında kullanıldığında",
     "inci": null,
     "cas": [
       "83803-98-9"
@@ -36,6 +36,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1298"
 }

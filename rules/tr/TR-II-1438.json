@@ -24,6 +24,76 @@
       "238-426-6",
       "238-511-8",
       "252-840-4"
+    ],
+    "components": [
+      {
+        "name": "Nikel hidrojen fosfat",
+        "cas": [
+          "14332-34-4"
+        ],
+        "ec": [
+          "238-278-2"
+        ]
+      },
+      {
+        "name": "Nikel bis(dihidrojen fosfat)",
+        "cas": [
+          "18718-11-1"
+        ],
+        "ec": [
+          "242-522-3"
+        ]
+      },
+      {
+        "name": "Trinikel bis(ortofosfat)",
+        "cas": [
+          "10381-36-9"
+        ],
+        "ec": [
+          "233-844-5"
+        ]
+      },
+      {
+        "name": "Dinikel difosfat",
+        "cas": [
+          "14448-18-1"
+        ],
+        "ec": [
+          "238-426-6"
+        ]
+      },
+      {
+        "name": "Nikel bis(fosfinat)",
+        "cas": [
+          "14507-36-9"
+        ],
+        "ec": [
+          "238-511-8"
+        ]
+      },
+      {
+        "name": "Nikel fosfinat",
+        "cas": [
+          "36026-88-7"
+        ],
+        "ec": [
+          "252-840-4"
+        ]
+      },
+      {
+        "name": "Fosforik asit, kalsiyum nikel tuzu",
+        "cas": [
+          "17169-61-8"
+        ],
+        "ec": []
+      },
+      {
+        "name": "Difosforik asit, nikel (II)tuzu",
+        "cas": [
+          "19372-20-4"
+        ],
+        "ec": []
+      }
     ]
   },
   "scope": {
@@ -46,6 +116,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-1438"
 }

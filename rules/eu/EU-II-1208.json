@@ -5,7 +5,7 @@
   "entry": "1208",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Creosote, if it contains > 0,005 % w/w benzo[a] pyrene",
+    "name": "Creosote, if it contains > 0,005 % w/w benzo[a]pyrene",
     "inci": null,
     "cas": [
       "8001-58-9"
@@ -19,6 +19,21 @@
       "all"
     ]
   },
+  "requirements": [
+    {
+      "type": "prohibited_if_content_above",
+      "text": "benzo[a]pyrene",
+      "value": 0.005,
+      "unit": "%",
+      "inclusive": false,
+      "source_text": "if it contains > 0,005 % w/w benzo[a]pyrene"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "label_warnings": "not_applicable",
+    "other_conditions": "complete"
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,
@@ -29,10 +44,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1208 (PDF s. 96)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "1208 | Creosote, if it contains > 0,005 % w/w benzo[a] pyrene | 8001-58-9 | 232-287-5"
+    "verbatim": "1208 | Creosote, if it contains > 0,005 % w/w benzo[a]pyrene | 8001-58-9 | 232-287-5"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). ELLE KONTROL: sinir degeri."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). ELLE KONTROL: sinir degeri."
 }

@@ -5,7 +5,7 @@
   "entry": "1286",
   "rule_type": "prohibition",
   "substance": {
-    "name": "N1-(Tris(hydroxymethyl))methyl-4-nitro-1,2- phenylenediamine (HC Yellow No. 3) and its salts, when used as a substance in hair dye products",
+    "name": "N1-(Tris(hydroxymethyl))methyl-4-nitro-1,2-phenylenediamine (HC Yellow No. 3) and its salts, when used as a substance in hair dye products",
     "inci": null,
     "cas": [
       "56932-45-7"
@@ -31,10 +31,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1286 (PDF s. 101)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "1286 | N1-(Tris(hydroxymethyl))methyl-4-nitro-1,2- phenylenediamine (HC Yellow No. 3) and its salts, when used as a substance in hair dye products | 56932-45-7 | 260-451-6"
+    "verbatim": "1286 | N1-(Tris(hydroxymethyl))methyl-4-nitro-1,2-phenylenediamine (HC Yellow No. 3) and its salts, when used as a substance in hair dye products | 56932-45-7 | 260-451-6"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

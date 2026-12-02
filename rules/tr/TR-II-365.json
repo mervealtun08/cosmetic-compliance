@@ -17,7 +17,31 @@
       "206-238-3"
     ],
     "is_group": true,
-    "matching": "manual_review"
+    "matching": "manual_review",
+    "components": [
+      {
+        "cas": [
+          "475-80-9"
+        ],
+        "ec": [
+          "202-499-6"
+        ]
+      },
+      {
+        "cas": [
+          "313-67-7"
+        ],
+        "ec": [
+          "206-238-3"
+        ]
+      },
+      {
+        "cas": [
+          "15918-62-4"
+        ],
+        "ec": []
+      }
+    ]
   },
   "scope": {
     "product_types": [
@@ -39,6 +63,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.1).",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
   "eu_counterpart": "EU-II-365"
 }

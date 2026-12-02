@@ -1,0 +1,70 @@
+{
+  "rule_id": "EU-III-379",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "379",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Silver (powder) [100 nm < particle diameter < 1 mm]",
+    "inci": [
+      "Silver"
+    ],
+    "cas": [
+      "7440-22-4"
+    ],
+    "ec": [
+      "231-131-3"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "mouthwash",
+      "oral_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Toothpaste (b) Mouthwash",
+    "max_concentration": "For (a) and (b): 0,05 %"
+  },
+  "limits": [
+    {
+      "applies_to": "oral_products",
+      "max_percent": 0.05,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Toothpaste",
+      "source_text": "0,05 %"
+    },
+    {
+      "applies_to": "mouthwash",
+      "max_percent": 0.05,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Mouthwash",
+      "source_text": "0,05 %"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2026-05-01",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 379",
+    "introduced_by": "Commission Regulation (EU) 2026/78 (M53)",
+    "verbatim": "379 | Silver (powder) [100 nm < particle diameter < 1 mm] | Silver | 7440-22-4 | 231-131-3 | (a) Toothpaste (b) Mouthwash | For (a) and (b): 0,05 % |  | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M53 (sources/eu_amendment_dates.json)."
+}

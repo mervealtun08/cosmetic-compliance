@@ -1,0 +1,218 @@
+{
+  "rule_id": "EU-III-306",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "306",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Peanut oil, extracts and derivatives",
+    "inci": [
+      "Arachis Hypogaea Oil",
+      "Arachis Hypogaea Seedcoat Extract",
+      "Arachis Hypogaea Flour",
+      "Arachis Hypogaea Fruit Extract",
+      "Arachis Hypogaea Sprout Extract",
+      "Hydrogenated Peanut Oil",
+      "Peanut Acid",
+      "Peanut Glycerides",
+      "Peanut Oil PEG-6 Esters",
+      "Peanutamide MEA",
+      "Peanutamide MIPA",
+      "Potassium Peanutate",
+      "Sodium Peanutamphoacetate",
+      "Sodium Peanutate",
+      "Sulfated Peanut Oil"
+    ],
+    "cas": [
+      "8002-03-7",
+      "68425-36-5",
+      "91051-35-3",
+      "91744-77-3",
+      "68440-49-3",
+      "93572-05-5",
+      "61789-56-8",
+      "61789-57-9",
+      "73138-79-1"
+    ],
+    "ec": [
+      "232-296-4",
+      "270-350-9",
+      "293-087-1",
+      "294-643-6",
+      "297-433-2",
+      "263-069-8",
+      "263-070-3",
+      "277-298-6"
+    ],
+    "components": [
+      {
+        "inci": "Arachis Hypogaea Oil",
+        "cas": [
+          "8002-03-7"
+        ],
+        "ec": [
+          "232-296-4"
+        ]
+      },
+      {
+        "inci": "Arachis Hypogaea Seedcoat Extract",
+        "cas": [
+          "8002-03-7"
+        ],
+        "ec": [
+          "232-296-4"
+        ]
+      },
+      {
+        "inci": "Arachis Hypogaea Flour",
+        "cas": [
+          "8002-03-7"
+        ],
+        "ec": [
+          "232-296-4"
+        ]
+      },
+      {
+        "inci": "Arachis Hypogaea Fruit Extract",
+        "cas": [
+          "8002-03-7"
+        ],
+        "ec": [
+          "232-296-4"
+        ]
+      },
+      {
+        "inci": "Arachis Hypogaea Sprout Extract",
+        "cas": [],
+        "ec": []
+      },
+      {
+        "inci": "Hydrogenated Peanut Oil",
+        "cas": [
+          "68425-36-5"
+        ],
+        "ec": [
+          "270-350-9"
+        ]
+      },
+      {
+        "inci": "Peanut Acid",
+        "cas": [
+          "91051-35-3"
+        ],
+        "ec": [
+          "293-087-1"
+        ]
+      },
+      {
+        "inci": "Peanut Glycerides",
+        "cas": [
+          "91744-77-3"
+        ],
+        "ec": [
+          "294-643-6"
+        ]
+      },
+      {
+        "inci": "Peanut Oil PEG-6 Esters",
+        "cas": [
+          "68440-49-3"
+        ],
+        "ec": []
+      },
+      {
+        "inci": "Peanutamide MEA",
+        "cas": [
+          "93572-05-5"
+        ],
+        "ec": [
+          "297-433-2"
+        ]
+      },
+      {
+        "inci": "Peanutamide MIPA",
+        "cas": [],
+        "ec": []
+      },
+      {
+        "inci": "Potassium Peanutate",
+        "cas": [
+          "61789-56-8"
+        ],
+        "ec": [
+          "263-069-8"
+        ]
+      },
+      {
+        "inci": "Sodium Peanutamphoacetate",
+        "cas": [],
+        "ec": []
+      },
+      {
+        "inci": "Sodium Peanutate",
+        "cas": [
+          "61789-57-9"
+        ],
+        "ec": [
+          "263-070-3"
+        ]
+      },
+      {
+        "inci": "Sulfated Peanut Oil",
+        "cas": [
+          "73138-79-1"
+        ],
+        "ec": [
+          "277-298-6"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Maximum concentration of peanut proteins: 0,5 ppm ( 22 )"
+  },
+  "requirements": [
+    {
+      "type": "max_impurity_content",
+      "text": "peanut proteins",
+      "value": 0.5,
+      "unit": "ppm",
+      "source_text": "Maximum concentration of peanut proteins: 0,5 ppm"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2017-12-25",
+    "placing_prohibited_from": "2018-09-25",
+    "availability_prohibited_from": "2018-12-25"
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 306",
+    "introduced_by": "Commission Regulation (EU) 2017/2228 (M25)",
+    "verbatim": "306 | Peanut oil, extracts and derivatives | Arachis Hypogaea Oil Arachis Hypogaea Seedcoat Extract Arachis Hypogaea Flour Arachis Hypogaea Fruit Extract Arachis Hypogaea Sprout Extract Hydrogenated Peanut Oil Peanut Acid Peanut Glycerides Peanut Oil PEG-6 Esters Peanutamide MEA Peanutamide MIPA Potassium Peanutate Sodium Peanutamphoacetate Sodium Peanutate Sulfated Peanut Oil | 8002-03-7 68425-36-5 91051-35-3 91744-77-3 68440-49-3 93572-05-5 61789-56-8 61789-57-9 73138-79-1 | 232-296-4 270-350-9 293-087-1 294-643-6 297-433-2 263-069-8 263-070-3 277-298-6 |  |  | Maximum concentration of peanut proteins: 0,5 ppm ( 22 ) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M25; dipnot (22) (sources/eu_amendment_dates.json).",
+  "footnotes": [
+    {
+      "no": "22",
+      "text": "From 25 September 2018 cosmetic products containing peanut oil, extracts and derivatives and not complying with that restriction shall not be placed on the Union market. From 25 December 2018 cosmetic products containing peanut oil, extracts and derivatives and not complying with that restriction shall not be made available on the Union market.",
+      "column": "other",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
+}

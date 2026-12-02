@@ -1,0 +1,137 @@
+{
+  "rule_id": "TR-III-371",
+  "jurisdiction": "TR",
+  "annex": "III",
+  "entry": "371",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2,6,6-Trimetilbi-siklo[3.1.1]hept-2-en (alpha-Pinene); 6,6-Dimetil-2-metilenbisiklo[3.1.1]heptan (beta-Pinene)",
+    "inci": [
+      "Pinene"
+    ],
+    "cas": [
+      "80-56-8",
+      "7785-70-8",
+      "127-91-3",
+      "18172-67-3"
+    ],
+    "ec": [
+      "201-291-9",
+      "232-087-8",
+      "204-872-5",
+      "242-060-2"
+    ],
+    "components": [
+      {
+        "cas": [
+          "80-56-8"
+        ],
+        "ec": [
+          "201-291-9"
+        ]
+      },
+      {
+        "cas": [
+          "7785-70-8"
+        ],
+        "ec": [
+          "232-087-8"
+        ]
+      },
+      {
+        "cas": [
+          "127-91-3"
+        ],
+        "ec": [
+          "204-872-5"
+        ]
+      },
+      {
+        "cas": [
+          "18172-67-3"
+        ],
+        "ec": [
+          "242-060-2"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "all"
+    ]
+  },
+  "raw_columns": {
+    "other": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır. Peroksit değeri 10 mmol/L’den az (15)"
+  },
+  "requirements": [
+    {
+      "type": "ingredient_list_declaration",
+      "leave_on_above_percent": 0.001,
+      "rinse_off_above_percent": 0.01,
+      "source_text": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır."
+    },
+    {
+      "type": "max_peroxide_value",
+      "value": 10.0,
+      "unit": "mmol/L",
+      "source_text": "Peroksit değeri 10 mmol/L’den az",
+      "applies_to_raw_materials": true
+    },
+    {
+      "type": "subject_to_entry",
+      "related_entries": [
+        "III-130"
+      ],
+      "source_text": "Bu madde bir monoterpen olduğundan, satır 130'da belirtilen peroksit değeri kısıtlamasına tabidir."
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable"
+  },
+  "dates": {
+    "applies_from": "2024-03-05",
+    "placing_prohibited_from": "2026-07-31",
+    "availability_prohibited_from": "2028-07-31"
+  },
+  "source": {
+    "file": "tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx",
+    "identifier": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "location": "Ek III, referans numarası 371",
+    "introduced_by": "RG 05.03.2024/32480 (Ek satır)",
+    "verbatim": "371 (Ek satır:RG-5/3/2024-32480) | 2,6,6-Trimetilbi-siklo[3.1.1]hept-2-en (alpha-Pinene); 6,6-Dimetil- 2-metilenbisiklo[3.1.1]heptan (beta-Pinene) (40) (41) | Pinene | 80-56-8/ 7785-70-8/ 127-91-3/ 18172-67-3 | 201-291-9/ 232-087-8/ 204-872-5/ 242-060-2 |  |  | Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır. Peroksit değeri 10 mmol/L’den az (15) | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "eu_counterpart": "EU-III-371",
+  "footnotes": [
+    {
+      "no": "15",
+      "text": "Bu limit maddeye uygulanır, bitmiş kozmetik ürüne uygulanmaz.",
+      "column": "other",
+      "kind": "substance_not_product",
+      "effect": "applied"
+    },
+    {
+      "no": "40",
+      "text": "31 Temmuz 2026 tarihinden itibaren, bu maddeyi içeren ve belirtilen koşullara uygun olmayan ürünler piyasaya arz edilemez. 31 Temmuz 2028 tarihinden itibaren bu maddeyi içeren ve belirtilen koşullara uygun olmayan maddeler piyasada bulundurulamaz.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    },
+    {
+      "no": "41",
+      "text": "Bu madde bir monoterpen olduğundan, satır 130'da belirtilen peroksit değeri kısıtlamasına tabidir.",
+      "column": "row",
+      "kind": "subject_to_entry",
+      "related_entries": [
+        "III-130"
+      ],
+      "effect": "applied"
+    }
+  ]
+}

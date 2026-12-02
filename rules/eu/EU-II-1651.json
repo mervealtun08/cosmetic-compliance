@@ -5,7 +5,7 @@
   "entry": "1651",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Cyflumetofen (ISO); 2-methoxyethyl (RS)-2- (4- tert-butylphenyl)-2-cyano-3-oxo-3-( α,α,α- trifluoro-o-tolyl)propionate",
+    "name": "Cyflumetofen (ISO); 2-methoxyethyl (RS)-2-(4-tert-butylphenyl)-2-cyano-3-oxo-3-(α,α,α-trifluoro-o-tolyl)propionate",
     "inci": null,
     "cas": [
       "400882-07-7"
@@ -18,7 +18,7 @@
     ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2021-10-01",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -26,11 +26,11 @@
     "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf",
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1651 (PDF s. 132)",
-    "introduced_by": "Commission Regulation (EU) 2021/850 (M40)",
-    "verbatim": "1651 | Cyflumetofen (ISO); 2-methoxyethyl (RS)-2- (4- tert-butylphenyl)-2-cyano-3-oxo-3-( α,α,α- trifluoro-o-tolyl)propionate | 400882-07-7 | -"
+    "introduced_by": "Commission Regulation (EU) 2021/850 (M40), düzeltme C9 (OJ L 214, 17.6.2021, p. 68)",
+    "verbatim": "1651 | Cyflumetofen (ISO); 2-methoxyethyl (RS)-2- (4-tert-butylphenyl)-2-cyano-3-oxo-3-(α,α,α-trifluoro-o-tolyl)propionate | 400882-07-7 | -"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1). applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M40 (sources/eu_amendment_dates.json)."
 }

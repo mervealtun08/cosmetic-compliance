@@ -5,7 +5,7 @@
   "entry": "143",
   "rule_type": "permitted_with_conditions",
   "substance": {
-    "name": "Titanyum dioksit (1)",
+    "name": "Titanyum dioksit",
     "inci": null,
     "cas": [],
     "ec": [
@@ -22,6 +22,20 @@
   "raw_columns": {
     "other": "E 171(*) -Ek III, No 321'e uygun olarak kullanılacak, aerodinamik çapı ≤ 10 µm olan partiküllerin %1 veya daha fazlasını içeren toz halinde titanyum dioksit"
   },
+  "requirements": [
+    {
+      "type": "purity_criteria_reference",
+      "source_text": "E 171(*)"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "partial",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: -Ek III, No 321'e uygun olarak kullanılacak, aerodinamik çapı ≤ 10 µm olan partiküllerin %1 veya daha fazlasını içeren toz halinde titanyum dioksit"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,
@@ -37,6 +51,18 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.1). ELLE KONTROL: diger kosul var (i).",
-  "eu_counterpart": "EU-IV-143"
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "eu_counterpart": "EU-IV-143",
+  "footnotes": [
+    {
+      "no": "1",
+      "text": "UV-filtre olarak kullanımı için Ek VI, 27 numaralı satıra bakınız.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "VI-27"
+      ],
+      "effect": "informative"
+    }
+  ]
 }

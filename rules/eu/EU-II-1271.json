@@ -5,7 +5,7 @@
   "entry": "1271",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Ethanaminium, N-(4-[bis[4-(diethylamino) phenyl]methylene]-2,5-cyclohexadien-1-ylidene)- N-ethyl-, and its salts, when used as a substance in hair dye products",
+    "name": "Ethanaminium, N-(4-[bis[4-(diethylamino)phenyl]methylene]-2,5-cyclohexadien-1-ylidene)-N-ethyl-, and its salts, when used as a substance in hair dye products",
     "inci": null,
     "cas": [
       "2390-59-2"
@@ -31,10 +31,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1271 (PDF s. 100)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "1271 | Ethanaminium, N-(4-[bis[4-(diethylamino) phenyl]methylene]-2,5-cyclohexadien-1-ylidene)- N-ethyl-, and its salts, when used as a substance in hair dye products | 2390-59-2 | 219-231-5"
+    "verbatim": "1271 | Ethanaminium, N-(4-[bis[4-(diethylamino)phenyl]methylene]-2,5-cyclohexadien-1-ylidene)-N-ethyl-, and its salts, when used as a substance in hair dye products | 2390-59-2 | 219-231-5"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

@@ -7,7 +7,8 @@
   "substance": {
     "name": "Benzoic acid and its sodium salt",
     "inci": [
-      "Benzoic acid Sodium Benzoate"
+      "Benzoic acid",
+      "Sodium Benzoate"
     ],
     "cas": [
       "65-85-0",
@@ -16,16 +17,72 @@
     "ec": [
       "200-618-2",
       "208-534-8"
+    ],
+    "components": [
+      {
+        "inci": "Benzoic acid",
+        "cas": [
+          "65-85-0"
+        ],
+        "ec": [
+          "200-618-2"
+        ]
+      },
+      {
+        "inci": "Sodium Benzoate",
+        "cas": [
+          "532-32-1"
+        ],
+        "ec": [
+          "208-534-8"
+        ]
+      }
     ]
   },
   "scope": {
     "product_types": [
-      "all"
+      "oral_products",
+      "rinse_off_products",
+      "leave_on_products"
     ]
   },
   "raw_columns": {
     "product_type_body_parts": "Rinse-off products, except oral products: 2,5 % (acid) | Oral products: 1,7 % (acid) | Leave-on products: 0,5 % (acid)",
     "max_concentration": "2,5 % (acid) | 1,7 % (acid) | 0,5 % (acid)"
+  },
+  "limits": [
+    {
+      "applies_to": "rinse_off_products",
+      "except_product_types": [
+        "oral_products"
+      ],
+      "max_percent": 2.5,
+      "basis": "as_acid",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Rinse-off products, except oral products",
+      "source_text": "2,5 % (acid)"
+    },
+    {
+      "applies_to": "oral_products",
+      "max_percent": 1.7,
+      "basis": "as_acid",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Oral products",
+      "source_text": "1,7 % (acid)"
+    },
+    {
+      "applies_to": "leave_on_products",
+      "max_percent": 0.5,
+      "basis": "as_acid",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Leave-on products",
+      "source_text": "0,5 % (acid)"
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable"
   },
   "dates": {
     "applies_from": "2013-07-11",
@@ -42,5 +99,5 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. ELLE KONTROL: sinir degeri yapilandirilmadi (g/f sutunu karmasik); urun tipi kosulu var (f)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2)."
 }

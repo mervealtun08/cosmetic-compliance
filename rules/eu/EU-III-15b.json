@@ -1,0 +1,108 @@
+{
+  "rule_id": "EU-III-15b",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "15b",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "Lithium hydroxide",
+    "inci": [
+      "Lithium hydroxide"
+    ],
+    "cas": [
+      "1310-65-2"
+    ],
+    "ec": [
+      "215-183-4"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "rinse_off_products",
+      "hair_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Hair straighteners (b) pH adjuster for depilatories (c) Other uses as pH adjuster (for rinse-off products only)",
+    "max_concentration": "2 % ( 5 ) 4,5 % ( 5 )",
+    "other": "General use Professional use pH < 12,7 pH < 11",
+    "label_warnings": "(a) Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children Avoid contact with eyes Can cause blindness (b) Contains alkali Keep out of reach of children Avoid contact with eyes"
+  },
+  "requirements": [
+    {
+      "type": "ph_max",
+      "value": 12.7,
+      "inclusive": false,
+      "source_text": "pH < 12,7"
+    },
+    {
+      "type": "ph_max",
+      "value": 11.0,
+      "inclusive": false,
+      "source_text": "pH < 11"
+    },
+    {
+      "type": "professional_use_only",
+      "source_text": "Professional use"
+    },
+    {
+      "type": "general_use",
+      "source_text": "General use"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a"
+      ],
+      "text": "Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children Avoid contact with eyes Can cause blindness",
+      "source_text": "Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children Avoid contact with eyes Can cause blindness"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "b"
+      ],
+      "text": "Contains alkali Keep out of reach of children Avoid contact with eyes",
+      "source_text": "Contains alkali Keep out of reach of children Avoid contact with eyes"
+    }
+  ],
+  "structuring": {
+    "limits": "none",
+    "other_conditions": "complete",
+    "label_warnings": "complete",
+    "unparsed": [
+      "g: 2 % ( 5 ) 4,5 % ( 5 )",
+      "dipnot (5): The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g."
+    ]
+  },
+  "dates": {
+    "applies_from": "2013-07-11",
+    "placing_prohibited_from": null,
+    "availability_prohibited_from": null
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 15b",
+    "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
+    "verbatim": "15b | Lithium hydroxide | Lithium hydroxide | 1310-65-2 | 215-183-4 | (a) Hair straighteners (b) pH adjuster for depilatories (c) Other uses as pH adjuster (for rinse-off products only) | 2 % ( 5 ) 4,5 % ( 5 ) | General use Professional use pH < 12,7 pH < 11 | (a) Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children Avoid contact with eyes Can cause blindness (b) Contains alkali Keep out of reach of children Avoid contact with eyes"
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f).",
+  "footnotes": [
+    {
+      "no": "5",
+      "text": "The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.",
+      "column": "max_concentration",
+      "kind": "hydroxide_basis",
+      "related_entries": [
+        "III-15a",
+        "III-15b",
+        "III-15d"
+      ],
+      "effect": "unstructured"
+    }
+  ]
+}

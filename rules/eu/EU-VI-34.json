@@ -20,22 +20,58 @@
   "scope": {
     "product_types": [
       "all"
+    ],
+    "excluded_product_types": [
+      "inhalation_exposure_products"
     ]
+  },
+  "raw_columns": {
+    "max_concentration": "10 % ( 9 )",
+    "other": "Only nanomaterials having the following characteristics are allowed: — Purity ≥ 97 % — Median particle size D50 (50 % of the number below this diameter): ≥ 50 nm of number size distribution. Not to be used in applications that may lead to exposure of the end user’s lungs by inhalation."
   },
   "limits": [
     {
       "applies_to": "all",
       "max_percent": 10.0,
       "basis": "as_is",
-      "concentration_in": "ready_for_use_preparation"
+      "concentration_in": "ready_for_use_preparation",
+      "source_text": "10 % ( 9 )"
     }
   ],
-  "raw_columns": {
-    "max_concentration": "10 % ( 9 )",
-    "other": "Only nanomaterials having the following characteristics are allowed: — Purity ≥ 97 % — Median particle size D50 (50 % of the number below this diameter): ≥ 50 nm of number size distribution. Not to be used in applications that may lead to exposure of the end user’s lungs by inhalation."
+  "requirements": [
+    {
+      "type": "min_purity",
+      "value": 97.0,
+      "unit": "%",
+      "source_text": "Purity ≥ 97 %"
+    },
+    {
+      "type": "no_inhalation_exposure",
+      "source_text": "Not to be used in applications that may lead to exposure of the end user’s lungs by inhalation"
+    },
+    {
+      "type": "group_total_max",
+      "text": "dipnot (9)",
+      "value": 10.0,
+      "unit": "%",
+      "related_entries": [
+        "VI-33",
+        "VI-34"
+      ],
+      "basis": "as_is",
+      "source_text": "In case of combined use of Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine and Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine (nano), the sum shall not exceed 10 %."
+    }
+  ],
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "partial",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "h: Only nanomaterials having the following characteristics are allowed: — — Median particle size D50 (50 % of the number below this diameter): ≥ 50 nm of number size distribution"
+    ]
   },
   "dates": {
-    "applies_from": null,
+    "applies_from": "2022-12-01",
     "placing_prohibited_from": null,
     "availability_prohibited_from": null
   },
@@ -49,5 +85,18 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.1). scope 'all' geçici: f/h sütunları henüz yapılandırılmadı. applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek. ELLE KONTROL: diger kosul var (h)."
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M47 (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "footnotes": [
+    {
+      "no": "9",
+      "text": "In case of combined use of Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine and Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine (nano), the sum shall not exceed 10 %.",
+      "column": "max_concentration",
+      "kind": "combined_use_sum",
+      "related_entries": [
+        "VI-33",
+        "VI-34"
+      ],
+      "effect": "applied"
+    }
+  ]
 }

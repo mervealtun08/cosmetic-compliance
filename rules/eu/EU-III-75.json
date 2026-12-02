@@ -1,0 +1,162 @@
+{
+  "rule_id": "EU-III-75",
+  "jurisdiction": "EU",
+  "annex": "III",
+  "entry": "75",
+  "rule_type": "restriction",
+  "substance": {
+    "name": "2-hydroxybenzoic acid phenylmethyl ester",
+    "inci": [
+      "Benzyl Salicylate"
+    ],
+    "cas": [
+      "118-58-1"
+    ],
+    "ec": [
+      "204-262-9"
+    ]
+  },
+  "scope": {
+    "product_types": [
+      "body_lotion",
+      "oral_products",
+      "rinse_off_products",
+      "leave_on_products",
+      "deodorants_antiperspirants",
+      "face_products",
+      "hair_products"
+    ],
+    "excluded_product_types": [
+      "inhalation_exposure_products"
+    ]
+  },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) (b) Rinse-off skin and hair products (except shower gel/bath products) (c) Shower gel/bath products (d) Leave-on skin and hair products (non-spray/non-aerosol) (except body lotion) (e) Leave-on hair products (spray/aerosol) (f) Body lotion (g) Face make-up and make-up remover products (h) Oral products (i) Deodorant products (spray/aerosol)",
+    "max_concentration": "(a) 4 % (b) 0,5 % (c) 1,3 % (d) 0,5 % (e) 0,5 % (f) 0,7 % (g) 0,2 % (h) 0,004 % (i) 0,91 %",
+    "other": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+  },
+  "limits": [
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 4.0,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray)",
+      "source_text": "4 %"
+    },
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Rinse-off skin and hair products (except shower gel/bath products)",
+      "source_text": "0,5 %"
+    },
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 1.3,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "c",
+      "product_text": "Shower gel/bath products",
+      "source_text": "1,3 %"
+    },
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "d",
+      "product_text": "Leave-on skin and hair products (non-spray/non-aerosol) (except body lotion)",
+      "source_text": "0,5 %"
+    },
+    {
+      "applies_to": "unmapped_scope",
+      "max_percent": 0.5,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "e",
+      "product_text": "Leave-on hair products (spray/aerosol)",
+      "source_text": "0,5 %"
+    },
+    {
+      "applies_to": "body_lotion",
+      "max_percent": 0.7,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "f",
+      "product_text": "Body lotion",
+      "source_text": "0,7 %"
+    },
+    {
+      "applies_to": "face_products",
+      "max_percent": 0.2,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "g",
+      "product_text": "Face make-up and make-up remover products",
+      "source_text": "0,2 %"
+    },
+    {
+      "applies_to": "oral_products",
+      "max_percent": 0.004,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "h",
+      "product_text": "Oral products",
+      "source_text": "0,004 %"
+    },
+    {
+      "applies_to": "deodorants_antiperspirants",
+      "max_percent": 0.91,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "i",
+      "product_text": "Deodorant products (spray/aerosol)",
+      "source_text": "0,91 %"
+    }
+  ],
+  "requirements": [
+    {
+      "type": "ingredient_list_declaration",
+      "leave_on_above_percent": 0.001,
+      "rinse_off_above_percent": 0.01,
+      "source_text": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+    }
+  ],
+  "structuring": {
+    "limits": "partial",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable",
+    "unparsed": [
+      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
+    ]
+  },
+  "dates": {
+    "applies_from": "2026-05-18",
+    "placing_prohibited_from": "2027-01-01",
+    "availability_prohibited_from": "2028-07-01"
+  },
+  "source": {
+    "file": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "identifier": "CELEX 02009R1223-20260518",
+    "location": "Annex III, reference number 75",
+    "introduced_by": "Commission Regulation (EU) 2026/909 (M54)",
+    "verbatim": "75 | 2-hydroxybenzoic acid phenylmethyl ester ( 46 ) | Benzyl Salicylate | 118-58-1 | 204-262-9 | (a) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) (b) Rinse-off skin and hair products (except shower gel/bath products) (c) Shower gel/bath products (d) Leave-on skin and hair products (non-spray/non-aerosol) (except body lotion) (e) Leave-on hair products (spray/aerosol) (f) Body lotion (g) Face make-up and make-up remover products (h) Oral products (i) Deodorant products (spray/aerosol) | (a) 4 % (b) 0,5 % (c) 1,3 % (d) 0,5 % (e) 0,5 % (f) 0,7 % (g) 0,2 % (h) 0,004 % (i) 0,91 % | The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products. | "
+  },
+  "status": "draft",
+  "verified_by": null,
+  "verified_date": null,
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M54; dipnot (46) (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f).",
+  "footnotes": [
+    {
+      "no": "46",
+      "text": "From 1 January 2027 cosmetic products containing these substances and not complying with the restrictions shall not be placed on the Union market. From 1 July 2028 cosmetic products containing these substances and not complying with the restrictions shall not be made available on the Union market.",
+      "column": "row",
+      "kind": "transitional_dates",
+      "effect": "dates"
+    }
+  ]
+}

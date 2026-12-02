@@ -5,7 +5,7 @@
   "entry": "156",
   "rule_type": "prohibition",
   "substance": {
-    "name": "N-(3-Carbamoyl-3,3-diphenylpropyl)- N,N- diisopropylmethyl-ammonium salts, e. g. isopropamide iodide (INN)",
+    "name": "N-(3-Carbamoyl-3,3-diphenylpropyl)-N,N-diisopropylmethyl-ammonium salts, e. g. isopropamide iodide (INN)",
     "inci": null,
     "cas": [
       "71-81-8"
@@ -29,10 +29,10 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 156 (PDF s. 41)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "156 | N-(3-Carbamoyl-3,3-diphenylpropyl)- N,N- diisopropylmethyl-ammonium salts, e. g. isopropamide iodide (INN) | 71-81-8 | 200-766-8"
+    "verbatim": "156 | N-(3-Carbamoyl-3,3-diphenylpropyl)-N,N-diisopropylmethyl-ammonium salts, e. g. isopropamide iodide (INN) | 71-81-8 | 200-766-8"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
 }

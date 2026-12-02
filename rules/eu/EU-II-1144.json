@@ -5,7 +5,7 @@
   "entry": "1144",
   "rule_type": "prohibition",
   "substance": {
-    "name": "Diaminotoluene, technical product -mixture of [4-methyl-m-phenylenediamine] ( 4 ) and [2- 5 methyl-m-phenylenediamine] ( ) Methyl-phenylenediamine",
+    "name": "Diaminotoluene, technical product -mixture of [4-methyl-m-phenylenediamine] ( 4) and [2-methyl-m-phenylenediamine] ( 5) Methyl-phenylenediamine",
     "inci": null,
     "cas": [
       "25376-45-8"
@@ -29,10 +29,32 @@
     "identifier": "CELEX 02009R1223-20260518",
     "location": "Annex II, reference number 1144 (PDF s. 92)",
     "introduced_by": "Regulation (EC) No 1223/2009 (B, asıl metin)",
-    "verbatim": "1144 | Diaminotoluene, technical product -mixture of [4-methyl-m-phenylenediamine] ( 4 ) and [2- 5 methyl-m-phenylenediamine] ( ) Methyl-phenylenediamine | 25376-45-8 | 246-910-3"
+    "verbatim": "1144 | Diaminotoluene, technical product -mixture of [4-methyl-m-phenylenediamine] ( 4) and [2-methyl-m-phenylenediamine] ( 5) Methyl-phenylenediamine | 25376-45-8 | 246-910-3"
   },
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.1)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2).",
+  "footnotes": [
+    {
+      "no": "4",
+      "text": "for the individual ingredient see reference number 364 in Annex II.",
+      "column": "row",
+      "kind": "cross_reference",
+      "related_entries": [
+        "II-364"
+      ],
+      "effect": "informative"
+    },
+    {
+      "no": "5",
+      "text": "for the individual ingredient see reference number 413 in Annex II.",
+      "column": "name",
+      "kind": "cross_reference",
+      "related_entries": [
+        "II-413"
+      ],
+      "effect": "informative"
+    }
+  ]
 }
