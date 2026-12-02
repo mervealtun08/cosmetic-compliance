@@ -23,7 +23,9 @@
   "scope": {
     "product_types": [
       "all"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "other": "Purity > 97 %, with the following impurity profile: Ash content ≤ 0,15 %, total sulphur ≤ 0,65 %, total PAH ≤ 500 ppb and benzo(a)pyrene ≤ 5 ppb, dibenz(a,h)anthracene ≤ 5 ppb, total As ≤ 3 ppm, total Pb ≤ 10 ppm, total Hg ≤ 1 ppm."

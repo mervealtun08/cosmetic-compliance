@@ -21,7 +21,9 @@
       "rinse_off_products",
       "leave_on_products",
       "hair_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "Stabilizer for hydrogen peroxidein rinse-off hair products Stabilizer for hydrogen peroxide in leave-on hair products",

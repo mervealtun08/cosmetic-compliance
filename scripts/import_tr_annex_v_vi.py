@@ -18,6 +18,7 @@ from docx_text import cell_text, paragraph_text
 import sys
 from pathlib import Path
 
+from nanomaterial import NANO_WORD_RE, set_nano_scope
 from rule_protection import is_protected
 
 try:
@@ -164,7 +165,7 @@ def build_rule(annex, e):
     b_clean = FOOTNOTE_RE.sub("", b)
     b_clean = re.sub(r"(?<=\w)-\s+(?=[\d(])", "-", b_clean).strip()
     substance = {"name": b_clean or inci_joined, "inci": inci, "cas": cas, "ec": ec}
-    if "nano" in c.lower():
+    if NANO_WORD_RE.search(c):  # kelime basi: "Allyl nonanoate" / "Isononanoate" nano DEGIL
         substance["form"] = "nano"
     if not cas:
         substance["is_group"] = True
@@ -247,6 +248,7 @@ def main():
                 skipped.append(f"{e['ref']} ({flags[0]})")
                 continue
             path = OUT_DIR / f"{rule['rule_id']}.json"
+            set_nano_scope(rule)  # v1.2: scope dogdugu yerde tam
             if path.exists():
                 manual = json.loads(path.read_text(encoding="utf-8"))
                 if is_protected(manual):

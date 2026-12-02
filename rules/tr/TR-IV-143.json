@@ -17,7 +17,9 @@
   "scope": {
     "product_types": [
       "all"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "other": "E 171(*) -Ek III, No 321'e uygun olarak kullanılacak, aerodinamik çapı ≤ 10 µm olan partiküllerin %1 veya daha fazlasını içeren toz halinde titanyum dioksit"

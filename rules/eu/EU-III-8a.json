@@ -54,7 +54,9 @@
   "scope": {
     "product_types": [
       "oxidative_hair_dye_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "Hair dye substance in oxidative hair dye products",

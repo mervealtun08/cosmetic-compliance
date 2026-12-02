@@ -17,7 +17,9 @@
   "scope": {
     "product_types": [
       "all"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "other": "Purity criteria as set out in Commission Directive 95/45/EC (E 102)"

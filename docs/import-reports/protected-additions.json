@@ -38,5 +38,285 @@
     "schema_version": "v1.1",
     "script": "enrich_conditions.py",
     "protection": "status=auto_checked"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "EU-V-56",
+    "file": "rules/eu/EU-V-56.json",
+    "path": "scope.nanomaterial_covered",
+    "value": false,
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "status=auto_checked"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "EU-V-56",
+    "file": "rules/eu/EU-V-56.json",
+    "path": "scope.nanomaterial_basis",
+    "value": "preamble_exemption",
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "status=auto_checked"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "EU-II-1695",
+    "file": "rules/eu/EU-II-1695.json",
+    "path": "scope.nanomaterial_covered",
+    "value": true,
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "EU-II-1695",
+    "file": "rules/eu/EU-II-1695.json",
+    "path": "scope.nanomaterial_basis",
+    "value": "annex_ii_not_exempted",
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "EU-III-328",
+    "file": "rules/eu/EU-III-328.json",
+    "path": "scope.nanomaterial_covered",
+    "value": false,
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "EU-III-328",
+    "file": "rules/eu/EU-III-328.json",
+    "path": "scope.nanomaterial_basis",
+    "value": "preamble_exemption",
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "EU-III-376",
+    "file": "rules/eu/EU-III-376.json",
+    "path": "scope.nanomaterial_covered",
+    "value": false,
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "EU-III-376",
+    "file": "rules/eu/EU-III-376.json",
+    "path": "scope.nanomaterial_basis",
+    "value": "preamble_exemption",
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "EU-IV-49",
+    "file": "rules/eu/EU-IV-49.json",
+    "path": "scope.nanomaterial_covered",
+    "value": false,
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "EU-IV-49",
+    "file": "rules/eu/EU-IV-49.json",
+    "path": "scope.nanomaterial_basis",
+    "value": "preamble_exemption",
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "EU-V-12",
+    "file": "rules/eu/EU-V-12.json",
+    "path": "scope.nanomaterial_covered",
+    "value": false,
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "EU-V-12",
+    "file": "rules/eu/EU-V-12.json",
+    "path": "scope.nanomaterial_basis",
+    "value": "preamble_exemption",
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "EU-V-3",
+    "file": "rules/eu/EU-V-3.json",
+    "path": "scope.nanomaterial_covered",
+    "value": false,
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "EU-V-3",
+    "file": "rules/eu/EU-V-3.json",
+    "path": "scope.nanomaterial_basis",
+    "value": "preamble_exemption",
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "EU-VI-27a",
+    "file": "rules/eu/EU-VI-27a.json",
+    "path": "scope.nanomaterial_covered",
+    "value": true,
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "EU-VI-27a",
+    "file": "rules/eu/EU-VI-27a.json",
+    "path": "scope.nanomaterial_basis",
+    "value": "explicitly_mentioned",
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "TR-II-1695",
+    "file": "rules/tr/TR-II-1695.json",
+    "path": "scope.nanomaterial_covered",
+    "value": true,
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "TR-II-1695",
+    "file": "rules/tr/TR-II-1695.json",
+    "path": "scope.nanomaterial_basis",
+    "value": "annex_ii_not_exempted",
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "TR-III-328",
+    "file": "rules/tr/TR-III-328.json",
+    "path": "scope.nanomaterial_covered",
+    "value": false,
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "TR-III-328",
+    "file": "rules/tr/TR-III-328.json",
+    "path": "scope.nanomaterial_basis",
+    "value": "preamble_exemption",
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "TR-IV-49",
+    "file": "rules/tr/TR-IV-49.json",
+    "path": "scope.nanomaterial_covered",
+    "value": false,
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "TR-IV-49",
+    "file": "rules/tr/TR-IV-49.json",
+    "path": "scope.nanomaterial_basis",
+    "value": "preamble_exemption",
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "TR-V-12",
+    "file": "rules/tr/TR-V-12.json",
+    "path": "scope.nanomaterial_covered",
+    "value": false,
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "TR-V-12",
+    "file": "rules/tr/TR-V-12.json",
+    "path": "scope.nanomaterial_basis",
+    "value": "preamble_exemption",
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "TR-V-3",
+    "file": "rules/tr/TR-V-3.json",
+    "path": "scope.nanomaterial_covered",
+    "value": false,
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "TR-V-3",
+    "file": "rules/tr/TR-V-3.json",
+    "path": "scope.nanomaterial_basis",
+    "value": "preamble_exemption",
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "TR-VI-27a",
+    "file": "rules/tr/TR-VI-27a.json",
+    "path": "scope.nanomaterial_covered",
+    "value": true,
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-02",
+    "rule_id": "TR-VI-27a",
+    "file": "rules/tr/TR-VI-27a.json",
+    "path": "scope.nanomaterial_basis",
+    "value": "explicitly_mentioned",
+    "schema_version": "v1.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
   }
 ]

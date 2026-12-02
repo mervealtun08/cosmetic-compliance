@@ -19,7 +19,9 @@
   "scope": {
     "product_types": [
       "deodorants_antiperspirants"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "Deodorants, antiperspirants and astringent lotions",

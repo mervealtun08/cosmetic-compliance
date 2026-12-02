@@ -54,7 +54,9 @@
   "scope": {
     "product_types": [
       "eyelash_dye_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "Kirpik boyama amaçlı ürünler",

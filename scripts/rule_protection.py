@@ -40,6 +40,8 @@ MANUAL_ONLY_FIELDS = (
 SCHEMA_REQUIRED_ADDITIONS = {
     "requirements[].operator": "v1.0",
     "requirements[].operator_source": "v1.1",
+    "scope.nanomaterial_covered": "v1.2",
+    "scope.nanomaterial_basis": "v1.2",
 }
 
 LEDGER = Path("docs/import-reports/protected-additions.json")

@@ -42,7 +42,9 @@
       "oral_products",
       "rinse_off_products",
       "leave_on_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "Ağız bakım ürünleri hariç durulanan ürünler Ağız bakım ürünleri Durulanmayan ürünler",

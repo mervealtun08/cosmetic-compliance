@@ -84,7 +84,9 @@
   "scope": {
     "product_types": [
       "all"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Toothpaste intended for users above 1 year of age (b) Toothpaste intended for children between 6 months and 1 year of age (c) Mouthwash intended for users above 6 years of age (d) Other products",

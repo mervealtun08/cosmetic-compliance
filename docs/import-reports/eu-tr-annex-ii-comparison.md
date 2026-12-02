@@ -82,8 +82,8 @@
 
 | Numara | AB | TR |
 |---|---|---|
-| 1368 | {"product_types": ["hair_dye_products"]} | {"product_types": ["all"]} |
-| 1369 | {"product_types": ["hair_dye_products"]} | {"product_types": ["all"]} |
+| 1368 | {"product_types": ["hair_dye_products"], "nanomaterial_covered": true, "nanomaterial_basis": "annex_ii_not_exempted"} | {"product_types": ["all"], "nanomaterial_covered": true, "nanomaterial_basis": "annex_ii_not_exempted"} |
+| 1369 | {"product_types": ["hair_dye_products"], "nanomaterial_covered": true, "nanomaterial_basis": "annex_ii_not_exempted"} | {"product_types": ["all"], "nanomaterial_covered": true, "nanomaterial_basis": "annex_ii_not_exempted"} |
 
 ## Aynı numara, farklı madde
 

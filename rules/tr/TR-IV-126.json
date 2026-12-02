@@ -23,7 +23,9 @@
   "scope": {
     "product_types": [
       "all"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "other": "Saflık > % 97, safsızlık profili: Kül miktarı ≤ %0,15, toplam sülfür ≤ % 0,65, toplam PAH (Polisiklik aromatik hidrokarbon) ≤ 500 ppb ve benzo(a)piren ≤ 5 ppb, dibenz(a,h)antrasen ≤ 5 ppb, toplam As ≤ 3 ppm, toplam Pb ≤ 10 ppm, toplam Hg ≤ 1 ppm."

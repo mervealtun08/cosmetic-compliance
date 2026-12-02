@@ -24,7 +24,9 @@
       "oral_products",
       "rinse_off_products",
       "leave_on_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "Fine fragrance Eau de toilette Fragrance cream Other leave-on products and oral products Rinse-off products",

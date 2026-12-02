@@ -23,7 +23,9 @@
     ],
     "excluded_product_types": [
       "inhalation_exposure_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Okside edici saç boyalarında kullanılan çözücü (b) Okside edici olmayan saç boyalarında kullanılan çözücü",

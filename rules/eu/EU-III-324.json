@@ -30,7 +30,9 @@
       "face_products",
       "hand_products",
       "hair_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Leave-on skin products (except face makeup, spray/aerosol body lotion, spray/aerosol deodorant and hydroalcoholic-based fragrances) and leave on hair products (except spray/aerosol products) (b) Face makeup (except lip products, eye makeup and makeup remover) (c) Eye makeup and makeup remover (d) Leave-on hair products (spray/aerosol) (e) Deodorant spray/aerosol (f) Body lotion spray/aerosol (g) Rinse-off skin products (except hand wash) and rinse-off hair products (h) Hand wash (i) Hydroalcoholic-based fragrances (j) Lip products (k) Toothpaste (l) Mouthwash intended for children aged 6–10 years (m) Mouthwash intended for children above 10 years of age and adults (n) Mouth spray",

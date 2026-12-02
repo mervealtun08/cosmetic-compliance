@@ -19,7 +19,9 @@
   "scope": {
     "product_types": [
       "antidandruff_shampoo"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "Rinse-off anti-dandruff shampoo ( 29 )",

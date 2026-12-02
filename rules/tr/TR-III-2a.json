@@ -21,7 +21,9 @@
       "eye_products",
       "rinse_off_products",
       "hair_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Saç dalgalandırıcı veya düzleştirici ürünler (b) Tüy dökücüler (depilatuvarlar) (c) Diğer durulanan saç ürünleri (d) Kirpik perması için kullanılan ürünler",

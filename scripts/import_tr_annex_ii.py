@@ -13,6 +13,7 @@ from docx_text import cell_text, paragraph_text
 import sys
 from pathlib import Path
 
+from nanomaterial import set_nano_scope
 from rule_protection import is_protected
 
 try:
@@ -225,6 +226,7 @@ def main():
     for e in entries:
         rule, flags = build_rule(e)
         path = OUT_DIR / f"{rule['rule_id']}.json"
+        set_nano_scope(rule)  # v1.2: scope dogdugu yerde tam (Ek II: daima true)
         if path.exists():
             manual = json.loads(path.read_text(encoding="utf-8"))
             if is_protected(manual):

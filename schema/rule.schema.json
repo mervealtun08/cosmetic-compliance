@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "rule.schema.json",
   "title": "Kozmetik mevzuat kural kaydi",
-  "description": "v1.1 - Pilot kurallardan cikarildi (v0.1); v0.2 sablon genisletmesi; v0.3 substance.components; v0.4 limits alt bent alanlari, requirements ve structuring; v0.5 yeni urun tipleri (definitions/product_type_hierarchy.json); v0.6 kesisim siniri (applies_to=intersection + applies_to_all_of), toothpaste/bath_shower_products/body_cream, after_mixing_for_use, atom_ratio_range ve requirements daraltma alanlari; v0.7 grup toplami esasi/uyeleri, etiket kosullari (concentration_range, children_under_age, above_percent, exempt_if...), limits.except_product_types, satir dipnotlari (footnotes); v0.8 oxidative_hair_dye_products / non_oxidative_hair_dye_products (hair_dye_products alt tipleri, Ek III f sutunundaki 'okside edici (olmayan)' ayrimi); v0.9 hair_lotion (ust tipi hair_products); v1.0 requirements[].operator (<, <=, >, >=, between; value varsa zorunlu, yon kaynak metinden) ve needs_review; v1.1 requirements[].operator_source (condition_text | column_g_header; operator varsa zorunlu). Her kural dosyasi bu kaliba uymalidir.",
+  "description": "v1.2 - Pilot kurallardan cikarildi (v0.1); v0.2 sablon genisletmesi; v0.3 substance.components; v0.4 limits alt bent alanlari, requirements ve structuring; v0.5 yeni urun tipleri (definitions/product_type_hierarchy.json); v0.6 kesisim siniri (applies_to=intersection + applies_to_all_of), toothpaste/bath_shower_products/body_cream, after_mixing_for_use, atom_ratio_range ve requirements daraltma alanlari; v0.7 grup toplami esasi/uyeleri, etiket kosullari (concentration_range, children_under_age, above_percent, exempt_if...), limits.except_product_types, satir dipnotlari (footnotes); v0.8 oxidative_hair_dye_products / non_oxidative_hair_dye_products (hair_dye_products alt tipleri, Ek III f sutunundaki 'okside edici (olmayan)' ayrimi); v0.9 hair_lotion (ust tipi hair_products); v1.0 requirements[].operator (<, <=, >, >=, between; value varsa zorunlu, yon kaynak metinden) ve needs_review; v1.1 requirements[].operator_source (condition_text | column_g_header; operator varsa zorunlu); v1.2 scope.nanomaterial_covered + nanomaterial_basis (zorunlu; on aciklama (3) Ek III-VI icin, Ek II'de daima true). Her kural dosyasi bu kaliba uymalidir.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -63,7 +63,7 @@
     "scope": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["product_types"],
+      "required": ["product_types", "nanomaterial_covered", "nanomaterial_basis"],
       "properties": {
         "product_types": {
           "type": "array", "minItems": 1,
@@ -72,8 +72,22 @@
         "excluded_product_types": {
           "type": "array",
           "items": { "$ref": "#/$defs/product_type" }
+        },
+        "nanomaterial_covered": {
+          "description": "v1.2: kayit maddenin nanomateryal formunu da kapsiyor mu. Dayanak: Preamble to Annexes II to VI (3) 'Substances listed in Annexes III to VI do not cover nanomaterials, except where specifically mentioned.' Hukum Ek II'yi KAPSAMAZ: Ek II'de daima true (yasakli maddenin nano formu da yasak). Ek III-VI'da yalniz nano acikca aniliyorsa true; aksi halde false (giris nano formuna izin vermez).",
+          "type": "boolean"
+        },
+        "nanomaterial_basis": {
+          "description": "v1.2: nanomaterial_covered gerekcesi. annex_ii_not_exempted = Ek II, on aciklama istisnasi uygulanmaz (true); explicitly_mentioned = Ek III-VI ve nano acikca aniliyor (true); preamble_exemption = Ek III-VI, nano anilmiyor, on aciklama (3) geregi kapsam disi (false).",
+          "enum": ["annex_ii_not_exempted", "explicitly_mentioned", "preamble_exemption"]
         }
-      }
+      },
+      "allOf": [
+        { "if": { "properties": { "nanomaterial_basis": { "enum": ["annex_ii_not_exempted", "explicitly_mentioned"] } } },
+          "then": { "properties": { "nanomaterial_covered": { "const": true } } } },
+        { "if": { "properties": { "nanomaterial_basis": { "const": "preamble_exemption" } } },
+          "then": { "properties": { "nanomaterial_covered": { "const": false } } } }
+      ]
     },
 
     "limits": {
@@ -360,6 +374,14 @@
   },
 
   "allOf": [
+    {
+      "description": "v1.2: nano hukmu (on aciklama 3) Ek II'ye uygulanmaz; Ek II kaydi nano formu da kapsar. Ek III-VI annex_ii_not_exempted gerekcesini kullanamaz.",
+      "if": { "properties": { "annex": { "const": "II" } } },
+      "then": { "properties": { "scope": { "properties": {
+        "nanomaterial_covered": { "const": true }, "nanomaterial_basis": { "const": "annex_ii_not_exempted" } } } } },
+      "else": { "properties": { "scope": { "properties": {
+        "nanomaterial_basis": { "enum": ["explicitly_mentioned", "preamble_exemption"] } } } } }
+    },
     {
       "if": {
         "properties": {

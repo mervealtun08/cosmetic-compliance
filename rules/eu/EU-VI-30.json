@@ -22,7 +22,9 @@
     ],
     "excluded_product_types": [
       "inhalation_exposure_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "max_concentration": "25 % ( 3 )",

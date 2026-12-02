@@ -22,7 +22,9 @@
       "hair_lotion",
       "face_products",
       "foot_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Hair lotions ( 21 ) (b) Face creams ( 21 ) (c) Foot care products ( 21 ) (d) Rinse-off shampoo ( 21 )",

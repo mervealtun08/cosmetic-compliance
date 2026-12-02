@@ -23,7 +23,9 @@
     "excluded_product_types": [
       "oral_products",
       "eye_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "max_concentration": "0,2 %, corresponding to 0,0024 % of silver",

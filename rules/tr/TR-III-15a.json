@@ -40,7 +40,9 @@
     "product_types": [
       "nail_products",
       "hair_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Tırnak eti temizleyicisi (b) Saç düzleştirici (c) Tüy dökücüler için pH ayarlayıcı (d) Diğer pH ayarlayıcısı olarak kullanımlar",

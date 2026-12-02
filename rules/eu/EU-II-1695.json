@@ -11,7 +11,9 @@
     "ec": ["235-183-8"]
   },
   "scope": {
-    "product_types": ["all"]
+    "product_types": ["all"],
+    "nanomaterial_covered": true,
+    "nanomaterial_basis": "annex_ii_not_exempted"
   },
   "dates": {
     "applies_from": "2023-12-01",

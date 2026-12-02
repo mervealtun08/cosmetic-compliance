@@ -22,7 +22,9 @@
       "eyelash_dye_products",
       "shampoo",
       "hair_lotion"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Hair dye substance in oxidative hair dye products (b) Products intended for colouring eyelashes (c) Hair lotions and shampoos",

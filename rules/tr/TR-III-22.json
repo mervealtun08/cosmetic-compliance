@@ -22,7 +22,9 @@
       "eyelash_dye_products",
       "shampoo",
       "hair_lotion"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Okside edici saç boyalarında kullanılan saç boya maddeleri (b) Kirpik boyama amaçlı ürünler (c) Saç losyonları ve şampuanlar",

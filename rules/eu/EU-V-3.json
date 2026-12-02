@@ -14,7 +14,9 @@
     "ec": ["200-712-3", "212-525-4", "242-669-3", "261-963-2", "200-198-0", "209-421-6", "218-531-3"]
   },
   "scope": {
-    "product_types": ["all"]
+    "product_types": ["all"],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "limits": [
     { "applies_to": "all", "max_percent": 0.5, "basis": "as_acid", "concentration_in": "ready_for_use_preparation" }

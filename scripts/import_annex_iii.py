@@ -18,6 +18,7 @@ import sys
 import warnings
 from pathlib import Path
 
+from nanomaterial import NANO_WORD_RE, set_nano_scope
 from rule_protection import is_protected
 from amendments import default_index, introduced_by as amendment_introduced_by
 from source_text import strip_markers
@@ -304,7 +305,7 @@ def build(jur, e, names):
     else:
         inci = [c_clean] if c_clean else None
     substance = {"name": b_clean or c_clean, "inci": inci, "cas": cas, "ec": ec}
-    if "nano" in c.lower():
+    if NANO_WORD_RE.search(c):  # kelime basi: EU/TR-III-149 "Allyl nonanoate" nano DEGIL (eski alt dize hatasi)
         substance["form"] = "nano"
     if not cas:
         substance["is_group"] = True
@@ -361,6 +362,7 @@ def run(jur, entries, names):
             skipped.append(e["ref"])
             continue
         path = out_dir / f"{rule['rule_id']}.json"
+        set_nano_scope(rule)  # v1.2: scope dogdugu yerde tam (karsilastirmalar yalanci fark gostermesin)
         if path.exists():
             manual = json.loads(path.read_text(encoding="utf-8"))
             if is_protected(manual):

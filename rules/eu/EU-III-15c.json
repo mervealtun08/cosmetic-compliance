@@ -19,7 +19,9 @@
   "scope": {
     "product_types": [
       "hair_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Hair straighteners containing two components: calcium hydroxide and a guanidine salt (b) pH adjuster for depilatories (c) Other uses (e.g. pH adjuster, processing aid)",

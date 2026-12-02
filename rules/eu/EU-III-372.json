@@ -24,7 +24,9 @@
     ],
     "excluded_product_types": [
       "inhalation_exposure_products"
-    ]
+    ],
+    "nanomaterial_covered": true,
+    "nanomaterial_basis": "explicitly_mentioned"
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Toothpaste (b) Mouthwash",

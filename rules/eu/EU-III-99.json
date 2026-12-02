@@ -18,7 +18,9 @@
       "self_tanning_products",
       "face_products",
       "hair_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Oxidative hair dye products (b) Hair straightening products (c) Self-tanning products for the face (d) Other self-tanning products",

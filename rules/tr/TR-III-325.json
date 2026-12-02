@@ -22,7 +22,9 @@
       "toothpaste",
       "rinse_off_products",
       "leave_on_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "a) Ağız çalkalama suyu b) Diş macunu c) Diğer durulanan ve durulanmayan ürünler",

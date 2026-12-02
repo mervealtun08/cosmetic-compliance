@@ -21,7 +21,9 @@
       "eye_products",
       "rinse_off_products",
       "hair_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Hair waving or straightening products (b) Depilatories (c) Other hair rinse-off products (d) Products intended for eyelash waving",

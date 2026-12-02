@@ -14,7 +14,9 @@
     "product_types": [
       "body_lotion",
       "other_leave_on_and_rinse_off"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "limits": [
     { "applies_to": "body_lotion", "max_percent": 0.05, "basis": "retinol_equivalent", "concentration_in": "ready_for_use_preparation" },

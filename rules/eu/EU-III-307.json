@@ -47,7 +47,9 @@
   "scope": {
     "product_types": [
       "all"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "other": "Maximum molecular weight average of the peptides in hydrolysates: 3,5 kDa ( 23 )"
