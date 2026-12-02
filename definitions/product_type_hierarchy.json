@@ -17,6 +17,9 @@
       "hair_products",
       "rinse_off_products"
     ],
+    "hair_lotion": [
+      "hair_products"
+    ],
     "antidandruff_shampoo": [
       "shampoo",
       "hair_products",

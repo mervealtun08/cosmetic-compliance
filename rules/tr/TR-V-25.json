@@ -19,8 +19,8 @@
   "scope": {
     "product_types": [
       "mouthwash",
+      "toothpaste",
       "soap",
-      "oral_products",
       "nail_products",
       "deodorants_antiperspirants",
       "face_products",
@@ -78,6 +78,6 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2). ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2). ELLE KONTROL: sprey dislamasi f'teki 'non-spray' niteleyicisinden cikarildi, kaynakta acik yasak yok; niteleyici yalniz bir kalemi daraltiyorsa genel dislama kaynaktan genis (elle kontrol); sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f).",
   "eu_counterpart": "EU-V-25"
 }

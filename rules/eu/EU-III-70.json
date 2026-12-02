@@ -62,9 +62,6 @@
       "deodorants_antiperspirants",
       "face_products",
       "hair_products"
-    ],
-    "excluded_product_types": [
-      "inhalation_exposure_products"
     ]
   },
   "raw_columns": {

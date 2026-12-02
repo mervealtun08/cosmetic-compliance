@@ -14,10 +14,10 @@
   },
   "scope": {
     "product_types": [
+      "toothpaste",
       "soap",
       "lip_products",
       "eye_products",
-      "oral_products",
       "nail_products",
       "rinse_off_products",
       "leave_on_products",
@@ -60,7 +60,7 @@
       "source_text": "3,24 % (as Al)"
     },
     {
-      "applies_to": "oral_products",
+      "applies_to": "toothpaste",
       "max_percent": 3.18,
       "basis": "as_equivalent",
       "equivalent_to": "Al",

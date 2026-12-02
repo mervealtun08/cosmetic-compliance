@@ -92,7 +92,7 @@
   },
   "limits": [
     {
-      "applies_to": "oral_products",
+      "applies_to": "toothpaste",
       "max_percent": 1.0,
       "basis": "as_equivalent",
       "equivalent_to": "zinc",
@@ -102,7 +102,7 @@
       "source_text": "1 % (as zinc)"
     },
     {
-      "applies_to": "oral_products",
+      "applies_to": "toothpaste",
       "max_percent": 0.72,
       "basis": "as_equivalent",
       "equivalent_to": "zinc",

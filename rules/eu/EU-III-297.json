@@ -22,8 +22,7 @@
     ],
     "excluded_product_types": [
       "eye_products",
-      "oral_products",
-      "inhalation_exposure_products"
+      "oral_products"
     ]
   },
   "raw_columns": {

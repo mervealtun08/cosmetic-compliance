@@ -18,8 +18,8 @@
   },
   "scope": {
     "product_types": [
+      "toothpaste",
       "soap",
-      "oral_products",
       "nail_products",
       "deodorants_antiperspirants",
       "face_products",
@@ -39,7 +39,7 @@
   },
   "limits": [
     {
-      "applies_to": "soap",
+      "applies_to": "toothpaste",
       "max_percent": 0.3,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
@@ -47,7 +47,7 @@
       "source_text": "0,3 %"
     },
     {
-      "applies_to": "oral_products",
+      "applies_to": "soap",
       "max_percent": 0.3,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
@@ -134,7 +134,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M51; dipnot (22) (sources/eu_amendment_dates.json).",
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M51; dipnot (22) (sources/eu_amendment_dates.json). ELLE KONTROL: sprey dislamasi f'teki 'non-spray' niteleyicisinden cikarildi, kaynakta acik yasak yok; niteleyici yalniz bir kalemi daraltiyorsa genel dislama kaynaktan genis (elle kontrol).",
   "footnotes": [
     {
       "no": "22",

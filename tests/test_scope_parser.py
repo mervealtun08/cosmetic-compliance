@@ -54,9 +54,12 @@ class TestExceptionsEnglish(unittest.TestCase):
             "and toenails before the application of artificial nail systems;",
             "Not to be used in toothpaste intended for children under 3 years of age.",
         )
-        for tag in ("oral_products", "hand_products", "body_products",
+        # v0.9: "Toothpastes" alt tipe eşlenir, oral_products'a genişletilmez
+        for tag in ("toothpaste", "hand_products", "body_products",
                     "deodorants_antiperspirants", "face_products", "nail_products"):
             self.assertIn(tag, pt(s))
+        self.assertNotIn("oral_products", pt(s))
+        self.assertNotIn("toothpaste", ex(s))
         self.assertNotIn("oral_products", ex(s))
 
     def test_benzophenone3_including_spray_not_globally_excluded(self):  # EU-VI-4
@@ -201,7 +204,8 @@ class TestTurkishMorphologyAndBoundaries(unittest.TestCase):
 
     def test_child_qualified_exclusion_keeps_category(self):  # EU-V-25, TR-V-12a
         s, _ = parse_scope("Toothpastes; Hand soaps", "Not to be used in toothpaste intended for children under 3 years of age.")
-        self.assertIn("oral_products", pt(s))
+        self.assertIn("toothpaste", pt(s))  # v0.9: alt tip (eskiden oral_products'a genişliyordu)
+        self.assertNotIn("toothpaste", ex(s))
         self.assertNotIn("oral_products", ex(s))
         s, _ = parse_scope("", "Üç yaşın altındaki çocukların bez bölgesine uygulanmak üzere tasarlanmış durulanmayan ürünlerde kullanılmamalıdır.")
         self.assertNotIn("leave_on_products", ex(s))
@@ -402,6 +406,81 @@ class TestExcludedParentGuard(unittest.TestCase):
             self.assertFalse(scope_parser._covers("parent", ["other"]))         # alt tip izinli değil
             self.assertFalse(scope_parser._covers("child_b", ["child_a"]))      # kardeş kapsamaz
             self.assertFalse(scope_parser._covers("child_a", ["parent"]))       # ters yön kapsamaz
+
+
+class TestSubtypeNotWidened(unittest.TestCase):
+    """v0.9: sözlükte alt tipi olan ürün adı üst tipe genişletilmez (nokta kontrolü, 2026-12-02)."""
+
+    def test_toothpaste(self):  # EU/TR-III-372 (a), III-325 (b); AB III-12 "tooth paste"
+        self.assertEqual(sorted(pt(parse_scope("(a) Toothpaste (b) Mouthwash")[0])), ["mouthwash", "toothpaste"])
+        self.assertEqual(sorted(pt(parse_scope("a) Ağız çalkalama suyu b) Diş macunu")[0])), ["mouthwash", "toothpaste"])
+        self.assertIn("toothpaste", pt(parse_scope("Oral products, including mouth rinse, tooth paste")[0]))
+
+    def test_hair_lotion_and_shampoo(self):  # EU/TR-III-22 (c)
+        self.assertEqual(sorted(pt(parse_scope("Hair lotions and shampoos")[0])), ["hair_lotion", "shampoo"])
+        self.assertEqual(sorted(pt(parse_scope("Saç losyonları ve şampuanlar")[0])), ["hair_lotion", "shampoo"])
+
+    def test_rinse_off_shampoo_is_only_shampoo(self):  # EU/TR-V-32 (d): şampuan zaten durulanan ürün
+        self.assertEqual(pt(parse_scope("Rinse-off shampoo")[0]), ["shampoo"])
+        self.assertEqual(pt(parse_scope("Durulanan şampuanlar")[0]), ["shampoo"])
+        self.assertEqual(pt(parse_scope("Rinse-off anti-dandruff shampoo")[0]), ["antidandruff_shampoo"])  # III-310
+
+    def test_shampoo_not_lost(self):  # EU/TR-III-57 (b): şampuan eskiden hiç eşleşmiyordu
+        self.assertEqual(sorted(pt(parse_scope("Shampoo and face products")[0])), ["face_products", "shampoo"])
+
+    def test_antidandruff_not_plain_shampoo(self):
+        self.assertEqual(pt(parse_scope("Antidandruff shampoos")[0]), ["antidandruff_shampoo"])
+
+    def test_unrelated_rinse_off_kept(self):
+        self.assertEqual(pt(parse_scope("Rinse-off products")[0]), ["rinse_off_products"])
+
+
+class TestNonSprayIsNotProhibition(unittest.TestCase):
+    """v0.9: f'teki 'non-spray' bir yasak değil; sütun spreye başka yerde izin veriyorsa genel dışlama yok."""
+
+    def test_iii_297_following_spray_products(self):  # EU/TR-III-297
+        s, _ = parse_scope(
+            "(a) Oxidative hair dye products (b) Non-oxidative hair dye products (c) Rinse-off products other than "
+            "hair dye products (d) Other non-spray cosmetic products (e) The following spray products: fine "
+            "fragrances, hair sprays, antiperspirants and deodorants",
+            "(a) to (e): Not to be used in eye products and oral products.")
+        self.assertNotIn("inhalation_exposure_products", ex(s))
+        s, _ = parse_scope(
+            "(a) Okside edici saç boyası ürünleri (d) Sprey olmayan diğer kozmetik ürünler "
+            "(e)Aşağıdki sprey ürünler: Saf kokular , saç spreyleri", "")
+        self.assertNotIn("inhalation_exposure_products", ex(s))
+
+    def test_spray_and_non_spray(self):  # EU-III-70/75/382
+        s, _ = parse_scope("(a) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) "
+                           "(b) Deodorant")
+        self.assertNotIn("inhalation_exposure_products", ex(s))
+        s, _ = parse_scope("(d) Leave-on skin and hair products (non-spray/non-aerosol) "
+                           "(e) Leave-on hair products (spray/aerosol)")
+        self.assertNotIn("inhalation_exposure_products", ex(s))
+
+    def test_only_non_spray_keeps_exclusion_with_flag(self):  # EU/TR-V-25 (kullanıcı kararı: koru + elle kontrol)
+        s, flags = parse_scope("Toothpastes; Hand soaps; Deodorants (non-spray); Face powders")
+        self.assertIn("inhalation_exposure_products", ex(s))
+        self.assertTrue(any("non-spray" in f and "elle kontrol" in f for f in flags))
+        s, flags = parse_scope("(a) Diş macunları El sabunları Deodorantlar (sprey olmayan)")
+        self.assertIn("inhalation_exposure_products", ex(s))
+        self.assertTrue(any("non-spray" in f for f in flags))
+
+    def test_explicit_prohibition_still_excludes(self):
+        s, flags = parse_scope("Hair products", "Not to be used in aerosol dispensers (sprays)")
+        self.assertIn("inhalation_exposure_products", ex(s))
+        self.assertFalse(any("non-spray" in f for f in flags))
+        s, _ = parse_scope("", "Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek "
+                               "uygulamalarda kullanılmamalıdır.")
+        self.assertIn("inhalation_exposure_products", ex(s))
+
+    def test_spray_permission_helper(self):
+        import scope_parser as S
+        self.assertTrue(S._spray_permitted("Deodorant products (spray/aerosol)"))
+        self.assertTrue(S._spray_permitted("Aerosol antiperspirants or deodorants"))
+        self.assertFalse(S._spray_permitted("Deodorants (non-spray)"))
+        self.assertFalse(S._spray_permitted("deodorants, not in form of spray"))
+        self.assertFalse(S._spray_permitted("Sprey formunda olmayan deodorantlar"))
 
 
 if __name__ == "__main__":

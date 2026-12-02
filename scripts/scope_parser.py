@@ -21,6 +21,9 @@ v0.3 ilkeleri:
 v0.8 (şema v0.8): saç boyası ifadesinin hemen önündeki niteleyici alt tipi belirler:
 "non-oxidative / okside edici olmayan / oksidatif olmayan" -> non_oxidative_hair_dye_products,
 "oxidative / okside edici / oksidatif" -> oxidative_hair_dye_products; niteleyici yoksa hair_dye_products.
+
+v0.9 (şema v0.9): sözlükte alt tipi olan ürün adları alt tipe eşlenir (toothpaste, shampoo, hair_lotion), üst tipe
+genişletilmez. f'teki "non-spray" ancak sütun spreye hiçbir yerde izin vermiyorsa sprey dışlaması üretir.
 """
 import json
 import re
@@ -67,7 +70,13 @@ EYELASH_DYE_RE = re.compile(r"(eyelash dye\w*|colou?ring (?:the )?eyelashes|kirp
 # ("agiz gargarasi" ayrica oral_products sayilmaz). "El sabunu" bilerek hand_products kalir.
 SPECIFIC_PATTERNS = [
     (re.compile(r"\b(mouthwash\w*|mouth ?rinse\w*|ağız çalkalama\w*(?: su\w*)?|ağız gargara\w*|gargara\w*)", re.I), "mouthwash"),
-    (re.compile(r"\b(anti-?dandruff shampoo\w*|kepek önleyici şampuan\w*|kepeğe karşı şampuan\w*)", re.I), "antidandruff_shampoo"),
+    # v0.9: şampuan alt tipi zaten durulanan üründür; önündeki "rinse-off / durulanan" ayrıca rinse_off_products
+    # üretmez (V-32 (d) "Rinse-off shampoo" -> yalnız shampoo). Kepek önleyici şampuan genel şampuandan ÖNCE.
+    (re.compile(r"\b(?:rinse[- ]?off\s+|durulanan\s+)?(anti-?dandruff shampoo\w*|kepek önleyici şampuan\w*|"
+                r"kepeğe karşı şampuan\w*)", re.I), "antidandruff_shampoo"),
+    (re.compile(r"\b(?:rinse[- ]?off\s+|durulanan\s+)?(shampoo\w*|şampuan\w*)", re.I), "shampoo"),
+    (re.compile(r"\b(tooth ?pastes?|diş macun\w*)", re.I), "toothpaste"),  # AB III-12: "tooth paste"
+    (re.compile(r"\b(hair lotions?|saç losyon\w*)", re.I), "hair_lotion"),
     (re.compile(r"(?<!hand )(?<!el )\b(soaps?|sabun\w*)\b", re.I), "soap"),
     (re.compile(r"\b(fine fragrance\w*|saf koku\w*)", re.I), "fine_fragrance"),
     (re.compile(r"\b(eau de toilette|tuvalet su\w*)", re.I), "eau_de_toilette"),
@@ -111,6 +120,16 @@ OTHER_RE = re.compile(
 )
 INCLUDING_SPRAY_RE = re.compile(r"(including[^.;|]*spray|sprey\w*[^.;|]*dahil)", re.I)
 NON_SPRAY_RE = re.compile(r"(non[- ]spray|sprey olmayan)", re.I)
+# v0.9: f sütununda spreye İZİN veren ifade ("spray and non-spray", "(spray/aerosol)", "The following spray products",
+# "Aerosol antiperspirants"). Olumsuz biçimler (non-spray, not in form of spray, sprey (formunda) olmayan) önce silinir.
+NEG_SPRAY_RE = re.compile(r"non[- ]?(?:spray|aerosol)\w*|not in (?:the )?form of (?:an? )?(?:spray|aerosol)\w*|"
+                          r"(?:sprey|aerosol)\w*(?:\s+formunda)?\s+olmayan", re.I)
+POS_SPRAY_RE = re.compile(r"\b(?:spray|aerosol|sprey)\w*", re.I)
+
+
+def _spray_permitted(product_residue: str) -> bool:
+    """Ürün tipi sütununun (dışlamalar çıkarılmış) olumlu kısmı spreye açıkça izin veriyor mu?"""
+    return bool(POS_SPRAY_RE.search(NEG_SPRAY_RE.sub(" ", product_residue)))
 
 # ---------------------------------------------------------------------------
 # Dışlama kalıpları
@@ -321,8 +340,15 @@ def parse_scope(product_col: str, other_col: str = "", is_annex_ii: bool = False
     excluded = _excluded_tags(p_excl_parts + o_excl_parts)
 
     # Ürün tipi sütununda "non-spray" -> sprey ürünler dışlanır
-    if NON_SPRAY_RE.search(p_clean) and "inhalation_exposure_products" not in excluded:
+    # v0.9: "non-spray" bir YASAK değil, bir kalemin daraltmasıdır. Aynı sütun spreye başka yerde izin veriyorsa
+    # (III-297 (e) "The following spray products", III-70/75/382 "spray and non-spray") genel dışlama yazılmaz.
+    # İzin yoksa (V-25 "Deodorants (non-spray)") ihtiyatlı olarak dışlanır ama kaynaktan geniş olabileceği için
+    # elle kontrole düşer: dışlamayı kaldırmak sprey deodorantı izinli gösterirdi.
+    if NON_SPRAY_RE.search(p_clean) and "inhalation_exposure_products" not in excluded \
+            and not _spray_permitted(p_residue):
         excluded.append("inhalation_exposure_products")
+        flags.append("sprey dislamasi f'teki 'non-spray' niteleyicisinden cikarildi, kaynakta acik yasak yok; "
+                     "niteleyici yalniz bir kalemi daraltiyorsa genel dislama kaynaktan genis (elle kontrol)")
 
     # Bir bölümde sprey dışlanıp başka bölümde "sprey dahil" deniyorsa genel dışlama yapılmaz
     if "inhalation_exposure_products" in excluded and INCLUDING_SPRAY_RE.search(p_clean):
