@@ -18,7 +18,7 @@
   },
   "scope": {
     "product_types": [
-      "hair_dye_products"
+      "non_oxidative_hair_dye_products"
     ]
   },
   "raw_columns": {
@@ -27,7 +27,7 @@
   },
   "limits": [
     {
-      "applies_to": "hair_dye_products",
+      "applies_to": "non_oxidative_hair_dye_products",
       "max_percent": 0.3,
       "basis": "as_equivalent",
       "equivalent_to": "2,2’-[4-(4- aminofenilazo) fenilimino] dietanol ve lignosülfat’ın 1:1 oranında karışımı",

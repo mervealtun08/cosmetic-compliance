@@ -9,6 +9,8 @@ rules/ klasorundeki tum kural dosyalarini kontrol eder.
    - eu_counterpart / refers_to / related_rules ile gosterilen kural dosyasi var mi?
    - scope.product_types=["all"] iken alt sutunlarda spesifik urun kategorisi celiskisi var mi?
    - limits[].applies_to ile scope.product_types birbiriyle uyumlu mu?
+   - f sutununda "(non-)oxidative / okside edici (olmayan)" varken saç boyasi alt tipi kapsamda ve sinirda var mi?
+   - (BILGI) kapsam ["all"] ama sinirlar urun tipine ozel: motor scope ve limits'i birlikte okumali
    - raw_columns.other icinde inhalasyon/sprey yasagi varken kor limit uretilmis mi?
    - Word satir kirilmasindan bolunmus tek kelimelik INCI parcasi veya dipnot artigi var mi?
 
@@ -49,6 +51,12 @@ ALL_PRODUCTS_RE = re.compile(r"all cosmetic products|all products|tüm kozmetik 
 PERCENT_ONLY_RE = re.compile(r"^\s*(%\s*\d+(?:[.,]\d+)?|\d+(?:[.,]\d+)?\s*%)\s*$")
 NUMBER_ONLY_RE = re.compile(r"^\s*\d+(?:[.,]\d+)?\s*$")
 MARKER_RESIDUE_RE = re.compile(r"▼|—{3,}")
+# v0.8: okside edici / okside edici olmayan saç boyasi niteleyicileri (Ek III f sutunu)
+HAIR_DYE_QUALIFIERS = (
+    ("non_oxidative_hair_dye_products", re.compile(r"non[- ]?oxidative|okside edici olmayan|oksidatif olmayan", re.I)),
+    ("oxidative_hair_dye_products",
+     re.compile(r"(?<![\w-])oxidative|okside edici(?!\s+olmayan)|oksidatif(?!\s+olmayan)", re.I)),
+)
 # Dislama ifadeleri. Ingilizcede urun anahtar kelimeden SONRA, Turkcede ONCE gelir.
 EN_NEG_RE = re.compile(r"(with the exception of|except for\b|except\b|other than\b|excluding\b|not to be used (?:in|on|for)\b)([^.;:|()]*)", re.I)
 TR_NEG_RE = re.compile(r"([^.;:|()]*?)(hariç|haricinde|dışında\w*|kullanılma-?malıdır|kullanılmamalı|kullanılmaz)", re.I)
@@ -201,6 +209,37 @@ def check_semantic_consistency(rule: dict) -> tuple[list[str], list[str]]:
             problems.append(
                 f"limit/scope uyumsuzlugu: limits.applies_to='{applies_to}' scope.product_types icinde yok ({sorted(ptypes)})"
             )
+
+    # 4b) v0.8: f sutununda okside edici (olmayan) niteleyicisi varsa alt tip kapsamda olmali. Kapsam
+    #     ["all"]/unmapped ise ("(d) Other products", III-297) alt tip kapsamda yazilamaz; o zaman limits'te aranir.
+    #     Niteleyicili alt bent metnine (product_text) yazilmis her sinir da ayni alt tipe yazilmalidir.
+    lim_types = {t for lim in rule.get("limits", []) for t in [lim.get("applies_to"), *lim.get("applies_to_all_of", [])]}
+    for subtype, rx in HAIR_DYE_QUALIFIERS:
+        if not rx.search(raw_pt):
+            continue
+        if {"all", "unmapped_scope"} & ptypes:
+            if rule.get("limits") and subtype not in lim_types:
+                problems.append(f"saç boyası alt tipi eksik: f sütununda '{rx.search(raw_pt).group(0)}' geçiyor, "
+                                f"kapsam {sorted(ptypes)} ve limits.applies_to içinde '{subtype}' yok")
+        elif subtype not in ptypes:
+            problems.append(f"saç boyası alt tipi eksik: f sütununda '{rx.search(raw_pt).group(0)}' geçiyor "
+                            f"ama scope.product_types içinde '{subtype}' yok ({sorted(ptypes)})")
+    for i, lim in enumerate(rule.get("limits", [])):
+        ptext = lim.get("product_text", "")
+        for subtype, rx in HAIR_DYE_QUALIFIERS:
+            if rx.search(ptext) and lim.get("applies_to") not in (subtype, "unmapped_scope") \
+                    and subtype not in lim.get("applies_to_all_of", []):
+                problems.append(f"limits[{i}] saç boyası alt tipi eksik: product_text '{ptext[:60]}' ama "
+                                f"applies_to='{lim.get('applies_to')}' ('{subtype}' bekleniyordu)")
+
+    # 4c) Degismez (2026-12-02): kapsam ["all"] ama sinirlar urun tipine ozel (or. III-297: alt bentler limits'te).
+    #     Gecerli sekil, ama motor izin sorusunu scope VE limits[].applies_to'yu birlikte okuyarak yanitlamali.
+    #     single_ester / mixture_of_esters urun tipi degil (maddenin hali), sayilmaz (V-12).
+    if scope.get("product_types") == ["all"]:
+        specific = sorted({lim.get("applies_to") for lim in rule.get("limits", [])} - NON_PRODUCT_APPLIES_TO - {None})
+        if specific:
+            notes.append(f"kapsam genel ama sinirlar urun tipine ozel ({', '.join(specific)}); "
+                         f"motor scope ve limits[].applies_to alanlarinin ikisini de okumali")
 
     # 5) h (other) sutununda inhalasyon/sprey yasagi varken kor limit uretilmisse hata ver
     #    Alt bende ozgu yasak (requirements icinde subparts ile) da gecerli kayittir (or. III-44 yalniz (a)).

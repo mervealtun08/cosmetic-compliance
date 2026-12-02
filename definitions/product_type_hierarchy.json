@@ -41,6 +41,14 @@
     "hair_dye_products": [
       "hair_products"
     ],
+    "oxidative_hair_dye_products": [
+      "hair_dye_products",
+      "hair_products"
+    ],
+    "non_oxidative_hair_dye_products": [
+      "hair_dye_products",
+      "hair_products"
+    ],
     "eyelash_dye_products": [
       "eye_products"
     ],

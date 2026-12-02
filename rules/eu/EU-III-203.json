@@ -35,7 +35,8 @@
   },
   "scope": {
     "product_types": [
-      "hair_dye_products",
+      "oxidative_hair_dye_products",
+      "non_oxidative_hair_dye_products",
       "eyelash_dye_products"
     ]
   },
@@ -47,7 +48,7 @@
   },
   "limits": [
     {
-      "applies_to": "hair_dye_products",
+      "applies_to": "non_oxidative_hair_dye_products",
       "max_percent": 0.68,
       "basis": "as_equivalent",
       "equivalent_to": "free base",
@@ -57,7 +58,7 @@
       "source_text": "0,68 % as free base (1,0 % as dihydrochloride)"
     },
     {
-      "applies_to": "hair_dye_products",
+      "applies_to": "non_oxidative_hair_dye_products",
       "max_percent": 1.0,
       "basis": "as_equivalent",
       "equivalent_to": "dihydrochloride",
@@ -67,7 +68,7 @@
       "source_text": "0,68 % as free base (1,0 % as dihydrochloride)"
     },
     {
-      "applies_to": "hair_dye_products",
+      "applies_to": "oxidative_hair_dye_products",
       "max_percent": 0.68,
       "basis": "as_equivalent",
       "equivalent_to": "free base",
@@ -77,7 +78,7 @@
       "source_text": "After mixing under oxidative conditions the maximum concentration applied to hair or eyelashes must not exceed 0,68 % calculated as free base (1,0 % as dihydrochloride)"
     },
     {
-      "applies_to": "hair_dye_products",
+      "applies_to": "oxidative_hair_dye_products",
       "max_percent": 1.0,
       "basis": "as_equivalent",
       "equivalent_to": "dihydrochloride",

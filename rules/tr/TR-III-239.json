@@ -35,7 +35,7 @@
   },
   "scope": {
     "product_types": [
-      "hair_dye_products"
+      "oxidative_hair_dye_products"
     ]
   },
   "raw_columns": {
@@ -45,7 +45,7 @@
   },
   "limits": [
     {
-      "applies_to": "hair_dye_products",
+      "applies_to": "oxidative_hair_dye_products",
       "max_percent": 0.4,
       "basis": "as_equivalent",
       "equivalent_to": "tetra hidroklorür",
