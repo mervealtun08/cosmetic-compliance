@@ -30,7 +30,9 @@
       "face_products",
       "hand_products",
       "hair_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "( a)Durulanmayan cilt ürünleri ( yüz makyaj ürünleri, sprey/aerosol formundaki vücut losyonları, sprey, sprey/aerosol formundaki deodorant ve hidroalkolik parfümler hariç) ve durulanmayan saç ürünleri (sprey/ aerosol formdakiler hariç) (b) Yüz makyaj ürünleri ( dudak ürünleri, göz makyaj ürünleri ve makyaj çıkartıcılar hariç ) (c) Göz makyaj ürünleri ve makyaj çıkarıcılar (d) Durulanmayan saç ürünleri ( sprey/ aerosol) (e) Deodorant sprey/aerosol (f) Vücut losyon sprey/aerosol (g) Durulanan cilt ürünleri (el yıkama hariç) ve durulanan saç ürünleri h) El yıkama (i) Hidroalkolik bazlı parfümler j) Dudak ürünleri k) Diş macunu (l) 6-10 yaş çocuklar için ağız çalkalama ürünü (m) 10 yaş üstü çocuklar ve yetişkinler için ağız çalkalama ürünü (n) Ağız spreyi",

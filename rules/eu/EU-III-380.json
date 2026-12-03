@@ -31,7 +31,9 @@
     ],
     "excluded_product_types": [
       "children_under_3_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Hydroalcoholic-based fragrances (except hydroalcoholic-based fragrances intended for children below 3 years of age) (b) All rinse-off products (except shower gel/bath products, hand wash, hair conditioner and shampoo intended for children below 3 years of age) (c) All leave-on products (except hair conditioner, body lotion, face cream, hand cream, lipstick/lip balm and fragrance products intended for children below 3 years of age) (d) Toothpaste (e) Mouthwash (f) Shower gel/bath products, hand wash, shampoo, hair conditioner, body, face and hand (skin) care products, lipstick/lip balm and fragrance products intended for children below 3 years of age",

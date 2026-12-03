@@ -23,7 +23,9 @@
     ],
     "excluded_product_types": [
       "inhalation_exposure_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Solvent in oxidative hair dye products (b) Solvent in non-oxidative hair dye products",

@@ -21,7 +21,9 @@
       "antidandruff_shampoo",
       "soap",
       "deodorants_antiperspirants"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "(a) soap (b) anti-dandruff shampoos (c) deodorants, not in form of spray",

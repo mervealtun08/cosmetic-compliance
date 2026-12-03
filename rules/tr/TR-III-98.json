@@ -24,7 +24,9 @@
       "children_under_3_products",
       "inhalation_exposure_products",
       "oral_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Durulanan saç ürünleri (b) Vücut losyonu, göz farı, rimel, göz kalemi, ruj ve roll-on deodorant hariç Diğer ürünler (c) Vücut losyonu, göz farı, rimel, göz kalemi, ruj ve roll-on deodorant",

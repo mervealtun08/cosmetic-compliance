@@ -24,7 +24,9 @@
       "oral_products",
       "nail_products",
       "hair_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Saç ürünleri (b) Cilt bakım ürünleri (c) Tırnak sertleştirici ürünler (d) Ağız çalkalama ürünleri, diş macunları ve diş beyazlatıcılar veya ağartıcı ürünleri içeren ağız bakım ürünleri (e) Diş beyazlatıcılar veya ağartıcı ürünler f) Kirpiklere uygulanması amaçlanan ürünler",

@@ -19,7 +19,9 @@
   "scope": {
     "product_types": [
       "non_oxidative_hair_dye_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri",

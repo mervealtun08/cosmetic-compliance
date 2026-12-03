@@ -41,7 +41,9 @@
       "rinse_off_products",
       "leave_on_products",
       "deodorants_antiperspirants"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) (b) Deodorant (c) Make-up products (d) Leave-on products (except (a), (b) and (c)) (e) Rinse-off products",

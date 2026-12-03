@@ -24,7 +24,9 @@
       "oral_products",
       "rinse_off_products",
       "leave_on_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "Saf kokularda Tuvalet suyu (eau de toilette) Kokulu krem Diğer durulanmayan ürünler ve ağız bakım ürünlerinde Durulanan ürünler",

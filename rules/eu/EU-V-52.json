@@ -25,7 +25,9 @@
       "oral_products",
       "eye_products",
       "lip_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "max_concentration": "0,004 % (as AgCl)",

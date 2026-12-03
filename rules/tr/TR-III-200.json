@@ -21,7 +21,9 @@
       "oxidative_hair_dye_products",
       "non_oxidative_hair_dye_products",
       "eyelash_dye_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Okside edici saç boyalarında kullanılan saç boya maddeleri (b) Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri (c) Kirpik boyama amaçlı ürünler",

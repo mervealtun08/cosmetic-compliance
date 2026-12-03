@@ -44,7 +44,9 @@
       "oral_products",
       "rinse_off_products",
       "leave_on_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "Rinse-off products, except oral products: 2,5 % (acid) | Oral products: 1,7 % (acid) | Leave-on products: 0,5 % (acid)",

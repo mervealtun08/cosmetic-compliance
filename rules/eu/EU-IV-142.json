@@ -20,7 +20,9 @@
     "product_types": [
       "lip_products",
       "eye_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Lip products (b) Eye shadow",

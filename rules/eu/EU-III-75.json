@@ -25,7 +25,9 @@
       "deodorants_antiperspirants",
       "face_products",
       "hair_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) (b) Rinse-off skin and hair products (except shower gel/bath products) (c) Shower gel/bath products (d) Leave-on skin and hair products (non-spray/non-aerosol) (except body lotion) (e) Leave-on hair products (spray/aerosol) (f) Body lotion (g) Face make-up and make-up remover products (h) Oral products (i) Deodorant products (spray/aerosol)",

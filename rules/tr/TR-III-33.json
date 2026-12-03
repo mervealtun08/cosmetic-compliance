@@ -19,7 +19,9 @@
   "scope": {
     "product_types": [
       "oral_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "Ağız bakım ürünleri",

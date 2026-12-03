@@ -18,7 +18,9 @@
     "product_types": [
       "hair_dye_products",
       "eyelash_dye_products"
-    ]
+    ],
+    "nanomaterial_covered": true,
+    "nanomaterial_basis": "annex_ii_not_exempted"
   },
   "dates": {
     "applies_from": "2020-12-03",

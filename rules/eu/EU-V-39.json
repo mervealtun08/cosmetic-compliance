@@ -22,7 +22,9 @@
   "scope": {
     "product_types": [
       "rinse_off_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "Rinse-off products",

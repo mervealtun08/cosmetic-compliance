@@ -23,7 +23,9 @@
     "excluded_product_types": [
       "eye_products",
       "oral_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Okside edici saç boyası ürünleri (b) Okside edici olmayan saç boyası ürünleri (c) Saç boyası ürünleri hariç durulanan ürünler (d) Sprey olmayan diğer kozmetik ürünler (e)Aşağıdki sprey ürünler: Saf kokular , saç spreyleri, ter önleyici etkili ürünler ve deodorantlar",

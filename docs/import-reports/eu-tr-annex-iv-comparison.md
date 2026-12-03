@@ -33,8 +33,8 @@ Not: Koşul metinleri farklı dilde olduğu için içerik değil, sütunun dolu/
 
 | No | AB | TR | Madde |
 |---|---|---|---|
-| 59 | {'product_types': ['all'], 'excluded_product_types': ['mucous_membrane_products']} | {'product_types': ['unmapped_scope']} | Ammonium, (4-(alpha-(p-(diethylamino)phenyl)-2,4-disulfobenz… |
-| 142 | {'product_types': ['lip_products', 'eye_products']} | {'product_types': ['all']} | Silver (powder) [100 nm < particle diameter < 1 mm] |
+| 59 | {'product_types': ['all'], 'excluded_product_types': ['mucous_membrane_products'], 'nanomaterial_covered': False, 'nanomaterial_basis': 'preamble_exemption'} | {'product_types': ['unmapped_scope'], 'nanomaterial_covered': False, 'nanomaterial_basis': 'preamble_exemption'} | Ammonium, (4-(alpha-(p-(diethylamino)phenyl)-2,4-disulfobenz… |
+| 142 | {'product_types': ['lip_products', 'eye_products'], 'nanomaterial_covered': False, 'nanomaterial_basis': 'preamble_exemption'} | {'product_types': ['all'], 'nanomaterial_covered': False, 'nanomaterial_basis': 'preamble_exemption'} | Silver (powder) [100 nm < particle diameter < 1 mm] |
 
 ## Koşul sütunu farkları
 

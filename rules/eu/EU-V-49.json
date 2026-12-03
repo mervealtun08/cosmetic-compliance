@@ -23,7 +23,9 @@
     "excluded_product_types": [
       "mucous_membrane_products",
       "oral_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "max_concentration": "0,3 %",

@@ -17,6 +17,7 @@ import sys
 import warnings
 from pathlib import Path
 
+from nanomaterial import set_nano_scope
 from rule_protection import is_protected
 from amendments import default_index, introduced_by as amendment_introduced_by
 from source_text import strip_markers
@@ -235,6 +236,7 @@ def run(jur, entries, names=None):
             skipped.append(e["ref"])
             continue
         path = out_dir / f"{rule['rule_id']}.json"
+        set_nano_scope(rule)  # v1.2: scope dogdugu yerde tam (IV-126a: h sutununda nanomateryal aniliyor)
         if path.exists():
             manual = json.loads(path.read_text(encoding="utf-8"))
             if is_protected(manual):

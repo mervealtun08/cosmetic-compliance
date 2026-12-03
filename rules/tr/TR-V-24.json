@@ -22,7 +22,9 @@
     ],
     "excluded_product_types": [
       "mucous_membrane_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "Mukoz membranlara uygulanan ürünlerde kullanılmamalıdır",

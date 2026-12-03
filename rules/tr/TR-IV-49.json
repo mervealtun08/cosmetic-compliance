@@ -14,7 +14,9 @@
   },
   "scope": {
     "product_types": ["all"],
-    "excluded_product_types": ["mucous_membrane_products"]
+    "excluded_product_types": ["mucous_membrane_products"],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "related_rules": [
     { "rule_id": "TR-II-1352", "relation": "prohibited_when_used_in_hair_dye" }

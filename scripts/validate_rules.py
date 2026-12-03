@@ -13,6 +13,7 @@ rules/ klasorundeki tum kural dosyalarini kontrol eder.
    - (BILGI) kapsam ["all"] ama sinirlar urun tipine ozel: motor scope ve limits'i birlikte okumali
    - (BILGI) ust tip genislemesi: f'te alt tipi olan urun adi var ama kapsamda/sinirda yalniz ust tipi var
    - v1.0: value'lu requirement'ta operator var mi (needs_review muaf), eski inclusive alaniyla celisiyor mu?
+   - v1.2: Ek II'de nanomaterial_covered=false, form=nano iken false, ya da nano anilmadan explicitly_mentioned -> HATA
    - raw_columns.other icinde inhalasyon/sprey yasagi varken kor limit uretilmis mi?
    - Word satir kirilmasindan bolunmus tek kelimelik INCI parcasi veya dipnot artigi var mi?
 
@@ -28,6 +29,9 @@ try:
 except ImportError:
     sys.exit("HATA: jsonschema paketi kurulu degil. Once su komutu calistirin:\n"
              "  py -m pip install jsonschema")
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from nanomaterial import NANO_WORD_RE, exempt_annexes, nano_texts  # noqa: E402
 
 SCHEMA_PATH = Path("schema/rule.schema.json")
 RULES_DIR = Path("rules")
@@ -373,6 +377,7 @@ def main():
         missing = [d["key"] for d in pre.get("definitions", []) if not (d.get("EU", {}).get("text") and d.get("TR", {}).get("text"))]
         if bad or missing:
             sys.exit(f"HATA: definitions/preamble.json tutarsiz: sozlukte olmayan urun tipi {bad}, metni eksik {missing}")
+    exempt_annexes()  # v1.2: nano hukmunun ek listesi metindeki "Annexes III to VI" ile tutarli mi (degilse durur)
     hier_path = Path("definitions/product_type_hierarchy.json")
     if hier_path.exists():
         known = set(schema["$defs"]["product_type"]["enum"])
@@ -428,6 +433,22 @@ def main():
         for i, lim in enumerate(rule.get("limits", [])):
             if lim.get("applies_to") in lim.get("except_product_types", []):
                 problems.append(f"limits[{i}]: except_product_types kendi applies_to tipini ({lim['applies_to']}) iceriyor")
+        # v1.2 (H10): nano hukmu (on aciklama 3) Ek II'yi kapsamaz; yasakli maddenin nano formu da yasaktir
+        sc = rule.get("scope", {})
+        covered = sc.get("nanomaterial_covered")
+        if rule.get("annex") == "II" and covered is False:
+            problems.append("nanomaterial_covered=false ama Ek II: on aciklama (3) istisnasi Ek II'ye uygulanmaz; "
+                            "yasakli maddenin nano formu serbest gorunur")
+        if rule.get("substance", {}).get("form") == "nano" and covered is False:
+            problems.append("substance.form='nano' ama nanomaterial_covered=false")
+        mention = rule.get("substance", {}).get("form") == "nano" or any(
+            NANO_WORD_RE.search(t) for t in nano_texts(rule))
+        if sc.get("nanomaterial_basis") == "explicitly_mentioned" and not mention:
+            problems.append("nanomaterial_basis=explicitly_mentioned ama kayitta nano anilmiyor "
+                            "(kelime ici eslesme? or. 'nonanoate')")
+        if rule.get("annex") != "II" and covered is False and mention:
+            notes.append("nano metinde geciyor ama nanomaterial_covered=false (olumsuz anma mi? elle bakin)")
+
         raw_cols = rule.get("raw_columns") or {}
         for i, q in enumerate(rule.get("requirements", [])):
             # v1.0 (H4): sayisal kosulun yonu kaynaktan okunmus olmali; needs_review olanlar muaf (elle kontrolde)

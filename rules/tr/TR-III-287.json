@@ -22,7 +22,9 @@
       "leave_on_products",
       "face_products",
       "hair_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Durulanan saç ürünleri (b) Durulanmayan saç ürünleri (c) Durulanmayan yüz ürünleri",

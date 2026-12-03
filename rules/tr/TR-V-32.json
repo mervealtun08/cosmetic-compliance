@@ -22,7 +22,9 @@
       "hair_lotion",
       "face_products",
       "foot_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "(a)Saç losyonları (b)Yüz kremleri (c)Ayak bakım ürünleri (d)Durulanan şampuanlar",

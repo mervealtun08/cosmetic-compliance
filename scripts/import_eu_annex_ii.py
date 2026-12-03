@@ -13,6 +13,7 @@ import re
 import sys
 from pathlib import Path
 
+from nanomaterial import set_nano_scope
 from rule_protection import is_protected
 from amendments import default_index, introduced_by as amendment_introduced_by
 
@@ -246,6 +247,7 @@ def main():
         if deleted:
             deleted_list.append(rule["rule_id"])
             continue
+        set_nano_scope(rule)  # v1.2: scope dogdugu yerde tam (Ek II: daima true)
         if path.exists():
             manual = json.loads(path.read_text(encoding="utf-8"))
             if is_protected(manual):

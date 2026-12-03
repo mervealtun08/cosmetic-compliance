@@ -62,7 +62,9 @@
       "deodorants_antiperspirants",
       "face_products",
       "hair_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Lip make-up products, lipstick, lip salves (b) Deodorants and antiperspirants (c) Eye products, face make-up and make-up remover (d) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) (e) Leave-on skin products (except lip products, deodorants and antiperspirants, fragrance products, eye products, face make-up and make-up remover) and nail products (f) Oral products (g) Hair leave-on products (h) Skin and hair rinse-off products (i) Leave-on products for the anogenital area (baby wipes and intimate wipes)",

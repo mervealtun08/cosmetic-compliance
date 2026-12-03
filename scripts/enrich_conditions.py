@@ -15,6 +15,8 @@ Ilkeler:
 - Elle bicimlendirilmis (kanonik olmayan) dosyalara yazilmaz; raporda listelenir.
 - v1.0: value'lu her requirement'a esitsizlik yonu (operator) kaynak parcasindan yazilir (scripts/operators.py);
   yon taninmazsa needs_review (varsayilan yok).
+- v1.2: TUM kurallarin (Ek II dahil) scope'una nanomaterial_covered / nanomaterial_basis yazilir
+  (scripts/nanomaterial.py, preamble.json nano_not_covered hukmu).
 
 Calistirma:  py scripts/enrich_conditions.py
 Rapor:       docs/import-reports/conditions.md
@@ -26,8 +28,9 @@ from collections import Counter
 from pathlib import Path
 
 import footnotes as FN
+from nanomaterial import insert_scope_keys, set_nano_scope
 from operators import comparison_operator, direction_ops
-from rule_protection import Guard
+from rule_protection import Guard, diff_paths
 from scope_parser import parse_scope
 from subparts import (LABEL_RE, ROMAN_NESTED_RE, split_subparts,  # noqa: F401
                       subpart_map, protect_refs, restore_refs)
@@ -1099,6 +1102,7 @@ def assign_operators(base, st):
 
 def enrich(rule):
     base, st = enrich_core(rule)
+    set_nano_scope(base)  # v1.2: TUM kurallar (Ek II dahil); deger preamble.json'daki nano hukmunden
     return normalize_texts(base), st
 
 
@@ -1187,6 +1191,15 @@ def main():
             continue
         canonical = json.dumps(rule, ensure_ascii=False, indent=2) + "\n" == text
         if not canonical:
+            # v1.2: elle bicimli dosyada TEK degisiklik nano kapsam alanlarinin eklenmesiyse metin icinde eklenir
+            # (bicim korunur); sonuc beklenen sozlukle birebir ayni degilse yazilmaz.
+            over, add = diff_paths(json.loads(text), new)
+            if not over and add and all(p.startswith("scope.nanomaterial_") for p, _ in add):
+                patched = insert_scope_keys(text, new["scope"]["nanomaterial_covered"],
+                                            new["scope"]["nanomaterial_basis"])
+                if patched and json.loads(patched) == new and guard.write(path, json.loads(text), new, patched):
+                    written += 1
+                    continue
             manual.append(rule["rule_id"])
             continue
         if guard.write(path, json.loads(text), new, json.dumps(new, ensure_ascii=False, indent=2) + "\n"):

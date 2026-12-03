@@ -29,7 +29,9 @@
     ],
     "excluded_product_types": [
       "inhalation_exposure_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Diş macunları El sabunları Vücut sabunları/Duş jelleri Deodorantlar (sprey olmayan) Yüz pudraları ve leke kapatıcılar Yapay tırnak sistemleri uygulamasından önce el ve ayak tırnaklarını temizlemek için kullanılan tırnak ürünleri (b) Ağız çalkalama suları",

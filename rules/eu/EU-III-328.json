@@ -11,7 +11,9 @@
     "ec": ["218-080-2"]
   },
   "scope": {
-    "product_types": ["all"]
+    "product_types": ["all"],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "label_requirement": {
     "where": "ingredient_list",

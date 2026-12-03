@@ -14,13 +14,14 @@
     ],
     "ec": [
       "231-334-7"
-    ],
-    "form": "nano"
+    ]
   },
   "scope": {
     "product_types": [
       "all"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "other": "Esterdeki serbest allil alkol düzeyi % 0,1’den az olmalıdır"

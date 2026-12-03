@@ -24,7 +24,9 @@
       "oral_products",
       "nail_products",
       "hair_products"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Hair products (b) Skin products (c) Nail hardening products (d) Oral products, including mouth rinse, tooth paste and tooth whitening or bleaching products (e) Tooth whitening or bleaching products (f) Products intended for eyelashes",

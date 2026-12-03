@@ -79,6 +79,10 @@ REQ_FIELDS = {"type", "subparts", "value", "value_max", "unit", "inclusive", "le
               "body_area", "numerator", "denominator", "related_entries", "condition", "applies_to_raw_materials",
               "basis", "equivalent_to", "concentration_range", "exempt_if_labelled_as", "children_under_age",
               "children_relation", "prolonged_skin_contact", "above_percent", "exempt_if", "operator", "operator_source", "needs_review"}
+SCOPE_FIELDS = {"product_types", "excluded_product_types", "nanomaterial_covered", "nanomaterial_basis"}
+NANO_BASIS = {"annex_ii_not_exempted": "Ek II: ön açıklama (3) istisnası uygulanmaz (yasaklı maddenin nano formu da yasak)",
+              "explicitly_mentioned": "nano formu kayıtta açıkça anılıyor",
+              "preamble_exemption": "ön açıklama (3): Ek III–VI maddeleri, belirtilmedikçe nanomateryali kapsamaz"}
 OPERATOR_TEXT = {"<": "< (sınır dahil değil)", "<=": "≤ (sınır dahil)", ">": "> (sınır dahil değil)",
                  ">=": "≥ (sınır dahil)", "between": "aralık (iki uç dahil)"}
 
@@ -285,6 +289,7 @@ def check_coverage(rule):
     unknown += [f"requirements.type={q['type']}" for q in rule.get("requirements", []) if q["type"] not in REQ]
     unknown += sorted({f"requirements.{k}" for q in rule.get("requirements", []) for k in q if k not in REQ_FIELDS})
     unknown += sorted({f"limits.{k}" for l in rule.get("limits", []) for k in l if k not in LIMIT_FIELDS})
+    unknown += [f"scope.{k}" for k in rule["scope"] if k not in SCOPE_FIELDS]
     if unknown:
         sys.exit(f"HATA: {rule['rule_id']} kartinda gosterilmeyen alan(lar): {unknown}. "
                  "build_review.py'ye gosterim ekleyin.")
@@ -321,6 +326,9 @@ def render_json(rule):
     items = ["Geçerli: " + ", ".join(E(pt(x)) for x in sc["product_types"])]
     if sc.get("excluded_product_types"):
         items.append("Hariç (tüm kural için): " + ", ".join(E(pt(x)) for x in sc["excluded_product_types"]))
+    if "nanomaterial_covered" in sc:
+        items.append(("Nano formu KAPSAR" if sc["nanomaterial_covered"] else "Nano formu KAPSAMAZ")
+                     + " — " + NANO_BASIS.get(sc.get("nanomaterial_basis"), E(str(sc.get("nanomaterial_basis")))))
     sec("Kapsam", items)
 
     lims = []

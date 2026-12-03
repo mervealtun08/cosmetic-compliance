@@ -19,7 +19,9 @@
   "scope": {
     "product_types": [
       "all"
-    ]
+    ],
+    "nanomaterial_covered": false,
+    "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
     "product_type_body_parts": "(a)İtici ve pompalı sprey ürünler hariç yüz, el ve dudak ürünleri (b) İtici ve pompalı spreyler dahil vücut ürünleri (c) Diğer ürünler",
