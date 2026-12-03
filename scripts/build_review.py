@@ -44,7 +44,8 @@ META_KEYS = {"rule_id", "jurisdiction", "annex", "entry", "rule_type", "status",
 RENDERED_KEYS = {"substance", "scope", "limits", "requirements", "structuring", "dates", "warnings",
                  "label_requirement", "conditions", "exceptions", "unrepresentable_conditions", "related_rules",
                  "footnotes"}
-SUBSTANCE_KEYS = {"name", "inci", "cas", "ec", "components", "is_group", "matching", "form", "colour_index", "colour"}
+SUBSTANCE_KEYS = {"name", "inci", "cas", "ec", "components", "is_group", "matching", "form", "colour_index", "colour",
+                  "cas_ec_pairing"}
 
 PT = {
     "all": "tüm kozmetik ürünler", "general": "genel", "other_products": "diğer ürünler (öteki bentler dışında)",
@@ -78,7 +79,7 @@ REQ_FIELDS = {"type", "subparts", "value", "value_max", "unit", "inclusive", "le
               "rinse_off_above_percent", "declared_as", "product_types", "text", "source_text", "except_product_types",
               "body_area", "numerator", "denominator", "related_entries", "condition", "applies_to_raw_materials",
               "basis", "equivalent_to", "concentration_range", "exempt_if_labelled_as", "children_under_age",
-              "children_relation", "prolonged_skin_contact", "above_percent", "exempt_if", "operator", "operator_source", "needs_review"}
+              "children_relation", "prolonged_skin_contact", "above_percent", "exempt_if", "operator", "operator_source", "needs_review", "footnote_ref"}
 SCOPE_FIELDS = {"product_types", "excluded_product_types", "nanomaterial_covered", "nanomaterial_basis",
                 "covers_salts", "covers_free_base"}
 NANO_BASIS = {"annex_ii_not_exempted": "Ek II: ön açıklama (3) istisnası uygulanmaz (yasaklı maddenin nano formu da yasak)",
@@ -183,7 +184,8 @@ REQ = {
     "not_for_children_under_age": lambda q: f"{num(q['value'])} yaş altı çocuk ürünlerinde kullanılmaz",
     "avoid_nitrosamine_formation": lambda q: "Nitrozamin oluşumundan kaçınılmalı",
     "max_impurity_content": lambda q: f"Safsızlık sınırı: {q.get('text', '')} en fazla {num(q['value'])} {q.get('unit', '')}",
-    "group_total_max": lambda q: f"Grup toplam sınırı: {q.get('text', '')} birlikte en fazla %{num(q['value'])}",
+    "group_total_max": lambda q: (f"Grup toplam sınırı: {q.get('text') or ('dipnot (' + q['footnote_ref'] + ') maddeleri' if q.get('footnote_ref') else '')} "
+                                  f"birlikte en fazla %{num(q['value'])}"),
     "excluded_product_types": lambda q: "Şu ürünlerde kullanılmaz: " + ", ".join(pt(x) for x in q.get("product_types", [])),
     "prohibited_if_content_above": lambda q: (f"YASAK, ancak yalnız şu koşulda: {q.get('text', '')} içeriği "
                                               f"{'≥' if q.get('inclusive') else '>'} %{num(q['value'])} ise"),
@@ -312,6 +314,8 @@ def render_json(rule):
     for k, lab in (("colour_index", "Renk indeksi"), ("colour", "Renk"), ("form", "Form")):
         if s.get(k):
             ident.append(f"{lab}: {E(str(s[k]))}")
+    if s.get("cas_ec_pairing") == "not_in_source":
+        ident.append("CAS–EC eşleşmesi kaynakta yok: numaralar küme olarak geçerli, sıra eşlemesi yapılmaz")
     if s.get("is_group"):
         ident.append("Madde grubu (CAS ile eşleştirme elle)" if s.get("matching") == "manual_review" else "Madde grubu")
     elif s.get("matching"):

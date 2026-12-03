@@ -50,7 +50,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "Rinse-off products, except oral products: 2,5 % (acid) | Oral products: 1,7 % (acid) | Leave-on products: 0,5 % (acid)",
-    "max_concentration": "2,5 % (acid) | 1,7 % (acid) | 0,5 % (acid)"
+    "max_concentration": "2,5 % (acid) | 1,7 % (acid) | 0,5 % (acid)",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

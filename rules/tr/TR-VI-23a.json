@@ -28,8 +28,10 @@
     "nanomaterial_basis": "explicitly_mentioned"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "% 10 (5)",
-    "other": "Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır. Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: - Saflık ≥ 98.5 olmalı ve 2,2′-metilen- bis- (6 (2H-benzotriazol-2-il) -4- (izooktil) fenol) izomer fraksiyonu % 1.5’u geçmemelidir; - 25 ° C'de suda çözünürlük <5 ng/ L olmalıdır; - 25 ° C'de dağılım katsayısı (Log Pow): 12,7 olmalıdır; - Kaplamasız olmalıdır; -Medyan partikül boyutu D50 (bu çapın altındaki sayının % 50'si) ≥ 120 nm kütle dağılımı ve / veya ≥ 60 nm sayı boyutu dağılımı olmalıdır."
+    "other": "Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır. Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: - Saflık ≥ 98.5 olmalı ve 2,2′-metilen- bis- (6 (2H-benzotriazol-2-il) -4- (izooktil) fenol) izomer fraksiyonu % 1.5’u geçmemelidir; - 25 ° C'de suda çözünürlük <5 ng/ L olmalıdır; - 25 ° C'de dağılım katsayısı (Log Pow): 12,7 olmalıdır; - Kaplamasız olmalıdır; -Medyan partikül boyutu D50 (bu çapın altındaki sayının % 50'si) ≥ 120 nm kütle dağılımı ve / veya ≥ 60 nm sayı boyutu dağılımı olmalıdır.",
+    "label_warnings": ""
   },
   "limits": [
     {
@@ -47,7 +49,7 @@
     },
     {
       "type": "group_total_max",
-      "text": "dipnot (5)",
+      "footnote_ref": "5",
       "value": 10.0,
       "operator": "<=",
       "operator_source": "condition_text",

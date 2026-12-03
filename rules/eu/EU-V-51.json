@@ -24,8 +24,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "0,5 %",
-    "other": "Not to be used unless it can be shown that the maximum theoretical concentration of releasable formaldehyde, irrespective of the source, in the mixture as placed on the market is < 0,1 % w/w"
+    "other": "Not to be used unless it can be shown that the maximum theoretical concentration of releasable formaldehyde, irrespective of the source, in the mixture as placed on the market is < 0,1 % w/w",
+    "label_warnings": ""
   },
   "limits": [
     {

@@ -20,7 +20,8 @@
       "209-150-3",
       "216-472-8"
     ],
-    "colour": "white"
+    "colour": "white",
+    "cas_ec_pairing": "not_in_source"
   },
   "scope": {
     "product_types": [
@@ -29,7 +30,12 @@
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
   },
-  "raw_columns": {},
+  "raw_columns": {
+    "product_type_body_parts": "",
+    "max_concentration": "",
+    "other": "",
+    "label_warnings": ""
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,

@@ -25,7 +25,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Oral products (b) Other products",
-    "max_concentration": "(b) 0,002 % when used alone. When present in combination with methyl heptine carbonate, the combined level in the finished product shall not exceed 0,01 % (of which methyl octine carbonate shall not be more than 0,002 %)"
+    "max_concentration": "(b) 0,002 % when used alone. When present in combination with methyl heptine carbonate, the combined level in the finished product shall not exceed 0,01 % (of which methyl octine carbonate shall not be more than 0,002 %)",
+    "other": "",
+    "label_warnings": ""
   },
   "structuring": {
     "limits": "none",

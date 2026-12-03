@@ -26,6 +26,7 @@
   "raw_columns": {
     "product_type_body_parts": "Sadece kaş ve kirpikleri boyamak için",
     "max_concentration": "%4",
+    "other": "",
     "label_warnings": "Gümüş nitrat içerir. Ürünün gözle teması halinde derhal durulayınız."
   },
   "limits": [

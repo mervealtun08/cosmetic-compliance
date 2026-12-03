@@ -28,6 +28,7 @@
   "raw_columns": {
     "product_type_body_parts": "(a) Ağız bakım ürünleri (b) Şampuanlar ve yüz bakım ürünleri",
     "max_concentration": "% 3,5 (stronsiyum olarak). İzin verilen diğer stronsiyum ürünleri ile karıştırıldığında toplam stronsiyum içeriği % 3,5’i aşmamalıdır. % 2,1 (stronsiyum olarak). İzin verilen diğer stronsiyum ürünleri ile karıştırıldığında toplam stronsiyum içeriği % 2,1’i aşmamalıdır.",
+    "other": "",
     "label_warnings": "Stronsiyum klorür içerir. Çocuklar tarafından sıkça kullanılması tavsiye edilmez."
   },
   "requirements": [

@@ -21,7 +21,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "Rinse-off products",
-    "other": "Maximum 3,3'-dimethylbenzidine concentration in the colouring agent: 5 ppm"
+    "max_concentration": "",
+    "other": "Maximum 3,3'-dimethylbenzidine concentration in the colouring agent: 5 ppm",
+    "label_warnings": ""
   },
   "requirements": [
     {

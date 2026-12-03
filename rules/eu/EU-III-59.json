@@ -25,6 +25,8 @@
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Powdery products intended to be used for children under 3 years of age (b) Other products",
+    "max_concentration": "",
+    "other": "",
     "label_warnings": "(a) Keep powder away from children's nose and mouth"
   },
   "requirements": [

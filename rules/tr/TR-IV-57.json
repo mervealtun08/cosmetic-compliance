@@ -22,7 +22,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "other": "E 160f(*)"
+    "product_type_body_parts": "",
+    "max_concentration": "",
+    "other": "E 160f(*)",
+    "label_warnings": ""
   },
   "requirements": [
     {

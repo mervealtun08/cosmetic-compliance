@@ -28,7 +28,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "a) Mouthwash b) Toothpaste c) Other leave-on and rinse-off products",
-    "max_concentration": "a) 0,001 % b) 0,1 % c) 0,8 %"
+    "max_concentration": "a) 0,001 % b) 0,1 % c) 0,8 %",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

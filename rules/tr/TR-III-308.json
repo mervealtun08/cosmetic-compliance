@@ -48,7 +48,8 @@
   "raw_columns": {
     "product_type_body_parts": "(a) Durulanmayan ürünler (b) Durulanan ürünler",
     "max_concentration": "(a) %0,01 (b) % 0,1",
-    "other": "(a) ve (b) için: Ekstredeki/yağdaki alfa terthienyl (tertiyofen) miktarı ≤ % 0,35. (a) için: Güneşten koruma ürünlerinde ve kullandıktan sonra doğal/yapay UV ışığına maruz kalınması amaçlanan ürünlerde kullanılmamalıdır. (a) ve (b) için: 309 numaralı satırda yer alan Tagetes patula ile kombine olarak kullanılması halinde, Tagetes’in kullanıma hazır üründeki toplam miktarı (g) sütununda belirtilen maksimum konsantrasyon düzeylerini geçmemelidir."
+    "other": "(a) ve (b) için: Ekstredeki/yağdaki alfa terthienyl (tertiyofen) miktarı ≤ % 0,35. (a) için: Güneşten koruma ürünlerinde ve kullandıktan sonra doğal/yapay UV ışığına maruz kalınması amaçlanan ürünlerde kullanılmamalıdır. (a) ve (b) için: 309 numaralı satırda yer alan Tagetes patula ile kombine olarak kullanılması halinde, Tagetes’in kullanıma hazır üründeki toplam miktarı (g) sütununda belirtilen maksimum konsantrasyon düzeylerini geçmemelidir.",
+    "label_warnings": ""
   },
   "limits": [
     {

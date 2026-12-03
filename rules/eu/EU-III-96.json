@@ -28,7 +28,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "All cosmetic products, with the exception of oral products",
-    "max_concentration": "(a) 1,0 % in fine fragrance (b) 0,4 % in eau de toilette (c) 0,03 % in other products"
+    "max_concentration": "(a) 1,0 % in fine fragrance (b) 0,4 % in eau de toilette (c) 0,03 % in other products",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

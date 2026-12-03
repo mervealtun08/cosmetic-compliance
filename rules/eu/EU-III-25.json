@@ -26,6 +26,7 @@
   "raw_columns": {
     "product_type_body_parts": "Deodorants, antiperspirants and astringent lotions",
     "max_concentration": "6 % (as % anhydrous substance)",
+    "other": "",
     "label_warnings": "Avoid contact with eyes"
   },
   "limits": [

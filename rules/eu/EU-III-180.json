@@ -26,7 +26,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "max_concentration": "0,6 %"
+    "product_type_body_parts": "",
+    "max_concentration": "0,6 %",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

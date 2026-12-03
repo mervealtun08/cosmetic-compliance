@@ -26,7 +26,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Saç ürünleri (b) Sabun",
-    "max_concentration": "%1,5 (etidronik asit olarak) %0,2 (etidronik asit olarak)"
+    "max_concentration": "%1,5 (etidronik asit olarak) %0,2 (etidronik asit olarak)",
+    "other": "",
+    "label_warnings": ""
   },
   "structuring": {
     "limits": "none",

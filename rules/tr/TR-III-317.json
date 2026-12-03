@@ -24,7 +24,8 @@
   "raw_columns": {
     "product_type_body_parts": "Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri",
     "max_concentration": "%0,5",
-    "other": "Metansülfonat safsızlıkları, özellikle etilmetansülfonat bulunmamalıdır."
+    "other": "Metansülfonat safsızlıkları, özellikle etilmetansülfonat bulunmamalıdır.",
+    "label_warnings": ""
   },
   "limits": [
     {

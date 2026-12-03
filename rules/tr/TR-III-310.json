@@ -26,7 +26,8 @@
   "raw_columns": {
     "product_type_body_parts": "Durulanan kepek önleyici şampuanlar",
     "max_concentration": "% 2,0",
-    "other": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır."
+    "other": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır.",
+    "label_warnings": ""
   },
   "limits": [
     {

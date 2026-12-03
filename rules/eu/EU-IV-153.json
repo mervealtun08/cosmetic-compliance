@@ -26,7 +26,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "product_type_body_parts": "Not to be used in products applied on mucous membranes"
+    "product_type_body_parts": "Not to be used in products applied on mucous membranes",
+    "max_concentration": "",
+    "other": "",
+    "label_warnings": ""
   },
   "dates": {
     "applies_from": "2013-07-11",

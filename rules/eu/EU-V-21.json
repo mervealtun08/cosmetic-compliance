@@ -24,8 +24,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "0,1 %",
-    "other": "Avoid formation of nitrosamines"
+    "other": "Avoid formation of nitrosamines",
+    "label_warnings": ""
   },
   "limits": [
     {

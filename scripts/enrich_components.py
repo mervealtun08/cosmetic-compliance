@@ -177,6 +177,31 @@ def by_index(name, cas, ec):
     return [comps[k] for k in sorted(comps)]
 
 
+def slot_components(cas, ec):
+    """
+    H8 (v1.4): tek satirda CAS ve EC hucreleri AYNI ayracla (';' ya da '/') AYNI sayida yuvaya bolunuyorsa
+    yuva i'deki CAS'lar yuva i'deki EC'lerle ayni maddeye aittir; bos yuva kaynaktaki acik 'karsiligi yok'tur.
+      TR-III-124: CAS "9005-90-7; 8006-64-2; 8052-14-0" / EC "232-688-5; 232-350-7;" -> 3 bilesen, ucuncusunun EC'si yok
+    Yapi yoksa (ayrac yok, yuva sayilari farkli, bos bilesen) None: eslesme kaynakta yoktur, uydurulmaz.
+    Ad yazilmaz (TR satir sonu kaymasi, DECISIONS 63); amac yalniz CAS-EC eslesmesi.
+    """
+    for d in (";", "/"):
+        if d not in cas or d not in ec:
+            continue
+        cs, es = cas.split(d), ec.split(d)
+        if len(cs) != len(es) or len(cs) < 2:
+            return None
+        comps = []
+        for c_, e_ in zip(cs, es):
+            comp = {"cas": [norm_num(x) for x in re.findall(CAS_TOKEN, c_)],
+                    "ec": [norm_num(x) for x in re.findall(EC_TOKEN, e_)]}
+            if not comp["cas"] and not comp["ec"]:
+                return None
+            comps.append(comp)
+        return comps
+    return None
+
+
 def row_components(name, inci, cas, ec):
     """Tek kaynak satiri -> bilesen listesi."""
     cas_t, ec_t = tokens(INDEX_RE.sub(" ", cas), CAS_TOKEN), tokens(INDEX_RE.sub(" ", ec), EC_TOKEN)
@@ -442,6 +467,7 @@ def split_inci(rule, candidates, allow_same_length=False):
 def main():
     sources = {"EU": eu_rows(), "TR": tr_rows()}
     written, single, review, manual, inci_split = [], 0, [], [], []
+    slot_built, pairing_none = [], []  # H8 (v1.4)
     eu_inci, eu_comps = {}, {}
     guard = Guard("enrich_components.py")
     for path in sorted(Path("rules").glob("*/*.json")):  # once eu/, sonra tr/ (TR, AB bolmesini kullanir)
@@ -451,12 +477,26 @@ def main():
         rows = sources[rule["jurisdiction"]].get((rule["annex"], rule["entry"])) or []
         new = json.loads(text)
         new["substance"].pop("components", None)
+        new["substance"].pop("cas_ec_pairing", None)  # v1.4: her calismada yeniden belirlenir
 
         if rows and (len(s["cas"]) > 1 or len(s["ec"]) > 1):
             comps = build(rows, wrap_merge=rule["jurisdiction"] == "TR")
             if rule["jurisdiction"] == "TR":
                 comps = tr_inci_from_eu(comps, eu_comps.get(rule.get("eu_counterpart")))
             withc, status = apply(new, comps)
+            norm = normalize_rows(rows, rule["jurisdiction"] == "TR")
+            if status == "tek" and rule["annex"] != "II" and s["cas"] and s["ec"] and len(s["cas"]) != len(s["ec"]) \
+                    and len(norm) == 1:  # hizasizlik = iki dizi de dolu ve uzunluklar farkli (validate_rules ile ayni)
+                # H8: hizasiz duz diziler. Once kaynak hucrelerdeki acik yuva yapisi (';' / '/') denenir
+                slots = slot_components(norm[0][2] or "", norm[0][3] or "")
+                s_new, _ = apply(new, slots) if slots else (None, "tek")
+                if s_new is not None:  # yuva yapisi duz dizilerle birebir ayni kumeyi verdi
+                    withc, status = s_new, "yazildi"
+                    slot_built.append(rule["rule_id"])
+                else:
+                    # Eslesme kaynakta YOK: duz diziler kume olarak dogru; konumsal eslestirme (zip) yapilmaz
+                    new["substance"]["cas_ec_pairing"] = "not_in_source"
+                    pairing_none.append(rule["rule_id"])
             if status == "tek":
                 single += 1
             elif withc is None:
@@ -509,6 +549,13 @@ def main():
         "|---|---|---|",
     ]
     lines += [f"| {r} | {nc}/{ne} | {st} |" for r, st, nc, ne in review] or ["| — | — | Yok |"]
+    lines += ["", "## Hizasız CAS/EC dizileri (H8, v1.4)", "",
+              "Ek III–VI, components yok, CAS ve EC sayısı farklı kayıtlar. Kaynak hücreler aynı ayraçla (';' / '/') "
+              "aynı sayıda yuvaya bölünüyorsa yuva bazında components kuruldu; bölünmüyorsa eşleşme kaynakta yoktur, "
+              "düz diziler küme olarak doğrudur ve substance.cas_ec_pairing = \"not_in_source\" yazıldı (zip yapılmaz).", "",
+              f"- Yuva yapısından components kurulan: **{len(slot_built)}** {', '.join(slot_built) or '—'}",
+              f"- Eşleşme kaynakta yok (cas_ec_pairing=not_in_source): **{len(pairing_none)}** "
+              f"{', '.join(pairing_none) or '—'}"]
     lines += ["", "## Elle biçimlendirilmiş dosyalar için önerilen substance alanı", "",
               "Bu dosyalar elle düzenlendiği için betik yazmadı; aşağıdaki substance bloğu önerilir.", ""]
     for r, sub in manual:
@@ -518,7 +565,8 @@ def main():
     REPORT.write_text("\n".join(lines) + "\n", encoding="utf-8")
     guard.finish()
     print(f"components: toplam {total}, degisen {len(written)}, tek {single}, elle kontrol {len(review)}, "
-          f"elle bicimli {len(manual)}, inci bolunen {len(inci_split)} -> {REPORT}")
+          f"elle bicimli {len(manual)}, inci bolunen {len(inci_split)}; H8 yuvadan bilesen {len(slot_built)}, "
+          f"eslesme kaynakta yok {len(pairing_none)} -> {REPORT}")
 
 
 if __name__ == "__main__":

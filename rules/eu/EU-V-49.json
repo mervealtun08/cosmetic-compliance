@@ -28,8 +28,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "0,3 %",
-    "other": "Not to be used in oral products and in products applied on mucous membranes"
+    "other": "Not to be used in oral products and in products applied on mucous membranes",
+    "label_warnings": ""
   },
   "limits": [
     {

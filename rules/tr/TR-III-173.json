@@ -25,7 +25,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Ağız bakım ürünleri (b) Diğer ürünler",
-    "max_concentration": "(b) Tek başına kullanıldığında % 0,002. Metil heptin karbonat ile kombine halde bulunduğunda bitmiş üründeki toplam düzeyi %0,01’i aşmamalıdır (bahsedilen metil oktin karbonat düzeyi % 0,002’den fazla olmamalıdır.)"
+    "max_concentration": "(b) Tek başına kullanıldığında % 0,002. Metil heptin karbonat ile kombine halde bulunduğunda bitmiş üründeki toplam düzeyi %0,01’i aşmamalıdır (bahsedilen metil oktin karbonat düzeyi % 0,002’den fazla olmamalıdır.)",
+    "other": "",
+    "label_warnings": ""
   },
   "structuring": {
     "limits": "none",

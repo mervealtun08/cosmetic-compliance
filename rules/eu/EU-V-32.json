@@ -28,7 +28,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Hair lotions ( 21 ) (b) Face creams ( 21 ) (c) Foot care products ( 21 ) (d) Rinse-off shampoo ( 21 )",
-    "max_concentration": "(a) 0,2 % ( 21 ) (b) 0,2 % ( 21 ) (c) 0,2 % ( 21 ) (d) 0,5 % ( 21 )"
+    "max_concentration": "(a) 0,2 % ( 21 ) (b) 0,2 % ( 21 ) (c) 0,2 % ( 21 ) (d) 0,5 % ( 21 )",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

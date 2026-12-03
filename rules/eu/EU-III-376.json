@@ -18,6 +18,12 @@
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
   },
+  "raw_columns": {
+    "product_type_body_parts": "(a) Body lotion (b) other leave-on and rinse-off products",
+    "max_concentration": "(a) 0,05 % Retinol Equivalent (RE) (b) 0,3 % RE",
+    "other": "",
+    "label_warnings": "For any cosmetic product containing Retinol, Retinyl Acetate or Retinyl Palmitate the following, labelling is obligatory: ‘ Contains Vitamin A. Consider your daily intake before use’."
+  },
   "limits": [
     { "applies_to": "body_lotion", "max_percent": 0.05, "basis": "retinol_equivalent", "concentration_in": "ready_for_use_preparation" },
     { "applies_to": "other_leave_on_and_rinse_off", "max_percent": 0.3, "basis": "retinol_equivalent", "concentration_in": "ready_for_use_preparation" }

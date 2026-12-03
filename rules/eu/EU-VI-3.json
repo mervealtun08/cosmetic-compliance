@@ -28,7 +28,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "Face products with the exception of propellent spray products",
-    "max_concentration": "7,34 %"
+    "max_concentration": "7,34 %",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

@@ -17,7 +17,8 @@
     "ec": [
       "247-500-7",
       "220-239-6"
-    ]
+    ],
+    "cas_ec_pairing": "not_in_source"
   },
   "scope": {
     "product_types": [
@@ -28,7 +29,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "Rinse-off products",
-    "max_concentration": "0,0015 % (of a mixture in the ratio 3:1 of 5-chloro-2-methylisothiazol 3(2H)-one and 2-methylisothiazol-3 (2H)-one)"
+    "max_concentration": "0,0015 % (of a mixture in the ratio 3:1 of 5-chloro-2-methylisothiazol 3(2H)-one and 2-methylisothiazol-3 (2H)-one)",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

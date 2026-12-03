@@ -27,6 +27,7 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "%0,5",
     "other": "Aerosol dağıtıcılarda (spreylerde) kullanılmamalıdır.",
     "label_warnings": "Klorobutanol içermektedir."

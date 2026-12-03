@@ -30,7 +30,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "other": "Peroksit değeri 10 mmol /L’den az (15)"
+    "product_type_body_parts": "",
+    "max_concentration": "",
+    "other": "Peroksit değeri 10 mmol /L’den az (15)",
+    "label_warnings": ""
   },
   "requirements": [
     {

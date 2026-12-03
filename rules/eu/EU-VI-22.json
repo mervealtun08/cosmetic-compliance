@@ -42,7 +42,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "max_concentration": "5 % (as acid)"
+    "product_type_body_parts": "",
+    "max_concentration": "5 % (as acid)",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

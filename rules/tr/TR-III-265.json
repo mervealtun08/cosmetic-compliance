@@ -26,7 +26,8 @@
   "raw_columns": {
     "product_type_body_parts": "Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri",
     "max_concentration": "% 0,5",
-    "other": "Saç boya formülasyonlarında, Disperse Red 15’in Disperse Violet 1 içindeki safsızlığı < % 1 (a/a) olmalıdır."
+    "other": "Saç boya formülasyonlarında, Disperse Red 15’in Disperse Violet 1 içindeki safsızlığı < % 1 (a/a) olmalıdır.",
+    "label_warnings": ""
   },
   "limits": [
     {

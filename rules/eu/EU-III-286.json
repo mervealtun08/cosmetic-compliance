@@ -54,7 +54,8 @@
   "raw_columns": {
     "product_type_body_parts": "(a) Rinse-off hair products (b) Leave-on hair products (c) Leave-on face products",
     "max_concentration": "(a) 2,5 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride (b) 1,0 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride (c) 0,5 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride",
-    "other": "For purposes other than inhibiting the development of micro-organisms in the product. The purpose has to be apparent from the presentation of the product."
+    "other": "For purposes other than inhibiting the development of micro-organisms in the product. The purpose has to be apparent from the presentation of the product.",
+    "label_warnings": ""
   },
   "limits": [
     {

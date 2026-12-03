@@ -25,7 +25,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "product_type_body_parts": "Rinse-off products"
+    "product_type_body_parts": "Rinse-off products",
+    "max_concentration": "",
+    "other": "",
+    "label_warnings": ""
   },
   "dates": {
     "applies_from": "2013-07-11",

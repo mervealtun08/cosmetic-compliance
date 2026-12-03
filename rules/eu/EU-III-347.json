@@ -59,7 +59,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "other": "The presence of the substance or substances shall be indicated as ‘Cananga Odorata Oil/Extract’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration exceeds of the substance or substances: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+    "product_type_body_parts": "",
+    "max_concentration": "",
+    "other": "The presence of the substance or substances shall be indicated as ‘Cananga Odorata Oil/Extract’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration exceeds of the substance or substances: — 0,001 % in leave-on products — 0,01 % in rinse-off products.",
+    "label_warnings": ""
   },
   "requirements": [
     {

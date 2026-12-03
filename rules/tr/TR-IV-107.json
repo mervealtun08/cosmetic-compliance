@@ -23,7 +23,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "product_type_body_parts": "Göz ürünlerinde kullanılmamalıdır."
+    "product_type_body_parts": "Göz ürünlerinde kullanılmamalıdır.",
+    "max_concentration": "",
+    "other": "",
+    "label_warnings": ""
   },
   "dates": {
     "applies_from": "2023-11-08",

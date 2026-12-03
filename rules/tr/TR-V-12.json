@@ -25,6 +25,12 @@
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
   },
+  "raw_columns": {
+    "product_type_body_parts": "",
+    "max_concentration": "Tek ester için % 0,4 (asit olarak) Ester karışımları için % 0,8 (asit olarak)",
+    "other": "",
+    "label_warnings": ""
+  },
   "limits": [
     {
       "applies_to": "single_ester",

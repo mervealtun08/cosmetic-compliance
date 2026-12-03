@@ -25,6 +25,8 @@
   },
   "raw_columns": {
     "product_type_body_parts": "(a) 3 yaş altı çocuklar için hazırlanan toz ürünler (b) Diğer ürünler",
+    "max_concentration": "",
+    "other": "",
     "label_warnings": "(a) Tozu çocukların burun ve ağızlarından uzak tutunuz."
   },
   "requirements": [

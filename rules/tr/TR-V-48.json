@@ -27,6 +27,7 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "% 0,1",
     "other": "Aerosollerde (spreylerde) kullanılmamalıdır.",
     "label_warnings": "Glutaral ( 9) içerir."

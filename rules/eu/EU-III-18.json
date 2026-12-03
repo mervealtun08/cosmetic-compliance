@@ -25,7 +25,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "Rust inhibitor",
-    "max_concentration": "0,3 %"
+    "max_concentration": "0,3 %",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

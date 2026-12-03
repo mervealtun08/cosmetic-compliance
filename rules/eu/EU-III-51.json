@@ -27,7 +27,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "Stabilizer for hydrogen peroxidein rinse-off hair products Stabilizer for hydrogen peroxide in leave-on hair products",
-    "max_concentration": "(0,3 % as base) (0,03 % as base)"
+    "max_concentration": "(0,3 % as base) (0,03 % as base)",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

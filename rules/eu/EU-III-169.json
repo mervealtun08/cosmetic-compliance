@@ -25,7 +25,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Oral products (b) Other products",
-    "max_concentration": "(b) 0,1 %"
+    "max_concentration": "(b) 0,1 %",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

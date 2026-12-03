@@ -25,7 +25,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "a) İtici sprey ürünleri b) Diğer ürünler",
-    "max_concentration": "a) % 9 b) % 10"
+    "max_concentration": "a) % 9 b) % 10",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

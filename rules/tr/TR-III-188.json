@@ -30,7 +30,8 @@
   "raw_columns": {
     "product_type_body_parts": "(a) Okside edici saç boyalarında kullanılan çözücü (b) Okside edici olmayan saç boyalarında kullanılan çözücü",
     "max_concentration": "(a)% 4,0 (b) %2,0",
-    "other": "(a) (b) Aerosol dağıtıcılarda (spreylerde) kullanılmaz."
+    "other": "(a) (b) Aerosol dağıtıcılarda (spreylerde) kullanılmaz.",
+    "label_warnings": ""
   },
   "limits": [
     {

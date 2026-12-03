@@ -45,6 +45,7 @@
   },
   "raw_columns": {
     "product_type_body_parts": "Nail products",
+    "max_concentration": "",
     "other": "Professional use only",
     "label_warnings": "For professional use only Can cause an allergic reaction"
   },

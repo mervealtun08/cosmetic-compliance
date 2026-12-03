@@ -28,8 +28,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "% 0,2 (% 0,0024 gümüşe denk gelen)",
-    "other": "Ağız bakım ürünleri ve göz ürünlerinde kullanılmamalıdır."
+    "other": "Ağız bakım ürünleri ve göz ürünlerinde kullanılmamalıdır.",
+    "label_warnings": ""
   },
   "requirements": [
     {

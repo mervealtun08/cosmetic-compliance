@@ -26,7 +26,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Lip products (b) Eye shadow",
-    "max_concentration": "For (a) and (b): 0,2 %"
+    "max_concentration": "For (a) and (b): 0,2 %",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

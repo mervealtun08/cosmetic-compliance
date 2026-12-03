@@ -19,7 +19,8 @@
     "ec": [
       "211-533-5",
       "299-055-3"
-    ]
+    ],
+    "cas_ec_pairing": "not_in_source"
   },
   "scope": {
     "product_types": [
@@ -29,7 +30,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "max_concentration": "% 0,1"
+    "product_type_body_parts": "",
+    "max_concentration": "% 0,1",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

@@ -24,7 +24,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "other": "Esterdeki serbest allil alkol düzeyi % 0,1’den az olmalıdır"
+    "product_type_body_parts": "",
+    "max_concentration": "",
+    "other": "Esterdeki serbest allil alkol düzeyi % 0,1’den az olmalıdır",
+    "label_warnings": ""
   },
   "requirements": [
     {

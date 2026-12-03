@@ -15,7 +15,8 @@
     ],
     "ec": [
       "440-850-3"
-    ]
+    ],
+    "cas_ec_pairing": "not_in_source"
   },
   "scope": {
     "product_types": [

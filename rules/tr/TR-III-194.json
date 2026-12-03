@@ -24,7 +24,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "max_concentration": "100 mg/kg"
+    "product_type_body_parts": "",
+    "max_concentration": "100 mg/kg",
+    "other": "",
+    "label_warnings": ""
   },
   "structuring": {
     "limits": "none",

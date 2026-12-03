@@ -28,7 +28,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "Not to be used in products applied on mucuous membranes",
-    "max_concentration": "0,2 %"
+    "max_concentration": "0,2 %",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

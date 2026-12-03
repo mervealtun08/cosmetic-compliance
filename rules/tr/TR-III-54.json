@@ -29,7 +29,8 @@
   "raw_columns": {
     "product_type_body_parts": "Sadece durulanan ürünlerde kullanılmalıdır. Ağız bakım ürünlerinde kullanılmamalıdır.",
     "max_concentration": "%2",
-    "other": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır."
+    "other": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır.",
+    "label_warnings": ""
   },
   "limits": [
     {

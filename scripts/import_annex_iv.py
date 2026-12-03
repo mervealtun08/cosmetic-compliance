@@ -18,7 +18,8 @@ import warnings
 from pathlib import Path
 
 from nanomaterial import set_nano_scope
-from rule_protection import is_protected
+from rawcols import add_missing_raw_columns, raw_columns
+from rule_protection import Guard, is_protected
 from amendments import default_index, introduced_by as amendment_introduced_by
 from source_text import strip_markers
 
@@ -200,8 +201,8 @@ def build(jur, e, names=None):
         flags.append("diger kosul var (i)")
     if j:
         flags.append("etiket uyarisi var (j)")
-    rule["raw_columns"] = {k: v for k, v in (("product_type_body_parts", g), ("max_concentration", h),
-                                              ("other", i), ("label_warnings", j)) if v}
+    # v1.4 (H5): dort anahtar HER ZAMAN; bos sutun "" (Ek IV'te urun tipi g, maks. kons. h, diger i, uyari j)
+    rule["raw_columns"] = raw_columns(g, h, i, j)
     rule.update({
         "dates": {"applies_from": applies_from, "placing_prohibited_from": None,
                   "availability_prohibited_from": None},
@@ -230,6 +231,7 @@ def run(jur, entries, names=None):
     out_dir = Path("rules") / jur.lower()
     out_dir.mkdir(parents=True, exist_ok=True)
     written, kept, skipped, flagged, comparisons = 0, 0, [], [], []
+    guard = Guard(f"import_annex_iv.py {jur}")
     for e in entries:
         rule, flags = build(jur, e, names)
         if rule is None:
@@ -242,11 +244,13 @@ def run(jur, entries, names=None):
             if is_protected(manual):
                 kept += 1
                 comparisons.append((rule["rule_id"], compare(manual, rule)))
+                add_missing_raw_columns(path, manual, rule, guard)  # v1.4: sema geregi, kaynaktan; deftere
                 continue
         path.write_text(json.dumps(rule, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         written += 1
         if flags:
             flagged.append((rule["rule_id"], rule["substance"]["name"], flags))
+    guard.finish()
     report = Path(f"docs/import-reports/{jur.lower()}-annex-iv.md")
     report.parent.mkdir(parents=True, exist_ok=True)
     lines = [f"# {jur} Ek IV otomatik aktarım raporu", "", f"- Program: {VERSION}",

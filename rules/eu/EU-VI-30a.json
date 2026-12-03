@@ -28,8 +28,10 @@
     "nanomaterial_basis": "explicitly_mentioned"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "25 % ( 3 )",
-    "other": "Not to be used in applications that may lead to exposure of the end-user's lungs by inhalation. Only nanomaterials having the following characteristics are allowed: — purity ≥ 96 %, with wurtzite crystalline structure and physical appearance as clusters that are rod-like, star-like and/or isometric shapes, with impurities consisting only of carbon dioxide and water, whilst any other impurities are less than 1 % in total, — median diameter of the particle number size distribution D50 (50 % of the number below this diameter) > 30 nm and D1 (1 % below this size) > 20 nm, — water solubility < 50 mg/L — uncoated, or coated with triethoxycaprylylsilane, dimethicone, dimethoxydiphenylsilanetriethoxycaprylylsilane cross-polymer, or octyl triethoxy silane."
+    "other": "Not to be used in applications that may lead to exposure of the end-user's lungs by inhalation. Only nanomaterials having the following characteristics are allowed: — purity ≥ 96 %, with wurtzite crystalline structure and physical appearance as clusters that are rod-like, star-like and/or isometric shapes, with impurities consisting only of carbon dioxide and water, whilst any other impurities are less than 1 % in total, — median diameter of the particle number size distribution D50 (50 % of the number below this diameter) > 30 nm and D1 (1 % below this size) > 20 nm, — water solubility < 50 mg/L — uncoated, or coated with triethoxycaprylylsilane, dimethicone, dimethoxydiphenylsilanetriethoxycaprylylsilane cross-polymer, or octyl triethoxy silane.",
+    "label_warnings": ""
   },
   "limits": [
     {
@@ -55,7 +57,7 @@
     },
     {
       "type": "group_total_max",
-      "text": "dipnot (3)",
+      "footnote_ref": "3",
       "value": 25.0,
       "operator": "<=",
       "operator_source": "condition_text",

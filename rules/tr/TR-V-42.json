@@ -67,7 +67,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "max_concentration": "% 0,3 (klor heksidin olarak)"
+    "product_type_body_parts": "",
+    "max_concentration": "% 0,3 (klor heksidin olarak)",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

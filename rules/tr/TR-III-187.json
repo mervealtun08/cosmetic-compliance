@@ -29,7 +29,8 @@
   "raw_columns": {
     "product_type_body_parts": "Saç boyalarında kullanılan çözücü",
     "max_concentration": "%9",
-    "other": "Aerosol dağıtıcılarda (spreylerde) kullanılmaz."
+    "other": "Aerosol dağıtıcılarda (spreylerde) kullanılmaz.",
+    "label_warnings": ""
   },
   "limits": [
     {

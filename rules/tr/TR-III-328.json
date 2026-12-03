@@ -15,6 +15,12 @@
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
   },
+  "raw_columns": {
+    "product_type_body_parts": "",
+    "max_concentration": "",
+    "other": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır.",
+    "label_warnings": ""
+  },
   "label_requirement": {
     "where": "ingredient_list",
     "legal_reference": "Madde 22(1)(g)",

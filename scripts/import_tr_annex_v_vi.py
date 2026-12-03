@@ -19,7 +19,8 @@ import sys
 from pathlib import Path
 
 from nanomaterial import NANO_WORD_RE, set_nano_scope
-from rule_protection import is_protected
+from rawcols import add_missing_raw_columns, raw_columns
+from rule_protection import Guard, is_protected
 
 try:
     import docx
@@ -188,8 +189,7 @@ def build_rule(annex, e):
     if i:
         flags.append("etiket uyarisi var (i)")
 
-    raw = {k: v for k, v in (("product_type_body_parts", f), ("max_concentration", g),
-                             ("other", h), ("label_warnings", i)) if v}
+    raw = raw_columns(f, g, h, i)  # v1.4 (H5): dort anahtar HER ZAMAN; bos sutun ""
     rule = {
         "rule_id": f"TR-{annex}-{e['ref']}",
         "jurisdiction": "TR",
@@ -242,6 +242,7 @@ def main():
     for annex, cfg in ANNEXES.items():
         entries = read_entries(document, cfg["tables"])
         written, kept, skipped, flagged, structured, comparisons = 0, 0, [], [], 0, []
+        guard = Guard(f"import_tr_annex_v_vi.py {annex}")
         for e in entries:
             rule, flags = build_rule(annex, e)
             if rule is None:
@@ -254,12 +255,14 @@ def main():
                 if is_protected(manual):
                     kept += 1
                     comparisons.append((rule["rule_id"], compare(manual, rule)))
+                    add_missing_raw_columns(path, manual, rule, guard)  # v1.4: sema geregi, kaynaktan; deftere
                     continue
             path.write_text(json.dumps(rule, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
             written += 1
             structured += 1 if "limits" in rule else 0
             if flags:
                 flagged.append((rule["rule_id"], rule["substance"]["name"], flags))
+        guard.finish()
 
         report = Path(f"docs/import-reports/tr-annex-{annex.lower()}.md")
         lines = [f"# TR Ek {annex} otomatik aktarım raporu", "",

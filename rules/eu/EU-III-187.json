@@ -29,7 +29,8 @@
   "raw_columns": {
     "product_type_body_parts": "Solvent in hair dye products",
     "max_concentration": "9 %",
-    "other": "No use in aerosol dispensers (sprays)"
+    "other": "No use in aerosol dispensers (sprays)",
+    "label_warnings": ""
   },
   "limits": [
     {

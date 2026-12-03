@@ -30,7 +30,8 @@
   "raw_columns": {
     "product_type_body_parts": "(a) Oxidative hair dye products (b) Non-oxidative hair dye products (c) Rinse-off products other than hair dye products (d) Other non-spray cosmetic products (e) The following spray products: fine fragrances, hair sprays, antiperspirants and deodorants",
     "max_concentration": "(a) 7 % (b) 5 % (c) 10 % (d) 2,6 % (e) 2,6 %",
-    "other": "(a) to (e): The level of ethylene glycol impurity in Ethoxydiglycol must be ≤ 0,1 %. Not to be used in eye products and oral products."
+    "other": "(a) to (e): The level of ethylene glycol impurity in Ethoxydiglycol must be ≤ 0,1 %. Not to be used in eye products and oral products.",
+    "label_warnings": ""
   },
   "limits": [
     {

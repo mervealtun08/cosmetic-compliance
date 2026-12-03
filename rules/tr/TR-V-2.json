@@ -89,7 +89,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "max_concentration": "% 2 (asit)"
+    "product_type_body_parts": "",
+    "max_concentration": "% 2 (asit)",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

@@ -26,7 +26,8 @@
   "raw_columns": {
     "product_type_body_parts": "Korozyon önleyici",
     "max_concentration": "%0,2",
-    "other": "Sekonder ve/veya tersiyer aminlerle ya da nitrozamin oluşturabilecek diğer maddelerle kullanılmamalıdır."
+    "other": "Sekonder ve/veya tersiyer aminlerle ya da nitrozamin oluşturabilecek diğer maddelerle kullanılmamalıdır.",
+    "label_warnings": ""
   },
   "limits": [
     {

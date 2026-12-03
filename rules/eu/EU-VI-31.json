@@ -27,8 +27,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "5 %",
-    "other": "Not to be used in applications that may lead to exposure of the end user's lungs by inhalation."
+    "other": "Not to be used in applications that may lead to exposure of the end user's lungs by inhalation.",
+    "label_warnings": ""
   },
   "limits": [
     {

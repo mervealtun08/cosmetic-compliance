@@ -20,8 +20,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "1 %, when used in lip products",
-    "other": "Only in free acid form, when used in lip products"
+    "other": "Only in free acid form, when used in lip products",
+    "label_warnings": ""
   },
   "structuring": {
     "limits": "none",

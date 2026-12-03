@@ -27,7 +27,8 @@
   "raw_columns": {
     "product_type_body_parts": "(a) Face cream (b) Body lotion",
     "max_concentration": "(a) 2 % (b) 0,5 %",
-    "other": "Hydroquinone levels shall remain as low as possible in formulations containing alpha-Arbutin and shall not be higher than the unavoidable trace level."
+    "other": "Hydroquinone levels shall remain as low as possible in formulations containing alpha-Arbutin and shall not be higher than the unavoidable trace level.",
+    "label_warnings": ""
   },
   "limits": [
     {

@@ -48,7 +48,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Diş macunu (b) Diğer ürünler",
-    "max_concentration": "(a) %5 (b) %3"
+    "max_concentration": "(a) %5 (b) %3",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

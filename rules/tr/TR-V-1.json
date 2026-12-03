@@ -48,7 +48,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "Ağız bakım ürünleri hariç durulanan ürünler Ağız bakım ürünleri Durulanmayan ürünler",
-    "max_concentration": "% 2,5 (asit) % 1,7 (asit) % 0,5 (asit)"
+    "max_concentration": "% 2,5 (asit) % 1,7 (asit) % 0,5 (asit)",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

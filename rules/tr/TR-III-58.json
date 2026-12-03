@@ -26,6 +26,7 @@
   "raw_columns": {
     "product_type_body_parts": "Ağız bakım ürünleri",
     "max_concentration": "% 3,5 (stronsiyum olarak). İzin verilen diğer stronsiyum ürünleri ile karıştırıldığında toplam stronsiyum içeriği % 3,5’i aşmamalıdır.",
+    "other": "",
     "label_warnings": "Stronsiyum asetat içerir. Çocuklar tarafından sıkça kullanılması tavsiye edilmez."
   },
   "limits": [

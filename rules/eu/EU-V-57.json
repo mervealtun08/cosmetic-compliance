@@ -25,7 +25,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "Rinse-off products",
-    "max_concentration": "0,0015 %"
+    "max_concentration": "0,0015 %",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

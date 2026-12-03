@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "rule.schema.json",
   "title": "Kozmetik mevzuat kural kaydi",
-  "description": "v1.3 - Pilot kurallardan cikarildi (v0.1); v0.2 sablon genisletmesi; v0.3 substance.components; v0.4 limits alt bent alanlari, requirements ve structuring; v0.5 yeni urun tipleri (definitions/product_type_hierarchy.json); v0.6 kesisim siniri (applies_to=intersection + applies_to_all_of), toothpaste/bath_shower_products/body_cream, after_mixing_for_use, atom_ratio_range ve requirements daraltma alanlari; v0.7 grup toplami esasi/uyeleri, etiket kosullari (concentration_range, children_under_age, above_percent, exempt_if...), limits.except_product_types, satir dipnotlari (footnotes); v0.8 oxidative_hair_dye_products / non_oxidative_hair_dye_products (hair_dye_products alt tipleri, Ek III f sutunundaki 'okside edici (olmayan)' ayrimi); v0.9 hair_lotion (ust tipi hair_products); v1.0 requirements[].operator (<, <=, >, >=, between; value varsa zorunlu, yon kaynak metinden) ve needs_review; v1.1 requirements[].operator_source (condition_text | column_g_header; operator varsa zorunlu); v1.2 scope.nanomaterial_covered + nanomaterial_basis (zorunlu; on aciklama (3) Ek III-VI icin, Ek II'de daima true); v1.3 footnotes.effect scope_extension / scope_restriction (tanimli), scope.covers_salts / covers_free_base; Ek II onceligi definitions/precedence.json. Her kural dosyasi bu kaliba uymalidir.",
+  "description": "v1.4 - Pilot kurallardan cikarildi (v0.1); v0.2 sablon genisletmesi; v0.3 substance.components; v0.4 limits alt bent alanlari, requirements ve structuring; v0.5 yeni urun tipleri (definitions/product_type_hierarchy.json); v0.6 kesisim siniri (applies_to=intersection + applies_to_all_of), toothpaste/bath_shower_products/body_cream, after_mixing_for_use, atom_ratio_range ve requirements daraltma alanlari; v0.7 grup toplami esasi/uyeleri, etiket kosullari (concentration_range, children_under_age, above_percent, exempt_if...), limits.except_product_types, satir dipnotlari (footnotes); v0.8 oxidative_hair_dye_products / non_oxidative_hair_dye_products (hair_dye_products alt tipleri, Ek III f sutunundaki 'okside edici (olmayan)' ayrimi); v0.9 hair_lotion (ust tipi hair_products); v1.0 requirements[].operator (<, <=, >, >=, between; value varsa zorunlu, yon kaynak metinden) ve needs_review; v1.1 requirements[].operator_source (condition_text | column_g_header; operator varsa zorunlu); v1.2 scope.nanomaterial_covered + nanomaterial_basis (zorunlu; on aciklama (3) Ek III-VI icin, Ek II'de daima true); v1.3 footnotes.effect scope_extension / scope_restriction (tanimli), scope.covers_salts / covers_free_base; Ek II onceligi definitions/precedence.json; v1.4 raw_columns Ek III-VI'da dort anahtar zorunlu / Ek II'de yok, requirements[].footnote_ref, substance.cas_ec_pairing. Her kural dosyasi bu kaliba uymalidir.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -41,6 +41,10 @@
         "form": { "enum": ["nano"] },
         "is_group": { "type": "boolean" },
         "matching": { "enum": ["auto", "manual_review"] },
+        "cas_ec_pairing": {
+          "description": "v1.4 (H8): not_in_source = kaynak tum CAS'lari bir hucrede, tum EC'leri baska hucrede veriyor; hangi CAS'in hangi EC'ye ait oldugu mevzuatta YOK. cas/ec duz dizileri KUME olarak dogrudur; konumsal eslestirme (zip) yapilmaz, eslestirme kume uyeligiyle. Motor cekimser KALMAZ. Yalniz components yokken ve cas/ec sayisi farkliyken yazilir.",
+          "enum": ["not_in_source"]
+        },
         "components": {
           "description": "Cok bilesenli girislerde hangi CAS/EC/INCI'nin birbirine ait oldugu (kaynak satir/dizin yapisindan). Duz cas/ec dizileri bilesenlerin birlesimine esittir.",
           "type": "array",
@@ -184,9 +188,10 @@
     },
 
     "raw_columns": {
-      "description": "Otomatik aktarimda kaynagin kosul sutunlari aynen (f: urun tipi, g: maks. konsantrasyon, h: diger, i: etiket uyarisi). Yapilandirilana kadar burada durur.",
+      "description": "Kaynagin kosul sutunlari aynen (Ek III/V/VI f: urun tipi, g: maks. konsantrasyon, h: diger, i: etiket uyarisi; Ek IV g/h/i/j). v1.4: Ek III-VI'da dort anahtar ZORUNLU, bos sutun \"\" (anahtar atlanmaz: 'sutun bos' ile 'okunamadi' ayirt edilsin). Ek II'de raw_columns YOKTUR (f/g/h/i sutunu yok).",
       "type": "object",
       "additionalProperties": false,
+      "required": ["product_type_body_parts", "max_concentration", "other", "label_warnings"],
       "properties": {
         "product_type_body_parts": { "type": "string" },
         "max_concentration": { "type": "string" },
@@ -252,6 +257,10 @@
           "operator": {
             "description": "v1.0: kosulun yonu, KAYNAK METINDEN (tip adindan degil): olculen deger <op> value. between: value <= x <= value_max (aralik). Ornek: max_peroxide_value + 'less than 10' -> '<' (10,0 uygun degil).",
             "enum": ["<", "<=", ">", ">=", "between"]
+          },
+          "footnote_ref": {
+            "description": "v1.4 (H7): kosul bir satir dipnotundan turetildiyse dipnot numarasi; dipnotun metni yalniz footnotes[] icinde durur (tekrar edilmez). Deger o kaydin footnotes[].no listesinde olmalidir.",
+            "type": "string", "pattern": "^[0-9]+$"
           },
           "operator_source": {
             "description": "v1.1: operatorun kaynagi. condition_text = kosul metnindeki acik yon ifadesi ('less than', 'must not exceed', '<' ...). column_g_header = deger Ek III/V/VI g sutunundan ve kendi metninde yon ifadesi yok; yon sutunun mevzuattaki basligindan ('Maximum concentration in ready for use preparation' / 'Kullanima hazir urunlerdeki maksimum konsantrasyon') -> '<='.",
@@ -385,6 +394,12 @@
   },
 
   "allOf": [
+    {
+      "description": "v1.4 (H5): Ek III-VI'da raw_columns zorunlu (dort anahtar); Ek II'de raw_columns bulunmaz.",
+      "if": { "properties": { "annex": { "const": "II" } } },
+      "then": { "not": { "required": ["raw_columns"] } },
+      "else": { "required": ["raw_columns"] }
+    },
     {
       "description": "v1.2: nano hukmu (on aciklama 3) Ek II'ye uygulanmaz; Ek II kaydi nano formu da kapsar. Ek III-VI annex_ii_not_exempted gerekcesini kullanamaz.",
       "if": { "properties": { "annex": { "const": "II" } } },

@@ -25,7 +25,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri",
-    "max_concentration": "% 0,3 (2,2’-[4-(4- aminofenilazo) fenilimino] dietanol ve lignosülfat’ın 1:1 oranında karışımı)"
+    "max_concentration": "% 0,3 (2,2’-[4-(4- aminofenilazo) fenilimino] dietanol ve lignosülfat’ın 1:1 oranında karışımı)",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

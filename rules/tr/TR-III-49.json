@@ -26,6 +26,7 @@
   "raw_columns": {
     "product_type_body_parts": "Kepek önleyici şampuanlar",
     "max_concentration": "%1",
+    "other": "",
     "label_warnings": "Selenyum disülfür içerir. Göz ve hasarlı cilt ile temasından kaçınınız."
   },
   "limits": [

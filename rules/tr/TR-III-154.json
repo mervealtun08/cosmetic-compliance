@@ -28,8 +28,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "%0,4",
-    "other": "Konsantrasyonunun —durulanmayan ürünlerde % 0,001 —durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Myroxylon Pereirae Oil/ Extract’ olarak belirtilmiş olmalıdır."
+    "other": "Konsantrasyonunun —durulanmayan ürünlerde % 0,001 —durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Myroxylon Pereirae Oil/ Extract’ olarak belirtilmiş olmalıdır.",
+    "label_warnings": ""
   },
   "limits": [
     {

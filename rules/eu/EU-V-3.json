@@ -18,6 +18,12 @@
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
   },
+  "raw_columns": {
+    "product_type_body_parts": "",
+    "max_concentration": "0,5 % (acid)",
+    "other": "Not to be used in products for children under 3 years of age. Not to be used in oral products. Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation. Not to be used in products for children under 3 years of age, except for shampoos.",
+    "label_warnings": "Not to be used for children under 3 years of age ( 12 ) Not to be used for children under 3 years of age ( 2 )"
+  },
   "limits": [
     { "applies_to": "all", "max_percent": 0.5, "basis": "as_acid", "concentration_in": "ready_for_use_preparation" }
   ],

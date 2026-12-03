@@ -32,7 +32,8 @@
   "raw_columns": {
     "product_type_body_parts": "(a) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) (b) Rinse-off skin and hair products (except shower gel/bath products) (c) Shower gel/bath products (d) Leave-on skin and hair products (non-spray/non-aerosol) (except body lotion) (e) Leave-on hair products (spray/aerosol) (f) Body lotion (g) Face make-up and make-up remover products (h) Oral products (i) Deodorant products (spray/aerosol)",
     "max_concentration": "(a) 4 % (b) 0,5 % (c) 1,3 % (d) 0,5 % (e) 0,5 % (f) 0,7 % (g) 0,2 % (h) 0,004 % (i) 0,91 %",
-    "other": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+    "other": "The presence of the substance shall be indicated in the list of ingredients referred to in Article 19(1), point (g), when its concentration exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products.",
+    "label_warnings": ""
   },
   "limits": [
     {

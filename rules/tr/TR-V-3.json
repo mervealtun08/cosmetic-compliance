@@ -41,6 +41,12 @@
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
   },
+  "raw_columns": {
+    "product_type_body_parts": "",
+    "max_concentration": "% 0,5 (asit)",
+    "other": "3 yaşın altındaki çocuklara yönelik ürünlerde kullanılmamalıdır. Ağız bakım ürünlerinde kullanılmamalıdır. Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır. Şampuanlar hariç olmak üzere 3 yaşın altındaki çocuklara yönelik ürünlerde kullanılmamalıdır.",
+    "label_warnings": "3 yaş altı çocuklar için kullanılmamalıdır. ( 12) 3 yaş altı çocuklar için kullanılmamalıdır. (2)"
+  },
   "limits": [
     {
       "applies_to": "all",

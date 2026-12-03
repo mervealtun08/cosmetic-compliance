@@ -27,6 +27,7 @@
   "raw_columns": {
     "product_type_body_parts": "(a)Durulanan ürünler (b)Durulanma- yan ürünler",
     "max_concentration": "(a) % 0,2 (fenol olarak) (b) % 0,15 (fenol olarak)",
+    "other": "",
     "label_warnings": "Göz ile temasından kaçınınız."
   },
   "limits": [

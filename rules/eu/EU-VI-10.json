@@ -25,7 +25,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "a) Propellant spray products b) Other products",
-    "max_concentration": "a) 9 % b) 10 %"
+    "max_concentration": "a) 9 % b) 10 %",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

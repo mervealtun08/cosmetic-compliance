@@ -28,7 +28,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri",
-    "max_concentration": "%25"
+    "max_concentration": "%25",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

@@ -26,6 +26,7 @@
   "raw_columns": {
     "product_type_body_parts": "Göz ürünleri",
     "max_concentration": "% 0,007 (Civa- Hg). Bu Yönetmelikte izin verilen başka civa bileşikleriyle karıştırılırsa, maksimum civa konsantrasyonu % 0,007’de sabit olmalıdır.",
+    "other": "",
     "label_warnings": "Tiyomersal içerir."
   },
   "limits": [

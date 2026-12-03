@@ -24,7 +24,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "other": "Level of free allyl alcohol in the ester shall be less than 0,1 %"
+    "product_type_body_parts": "",
+    "max_concentration": "",
+    "other": "Level of free allyl alcohol in the ester shall be less than 0,1 %",
+    "label_warnings": ""
   },
   "requirements": [
     {

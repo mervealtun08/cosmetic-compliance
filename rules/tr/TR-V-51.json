@@ -24,8 +24,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "% 0,5",
-    "other": "Kaynağına bakılmaksızın, piyasaya arz edilen karışımlarda açığa çıkabilecek formaldehitin maksimum teorik konsantrasyonunun <% 0,1 a/a olduğu kanıtlanmadan kullanılmamalıdır."
+    "other": "Kaynağına bakılmaksızın, piyasaya arz edilen karışımlarda açığa çıkabilecek formaldehitin maksimum teorik konsantrasyonunun <% 0,1 a/a olduğu kanıtlanmadan kullanılmamalıdır.",
+    "label_warnings": ""
   },
   "limits": [
     {

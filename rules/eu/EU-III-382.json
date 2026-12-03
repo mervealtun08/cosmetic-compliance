@@ -48,7 +48,8 @@
   "raw_columns": {
     "product_type_body_parts": "(a) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) (b) Deodorant (c) Make-up products (d) Leave-on products (except (a), (b) and (c)) (e) Rinse-off products",
     "max_concentration": "(a) 0,9 % (b) 0,05 % (c) 0,05 % (d) 0,1 % (e) 0,2 %",
-    "other": "For (a) – (e): stabilised with 1 % alpha- tocopherol (applies to raw materials)."
+    "other": "For (a) – (e): stabilised with 1 % alpha- tocopherol (applies to raw materials).",
+    "label_warnings": ""
   },
   "limits": [
     {

@@ -30,7 +30,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "Fine fragrance Eau de toilette Fragrance cream Other leave-on products and oral products Rinse-off products",
-    "max_concentration": "0,01 % 0,004 % 0,002 % 0,0002 % 0,001 %"
+    "max_concentration": "0,01 % 0,004 % 0,002 % 0,0002 % 0,001 %",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

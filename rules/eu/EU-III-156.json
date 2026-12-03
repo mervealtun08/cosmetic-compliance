@@ -30,7 +30,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Leave-on products (b) Rinse-off products",
-    "max_concentration": "(a) 0,4 % of Cumin oil"
+    "max_concentration": "(a) 0,4 % of Cumin oil",
+    "other": "",
+    "label_warnings": ""
   },
   "structuring": {
     "limits": "none",

@@ -24,8 +24,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "% 0,1",
-    "other": "Nitrözamin oluşumundan kaçınılmalıdır."
+    "other": "Nitrözamin oluşumundan kaçınılmalıdır.",
+    "label_warnings": ""
   },
   "limits": [
     {

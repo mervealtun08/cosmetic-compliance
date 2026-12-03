@@ -26,7 +26,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Leave-on products (b) Rinse-off products",
-    "max_concentration": "(a) 3,0 % (b) 4,0 %"
+    "max_concentration": "(a) 3,0 % (b) 4,0 %",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {
