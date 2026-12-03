@@ -874,6 +874,8 @@ def strip_own(rule):
     new.pop("requirements", None)
     new.pop("structuring", None)
     new.pop("footnotes", None)
+    for k in ("covers_salts", "covers_free_base"):  # v1.3: dipnottan (scope_extension) yeniden uretilir
+        (new.get("scope") or {}).pop(k, None)
     return new
 
 

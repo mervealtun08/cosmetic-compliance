@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "rule.schema.json",
   "title": "Kozmetik mevzuat kural kaydi",
-  "description": "v1.2 - Pilot kurallardan cikarildi (v0.1); v0.2 sablon genisletmesi; v0.3 substance.components; v0.4 limits alt bent alanlari, requirements ve structuring; v0.5 yeni urun tipleri (definitions/product_type_hierarchy.json); v0.6 kesisim siniri (applies_to=intersection + applies_to_all_of), toothpaste/bath_shower_products/body_cream, after_mixing_for_use, atom_ratio_range ve requirements daraltma alanlari; v0.7 grup toplami esasi/uyeleri, etiket kosullari (concentration_range, children_under_age, above_percent, exempt_if...), limits.except_product_types, satir dipnotlari (footnotes); v0.8 oxidative_hair_dye_products / non_oxidative_hair_dye_products (hair_dye_products alt tipleri, Ek III f sutunundaki 'okside edici (olmayan)' ayrimi); v0.9 hair_lotion (ust tipi hair_products); v1.0 requirements[].operator (<, <=, >, >=, between; value varsa zorunlu, yon kaynak metinden) ve needs_review; v1.1 requirements[].operator_source (condition_text | column_g_header; operator varsa zorunlu); v1.2 scope.nanomaterial_covered + nanomaterial_basis (zorunlu; on aciklama (3) Ek III-VI icin, Ek II'de daima true). Her kural dosyasi bu kaliba uymalidir.",
+  "description": "v1.3 - Pilot kurallardan cikarildi (v0.1); v0.2 sablon genisletmesi; v0.3 substance.components; v0.4 limits alt bent alanlari, requirements ve structuring; v0.5 yeni urun tipleri (definitions/product_type_hierarchy.json); v0.6 kesisim siniri (applies_to=intersection + applies_to_all_of), toothpaste/bath_shower_products/body_cream, after_mixing_for_use, atom_ratio_range ve requirements daraltma alanlari; v0.7 grup toplami esasi/uyeleri, etiket kosullari (concentration_range, children_under_age, above_percent, exempt_if...), limits.except_product_types, satir dipnotlari (footnotes); v0.8 oxidative_hair_dye_products / non_oxidative_hair_dye_products (hair_dye_products alt tipleri, Ek III f sutunundaki 'okside edici (olmayan)' ayrimi); v0.9 hair_lotion (ust tipi hair_products); v1.0 requirements[].operator (<, <=, >, >=, between; value varsa zorunlu, yon kaynak metinden) ve needs_review; v1.1 requirements[].operator_source (condition_text | column_g_header; operator varsa zorunlu); v1.2 scope.nanomaterial_covered + nanomaterial_basis (zorunlu; on aciklama (3) Ek III-VI icin, Ek II'de daima true); v1.3 footnotes.effect scope_extension / scope_restriction (tanimli), scope.covers_salts / covers_free_base; Ek II onceligi definitions/precedence.json. Her kural dosyasi bu kaliba uymalidir.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -72,6 +72,14 @@
         "excluded_product_types": {
           "type": "array",
           "items": { "$ref": "#/$defs/product_type" }
+        },
+        "covers_salts": {
+          "description": "v1.3: kural maddenin tuzlarini da kapsar (dipnot effect=scope_extension; or. Ek III dipnot 17). Yoksa false. Ek II onceligi kayitta degil, definitions/precedence.json'da (genel kural).",
+          "type": "boolean", "default": false
+        },
+        "covers_free_base": {
+          "description": "v1.3: kural maddenin serbest bazini da kapsar (dipnot effect=scope_extension; or. Ek III dipnot 17). Yoksa false.",
+          "type": "boolean", "default": false
         },
         "nanomaterial_covered": {
           "description": "v1.2: kayit maddenin nanomateryal formunu da kapsiyor mu. Dayanak: Preamble to Annexes II to VI (3) 'Substances listed in Annexes III to VI do not cover nanomaterials, except where specifically mentioned.' Hukum Ek II'yi KAPSAMAZ: Ek II'de daima true (yasakli maddenin nano formu da yasak). Ek III-VI'da yalniz nano acikca aniliyorsa true; aksi halde false (giris nano formuna izin vermez).",
@@ -326,7 +334,10 @@
                              "combined_use_sum", "sum_of_ratios", "hydroxide_basis", "mutually_exclusive", "subject_to_entry",
                              "unrecognized"] },
           "related_entries": { "type": "array", "items": { "type": "string", "pattern": "^(II|III|IV|V|VI)-[0-9]+[a-z]?$" } },
-          "effect": { "description": "applied: limits/requirements'a islendi; informative: hukuki kosul degil (capraz atif, kaynak); dates: dates alanina islendi (enrich_dates); unstructured: islenemedi, elle kontrol.", "enum": ["applied", "informative", "dates", "unstructured"] }
+          "effect": {
+            "description": "v1.3 dipnotun hukuki etkisi. applied = bir kosulu degistirir/uygular (sayisal ya da kipsel; or. sinirin hangi urune uygulandigi, hammaddeye uygulanir, etiket esigi) ve limits/requirements'a islenmistir. dates = gecis tarihleri belirler (dates alanina islenir, enrich_dates). scope_extension = kuralin kapsamini GENISLETIR (or. dipnot 17: serbest baz ve tuzlari da kapsar -> scope.covers_free_base / covers_salts). scope_restriction = kuralin IZIN VERDIGI kapsamdan urun/form CIKARIR; bir sinirin hangi urune uygulandigini daraltmak bu DEGILDIR, o 'applied'dir (or. 'Solely for products which might be used for children under 3 years' -> applied). Su an veride sifir ornek. informative = hicbir hukuki sonuc dogurmaz (capraz atif: hedefi related_entries'te; yayin kunyesi; ad notu). unstructured = taninmadi ya da hedefi bulunamadi: islenemedi, structuring.unparsed'da, motor cekimser kalir.",
+            "enum": ["applied", "dates", "scope_extension", "scope_restriction", "informative", "unstructured"]
+          }
         }
       }
     },
