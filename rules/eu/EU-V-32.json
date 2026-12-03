@@ -20,7 +20,7 @@
     "product_types": [
       "shampoo",
       "hair_lotion",
-      "face_products",
+      "face_cream",
       "foot_products"
     ],
     "nanomaterial_covered": false,
@@ -43,7 +43,7 @@
       "source_text": "0,2 % ( 21 )"
     },
     {
-      "applies_to": "face_products",
+      "applies_to": "face_cream",
       "max_percent": 0.2,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",

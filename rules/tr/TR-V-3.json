@@ -65,7 +65,7 @@
       ],
       "excluded_product_types": [
         "oral_products",
-        "inhalation_exposure"
+        "inhalation_exposure_products"
       ]
     },
     {

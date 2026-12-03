@@ -19,6 +19,7 @@
   "scope": {
     "product_types": [
       "toothpaste",
+      "bath_shower_products",
       "soap",
       "nail_products",
       "deodorants_antiperspirants",
@@ -42,6 +43,14 @@
   "limits": [
     {
       "applies_to": "toothpaste",
+      "max_percent": 0.3,
+      "basis": "as_is",
+      "concentration_in": "ready_for_use_preparation",
+      "product_text": "Toothpastes; Hand soaps; Body soaps/Shower gels; Deodorants (non-spray); Face powders and blemish concealers; Nail products for cleaning the fingernails and toenails before the application of artificial nail systems;",
+      "source_text": "0,3 %"
+    },
+    {
+      "applies_to": "bath_shower_products",
       "max_percent": 0.3,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",

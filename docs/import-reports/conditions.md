@@ -4,7 +4,7 @@
 
 | Sütun | tam | kısmi | hiç | uygulanamaz |
 |---|---|---|---|---|
-| Maks. konsantrasyon (g) | 531 | 37 | 25 | 1082 |
+| Maks. konsantrasyon (g) | 532 | 36 | 25 | 1082 |
 | Diğer koşullar (h) | 1288 | 44 | 28 | 315 |
 | Etiket uyarıları (i) | 314 | 0 | 0 | 1361 |
 
@@ -164,7 +164,6 @@ Yok.
 - TR-III-1a: h: (a) Serbest çözünebilir borat konsantrasyonu % 1,5 (borik asit olarak) ‘i aşması durumunda soyucu olarak ya da tahriş olmuş ciltte kullanılmamalıdır
 - TR-III-1a: h: (c) Serbest çözünebilir borat konsantrasyonu % 1,5 (borik asit olarak) ‘i aşması durumunda soyucu olarak ya da tahriş olmuş ciltte kullanılmamalıdır
 - TR-III-1a: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
-- TR-III-1b: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
 - TR-III-21: g: (b) %0,2 (kinin
 - TR-III-212: h: (2-Metil-1- Naftol ve 1-Asetoksi-2- Metilnaftalen bir saç boyası formülasyonunda beraber bulunduğunda, 2- Metil-1-Naftol’ün kafadaki maksimum konsantrasyonu % 2,0’ı geçmemelidir.)
 - TR-III-213: h: (2-Metil-1- Naftol ve 1-Asetoksi-2- Metilnaftalen bir saç boyası formülasyonunda beraber bulunduğunda, 2- Metil-1-Naftol’ün kafadaki maksimum konsantrasyonu % 2,0’ı geçmemelidir.)

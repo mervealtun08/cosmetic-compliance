@@ -18,7 +18,7 @@
   },
   "scope": {
     "product_types": [
-      "face_products"
+      "face_cream"
     ],
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
@@ -31,7 +31,7 @@
   },
   "limits": [
     {
-      "applies_to": "face_products",
+      "applies_to": "face_cream",
       "max_percent": 7.0,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
