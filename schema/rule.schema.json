@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "rule.schema.json",
   "title": "Kozmetik mevzuat kural kaydi",
-  "description": "v1.5 - Pilot kurallardan cikarildi (v0.1); v0.2 sablon genisletmesi; v0.3 substance.components; v0.4 limits alt bent alanlari, requirements ve structuring; v0.5 yeni urun tipleri (definitions/product_type_hierarchy.json); v0.6 kesisim siniri (applies_to=intersection + applies_to_all_of), toothpaste/bath_shower_products/body_cream, after_mixing_for_use, atom_ratio_range ve requirements daraltma alanlari; v0.7 grup toplami esasi/uyeleri, etiket kosullari (concentration_range, children_under_age, above_percent, exempt_if...), limits.except_product_types, satir dipnotlari (footnotes); v0.8 oxidative_hair_dye_products / non_oxidative_hair_dye_products (hair_dye_products alt tipleri, Ek III f sutunundaki 'okside edici (olmayan)' ayrimi); v0.9 hair_lotion (ust tipi hair_products); v1.0 requirements[].operator (<, <=, >, >=, between; value varsa zorunlu, yon kaynak metinden) ve needs_review; v1.1 requirements[].operator_source (condition_text | column_g_header; operator varsa zorunlu); v1.2 scope.nanomaterial_covered + nanomaterial_basis (zorunlu; on aciklama (3) Ek III-VI icin, Ek II'de daima true); v1.3 footnotes.effect scope_extension / scope_restriction (tanimli), scope.covers_salts / covers_free_base; Ek II onceligi definitions/precedence.json; v1.4 raw_columns Ek III-VI'da dort anahtar zorunlu / Ek II'de yok, requirements[].footnote_ref, substance.cas_ec_pairing; v1.5 esanlamli 'inhalation_exposure' kaldirildi (yalniz inhalation_exposure_products), face_cream (ust tipleri face_products, leave_on_products). Her kural dosyasi bu kaliba uymalidir.",
+  "description": "v1.6 - Pilot kurallardan cikarildi (v0.1); v0.2 sablon genisletmesi; v0.3 substance.components; v0.4 limits alt bent alanlari, requirements ve structuring; v0.5 yeni urun tipleri (definitions/product_type_hierarchy.json); v0.6 kesisim siniri (applies_to=intersection + applies_to_all_of), toothpaste/bath_shower_products/body_cream, after_mixing_for_use, atom_ratio_range ve requirements daraltma alanlari; v0.7 grup toplami esasi/uyeleri, etiket kosullari (concentration_range, children_under_age, above_percent, exempt_if...), limits.except_product_types, satir dipnotlari (footnotes); v0.8 oxidative_hair_dye_products / non_oxidative_hair_dye_products (hair_dye_products alt tipleri, Ek III f sutunundaki 'okside edici (olmayan)' ayrimi); v0.9 hair_lotion (ust tipi hair_products); v1.0 requirements[].operator (<, <=, >, >=, between; value varsa zorunlu, yon kaynak metinden) ve needs_review; v1.1 requirements[].operator_source (condition_text | column_g_header; operator varsa zorunlu); v1.2 scope.nanomaterial_covered + nanomaterial_basis (zorunlu; on aciklama (3) Ek III-VI icin, Ek II'de daima true); v1.3 footnotes.effect scope_extension / scope_restriction (tanimli), scope.covers_salts / covers_free_base; Ek II onceligi definitions/precedence.json; v1.4 raw_columns Ek III-VI'da dort anahtar zorunlu / Ek II'de yok, requirements[].footnote_ref, substance.cas_ec_pairing; v1.5 esanlamli 'inhalation_exposure' kaldirildi (yalniz inhalation_exposure_products), face_cream (ust tipleri face_products, leave_on_products); v1.6 product_type ve limits.applies_to TEK tanim ($ref), kesisim yalniz applies_to_all_of (applies_to ile birbirini disler), intersection / single_ester / mixture_of_esters / other_leave_on_and_rinse_off / general / oral_hygiene kaldirildi, other_products eklendi. Her kural dosyasi bu kaliba uymalidir.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -454,15 +454,13 @@
     "rule_ref": { "type": "string", "pattern": "^(EU|TR)-(II|III|IV|V|VI)-[0-9]+[a-z]?$" },
 
     "product_type": {
-      "description": "Kapali sozluk. Yeni bir urun tipi gerekirse once buraya eklenir ve DECISIONS.md'ye yazilir.",
+      "description": "Kapali sozluk; scope, conditions, requirements ve limits (applies_to, applies_to_all_of, except_product_types) TEK bu tanima $ref ile baglanir (v1.6: iki ayri enum birlesti). Degerin turu (gercek urun tipi / isaret) ve isaretlerin anlami definitions/product_type_kinds.json. Yeni deger once buraya ve oraya eklenir, DECISIONS.md'ye yazilir.",
       "enum": [
         "all",
-        "general",
+        "other_products",
         "body_lotion",
-        "other_leave_on_and_rinse_off",
         "mucous_membrane_products",
         "oral_products",
-        "oral_hygiene",
         "toothpaste_children",
         "shampoo",
         "hair_lotion",
@@ -504,62 +502,19 @@
     "limit": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["applies_to", "max_percent", "concentration_in"],
-      "if": { "properties": { "applies_to": { "const": "intersection" } } },
-      "then": { "required": ["applies_to_all_of"] },
-      "else": { "not": { "required": ["applies_to_all_of"] } },
+      "required": ["max_percent", "concentration_in"],
+      "description": "v1.6: hedef ya applies_to (tek tip/isaret) ya applies_to_all_of (kesisim) ile yazilir; ikisi birlikte olamaz, biri zorunlu.",
+      "oneOf": [
+        { "required": ["applies_to"], "not": { "required": ["applies_to_all_of"] } },
+        { "required": ["applies_to_all_of"], "not": { "required": ["applies_to"] } }
+      ],
       "properties": {
         "applies_to": {
-          "description": "Urun tipi ya da madde durumu (tek ester / karisim). other_products: ayni kuraldaki diger alt bentlere girmeyen urunler ('Other products' / 'Diğer ürünler'). intersection: urun applies_to_all_of'taki TUM tiplere aitse (or. durulanan + sac).",
-          "enum": [
-            "all",
-            "other_products",
-            "single_ester",
-            "mixture_of_esters",
-            "general",
-            "body_lotion",
-            "other_leave_on_and_rinse_off",
-            "mucous_membrane_products",
-            "oral_products",
-            "oral_hygiene",
-            "toothpaste_children",
-            "shampoo",
-            "hair_lotion",
-            "face_cream",
-            "hair_dye_products",
-            "oxidative_hair_dye_products",
-            "non_oxidative_hair_dye_products",
-            "eyelash_dye_products",
-            "rinse_off_products",
-            "eye_products",
-            "leave_on_products",
-            "inhalation_exposure_products",
-            "nail_products",
-            "hair_products",
-            "face_products",
-            "body_products",
-            "hand_products",
-            "foot_products",
-            "lip_products",
-            "deodorants_antiperspirants",
-            "sunscreen_products",
-            "children_under_3_products",
-            "mouthwash",
-            "soap",
-            "antidandruff_shampoo",
-            "fine_fragrance",
-            "eau_de_toilette",
-            "fragrance_cream",
-            "self_tanning_products",
-            "toothpaste",
-            "bath_shower_products",
-            "body_cream",
-            "intersection",
-            "unmapped_scope"
-          ]
+          "description": "Sinirin uygulandigi urun tipi ya da isaret (all, other_products = bu kuralin oteki alt bentlerinde eslesmeyen her sey, unmapped_scope). Kesisim icin applies_to YAZILMAZ, applies_to_all_of kullanilir.",
+          "$ref": "#/$defs/product_type"
         },
         "applies_to_all_of": {
-          "description": "applies_to=intersection icin: urunun ait olmasi gereken tipler (kesisim). Alt tipler product_type_hierarchy.json'dan.",
+          "description": "Kesisim (v1.6: applies_to YERINE): urun bu tiplerin HEPSINE aitse sinir uygulanir (or. durulanan + sac). Alt tipler product_type_hierarchy.json'dan.",
           "type": "array", "minItems": 2, "uniqueItems": true, "items": { "$ref": "#/$defs/product_type" }
         },
         "except_product_types": {

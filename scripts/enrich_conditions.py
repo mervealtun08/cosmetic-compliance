@@ -256,7 +256,8 @@ def limit_target(applies):
     if isinstance(applies, tuple) and applies[0] == "except":
         return {"applies_to": applies[1], "except_product_types": list(applies[2])}
     if isinstance(applies, tuple):
-        return {"applies_to": "intersection", "applies_to_all_of": list(applies[1])}
+        # v1.6: kesisim YALNIZ applies_to_all_of ile (applies_to yazilmaz; "intersection" isareti sozlukten kalkti)
+        return {"applies_to_all_of": list(applies[1])}
     return {"applies_to": applies}
 
 
@@ -1024,7 +1025,7 @@ def clean_notes(base, st):
     m = re.search(r"\s*ELLE KONTROL: (.*?)\.?$", notes)
     if not m or not st:
         return
-    unmapped = any(l["applies_to"] == "unmapped_scope" for l in base.get("limits", []))         or "unmapped_scope" in base.get("scope", {}).get("product_types", [])
+    unmapped = any(l.get("applies_to") == "unmapped_scope" for l in base.get("limits", []))         or "unmapped_scope" in base.get("scope", {}).get("product_types", [])
     kept = []
     for item in re.split(r";\s*", m.group(1)):
         out = item
@@ -1122,7 +1123,8 @@ def enrich_core(rule):
         # Elle modellenmis pilot kural (kosullar elle: conditions/warnings ...; hic otomatik yapilandirilmamis).
         # v1.4'te raw_columns kaynaktan eklendi; otomatik yapilandirma uygulanmaz (onceki davranis korunur).
         # ("status" sarti: status'suz sentetik kayitlar korunan sayilmaz.)
-        return base, None
+        # v1.6: kayit OLDUGU GIBI doner (strip_own'suz): elle yazilan requirements (or. V-12 grup toplami) silinmez.
+        return json.loads(json.dumps(rule)), None
     fmap = subpart_map(raw.get("product_type_body_parts", ""))
     owned_limits = bool(base.get("limits"))  # ice aktarici / elle: dokunma
     unparsed = []
@@ -1151,7 +1153,7 @@ def enrich_core(rule):
         "other_conditions": status(bool(raw.get("other")), bool(reqs_h or limits_h), bool(un_h)),
         "label_warnings": status(bool(raw.get("label_warnings")), bool(reqs_i), False),
     }
-    if any(l["applies_to"] == "unmapped_scope" for l in limits_g + limits_h):
+    if any(l.get("applies_to") == "unmapped_scope" for l in limits_g + limits_h):
         if st["limits"] == "complete":
             st["limits"] = "partial"
         unparsed.append("limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)")

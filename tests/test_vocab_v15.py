@@ -68,22 +68,21 @@ class InhalationSynonymRemoved(unittest.TestCase):
 
 
 class NonProductValuesInventory(unittest.TestCase):
-    """Açık konu (DECISIONS 2026-12-04): değiştirilmedi. Karar uygulanınca bu envanter testleri güncellenmeli."""
+    """v1.5 açık konusu v1.6'da KARARA BAĞLANDI ve uygulandı (DECISIONS 2026-12-04); envanter güncellendi."""
 
-    def test_markers_only_in_applies_to(self):
-        # limits.applies_to sözlüğünde olup ürün tipi sözlüğünde olmayanlar: işaretler ve madde hâlleri.
-        # EU-V-12 g: "0,4 % (as acid) for single ester / 0,8 % (as acid) for mixtures of esters" -> ürün değil,
-        # maddenin hâli
-        lim = SCHEMA["$defs"]["limit"]["properties"]["applies_to"]["enum"]
+    def test_no_non_product_values_left_in_applies_to(self):
+        # EU-V-12 g: "0,4 % (as acid) for single ester / 0,8 % (as acid) for mixtures of esters" -> maddenin hâli,
+        # ürün değil: artık sınır + group_total_max. limits.applies_to ayrı enum değil, tek sözlüğe $ref.
+        self.assertEqual(SCHEMA["$defs"]["limit"]["properties"]["applies_to"]["$ref"], "#/$defs/product_type")
         prod = SCHEMA["$defs"]["product_type"]["enum"]
-        self.assertEqual(set(lim) - set(prod), {"other_products", "single_ester", "mixture_of_esters", "intersection"})
+        for v in ("intersection", "single_ester", "mixture_of_esters", "other_leave_on_and_rinse_off"):
+            self.assertNotIn(v, prod)
 
-    def test_union_value_only_in_pilot(self):
-        # EU-III-376 f: "(a) Body lotion (b) other leave-on and rinse-off products" -> "durulanan + durulanmayan"
-        # birleşimi = tüm ürünler; bendin anlamı "(a) dışındaki ürünler" (other_products ile aynı). Yalnız bu pilotta
+    def test_union_value_gone_from_pilot(self):
+        # EU-III-376 f: "(a) Body lotion (b) other leave-on and rinse-off products" -> (b) other_products
         users = [Path(p).stem for p in glob.glob(str(ROOT / "rules" / "*" / "*.json"))
                  if "other_leave_on_and_rinse_off" in Path(p).read_text(encoding="utf-8")]
-        self.assertEqual(users, ["EU-III-376"])
+        self.assertEqual(users, [])
 
 
 class SubtypesNotWidened(unittest.TestCase):

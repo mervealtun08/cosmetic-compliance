@@ -102,7 +102,6 @@
       "source_text": "4 % (As AI)"
     },
     {
-      "applies_to": "intersection",
       "applies_to_all_of": [
         "rinse_off_products",
         "hair_products"
@@ -116,7 +115,6 @@
       "source_text": "7,14 % (as Al)"
     },
     {
-      "applies_to": "intersection",
       "applies_to_all_of": [
         "leave_on_products",
         "hair_products"
@@ -130,7 +128,6 @@
       "source_text": "0,15 % (as Al)"
     },
     {
-      "applies_to": "intersection",
       "applies_to_all_of": [
         "leave_on_products",
         "hair_products"

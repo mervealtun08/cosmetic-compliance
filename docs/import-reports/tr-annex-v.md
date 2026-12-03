@@ -11,7 +11,7 @@
 ## Elle yazılmış kurallarla karşılaştırma
 
 - TR-V-3: FARK ❗ otomatik sınır çıkarılamadı (elle: [0.5])
-- TR-V-12: FARK ❗ otomatik sınır çıkarılamadı (elle: [0.4, 0.8])
+- TR-V-12: FARK ❗ otomatik sınır çıkarılamadı (elle: [0.4])
 
 ## Elle kontrol edilecek satırlar
 

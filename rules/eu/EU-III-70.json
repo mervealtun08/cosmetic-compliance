@@ -137,7 +137,6 @@
       "source_text": "0,35 %"
     },
     {
-      "applies_to": "intersection",
       "applies_to_all_of": [
         "leave_on_products",
         "hair_products"

@@ -138,9 +138,10 @@ class S7S8Limits(unittest.TestCase):
 
     def test_intersection_limit(self):  # III-286
         new, st = E.enrich(rule("(a) Rinse-off hair products (b) Leave-on face products", "(a) 2,5 % (b) 0,5 %"))
-        self.assertEqual([(l["applies_to"], l["applies_to_all_of"]) for l in new["limits"]],
-                         [("intersection", ["rinse_off_products", "hair_products"]),
-                          ("intersection", ["leave_on_products", "face_products"])])
+        # v1.6: kesişim YALNIZ applies_to_all_of ile; applies_to yazılmaz ("intersection" işareti sözlükten kalktı)
+        self.assertEqual([(l.get("applies_to"), l["applies_to_all_of"]) for l in new["limits"]],
+                         [(None, ["rinse_off_products", "hair_products"]),
+                          (None, ["leave_on_products", "face_products"])])
         self.assertEqual(st["limits"], "complete")
 
     def test_concurrent_limits_different_bases(self):  # III-50

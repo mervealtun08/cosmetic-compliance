@@ -11,7 +11,7 @@
 ## Elle yazılmış kurallarla karşılaştırma
 
 - EU-V-3: FARK ❗ otomatik sınır çıkarılamadı (elle: [0.5])
-- EU-V-12: FARK ❗ otomatik sınır çıkarılamadı (elle: [0.4, 0.8])
+- EU-V-12: FARK ❗ otomatik sınır çıkarılamadı (elle: [0.4])
 - EU-V-56: FARK ❗ otomatik sınır çıkarılamadı (elle: [0.0075, 0.01, 0.02])
 
 ## Elle kontrol edilecek satırlar
