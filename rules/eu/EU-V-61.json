@@ -26,7 +26,8 @@
   "raw_columns": {
     "product_type_body_parts": "(a) Deodorant spray (b) Powder foundation",
     "max_concentration": "(a) and (b) 1 %",
-    "other": "For (a) and (b) the silver content in Ammonium Silver Zinc Aluminium Silicate must not exceed 2,5 %."
+    "other": "For (a) and (b) the silver content in Ammonium Silver Zinc Aluminium Silicate must not exceed 2,5 %.",
+    "label_warnings": ""
   },
   "limits": [
     {

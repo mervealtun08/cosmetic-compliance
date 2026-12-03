@@ -28,7 +28,8 @@
       "215-331-8",
       "282-908-9",
       "260-247-7"
-    ]
+    ],
+    "cas_ec_pairing": "not_in_source"
   },
   "scope": {
     "product_types": [
@@ -38,7 +39,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "max_concentration": "0,2 % (as acid)"
+    "product_type_body_parts": "",
+    "max_concentration": "0,2 % (as acid)",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

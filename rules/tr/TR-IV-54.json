@@ -20,7 +20,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "product_type_body_parts": "Durulanan ürünler"
+    "product_type_body_parts": "Durulanan ürünler",
+    "max_concentration": "",
+    "other": "",
+    "label_warnings": ""
   },
   "dates": {
     "applies_from": "2023-11-08",

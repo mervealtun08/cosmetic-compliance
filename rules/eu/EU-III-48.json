@@ -26,6 +26,7 @@
   "raw_columns": {
     "product_type_body_parts": "Only for colouring eyelashes and eyebrows",
     "max_concentration": "4 %",
+    "other": "",
     "label_warnings": "Contains silver nitrate Rinse eyes immediately if product comes into contact with them"
   },
   "limits": [

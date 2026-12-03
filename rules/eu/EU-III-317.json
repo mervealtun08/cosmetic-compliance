@@ -24,7 +24,8 @@
   "raw_columns": {
     "product_type_body_parts": "Hair dye substance in non-oxidative hair dye products",
     "max_concentration": "As from 3 June 2021: 0,5 %",
-    "other": "Methanesulfonates impurities, in particular ethyl methanesulfonate shall not be present."
+    "other": "Methanesulfonates impurities, in particular ethyl methanesulfonate shall not be present.",
+    "label_warnings": ""
   },
   "limits": [
     {

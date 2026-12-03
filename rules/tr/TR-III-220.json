@@ -28,7 +28,8 @@
   "raw_columns": {
     "product_type_body_parts": "Okside edici olmayan saç boyalarında kullanılan saç boya maddeleri",
     "max_concentration": "% 2,0",
-    "other": "— Nitroza edici madde/maddelerle kullanmayınız. — Maksimum nitrozamin içeriği 50 μg/kg — Nitrit içermeyen kaplarda saklayınız."
+    "other": "— Nitroza edici madde/maddelerle kullanmayınız. — Maksimum nitrozamin içeriği 50 μg/kg — Nitrit içermeyen kaplarda saklayınız.",
+    "label_warnings": ""
   },
   "limits": [
     {

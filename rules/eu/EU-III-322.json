@@ -26,7 +26,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Hair dye substance in non-oxidative hair dye products ( 32 ) (b) Self-tanning products ( 32 )",
-    "max_concentration": "(a) 6,25 % (b) 10 %"
+    "max_concentration": "(a) 6,25 % (b) 10 %",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

@@ -44,7 +44,9 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "6 % (as NH 3 )",
+    "other": "",
     "label_warnings": "Above 2 %: Contains ammonia"
   },
   "limits": [

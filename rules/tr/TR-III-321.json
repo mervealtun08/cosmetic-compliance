@@ -56,7 +56,8 @@
   "raw_columns": {
     "product_type_body_parts": "(a) gevşek toz formunda yüz ürünleri (b) saç aerosol sprey ürünleri (c) Diğer ürünler",
     "max_concentration": "(a) %25; (b) Genel tüketiciler için %1,4 ve profesyonel kullanım için % 1,1",
-    "other": "(a) (b)Sadece pigment formunda (c) Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır."
+    "other": "(a) (b)Sadece pigment formunda (c) Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır.",
+    "label_warnings": ""
   },
   "limits": [
     {

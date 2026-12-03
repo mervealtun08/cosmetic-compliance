@@ -25,7 +25,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "Hair dye substance in non-oxidative hair dye products",
-    "max_concentration": "As from 3 September 2017: 2,0 %"
+    "max_concentration": "As from 3 September 2017: 2,0 %",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

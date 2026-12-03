@@ -23,7 +23,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "Saç ürünleri",
-    "max_concentration": "%1,5"
+    "max_concentration": "%1,5",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

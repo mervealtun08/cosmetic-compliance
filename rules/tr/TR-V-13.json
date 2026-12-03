@@ -18,7 +18,8 @@
     "ec": [
       "208-293-9",
       "224-580-1"
-    ]
+    ],
+    "cas_ec_pairing": "not_in_source"
   },
   "scope": {
     "product_types": [
@@ -31,8 +32,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "%0,6 (asit olarak)",
-    "other": "Aerosol dağıtıcılarda (spreylerde) kullanılmamalıdır."
+    "other": "Aerosol dağıtıcılarda (spreylerde) kullanılmamalıdır.",
+    "label_warnings": ""
   },
   "limits": [
     {

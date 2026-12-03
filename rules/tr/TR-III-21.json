@@ -27,7 +27,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Durulanan saç ürünleri (b) Durulanmayan saç ürünleri",
-    "max_concentration": "(a) %0,5 (kinin bazı olarak) (b) %0,2 (kinin"
+    "max_concentration": "(a) %0,5 (kinin bazı olarak) (b) %0,2 (kinin",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

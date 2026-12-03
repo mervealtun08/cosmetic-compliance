@@ -109,7 +109,8 @@
   "raw_columns": {
     "product_type_body_parts": "a) Ağız ürünleri b) Diğer ürünler",
     "max_concentration": "b) % 0,02",
-    "other": "(a) (b) Konsantrasyonunun —durulanmayan ürünlerde % 0,001 —durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Rose Ketones’ olarak belirtilmiş olmalıdır."
+    "other": "(a) (b) Konsantrasyonunun —durulanmayan ürünlerde % 0,001 —durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde ‘Rose Ketones’ olarak belirtilmiş olmalıdır.",
+    "label_warnings": ""
   },
   "limits": [
     {
@@ -139,7 +140,7 @@
       "subparts": [
         "b"
       ],
-      "text": "dipnot (16)",
+      "footnote_ref": "16",
       "value": 0.02,
       "operator": "<=",
       "operator_source": "condition_text",

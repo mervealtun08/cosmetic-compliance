@@ -24,7 +24,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "Göz ürünlerinde kullanılma-malıdır",
-    "other": "%1’den fazla 2- (6- hidroksi-3- okso-3Η ksanten- 9-il) benzoik asit ve %2 2-(bromo- 6-hidroksi-3- okso- 3H- ksanten-9-il) benzoik asit olmamalıdır."
+    "max_concentration": "",
+    "other": "%1’den fazla 2- (6- hidroksi-3- okso-3Η ksanten- 9-il) benzoik asit ve %2 2-(bromo- 6-hidroksi-3- okso- 3H- ksanten-9-il) benzoik asit olmamalıdır.",
+    "label_warnings": ""
   },
   "structuring": {
     "limits": "not_applicable",

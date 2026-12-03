@@ -53,7 +53,8 @@
   "raw_columns": {
     "product_type_body_parts": "(a) Leave-on products (b) Rinse-off products",
     "max_concentration": "(a) 0,01 % (b) 0,1 %",
-    "other": "For (a) and (b): Alpha terthienyl (terthiophen) content in the extract/oil ≤ 0,35 %. For (a): Not to be used in sunscreen products and products marketed for exposure to natural/artificial UV light. For (a) and (b): In case of combined use with Tagetes minuta (entry 308), the total combined content of Tagetes in ready for use preparation shall not exceed the maximum concentration limits set out in column (g)."
+    "other": "For (a) and (b): Alpha terthienyl (terthiophen) content in the extract/oil ≤ 0,35 %. For (a): Not to be used in sunscreen products and products marketed for exposure to natural/artificial UV light. For (a) and (b): In case of combined use with Tagetes minuta (entry 308), the total combined content of Tagetes in ready for use preparation shall not exceed the maximum concentration limits set out in column (g).",
+    "label_warnings": ""
   },
   "limits": [
     {

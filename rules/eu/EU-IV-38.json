@@ -26,7 +26,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "Not to be used in products applied on mucous membranes",
-    "other": "Purity criteria as set out in Commission Directive 95/45/EC (E 128)"
+    "max_concentration": "",
+    "other": "Purity criteria as set out in Commission Directive 95/45/EC (E 128)",
+    "label_warnings": ""
   },
   "requirements": [
     {

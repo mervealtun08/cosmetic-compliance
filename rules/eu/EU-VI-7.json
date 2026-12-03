@@ -15,7 +15,8 @@
     ],
     "ec": [
       "410-960-6"
-    ]
+    ],
+    "cas_ec_pairing": "not_in_source"
   },
   "scope": {
     "product_types": [
@@ -25,7 +26,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "max_concentration": "10 %(as acid)"
+    "product_type_body_parts": "",
+    "max_concentration": "10 %(as acid)",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

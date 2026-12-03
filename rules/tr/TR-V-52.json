@@ -30,8 +30,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "% 0,004 ( AgCl olarak)",
-    "other": "TiO2 üzerinde % 20 (a/a) AgCl. 3 yaşın altındaki çocuklara yönelik ürünlerde, ağız bakım ürünlerinde, göz ve dudak ürünlerinde kullanılmamalıdır."
+    "other": "TiO2 üzerinde % 20 (a/a) AgCl. 3 yaşın altındaki çocuklara yönelik ürünlerde, ağız bakım ürünlerinde, göz ve dudak ürünlerinde kullanılmamalıdır.",
+    "label_warnings": ""
   },
   "limits": [
     {

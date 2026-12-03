@@ -26,6 +26,7 @@
   "raw_columns": {
     "product_type_body_parts": "Callosity softener/remover",
     "max_concentration": "1,5 % ( 4 )",
+    "other": "",
     "label_warnings": "Contains alkali Avoid contact with eyes Keep out of reach of children Read directions for use carefully"
   },
   "limits": [
@@ -47,7 +48,7 @@
     },
     {
       "type": "group_total_max",
-      "text": "dipnot (4)",
+      "footnote_ref": "4",
       "value": 1.5,
       "operator": "<=",
       "operator_source": "condition_text",

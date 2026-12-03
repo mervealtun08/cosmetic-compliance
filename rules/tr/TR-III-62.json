@@ -23,7 +23,8 @@
   "raw_columns": {
     "product_type_body_parts": "(a) Durulanmayan ürünler (b) Durulanan ürünler",
     "max_concentration": "(a) % 2,5",
-    "other": "(a) (b) — Nitroza edici sistemlerle kullanmayınız. — Minimum saflık: % 99 — Maksimum sekonder amin içeriği:% 0,5 (ham madde için geçerlidir) — Maksimum nitrozamin içeriği 50 μg/kg — Nitrit içermeyen kaplarda saklayınız."
+    "other": "(a) (b) — Nitroza edici sistemlerle kullanmayınız. — Minimum saflık: % 99 — Maksimum sekonder amin içeriği:% 0,5 (ham madde için geçerlidir) — Maksimum nitrozamin içeriği 50 μg/kg — Nitrit içermeyen kaplarda saklayınız.",
+    "label_warnings": ""
   },
   "limits": [
     {

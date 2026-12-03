@@ -24,7 +24,9 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "%0,5",
+    "other": "",
     "label_warnings": "Diklorofen içeir."
   },
   "limits": [

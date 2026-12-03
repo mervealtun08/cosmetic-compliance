@@ -25,7 +25,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Ağız bakım ürünleri (b) Diğer ürünler",
-    "max_concentration": "(b) %0,3"
+    "max_concentration": "(b) %0,3",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

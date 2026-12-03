@@ -28,8 +28,10 @@
     "nanomaterial_basis": "explicitly_mentioned"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "10 % ( 9 )",
-    "other": "Only nanomaterials having the following characteristics are allowed: — Purity ≥ 97 % — Median particle size D50 (50 % of the number below this diameter): ≥ 50 nm of number size distribution. Not to be used in applications that may lead to exposure of the end user’s lungs by inhalation."
+    "other": "Only nanomaterials having the following characteristics are allowed: — Purity ≥ 97 % — Median particle size D50 (50 % of the number below this diameter): ≥ 50 nm of number size distribution. Not to be used in applications that may lead to exposure of the end user’s lungs by inhalation.",
+    "label_warnings": ""
   },
   "limits": [
     {
@@ -55,7 +57,7 @@
     },
     {
       "type": "group_total_max",
-      "text": "dipnot (9)",
+      "footnote_ref": "9",
       "value": 10.0,
       "operator": "<=",
       "operator_source": "condition_text",

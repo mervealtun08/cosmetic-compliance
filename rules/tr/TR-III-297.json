@@ -30,7 +30,8 @@
   "raw_columns": {
     "product_type_body_parts": "(a) Okside edici saç boyası ürünleri (b) Okside edici olmayan saç boyası ürünleri (c) Saç boyası ürünleri hariç durulanan ürünler (d) Sprey olmayan diğer kozmetik ürünler (e)Aşağıdki sprey ürünler: Saf kokular , saç spreyleri, ter önleyici etkili ürünler ve deodorantlar",
     "max_concentration": "(a) %7 (b) %5 (c) %10 (d) % 2,6 (e)% 2,6",
-    "other": "(a) dan (e) ye: Etoksidiglikol içindeki Etilen glikol safsızlık seviyesi ≤ %0,1 olmalıdır. Göz ve ağız ürünlerinde kullanılmamalıdır."
+    "other": "(a) dan (e) ye: Etoksidiglikol içindeki Etilen glikol safsızlık seviyesi ≤ %0,1 olmalıdır. Göz ve ağız ürünlerinde kullanılmamalıdır.",
+    "label_warnings": ""
   },
   "limits": [
     {

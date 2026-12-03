@@ -16,6 +16,8 @@ rules/ klasorundeki tum kural dosyalarini kontrol eder.
    - v1.2: Ek II'de nanomaterial_covered=false, form=nano iken false, ya da nano anilmadan explicitly_mentioned -> HATA
    - v1.3: informative dipnotta hukum ifadesi, scope_extension <-> covers_* tutarsizligi -> HATA;
            definitions/precedence.json (Ek II onceligi) yok ya da bicimi bozuk -> dur
+   - v1.4: raw_columns (Ek III-VI dort anahtar, Ek II'de yok), metin alanlarinda yer tutucu / AB'de Turkce harf,
+           footnote_ref hedefi, hizasiz cas/ec (components ya da cas_ec_pairing yoksa) -> HATA
    - raw_columns.other icinde inhalasyon/sprey yasagi varken kor limit uretilmis mi?
    - Word satir kirilmasindan bolunmus tek kelimelik INCI parcasi veya dipnot artigi var mi?
 
@@ -112,6 +114,12 @@ def widened_subtypes(text, types):
             out.append((sub, parents))
     return out
 
+
+# v1.4 (H5/H7)
+RAW_KEYS = ("product_type_body_parts", "max_concentration", "other", "label_warnings")
+# Yer tutucu kalibi TUM yargi alanlarinda; Turkce harf kontrolu yalniz AB kurallarinda (TR mevzuat metni Turkcedir)
+PLACEHOLDER_RE = re.compile(r"dipnot \(|ELLE KONTROL", re.I)
+TR_LETTERS_RE = re.compile(r"[ğşıöüçİĞŞÖÜÇ]")
 
 # v1.3 (H6): hukum ifadesi. effect=informative ("hicbir hukuki sonuc dogurmaz") olan dipnotta gecmemeli.
 LEGAL_EFFECT_RE = re.compile(r"\b(?:permitted|shall|must)\b|izin verilir|olmalıdır|kullanılmaz|edilemez", re.I)
@@ -347,6 +355,12 @@ def check_semantic_consistency(rule: dict) -> tuple[list[str], list[str]]:
                     or (q.get("type") == "excluded_product_types"
                         and "inhalation_exposure_products" in q.get("product_types", []))
                     for q in rule.get("requirements", []))
+    # Elle modellenmis pilot kurallar yasagi eski sozluk degeriyle ("inhalation_exposure") scope'ta ya da
+    # conditions[] icinde tasir (EU-VI-27a, EU/TR-V-3). v1.4'te raw_columns kaynaktan geldigi icin kontrol ilk kez
+    # bu dosyalarda calisiyor; yasak temsil edilmis sayilir.
+    inhal_req = inhal_req or "inhalation_exposure" in excluded or any(
+        {"inhalation_exposure", "inhalation_exposure_products"} & set(c.get("excluded_product_types", []))
+        for c in rule.get("conditions", []))
     if INHALATION_RE.search(other_txt) and "inhalation_exposure_products" not in excluded and rule.get("limits") \
             and not inhal_req:
         problems.append(
@@ -370,10 +384,16 @@ def check_semantic_consistency(rule: dict) -> tuple[list[str], list[str]]:
             problems.append(f"degisiklik isareti kalintisi (▼/—————): {where}")
 
     # 8) CAS ve EC sayilari esit degilse hiza kaybolmus olabilir (yalniz bilgi; components varsa hiza orada)
+    # v1.4 (H8): BILGI degil HATA. zip(cas, ec) yapan kod yanlis eslestirir; ya components ya da
+    # cas_ec_pairing=not_in_source (eslesme kaynakta yok, diziler kume olarak dogru) olmali.
     comps = sub.get("components")
-    if not comps and rule.get("annex") != "II" and sub.get("cas") and sub.get("ec") \
-            and len(sub["cas"]) != len(sub["ec"]):
-        notes.append(f"CAS ({len(sub['cas'])}) ve EC ({len(sub['ec'])}) sayilari esit degil; CAS-EC eslesmesi elle kontrol edilmeli")
+    misaligned = not comps and rule.get("annex") != "II" and sub.get("cas") and sub.get("ec") \
+        and len(sub["cas"]) != len(sub["ec"])
+    if misaligned and sub.get("cas_ec_pairing") != "not_in_source":
+        problems.append(f"CAS ({len(sub['cas'])}) ve EC ({len(sub['ec'])}) sayilari esit degil, components yok ve "
+                        f"cas_ec_pairing isareti yok: zip(cas, ec) yanlis eslestirir")
+    if sub.get("cas_ec_pairing") and not misaligned:
+        problems.append("substance.cas_ec_pairing var ama dizi hizasizligi yok (components var ya da sayilar esit): bayat isaret")
 
     # 9) components varsa birlesimi duz cas/ec dizileriyle birebir ayni olmali
     if comps:
@@ -479,6 +499,36 @@ def main():
                             "(kelime ici eslesme? or. 'nonanoate')")
         if rule.get("annex") != "II" and covered is False and mention:
             notes.append("nano metinde geciyor ama nanomaterial_covered=false (olumsuz anma mi? elle bakin)")
+
+        # v1.4 (H5): raw_columns sekli. Ek III-VI'da dort anahtar; Ek II'de raw_columns yok
+        if rule.get("annex") == "II":
+            if "raw_columns" in rule:
+                problems.append("Ek II kaydinda raw_columns var (Ek II'de f/g/h/i sutunu yoktur)")
+        else:
+            missing = [k for k in RAW_KEYS if k not in (rule.get("raw_columns") or {})]
+            if "raw_columns" not in rule:
+                problems.append("Ek III-VI kaydinda raw_columns yok")
+            elif missing:
+                problems.append(f"raw_columns eksik anahtar: {missing} (bos sutun \"\" yazilmali)")
+
+        # v1.4 (H7): yapilandirilmis metin alanlari yalniz mevzuat metni tasir
+        fn_nos = {n.get("no") for n in rule.get("footnotes", [])}
+        text_fields = [(f"requirements[{i}].{f}", q.get(f)) for i, q in enumerate(rule.get("requirements", []))
+                       for f in ("text", "source_text")]
+        text_fields += [(f"limits[{i}].{f}", l.get(f)) for i, l in enumerate(rule.get("limits", []))
+                        for f in ("product_text", "source_text")]
+        for where, val in text_fields:
+            if not isinstance(val, str):
+                continue
+            if PLACEHOLDER_RE.search(val):
+                problems.append(f"{where}: betik yer tutucusu/aciklamasi ('{PLACEHOLDER_RE.search(val).group(0)}'); "
+                                f"mevzuat metni olmali (dipnot bagi icin footnote_ref)")
+            if jur == "EU" and TR_LETTERS_RE.search(val):
+                problems.append(f"{where}: AB kuralinda Turkce harf ('{TR_LETTERS_RE.search(val).group(0)}'): "
+                                f"betik metni karismis olabilir")
+        for i, q in enumerate(rule.get("requirements", [])):
+            if "footnote_ref" in q and q["footnote_ref"] not in fn_nos:
+                problems.append(f"requirements[{i}].footnote_ref={q['footnote_ref']} bu kaydin footnotes[] listesinde yok")
 
         raw_cols = rule.get("raw_columns") or {}
         for i, q in enumerate(rule.get("requirements", [])):

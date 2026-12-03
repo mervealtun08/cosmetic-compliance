@@ -32,7 +32,8 @@
   "raw_columns": {
     "product_type_body_parts": "(a) Durulanan saç ürünleri (b) Durulanmayan saç ürünleri (c) Durulanmayan yüz ürünleri",
     "max_concentration": "(a) Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 2,5 (b) Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 1,0 (c) Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 0,5",
-    "other": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır."
+    "other": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır.",
+    "label_warnings": ""
   },
   "limits": [
     {

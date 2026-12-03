@@ -20,7 +20,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "other": "free from cyanide ions"
+    "product_type_body_parts": "",
+    "max_concentration": "",
+    "other": "free from cyanide ions",
+    "label_warnings": ""
   },
   "requirements": [
     {

@@ -24,8 +24,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "% 0,2",
-    "other": "Saflık kriteri: 3,3',4,4'- Tetrakloroazobenzen <1 ppm 3,3',4,4'-Tetrak loroazoksibenzen <1 ppm"
+    "other": "Saflık kriteri: 3,3',4,4'- Tetrakloroazobenzen <1 ppm 3,3',4,4'-Tetrak loroazoksibenzen <1 ppm",
+    "label_warnings": ""
   },
   "limits": [
     {

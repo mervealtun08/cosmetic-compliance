@@ -28,6 +28,7 @@
   "raw_columns": {
     "product_type_body_parts": "(a) Oral products (b) Shampoo and face products",
     "max_concentration": "3,5 % (as strontium). When mixed with other permitted strontium compounds the total strontium content must not exceed 3,5 % 2,1 % (as strontium). When mixed with other permitted strontium compounds the total strontium content must not exceed 2,1 %",
+    "other": "",
     "label_warnings": "Contains strontium chloride Frequent use by children is not advisable"
   },
   "requirements": [

@@ -20,8 +20,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "Dudak ürünlerinde kullanıldığında %1",
-    "other": "Dudak ürünlerinde kullanıldığında yalnızca serbest asit formunda"
+    "other": "Dudak ürünlerinde kullanıldığında yalnızca serbest asit formunda",
+    "label_warnings": ""
   },
   "structuring": {
     "limits": "none",

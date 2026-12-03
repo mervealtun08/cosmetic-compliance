@@ -25,6 +25,12 @@
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
   },
+  "raw_columns": {
+    "product_type_body_parts": "",
+    "max_concentration": "0,4 % (as acid) for single ester 0,8 % (as acid) for mixtures of esters",
+    "other": "",
+    "label_warnings": ""
+  },
   "limits": [
     {
       "applies_to": "single_ester",

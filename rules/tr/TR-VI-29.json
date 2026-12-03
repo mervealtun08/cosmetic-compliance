@@ -27,8 +27,10 @@
     "nanomaterial_basis": "explicitly_mentioned"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "%10",
-    "other": "Spreylerde kullanılmamalıdır. Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: — Ortalama (medyan) primer partikül büyüklüğü > 80 nm; — Saflık ≥ % 98; — Kaplanmamış"
+    "other": "Spreylerde kullanılmamalıdır. Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: — Ortalama (medyan) primer partikül büyüklüğü > 80 nm; — Saflık ≥ % 98; — Kaplanmamış",
+    "label_warnings": ""
   },
   "limits": [
     {

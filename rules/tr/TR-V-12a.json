@@ -98,6 +98,7 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "Tek başına konsantrasyonları toplamı için % 0, 14 (asit olarak). Butil ve propilparabenin ve tuzlarının tek tek konsantrasyonları nın toplamı % 0,14’ü geçmeyecek şekilde, 12 ve 12a numaralı satırlarda belirtilen madde karışımları için % 0,8 (asit olarak)",
     "other": "Üç yaşın altındaki çocukların bez bölgesine uygulanmak üzere tasarlanmış durulanmayan ürünlerde kullanılmamalıdır.",
     "label_warnings": "Üç yaşından küçük çocuklar için tasarlanmış durulanmayan ürünler için: “Bebek bezi bölgesinde kullanılmamalıdır.”"

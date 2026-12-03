@@ -54,8 +54,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "25 % ( 4 )",
-    "other": "Titanium dioxide in powder form containing 1 % or more of particles with aerodynamic diameter ≤ 10 μm, to be used in compliance with Annex III, No 321. For the product types under letter (c) of column (f) in Annex III, No 321, the maximum concentration in ready for use preparation provided in column (g) of this entry applies."
+    "other": "Titanium dioxide in powder form containing 1 % or more of particles with aerodynamic diameter ≤ 10 μm, to be used in compliance with Annex III, No 321. For the product types under letter (c) of column (f) in Annex III, No 321, the maximum concentration in ready for use preparation provided in column (g) of this entry applies.",
+    "label_warnings": ""
   },
   "limits": [
     {
@@ -69,7 +71,7 @@
   "requirements": [
     {
       "type": "group_total_max",
-      "text": "dipnot (4)",
+      "footnote_ref": "4",
       "value": 25.0,
       "operator": "<=",
       "operator_source": "condition_text",

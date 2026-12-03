@@ -26,7 +26,8 @@
   "raw_columns": {
     "product_type_body_parts": "Durulanan ürünler",
     "max_concentration": "% 0,1",
-    "other": "Nitrözamin oluşumundan kaçınılmalıdır."
+    "other": "Nitrözamin oluşumundan kaçınılmalıdır.",
+    "label_warnings": ""
   },
   "limits": [
     {

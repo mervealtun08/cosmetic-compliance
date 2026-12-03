@@ -24,8 +24,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "%0,002",
-    "other": "Bu materyal, herhangi bir başka 2-alkinoik asit ester (örn, metil heptin karbonat) ile kombine halde kullanılmamalıdır."
+    "other": "Bu materyal, herhangi bir başka 2-alkinoik asit ester (örn, metil heptin karbonat) ile kombine halde kullanılmamalıdır.",
+    "label_warnings": ""
   },
   "limits": [
     {

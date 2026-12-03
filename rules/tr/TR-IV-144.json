@@ -27,7 +27,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "other": "Nihai kullanıcının akciğerlerinin solunum yoluyla maruziyetine yol açabilecek uygulamalarda kullanılmamalıdır."
+    "product_type_body_parts": "",
+    "max_concentration": "",
+    "other": "Nihai kullanıcının akciğerlerinin solunum yoluyla maruziyetine yol açabilecek uygulamalarda kullanılmamalıdır.",
+    "label_warnings": ""
   },
   "requirements": [
     {

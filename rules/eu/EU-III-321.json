@@ -56,7 +56,8 @@
   "raw_columns": {
     "product_type_body_parts": "(a) face products in loose powder form (b) hair aerosol spray products (c) other products",
     "max_concentration": "(a) 25 %; (b) 1,4 % for general consumers, and 1.1 % for professional use.",
-    "other": "(a) (b) Only in the pigmentary form (c) Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation"
+    "other": "(a) (b) Only in the pigmentary form (c) Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation",
+    "label_warnings": ""
   },
   "limits": [
     {

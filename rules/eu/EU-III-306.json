@@ -176,7 +176,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "other": "Maximum concentration of peanut proteins: 0,5 ppm ( 22 )"
+    "product_type_body_parts": "",
+    "max_concentration": "",
+    "other": "Maximum concentration of peanut proteins: 0,5 ppm ( 22 )",
+    "label_warnings": ""
   },
   "requirements": [
     {

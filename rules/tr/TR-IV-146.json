@@ -23,7 +23,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "other": "E 150a-d(*)"
+    "product_type_body_parts": "",
+    "max_concentration": "",
+    "other": "E 150a-d(*)",
+    "label_warnings": ""
   },
   "requirements": [
     {

@@ -30,7 +30,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "other": "Peroxide value less than 10 mmoles/L ( 15 )"
+    "product_type_body_parts": "",
+    "max_concentration": "",
+    "other": "Peroxide value less than 10 mmoles/L ( 15 )",
+    "label_warnings": ""
   },
   "requirements": [
     {

@@ -28,8 +28,10 @@
     "nanomaterial_basis": "explicitly_mentioned"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "10 % (9)",
-    "other": "Yalnızca aşağıdaki özelliklere sahip nanomalzemelere izin verilir: — Saflık ≥ 97 % — Medyan partikül boyutu D50 (Bu çapın altındaki sayının %50'si): ≥50nm boyut dağılımının sayısı -Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır."
+    "other": "Yalnızca aşağıdaki özelliklere sahip nanomalzemelere izin verilir: — Saflık ≥ 97 % — Medyan partikül boyutu D50 (Bu çapın altındaki sayının %50'si): ≥50nm boyut dağılımının sayısı -Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır.",
+    "label_warnings": ""
   },
   "limits": [
     {
@@ -47,7 +49,7 @@
     },
     {
       "type": "group_total_max",
-      "text": "dipnot (9)",
+      "footnote_ref": "9",
       "value": 10.0,
       "operator": "<=",
       "operator_source": "condition_text",

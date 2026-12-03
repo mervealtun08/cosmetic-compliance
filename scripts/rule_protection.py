@@ -42,6 +42,11 @@ SCHEMA_REQUIRED_ADDITIONS = {
     "requirements[].operator_source": "v1.1",
     "scope.nanomaterial_covered": "v1.2",
     "scope.nanomaterial_basis": "v1.2",
+    "raw_columns": "v1.4",  # Ek III-VI: kaynak sutunlari (deger ice aktaricinin kaynaktan okudugu metin)
+    "raw_columns.product_type_body_parts": "v1.4",
+    "raw_columns.max_concentration": "v1.4",
+    "raw_columns.other": "v1.4",
+    "raw_columns.label_warnings": "v1.4",
 }
 
 LEDGER = Path("docs/import-reports/protected-additions.json")

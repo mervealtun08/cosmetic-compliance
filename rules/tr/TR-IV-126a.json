@@ -18,7 +18,8 @@
       "931-334-3"
     ],
     "colour_index": "77266",
-    "colour": "black"
+    "colour": "black",
+    "cas_ec_pairing": "not_in_source"
   },
   "scope": {
     "product_types": [
@@ -31,8 +32,10 @@
     "nanomaterial_basis": "explicitly_mentioned"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "% 10",
-    "other": "Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır. Yalnızca aşağıdaki nitelikleri taşıyan nanomateryallere izin verilir: — Saflık > % 97, safsızlık profili: kül miktarı ≤ % 0,15, toplam sülfür ≤ % 0,65, toplam PAH (polisiklik aromatik hidrokarbon) ≤ 500 ppb ve benzo(a)piren ≤ 5 ppb, dibenz(a,h)antrasen ≤ 5 ppb, toplam As ≤ 3 ppm, toplam Pb ≤ 10 ppm, ve toplam Hg ≤ 1 ppm; — Primer partikül boyutu ≥ 20 nm."
+    "other": "Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır. Yalnızca aşağıdaki nitelikleri taşıyan nanomateryallere izin verilir: — Saflık > % 97, safsızlık profili: kül miktarı ≤ % 0,15, toplam sülfür ≤ % 0,65, toplam PAH (polisiklik aromatik hidrokarbon) ≤ 500 ppb ve benzo(a)piren ≤ 5 ppb, dibenz(a,h)antrasen ≤ 5 ppb, toplam As ≤ 3 ppm, toplam Pb ≤ 10 ppm, ve toplam Hg ≤ 1 ppm; — Primer partikül boyutu ≥ 20 nm.",
+    "label_warnings": ""
   },
   "limits": [
     {

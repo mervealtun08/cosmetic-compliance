@@ -31,7 +31,8 @@
   "raw_columns": {
     "product_type_body_parts": "(a) Toothpaste (b) Mouthwash",
     "max_concentration": "(a) 10 % (b) 0,465 %",
-    "other": "For (a) and (b): Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation. Only nanomaterials having the following characteristics are allowed: — [composed of] rod-shaped particles of which at least 95,8 % (in particle number) have an aspect ratio less than 3, and the remaining 4,2 % have an aspect ratio not exceeding 4,9; — the particles are not coated or surface modified"
+    "other": "For (a) and (b): Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation. Only nanomaterials having the following characteristics are allowed: — [composed of] rod-shaped particles of which at least 95,8 % (in particle number) have an aspect ratio less than 3, and the remaining 4,2 % have an aspect ratio not exceeding 4,9; — the particles are not coated or surface modified",
+    "label_warnings": ""
   },
   "limits": [
     {

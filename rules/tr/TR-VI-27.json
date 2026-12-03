@@ -54,8 +54,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "% 25 (4)",
-    "other": "Ek III, No 321'e uygun olarak kullanılacak, aerodinamik çapı ≤ 10 µm olan, %1 veya daha fazla partikül içeren toz halinde titanyum dioksit. Ek III, No 321'deki (f) sütununun (c) harfi altındaki ürün türleri için, bu girdinin (g) sütununda verilen kullanıma hazır müstahzardaki maksimum konsantrasyon geçerlidir."
+    "other": "Ek III, No 321'e uygun olarak kullanılacak, aerodinamik çapı ≤ 10 µm olan, %1 veya daha fazla partikül içeren toz halinde titanyum dioksit. Ek III, No 321'deki (f) sütununun (c) harfi altındaki ürün türleri için, bu girdinin (g) sütununda verilen kullanıma hazır müstahzardaki maksimum konsantrasyon geçerlidir.",
+    "label_warnings": ""
   },
   "limits": [
     {
@@ -69,7 +71,7 @@
   "requirements": [
     {
       "type": "group_total_max",
-      "text": "dipnot (4)",
+      "footnote_ref": "4",
       "value": 25.0,
       "operator": "<=",
       "operator_source": "condition_text",

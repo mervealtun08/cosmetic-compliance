@@ -30,8 +30,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "0,004 % (as AgCl)",
-    "other": "20 % AgCl (w/w) on TiO 2 . Not to be used in products for children under 3 years of age, in oral products and in eye and lip products"
+    "other": "20 % AgCl (w/w) on TiO 2 . Not to be used in products for children under 3 years of age, in oral products and in eye and lip products",
+    "label_warnings": ""
   },
   "limits": [
     {

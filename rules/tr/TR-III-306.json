@@ -141,7 +141,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "other": "Yer fıstığı proteini konsantrasyonu maksimum 0,5 ppm"
+    "product_type_body_parts": "",
+    "max_concentration": "",
+    "other": "Yer fıstığı proteini konsantrasyonu maksimum 0,5 ppm",
+    "label_warnings": ""
   },
   "requirements": [
     {

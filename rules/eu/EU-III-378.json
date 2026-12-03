@@ -26,7 +26,8 @@
   "raw_columns": {
     "product_type_body_parts": "Face cream",
     "max_concentration": "7 %",
-    "other": "Hydroquinone levels shall remain as low as possible in formulations containing Arbutin and shall not be higher than the unavoidable trace level."
+    "other": "Hydroquinone levels shall remain as low as possible in formulations containing Arbutin and shall not be higher than the unavoidable trace level.",
+    "label_warnings": ""
   },
   "limits": [
     {

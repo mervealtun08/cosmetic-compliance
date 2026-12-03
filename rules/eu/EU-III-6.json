@@ -49,7 +49,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Toothpaste (b) Other products",
-    "max_concentration": "(a) 5 % (b) 3 %"
+    "max_concentration": "(a) 5 % (b) 3 %",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

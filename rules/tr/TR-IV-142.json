@@ -22,7 +22,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "other": "E 174(*)"
+    "product_type_body_parts": "",
+    "max_concentration": "",
+    "other": "E 174(*)",
+    "label_warnings": ""
   },
   "requirements": [
     {

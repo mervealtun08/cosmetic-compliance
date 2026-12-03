@@ -90,7 +90,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Toothpaste intended for users above 1 year of age (b) Toothpaste intended for children between 6 months and 1 year of age (c) Mouthwash intended for users above 6 years of age (d) Other products",
-    "max_concentration": "(a) 1 % (as zinc) (b) 0,72 % (as zinc) (c) 0,1 % (as zinc) (d) 1 % (as zinc)"
+    "max_concentration": "(a) 1 % (as zinc) (b) 0,72 % (as zinc) (c) 0,1 % (as zinc) (d) 1 % (as zinc)",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

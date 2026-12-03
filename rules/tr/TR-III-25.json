@@ -26,6 +26,7 @@
   "raw_columns": {
     "product_type_body_parts": "Deodorantlar, ter önleyiciler ve astrenjan losyonlar",
     "max_concentration": "%6 (% susuz madde olarak)",
+    "other": "",
     "label_warnings": "Gözle temasından kaçınınız."
   },
   "limits": [

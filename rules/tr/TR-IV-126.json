@@ -18,7 +18,8 @@
       "931-334-3"
     ],
     "colour_index": "77266",
-    "colour": "black"
+    "colour": "black",
+    "cas_ec_pairing": "not_in_source"
   },
   "scope": {
     "product_types": [
@@ -28,7 +29,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "other": "Saflık > % 97, safsızlık profili: Kül miktarı ≤ %0,15, toplam sülfür ≤ % 0,65, toplam PAH (Polisiklik aromatik hidrokarbon) ≤ 500 ppb ve benzo(a)piren ≤ 5 ppb, dibenz(a,h)antrasen ≤ 5 ppb, toplam As ≤ 3 ppm, toplam Pb ≤ 10 ppm, toplam Hg ≤ 1 ppm."
+    "product_type_body_parts": "",
+    "max_concentration": "",
+    "other": "Saflık > % 97, safsızlık profili: Kül miktarı ≤ %0,15, toplam sülfür ≤ % 0,65, toplam PAH (Polisiklik aromatik hidrokarbon) ≤ 500 ppb ve benzo(a)piren ≤ 5 ppb, dibenz(a,h)antrasen ≤ 5 ppb, toplam As ≤ 3 ppm, toplam Pb ≤ 10 ppm, toplam Hg ≤ 1 ppm.",
+    "label_warnings": ""
   },
   "requirements": [
     {

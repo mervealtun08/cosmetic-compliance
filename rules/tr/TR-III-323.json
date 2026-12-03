@@ -27,7 +27,8 @@
   "raw_columns": {
     "product_type_body_parts": "(a) Durulanmayan ürünler (b) Durulanan ürünler",
     "max_concentration": "(a) %0,1 (b) %0,2",
-    "other": "(a) için: Güneşten koruyucu ürünlerde ve doğal veya yapay UV ışığına maruz kalmak üzere pazarlanan ürünlerde kullanılmamalıdır. (a) ve (b) için: - Nitroza edici madde/maddelerle kullanmayınız. -Maksimum nitrözamin içeriği: 50 μg / kg -Nitrit içermeyen kaplarda saklanmalıdır."
+    "other": "(a) için: Güneşten koruyucu ürünlerde ve doğal veya yapay UV ışığına maruz kalmak üzere pazarlanan ürünlerde kullanılmamalıdır. (a) ve (b) için: - Nitroza edici madde/maddelerle kullanmayınız. -Maksimum nitrözamin içeriği: 50 μg / kg -Nitrit içermeyen kaplarda saklanmalıdır.",
+    "label_warnings": ""
   },
   "limits": [
     {

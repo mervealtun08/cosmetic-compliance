@@ -48,7 +48,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "All cosmetic products with the exception of oral products",
-    "max_concentration": "(a) leave-on products: 0,1 % except: hydroalcoholic products: 1 % fine fragrance: 2,5 % fragrance cream: 0,5 % (b) rinse-off products: 0,2 %"
+    "max_concentration": "(a) leave-on products: 0,1 % except: hydroalcoholic products: 1 % fine fragrance: 2,5 % fragrance cream: 0,5 % (b) rinse-off products: 0,2 %",
+    "other": "",
+    "label_warnings": ""
   },
   "structuring": {
     "limits": "none",

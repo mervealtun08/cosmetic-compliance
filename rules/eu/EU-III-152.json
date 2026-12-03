@@ -24,8 +24,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "0,002 %",
-    "other": "This material shall not be used in combination with any other 2-alkynoic acid ester (e.g. methyl heptine carbonate)"
+    "other": "This material shall not be used in combination with any other 2-alkynoic acid ester (e.g. methyl heptine carbonate)",
+    "label_warnings": ""
   },
   "limits": [
     {

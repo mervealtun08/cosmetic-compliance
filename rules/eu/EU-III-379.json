@@ -26,7 +26,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Toothpaste (b) Mouthwash",
-    "max_concentration": "For (a) and (b): 0,05 %"
+    "max_concentration": "For (a) and (b): 0,05 %",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

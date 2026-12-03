@@ -126,7 +126,8 @@
   "raw_columns": {
     "product_type_body_parts": "(a) Oral products (b) Other products",
     "max_concentration": "(b) 0,02 %",
-    "other": "(a) (b) The presence of the substance or substances shall be indicated as ‘Rose Ketones’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products."
+    "other": "(a) (b) The presence of the substance or substances shall be indicated as ‘Rose Ketones’ in the list of ingredients referred to in Article 19(1), point (g), when the concentration of the substance or substances exceeds: — 0,001 % in leave-on products — 0,01 % in rinse-off products.",
+    "label_warnings": ""
   },
   "limits": [
     {
@@ -156,7 +157,7 @@
       "subparts": [
         "b"
       ],
-      "text": "dipnot (16)",
+      "footnote_ref": "16",
       "value": 0.02,
       "operator": "<=",
       "operator_source": "condition_text",

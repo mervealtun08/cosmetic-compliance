@@ -25,7 +25,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "As traces in ingredients",
-    "max_concentration": "0,1 %"
+    "max_concentration": "0,1 %",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

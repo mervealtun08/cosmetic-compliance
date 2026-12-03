@@ -21,7 +21,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "Durulanan ürünler",
-    "other": "Boya maddesindeki maksimum 3,3'- dimetil benzidin konsantrasyon: 5 ppm"
+    "max_concentration": "",
+    "other": "Boya maddesindeki maksimum 3,3'- dimetil benzidin konsantrasyon: 5 ppm",
+    "label_warnings": ""
   },
   "requirements": [
     {

@@ -26,7 +26,8 @@
   "raw_columns": {
     "product_type_body_parts": "Rust inhibitor",
     "max_concentration": "0,2 %",
-    "other": "Not to be used with secondary and/or tertiary amines or other substances forming nitrosamines"
+    "other": "Not to be used with secondary and/or tertiary amines or other substances forming nitrosamines",
+    "label_warnings": ""
   },
   "limits": [
     {

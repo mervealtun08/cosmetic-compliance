@@ -28,7 +28,8 @@
   "raw_columns": {
     "product_type_body_parts": "(a) Sabun (b) Kepek önleyici şampuanlar (c) Sprey formunda olmayan deodorantlar",
     "max_concentration": "% 0,8",
-    "other": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır."
+    "other": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır.",
+    "label_warnings": ""
   },
   "limits": [
     {

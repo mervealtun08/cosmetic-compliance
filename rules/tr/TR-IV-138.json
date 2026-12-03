@@ -20,7 +20,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "other": "Siyanür iyonu içermemelidir."
+    "product_type_body_parts": "",
+    "max_concentration": "",
+    "other": "Siyanür iyonu içermemelidir.",
+    "label_warnings": ""
   },
   "requirements": [
     {

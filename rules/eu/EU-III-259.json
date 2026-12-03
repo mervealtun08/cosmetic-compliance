@@ -26,7 +26,8 @@
   "raw_columns": {
     "product_type_body_parts": "Hair dye substance in non-oxidative hair dye products",
     "max_concentration": "0,5 % (calculated as hydrochloride)",
-    "other": "— Do not use with nitrosating agents — Maximum nitrosamine content: 50 μg/kg — Keep in nitrite-free containers"
+    "other": "— Do not use with nitrosating agents — Maximum nitrosamine content: 50 μg/kg — Keep in nitrite-free containers",
+    "label_warnings": ""
   },
   "limits": [
     {

@@ -64,7 +64,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "other": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır. Peroksit değeri 20 mmol/L’den az (15) listesinde belirtilmiş olmalıdır. Peroksit değeri 20 mmol/L’den az (15)"
+    "product_type_body_parts": "",
+    "max_concentration": "",
+    "other": "Konsantrasyonunun — durulanmayan ürünlerde % 0,001 — durulanan ürünlerde % 0,01 oranlarını aşması durumunda, bu maddenin varlığı, Kozmetik Ürünler Yönetmeliği Madde 22 (1)(g)’de bahsi geçen, “ÜRÜN BİLEŞENLERİ” listesinde belirtilmiş olmalıdır. Peroksit değeri 20 mmol/L’den az (15) listesinde belirtilmiş olmalıdır. Peroksit değeri 20 mmol/L’den az (15)",
+    "label_warnings": ""
   },
   "requirements": [
     {

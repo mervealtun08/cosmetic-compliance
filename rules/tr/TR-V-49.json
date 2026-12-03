@@ -28,8 +28,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "% 0,3",
-    "other": "Ağız bakım ürünlerinde ve mukoz membrana uygulanan ürünlerde kullanılmamalıdır."
+    "other": "Ağız bakım ürünlerinde ve mukoz membrana uygulanan ürünlerde kullanılmamalıdır.",
+    "label_warnings": ""
   },
   "limits": [
     {

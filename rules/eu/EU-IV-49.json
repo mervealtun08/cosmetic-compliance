@@ -18,6 +18,12 @@
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
   },
+  "raw_columns": {
+    "product_type_body_parts": "Not to be used in products applied on mucous membranes",
+    "max_concentration": "",
+    "other": "",
+    "label_warnings": ""
+  },
   "related_rules": [
     { "rule_id": "EU-II-1352", "relation": "prohibited_when_used_in_hair_dye" }
   ],

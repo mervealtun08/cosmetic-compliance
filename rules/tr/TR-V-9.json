@@ -111,7 +111,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "max_concentration": "%0,2 (serbest SO2 olarak)"
+    "product_type_body_parts": "",
+    "max_concentration": "%0,2 (serbest SO2 olarak)",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

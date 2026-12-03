@@ -27,7 +27,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Hair rinse-off products (b) Hair leave-on products",
-    "max_concentration": "(a) 0,5 % (as quinine base) (b) 0,2 % (as quinine base)"
+    "max_concentration": "(a) 0,5 % (as quinine base) (b) 0,2 % (as quinine base)",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

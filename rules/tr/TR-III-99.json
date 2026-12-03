@@ -25,7 +25,8 @@
   "raw_columns": {
     "product_type_body_parts": "(a) Oksidatif saç boyaları (b) Saç düzleştirici ürünler (c) Otobronzan yüz ürünleri (d) Diğer otobronzan ürünler",
     "max_concentration": "(a) % 0,67 (serbest SO2 olarak) (b) % 6,7 (serbest SO2 olarak ) (c) % 0,45 (serbest SO2 olarak) (d) % 0,40 (serbest SO2 olarak )",
-    "other": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır."
+    "other": "Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır.",
+    "label_warnings": ""
   },
   "limits": [
     {

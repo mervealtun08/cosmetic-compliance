@@ -35,7 +35,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "(a) Diş macunları El sabunları Vücut sabunları/Duş jelleri Deodorantlar (sprey olmayan) Yüz pudraları ve leke kapatıcılar Yapay tırnak sistemleri uygulamasından önce el ve ayak tırnaklarını temizlemek için kullanılan tırnak ürünleri (b) Ağız çalkalama suları",
-    "max_concentration": "(a) % 0,3 (b) %0,2"
+    "max_concentration": "(a) % 0,3 (b) %0,2",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

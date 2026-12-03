@@ -309,7 +309,9 @@ def apply_footnotes(rule, index, split_subparts, except_types, footnote_dates):
                 seen.add(key)
                 basis = next(({k: lim[k] for k in ("basis", "equivalent_to") if lim.get(k)} for lim in limits
                               if lim["max_percent"] == val), {})
-                reqs.append({"type": "group_total_max", **sp, "text": f"dipnot ({no})", "value": val, "unit": "%",
+                # v1.4 (H7): metin tek yerde (footnotes[]); burada yalniz yapilandirilmis bag. "text" alani yalniz
+                # mevzuat metni tasir, "dipnot (N)" gibi betik yer tutucusu yazilmaz.
+                reqs.append({"type": "group_total_max", **sp, "footnote_ref": no, "value": val, "unit": "%",
                              "related_entries": sorted(members, key=_entry_key), **basis, "source_text": text})
             effect = "applied" if vals and len(members) > 1 else effect
             rec["related_entries"] = sorted(members, key=_entry_key)

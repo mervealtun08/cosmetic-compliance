@@ -2,8 +2,8 @@
 
 Üreten: `scripts/enrich_components.py`. Kaynak: AB konsolide HTML satırları/paragrafları, TR Word satırları.
 
-- components alanı olan kural: 358
-- Tek bileşen (bir maddeye birden çok CAS/EC; eşleşme kaynakta yok, düz diziler doğru): 81
+- components alanı olan kural: 361
+- Tek bileşen (bir maddeye birden çok CAS/EC; eşleşme kaynakta yok, düz diziler doğru): 78
 - Elle kontrol (kaynak satırları düz dizilerle uyuşmadı): 0
 - Elle biçimlendirilmiş dosya, öneri aşağıda: 7
 - Tek elemanlı inci listesi olan kural (çoğu gerçekten tek INCI): 735
@@ -15,6 +15,13 @@ Bileşen kümesi kuraldaki CAS/EC ile birebir tutmadı; bileşen yazılmadı.
 | Kural | CAS/EC | Ayrıntı |
 |---|---|---|
 | — | — | Yok |
+
+## Hizasız CAS/EC dizileri (H8, v1.4)
+
+Ek III–VI, components yok, CAS ve EC sayısı farklı kayıtlar. Kaynak hücreler aynı ayraçla (';' / '/') aynı sayıda yuvaya bölünüyorsa yuva bazında components kuruldu; bölünmüyorsa eşleşme kaynakta yoktur, düz diziler küme olarak doğrudur ve substance.cas_ec_pairing = "not_in_source" yazıldı (zip yapılmaz).
+
+- Yuva yapısından components kurulan: **3** EU-III-308, TR-III-122, TR-III-124
+- Eşleşme kaynakta yok (cas_ec_pairing=not_in_source): **25** EU-III-217, EU-III-283, EU-III-284, EU-IV-126, EU-IV-126a, EU-IV-150, EU-V-13, EU-V-18, EU-V-28, EU-V-35, EU-V-39, EU-V-47, EU-V-54, EU-VI-7, TR-III-217, TR-III-283, TR-III-284, TR-III-307, TR-IV-126, TR-IV-126a, TR-IV-150, TR-V-13, TR-V-35, TR-V-47, TR-VI-7
 
 ## Elle biçimlendirilmiş dosyalar için önerilen substance alanı
 

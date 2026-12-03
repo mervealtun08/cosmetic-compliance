@@ -26,7 +26,8 @@
   "raw_columns": {
     "product_type_body_parts": "Rinse-off products",
     "max_concentration": "1,5 %",
-    "other": "Purity criteria: 3,3',4,4'-Tetrachloroazobenzene ≤ 1 ppm 3,3',4,4'-Tetrachloroazoxybenzene ≤ 1 ppm For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product"
+    "other": "Purity criteria: 3,3',4,4'-Tetrachloroazobenzene ≤ 1 ppm 3,3',4,4'-Tetrachloroazoxybenzene ≤ 1 ppm For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product",
+    "label_warnings": ""
   },
   "limits": [
     {

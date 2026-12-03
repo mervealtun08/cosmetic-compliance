@@ -29,7 +29,8 @@
       "269-919-4",
       "263-080-8",
       "287-089-1"
-    ]
+    ],
+    "cas_ec_pairing": "not_in_source"
   },
   "scope": {
     "product_types": [
@@ -39,7 +40,9 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "0,1 % (as benzalkonium chloride)",
+    "other": "",
     "label_warnings": "Avoid contact with eyes"
   },
   "limits": [

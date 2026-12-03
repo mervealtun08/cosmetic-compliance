@@ -27,8 +27,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "3 %",
-    "other": "— Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation — Do not use with nitrosating agents – Maximum nitrosamine content: 50 μg/kg — Keep in nitrite-free containers"
+    "other": "— Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation — Do not use with nitrosating agents – Maximum nitrosamine content: 50 μg/kg — Keep in nitrite-free containers",
+    "label_warnings": ""
   },
   "limits": [
     {

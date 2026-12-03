@@ -26,6 +26,7 @@
   "raw_columns": {
     "product_type_body_parts": "Nasır yumuşatıcı /aşındırıcı",
     "max_concentration": "% 1,5 ( 4)",
+    "other": "",
     "label_warnings": "Alkali içerir. Gözle temasından kaçınınız. Çocukların erişebileceği yerlerden uzak tutunuz. Kullanma talimatını dikkatle okuyunuz."
   },
   "limits": [
@@ -47,7 +48,7 @@
     },
     {
       "type": "group_total_max",
-      "text": "dipnot (4)",
+      "footnote_ref": "4",
       "value": 1.5,
       "operator": "<=",
       "operator_source": "condition_text",

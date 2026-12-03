@@ -20,8 +20,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "Maximum secondary amine content: 0,5 %",
-    "other": "— Not to be used with nitrosating systems — Maximum secondary amine content: 5 % (applies to raw materials) — Maximum nitrosamine content: 50 μg/kg — Keep in nitrite-free containers"
+    "other": "— Not to be used with nitrosating systems — Maximum secondary amine content: 5 % (applies to raw materials) — Maximum nitrosamine content: 50 μg/kg — Keep in nitrite-free containers",
+    "label_warnings": ""
   },
   "requirements": [
     {

@@ -24,7 +24,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "max_concentration": "% 0,02"
+    "product_type_body_parts": "",
+    "max_concentration": "% 0,02",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {
@@ -37,7 +40,7 @@
   "requirements": [
     {
       "type": "group_total_max",
-      "text": "dipnot (16)",
+      "footnote_ref": "16",
       "value": 0.02,
       "operator": "<=",
       "operator_source": "condition_text",

@@ -25,7 +25,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "Denaturant for ethanol and isopropyl alcohol",
-    "max_concentration": "5 % (as a % ethanol and isopropyl alcohol)"
+    "max_concentration": "5 % (as a % ethanol and isopropyl alcohol)",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

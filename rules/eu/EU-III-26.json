@@ -39,6 +39,7 @@
   "raw_columns": {
     "product_type_body_parts": "Oral products",
     "max_concentration": "0,15 % calculated as F. When mixed with other fluorine compounds permitted under this Annex, total F concentration must not exceed 0,15 %",
+    "other": "",
     "label_warnings": "Contains ammonium monofluorophosphate. For any toothpaste with compounds containing fluorine in a concentration of 0,1 to 0,15 % calculated as F unless it is already labelled as contra-indicated for children (e.g. ‘for adult use only’) the following labelling is obligatory: ‘Children of 6 years and younger: use a pea-sized amount for supervised brushing to minimise swallowing. In case of intake of fluoride from other sources consult a dentist or doctor.’"
   },
   "limits": [

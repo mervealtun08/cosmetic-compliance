@@ -24,7 +24,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "other": "E 172(*)"
+    "product_type_body_parts": "",
+    "max_concentration": "",
+    "other": "E 172(*)",
+    "label_warnings": ""
   },
   "requirements": [
     {

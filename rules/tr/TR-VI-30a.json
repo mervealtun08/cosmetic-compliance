@@ -28,8 +28,10 @@
     "nanomaterial_basis": "explicitly_mentioned"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "% 25 (3)",
-    "other": "Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır. Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: — Saflığı ≥% 96 olmalı, vurtzit kristal yapılı ve çubuk benzeri, yıldız benzeri ve / veya izometrik şekillerde kümeler halinde fiziksel görünümü olmalı, sadece karbondioksit ve sudan oluşan safsızlıklar ile diğer safsızlıklar toplamda % 1'den az olmalı, - Partikül sayı boyut dağılımının medyan çapı D50 (bu çapın altındaki sayının % 50'si)> 30 nm ve D1 (bu boyutun altındaki %1)> 20 nm olmalı, - Suda çözünürlük <50 mg / L olmalı, -Kaplanmamış veya trietoksikaprililsilan, dimetikon, dimetoksidifenilsilantrietoksikaprililsilan cross-polimer veya oktil trietoksisilan"
+    "other": "Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır. Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: — Saflığı ≥% 96 olmalı, vurtzit kristal yapılı ve çubuk benzeri, yıldız benzeri ve / veya izometrik şekillerde kümeler halinde fiziksel görünümü olmalı, sadece karbondioksit ve sudan oluşan safsızlıklar ile diğer safsızlıklar toplamda % 1'den az olmalı, - Partikül sayı boyut dağılımının medyan çapı D50 (bu çapın altındaki sayının % 50'si)> 30 nm ve D1 (bu boyutun altındaki %1)> 20 nm olmalı, - Suda çözünürlük <50 mg / L olmalı, -Kaplanmamış veya trietoksikaprililsilan, dimetikon, dimetoksidifenilsilantrietoksikaprililsilan cross-polimer veya oktil trietoksisilan",
+    "label_warnings": ""
   },
   "limits": [
     {
@@ -47,7 +49,7 @@
     },
     {
       "type": "group_total_max",
-      "text": "dipnot (3)",
+      "footnote_ref": "3",
       "value": 25.0,
       "operator": "<=",
       "operator_source": "condition_text",

@@ -18,7 +18,8 @@
     ],
     "ec": [
       "272-574-2"
-    ]
+    ],
+    "cas_ec_pairing": "not_in_source"
   },
   "scope": {
     "product_types": [
@@ -29,7 +30,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "Rinse-off products: 1,0 % | Other products: 0,5 %",
-    "max_concentration": "1,0 % | 0,5 %"
+    "max_concentration": "1,0 % | 0,5 %",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

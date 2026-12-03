@@ -28,7 +28,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "(a)Saç losyonları (b)Yüz kremleri (c)Ayak bakım ürünleri (d)Durulanan şampuanlar",
-    "max_concentration": "(a) % 0,2 (b) % 0,2 (c) % 0,2 (d) % 0,5"
+    "max_concentration": "(a) % 0,2 (b) % 0,2 (c) % 0,2 (d) % 0,5",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

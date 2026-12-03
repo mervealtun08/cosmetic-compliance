@@ -27,8 +27,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "% 25 (3)",
-    "other": "Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır."
+    "other": "Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır.",
+    "label_warnings": ""
   },
   "limits": [
     {
@@ -46,7 +48,7 @@
     },
     {
       "type": "group_total_max",
-      "text": "dipnot (3)",
+      "footnote_ref": "3",
       "value": 25.0,
       "operator": "<=",
       "operator_source": "condition_text",

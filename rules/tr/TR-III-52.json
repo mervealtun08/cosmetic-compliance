@@ -25,7 +25,9 @@
   },
   "raw_columns": {
     "product_type_body_parts": "Etanol ve izopropil alkolü denatüre etmek için",
-    "max_concentration": "%5 (% etanol ve izopropil alkol olarak)"
+    "max_concentration": "%5 (% etanol ve izopropil alkol olarak)",
+    "other": "",
+    "label_warnings": ""
   },
   "limits": [
     {

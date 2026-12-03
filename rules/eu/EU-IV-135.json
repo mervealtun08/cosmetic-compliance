@@ -22,7 +22,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "other": "Purity criteria as set out in Commission Directive 95/45/EC (E 172)"
+    "product_type_body_parts": "",
+    "max_concentration": "",
+    "other": "Purity criteria as set out in Commission Directive 95/45/EC (E 172)",
+    "label_warnings": ""
   },
   "requirements": [
     {

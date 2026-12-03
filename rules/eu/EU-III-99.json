@@ -25,7 +25,8 @@
   "raw_columns": {
     "product_type_body_parts": "(a) Oxidative hair dye products (b) Hair straightening products (c) Self-tanning products for the face (d) Other self-tanning products",
     "max_concentration": "(a) 0,67 % (as free SO 2 ) (b) 6,7 % (as free SO 2 ) (c) 0,45 % (as free SO 2 ) (d) 0,40 % (as free SO 2 )",
-    "other": "For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product"
+    "other": "For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product",
+    "label_warnings": ""
   },
   "limits": [
     {

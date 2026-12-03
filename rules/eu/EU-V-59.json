@@ -28,8 +28,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
+    "product_type_body_parts": "",
     "max_concentration": "0,2 %, corresponding to 0,0024 % of silver",
-    "other": "Not to be used in oral products and eye products"
+    "other": "Not to be used in oral products and eye products",
+    "label_warnings": ""
   },
   "requirements": [
     {

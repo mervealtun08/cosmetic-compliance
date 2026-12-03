@@ -129,7 +129,7 @@
       "subparts": [
         "a"
       ],
-      "text": "dipnot (4)",
+      "footnote_ref": "4",
       "value": 5.0,
       "operator": "<=",
       "operator_source": "condition_text",

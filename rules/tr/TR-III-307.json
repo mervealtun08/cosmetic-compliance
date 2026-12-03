@@ -18,7 +18,8 @@
     "ec": [
       "305-225-0",
       "309-358-5"
-    ]
+    ],
+    "cas_ec_pairing": "not_in_source"
   },
   "scope": {
     "product_types": [
@@ -28,7 +29,10 @@
     "nanomaterial_basis": "preamble_exemption"
   },
   "raw_columns": {
-    "other": "Hidrolizatların içindeki peptitlerin maksimum moleküler kütle ağırlık ortalaması: 3,5 kDa"
+    "product_type_body_parts": "",
+    "max_concentration": "",
+    "other": "Hidrolizatların içindeki peptitlerin maksimum moleküler kütle ağırlık ortalaması: 3,5 kDa",
+    "label_warnings": ""
   },
   "structuring": {
     "limits": "not_applicable",

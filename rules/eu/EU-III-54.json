@@ -29,7 +29,8 @@
   "raw_columns": {
     "product_type_body_parts": "Use only in rinse-off products Not to be used in oral products",
     "max_concentration": "2 %",
-    "other": "For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product"
+    "other": "For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product",
+    "label_warnings": ""
   },
   "limits": [
     {
