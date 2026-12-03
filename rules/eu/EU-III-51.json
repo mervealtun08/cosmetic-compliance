@@ -33,7 +33,6 @@
   },
   "limits": [
     {
-      "applies_to": "intersection",
       "applies_to_all_of": [
         "rinse_off_products",
         "hair_products"
@@ -46,7 +45,6 @@
       "source_text": "(0,3 % as base)"
     },
     {
-      "applies_to": "intersection",
       "applies_to_all_of": [
         "leave_on_products",
         "hair_products"

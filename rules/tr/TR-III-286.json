@@ -37,7 +37,6 @@
   },
   "limits": [
     {
-      "applies_to": "intersection",
       "applies_to_all_of": [
         "rinse_off_products",
         "hair_products"
@@ -50,7 +49,6 @@
       "source_text": "Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 2,5"
     },
     {
-      "applies_to": "intersection",
       "applies_to_all_of": [
         "leave_on_products",
         "hair_products"
@@ -63,7 +61,6 @@
       "source_text": "Tek başına konsantrasyonları veya setrimonyum klorür ve steartrimonyum klorürün tek başına konsantrasyonları nın toplamı için % 1,0"
     },
     {
-      "applies_to": "intersection",
       "applies_to_all_of": [
         "leave_on_products",
         "face_products"

@@ -1,0 +1,55 @@
+{
+  "description": "Ürün tipi sözlüğündeki ($defs/product_type) her değerin TÜRÜ. product_type = gerçek ürün tipi (hiyerarşi: product_type_hierarchy.json). marker = ürün tipi DEĞİL, motorun ayrı dallanması gereken işaret; meaning motorun nasıl davranacağını, allowed_in değerin hangi alanlarda geçebileceğini söyler. Enum bölünmedi (v1.6 kararı); motor türü bu dosyadan okur. validate_rules.py: enum'daki her değerin burada karşılığı olmalı, buradaki her değer enum'da olmalı, işaretler yalnız allowed_in alanlarında geçmeli.",
+  "values": {
+    "all": {
+      "kind": "marker",
+      "meaning": "Tüm kozmetik ürünler. Kural/sınır ürün tipinden bağımsız uygulanır. scope ['all'] iken limits[] ürün tipine özel olabilir: motor izin/sınır sorusunu scope VE limits[].applies_to'yu birlikte okuyarak yanıtlar (III-297 değişmezi).",
+      "allowed_in": ["scope.product_types", "limits.applies_to"]
+    },
+    "other_products": {
+      "kind": "marker",
+      "meaning": "Bu kuralın ÖTEKİ alt bentlerinde eşleşmeyen her şey (DEĞİŞMEZ). Sabit bir ürün kümesi değildir; motor aynı kuraldaki diğer limits[] hedeflerini (applies_to, applies_to_all_of ve hiyerarşideki alt tipleri) çıkararak hesaplar. Yalnız limits.applies_to'da geçer; o kuralın scope'u ['all'] olur (III-297 değişmezi). Örnek: EU-III-376 '(a) Body lotion (b) other leave-on and rinse-off products' -> (b) = body lotion dışındaki her ürün.",
+      "allowed_in": ["limits.applies_to"]
+    },
+    "unmapped_scope": {
+      "kind": "marker",
+      "meaning": "Kaynak ürün tipi metni sözlükle eşleşmedi. Motor bu kapsam/sınır için çekimser kalır (elle kontrol); 'all' sayılmaz, hiçbir tipe genişletilmez.",
+      "allowed_in": ["scope.product_types", "limits.applies_to"]
+    },
+    "body_lotion": {"kind": "product_type"},
+    "mucous_membrane_products": {"kind": "product_type"},
+    "oral_products": {"kind": "product_type"},
+    "toothpaste_children": {"kind": "product_type"},
+    "shampoo": {"kind": "product_type"},
+    "hair_lotion": {"kind": "product_type"},
+    "face_cream": {"kind": "product_type"},
+    "hair_dye_products": {"kind": "product_type"},
+    "oxidative_hair_dye_products": {"kind": "product_type"},
+    "non_oxidative_hair_dye_products": {"kind": "product_type"},
+    "eyelash_dye_products": {"kind": "product_type"},
+    "rinse_off_products": {"kind": "product_type"},
+    "eye_products": {"kind": "product_type"},
+    "leave_on_products": {"kind": "product_type"},
+    "inhalation_exposure_products": {"kind": "product_type"},
+    "nail_products": {"kind": "product_type"},
+    "hair_products": {"kind": "product_type"},
+    "face_products": {"kind": "product_type"},
+    "body_products": {"kind": "product_type"},
+    "hand_products": {"kind": "product_type"},
+    "foot_products": {"kind": "product_type"},
+    "lip_products": {"kind": "product_type"},
+    "deodorants_antiperspirants": {"kind": "product_type"},
+    "sunscreen_products": {"kind": "product_type"},
+    "children_under_3_products": {"kind": "product_type"},
+    "mouthwash": {"kind": "product_type"},
+    "soap": {"kind": "product_type"},
+    "antidandruff_shampoo": {"kind": "product_type"},
+    "fine_fragrance": {"kind": "product_type"},
+    "eau_de_toilette": {"kind": "product_type"},
+    "fragrance_cream": {"kind": "product_type"},
+    "self_tanning_products": {"kind": "product_type"},
+    "toothpaste": {"kind": "product_type"},
+    "bath_shower_products": {"kind": "product_type"},
+    "body_cream": {"kind": "product_type"}
+  }
+}

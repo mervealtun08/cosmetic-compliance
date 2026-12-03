@@ -18,6 +18,8 @@ rules/ klasorundeki tum kural dosyalarini kontrol eder.
            definitions/precedence.json (Ek II onceligi) yok ya da bicimi bozuk -> dur
    - v1.4: raw_columns (Ek III-VI dort anahtar, Ek II'de yok), metin alanlarinda yer tutucu / AB'de Turkce harf,
            footnote_ref hedefi, hizasiz cas/ec (components ya da cas_ec_pairing yoksa) -> HATA
+   - v1.6: product_type tek tanim ve definitions/product_type_kinds.json ile birebir (yoksa dur); isaret degerleri
+           yalniz izinli alanlarda -> HATA
    - raw_columns.other icinde inhalasyon/sprey yasagi varken kor limit uretilmis mi?
    - Word satir kirilmasindan bolunmus tek kelimelik INCI parcasi veya dipnot artigi var mi?
 
@@ -55,7 +57,7 @@ INHALATION_RE = re.compile(r"inhalation|lungs by inhalation|solunum|akciğer|spr
 SUBGROUP_EXCLUSION_RE = re.compile(r"children under (?:three|\d+)|\d+ yaş altı|üç yaşın alt|yaşın altındaki|nappy area|bebek bezi|bez bölge", re.I)
 FOOTNOTE_RESIDUE_RE = re.compile(r"\(\s*\d{1,2}\s*\)")
 BROKEN_INCI_TOKENS = {"bromide", "chloride", "saccharinate", "sodium", "potassium", "acid", "salts", "ester"}
-NON_PRODUCT_APPLIES_TO = {"all", "single_ester", "mixture_of_esters"}
+NON_PRODUCT_APPLIES_TO = {"all"}  # v1.6: ester halleri sozlukten kalkti (V-12: sinir + group_total_max)
 
 ALL_PRODUCTS_RE = re.compile(r"all cosmetic products|all products|tüm kozmetik ürünler|bütün kozmetik ürünler", re.I)
 PERCENT_ONLY_RE = re.compile(r"^\s*(%\s*\d+(?:[.,]\d+)?|\d+(?:[.,]\d+)?\s*%)\s*$")
@@ -124,6 +126,68 @@ TR_LETTERS_RE = re.compile(r"[ğşıöüçİĞŞÖÜÇ]")
 
 # v1.3 (H6): hukum ifadesi. effect=informative ("hicbir hukuki sonuc dogurmaz") olan dipnotta gecmemeli.
 LEGAL_EFFECT_RE = re.compile(r"\b(?:permitted|shall|must)\b|izin verilir|olmalıdır|kullanılmaz|edilemez", re.I)
+
+
+# v1.6: sozluge baglanan TUM alanlar (sema taramasi, 2026-12-04). Isaretlerin allowed_in degerleri bu adlari kullanir.
+VOCAB_LOCATIONS = {
+    "scope.product_types": lambda r: r.get("scope", {}).get("product_types", []),
+    "scope.excluded_product_types": lambda r: r.get("scope", {}).get("excluded_product_types", []),
+    "limits.applies_to": lambda r: [l["applies_to"] for l in r.get("limits", []) if "applies_to" in l],
+    "limits.applies_to_all_of": lambda r: [t for l in r.get("limits", []) for t in l.get("applies_to_all_of", [])],
+    "limits.except_product_types": lambda r: [t for l in r.get("limits", []) for t in l.get("except_product_types", [])],
+    "requirements.product_types": lambda r: [t for q in r.get("requirements", []) for t in q.get("product_types", [])],
+    "requirements.except_product_types": lambda r: [t for q in r.get("requirements", [])
+                                                     for t in q.get("except_product_types", [])],
+    "conditions.excluded_product_types": lambda r: [t for c in r.get("conditions", [])
+                                                     for t in c.get("excluded_product_types", [])],
+    "conditions.exception_product_types": lambda r: [t for c in r.get("conditions", [])
+                                                      for t in c.get("exception_product_types", [])],
+}
+
+
+def marker_problems(rule: dict, kinds: dict) -> list[str]:
+    """Isaret degerleri yalniz product_type_kinds.json'daki allowed_in alanlarinda gecebilir."""
+    out = []
+    for loc, get in VOCAB_LOCATIONS.items():
+        for v in get(rule):
+            k = kinds.get(v, {})
+            if k.get("kind") == "marker" and loc not in k.get("allowed_in", []):
+                out.append(f"{loc}: isaret '{v}' bu alanda gecemez (izinli: {k.get('allowed_in')})")
+    return out
+
+
+def check_vocabulary(schema: dict, kinds_path: Path) -> list[str]:
+    """Tek sozluk ($defs/product_type) + tur siniflamasi (definitions/product_type_kinds.json) tutarliligi."""
+    bad = []
+    enum = schema["$defs"]["product_type"]["enum"]
+    if schema["$defs"]["limit"]["properties"]["applies_to"].get("$ref") != "#/$defs/product_type":
+        bad.append("limits.applies_to tek tanima ($ref #/$defs/product_type) bagli degil")
+
+    def inline_enums(node, path=""):  # sozlugun ikinci bir kopyasi acilmasin
+        if isinstance(node, dict):
+            if isinstance(node.get("enum"), list) and set(node["enum"]) & set(enum) and path != "$defs.product_type":
+                yield path
+            for k, v in node.items():
+                yield from inline_enums(v, f"{path}.{k}" if path else k)
+        elif isinstance(node, list):
+            for v in node:
+                yield from inline_enums(v, path)
+    bad += [f"sozlugun satir ici kopyasi: {p}" for p in inline_enums(schema)]
+    if not kinds_path.exists():
+        return bad + ["definitions/product_type_kinds.json yok"]
+    kinds = json.loads(kinds_path.read_text(encoding="utf-8")).get("values", {})
+    bad += [f"siniflamada yok: {v}" for v in enum if v not in kinds]
+    bad += [f"sozlukte yok ama siniflamada var: {v}" for v in kinds if v not in enum]
+    for v, k in kinds.items():
+        if k.get("kind") not in ("product_type", "marker"):
+            bad.append(f"{v}: kind product_type|marker degil")
+        if k.get("kind") == "marker":
+            if not (isinstance(k.get("meaning"), str) and k["meaning"].strip()):
+                bad.append(f"{v}: isaretin anlami (meaning) yok")
+            unknown = set(k.get("allowed_in") or []) - set(VOCAB_LOCATIONS)
+            if not k.get("allowed_in") or unknown:
+                bad.append(f"{v}: allowed_in bos ya da bilinmeyen alan {sorted(unknown)}")
+    return bad
 
 
 def check_precedence(path: Path) -> list[str]:
@@ -216,7 +280,8 @@ def check_semantic_consistency(rule: dict) -> tuple[list[str], list[str]]:
     #    (istisna: "All cosmetic products ..." / "Tum kozmetik urunler" ya da sutun yalnizca dislama iceriyorsa)
     # 2026-11-26: "(a) X (b) Diger urunler" bentleri birlikte tum urunleri kapsar; "Rust inhibitor" islev ifadesidir
     subparted_all = bool(
-        re.search(r"other (?:cosmetic |non-spray cosmetic )?products|diğer (?:kozmetik )?ürünler", raw_pt, re.I))
+        re.search(r"other (?:cosmetic |non-spray cosmetic |leave-on and rinse-off )?products|diğer (?:kozmetik )?ürünler",
+                  raw_pt, re.I))  # v1.6: EU-III-376 "(b) other leave-on and rinse-off products" = other_products
     function_only = bool(re.fullmatch(r"\s*(?:rust inhibitor|anti-?corrosive agent|korozyon önleyici|pas önleyici|pas giderici)\s*",
                                       raw_pt, re.I))
     if "all" in ptypes and raw_pt and not (excluded or ALL_PRODUCTS_RE.search(raw_pt) or subparted_all or function_only):
@@ -266,12 +331,12 @@ def check_semantic_consistency(rule: dict) -> tuple[list[str], list[str]]:
     # 4) limits[].applies_to ile scope.product_types tutarliligi
     for lim in rule.get("limits", []):
         applies_to = lim.get("applies_to")
-        if not applies_to or applies_to in ("single_ester", "mixture_of_esters"):
-            continue
-        if applies_to == "intersection":  # v0.6: kesisimin her tipi kapsamda olmali
-            outside = [t for t in lim.get("applies_to_all_of", []) if t not in ptypes]
+        if "applies_to_all_of" in lim:  # v1.6: kesisim yalniz applies_to_all_of ile; her tipi kapsamda olmali
+            outside = [t for t in lim["applies_to_all_of"] if t not in ptypes]
             if outside and not ({"all", "unmapped_scope"} & ptypes):
                 problems.append(f"kesisim siniri kapsam disinda: applies_to_all_of {outside} scope.product_types icinde yok")
+            continue
+        if not applies_to:
             continue
         # Alt bent sinirlari (enrich_conditions.py): genel kapsamdan dar olabilir; 'diger urunler' ve
         # eslestirilemeyen alt bent kapsamin icinde sayilir. Somut tip, somut kapsamda yoksa yine HATA.
@@ -320,9 +385,11 @@ def check_semantic_consistency(rule: dict) -> tuple[list[str], list[str]]:
 
     # 4c) Degismez (2026-12-02): kapsam ["all"] ama sinirlar urun tipine ozel (or. III-297: alt bentler limits'te).
     #     Gecerli sekil, ama motor izin sorusunu scope VE limits[].applies_to'yu birlikte okuyarak yanitlamali.
-    #     single_ester / mixture_of_esters urun tipi degil (maddenin hali), sayilmaz (V-12).
+    #     Kesisim sinirlari (applies_to_all_of) da urun tipine ozeldir.
     if scope.get("product_types") == ["all"]:
-        specific = sorted({lim.get("applies_to") for lim in rule.get("limits", [])} - NON_PRODUCT_APPLIES_TO - {None})
+        specific = sorted(({lim.get("applies_to") for lim in rule.get("limits", [])} - NON_PRODUCT_APPLIES_TO - {None})
+                          | {" & ".join(lim["applies_to_all_of"]) for lim in rule.get("limits", [])
+                             if lim.get("applies_to_all_of")})
         if specific:
             notes.append(f"kapsam genel ama sinirlar urun tipine ozel ({', '.join(specific)}); "
                          f"motor scope ve limits[].applies_to alanlarinin ikisini de okumali")
@@ -428,6 +495,11 @@ def main():
     bad = check_precedence(Path("definitions/precedence.json"))  # v1.3: Ek II onceligi genel kural olarak tanimli mi
     if bad:
         sys.exit("HATA: definitions/precedence.json: " + "; ".join(bad))
+    # v1.6: tek sozluk + tur siniflamasi
+    bad = check_vocabulary(schema, Path("definitions/product_type_kinds.json"))
+    if bad:
+        sys.exit("HATA: sozluk / definitions/product_type_kinds.json: " + "; ".join(bad))
+    kinds = json.loads(Path("definitions/product_type_kinds.json").read_text(encoding="utf-8"))["values"]
     hier_path = Path("definitions/product_type_hierarchy.json")
     if hier_path.exists():
         known = set(schema["$defs"]["product_type"]["enum"])
@@ -498,6 +570,9 @@ def main():
                             "(kelime ici eslesme? or. 'nonanoate')")
         if rule.get("annex") != "II" and covered is False and mention:
             notes.append("nano metinde geciyor ama nanomaterial_covered=false (olumsuz anma mi? elle bakin)")
+
+        # v1.6: isaret degerleri (all, other_products, unmapped_scope) yalniz siniflamadaki allowed_in alanlarinda
+        problems += marker_problems(rule, kinds)
 
         # v1.4 (H5): raw_columns sekli. Ek III-VI'da dort anahtar; Ek II'de raw_columns yok
         if rule.get("annex") == "II":

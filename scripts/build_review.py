@@ -48,10 +48,10 @@ SUBSTANCE_KEYS = {"name", "inci", "cas", "ec", "components", "is_group", "matchi
                   "cas_ec_pairing"}
 
 PT = {
-    "all": "tüm kozmetik ürünler", "general": "genel", "other_products": "diğer ürünler (öteki bentler dışında)",
-    "body_lotion": "vücut losyonu", "other_leave_on_and_rinse_off": "diğer durulanan/durulanmayan ürünler",
+    "all": "tüm kozmetik ürünler", "other_products": "diğer ürünler (öteki bentler dışında)",
+    "body_lotion": "vücut losyonu",
     "mucous_membrane_products": "mukoz membran ürünleri", "oral_products": "ağız bakım ürünleri",
-    "oral_hygiene": "ağız hijyeni", "toothpaste_children": "çocuk diş macunu", "shampoo": "şampuan",
+    "toothpaste_children": "çocuk diş macunu", "shampoo": "şampuan",
     "hair_lotion": "saç losyonu", "face_cream": "yüz kremi",
     "hair_dye_products": "saç boyası ürünleri",
     "oxidative_hair_dye_products": "okside edici saç boyaları",
@@ -63,7 +63,6 @@ PT = {
     "hand_products": "el ürünleri", "foot_products": "ayak ürünleri", "lip_products": "dudak ürünleri",
     "deodorants_antiperspirants": "deodorant/terleme önleyiciler", "sunscreen_products": "güneş koruma ürünleri",
     "children_under_3_products": "3 yaş altı çocuk ürünleri", "unmapped_scope": "EŞLEŞTİRİLEMEDİ (elle bakılacak)",
-    "single_ester": "tek ester", "mixture_of_esters": "ester karışımı",
     "mouthwash": "ağız gargarası", "soap": "sabun", "antidandruff_shampoo": "kepek önleyici şampuan",
     "fine_fragrance": "parfüm (fine fragrance)", "eau_de_toilette": "eau de toilette", "fragrance_cream": "parfümlü krem",
     "self_tanning_products": "otobronzan ürünler",
@@ -346,11 +345,12 @@ def render_json(rule):
         basis = BASIS.get(l.get("basis", "as_is"), "")
         if l.get("basis") == "as_equivalent":
             basis = f" ({E(l.get('equivalent_to') or '?')} olarak)"
-        target = pt(l["applies_to"])
+        if l.get("applies_to_all_of"):  # v1.6: kesisim yalniz applies_to_all_of ile (urun tum tiplere birden ait)
+            target = " ∩ ".join(pt(x) for x in l["applies_to_all_of"]) + " (hepsine birden ait ürünler)"
+        else:
+            target = pt(l["applies_to"])
         if l.get("except_product_types"):
             target += " (şunlar HARİÇ: " + ", ".join(pt(x) for x in l["except_product_types"]) + ")"
-        if l["applies_to"] == "intersection":  # v0.6: urun tum tiplere birden ait olmali
-            target = " ∩ ".join(pt(x) for x in l["applies_to_all_of"]) + " (hepsine birden ait ürünler)"
         txt = (f"{E(sub(l))}{E(target)}: en fazla <b>%{num(l['max_percent'])}</b>{basis}, "
                f"{E(CONC_IN.get(l['concentration_in'], l['concentration_in']))}")
         if l.get("product_text"):

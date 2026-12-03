@@ -59,7 +59,6 @@
   },
   "limits": [
     {
-      "applies_to": "intersection",
       "applies_to_all_of": [
         "rinse_off_products",
         "hair_products"
@@ -72,7 +71,6 @@
       "source_text": "2,5 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride"
     },
     {
-      "applies_to": "intersection",
       "applies_to_all_of": [
         "leave_on_products",
         "hair_products"
@@ -85,7 +83,6 @@
       "source_text": "1,0 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride"
     },
     {
-      "applies_to": "intersection",
       "applies_to_all_of": [
         "leave_on_products",
         "face_products"

@@ -33,16 +33,23 @@
   },
   "limits": [
     {
-      "applies_to": "single_ester",
+      "applies_to": "all",
       "max_percent": 0.4,
       "basis": "as_acid",
       "concentration_in": "ready_for_use_preparation"
-    },
+    }
+  ],
+  "requirements": [
     {
-      "applies_to": "mixture_of_esters",
-      "max_percent": 0.8,
+      "type": "group_total_max",
+      "text": "mixtures of esters of the substances of this entry",
+      "value": 0.8,
+      "operator": "<=",
+      "operator_source": "column_g_header",
+      "unit": "%",
+      "related_entries": ["V-12"],
       "basis": "as_acid",
-      "concentration_in": "ready_for_use_preparation"
+      "source_text": "0,8 % (as acid) for mixtures of esters"
     }
   ],
   "dates": {

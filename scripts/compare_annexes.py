@@ -38,7 +38,12 @@ def has_col(rule, key):
     if key == "other":
         return bool(rule.get("conditions")) or bool(rule.get("unrepresentable_conditions")) \
             or bool(rule["scope"].get("excluded_product_types"))
-    return len(rule.get("limits", [])) > 1 or any(l["applies_to"] not in ("all",) for l in rule.get("limits", []))
+    return len(rule.get("limits", [])) > 1 or any(limit_target(l) != "all" for l in rule.get("limits", []))
+
+
+def limit_target(l):
+    """Sinirin hedefi: applies_to ya da (v1.6) kesisim icin applies_to_all_of ("a & b")."""
+    return l.get("applies_to") or " & ".join(l.get("applies_to_all_of", [])) or "all"
 
 
 def short(text, n=60):
@@ -63,8 +68,8 @@ def compare_annex(annex):
         if e_cas != t_cas:
             cas_diff.append((entry, sorted(e_cas - t_cas), sorted(t_cas - e_cas), e["substance"]["name"]))
             problem = True
-        e_lim = sorted((l.get("applies_to", "all"), l["max_percent"]) for l in e.get("limits", []))
-        t_lim = sorted((l.get("applies_to", "all"), l["max_percent"]) for l in t.get("limits", []))
+        e_lim = sorted((limit_target(l), l["max_percent"]) for l in e.get("limits", []))
+        t_lim = sorted((limit_target(l), l["max_percent"]) for l in t.get("limits", []))
         if e_lim and t_lim and e_lim != t_lim:
             lim_diff.append((entry, e_lim, t_lim, e["substance"]["name"]))
             problem = True
