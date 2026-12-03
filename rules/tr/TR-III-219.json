@@ -21,6 +21,8 @@
       "oxidative_hair_dye_products",
       "non_oxidative_hair_dye_products"
     ],
+    "covers_salts": true,
+    "covers_free_base": true,
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
   },
@@ -117,7 +119,7 @@
       "text": "Ek II’de bir kısıtlama olmadıkça, bu saç renklendirici bileşenin serbest baz ve tuzlarının kullanımına izin verilir.",
       "column": "row",
       "kind": "salts_permitted",
-      "effect": "informative"
+      "effect": "scope_extension"
     }
   ]
 }

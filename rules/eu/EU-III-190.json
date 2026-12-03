@@ -55,6 +55,8 @@
     "product_types": [
       "non_oxidative_hair_dye_products"
     ],
+    "covers_salts": true,
+    "covers_free_base": true,
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
   },
@@ -97,7 +99,7 @@
       "text": "The free base and salts of this hair colouring ingredient, unless prohibited under Annex II, are permitted for use.",
       "column": "row",
       "kind": "salts_permitted",
-      "effect": "informative"
+      "effect": "scope_extension"
     }
   ]
 }

@@ -79,7 +79,8 @@ REQ_FIELDS = {"type", "subparts", "value", "value_max", "unit", "inclusive", "le
               "body_area", "numerator", "denominator", "related_entries", "condition", "applies_to_raw_materials",
               "basis", "equivalent_to", "concentration_range", "exempt_if_labelled_as", "children_under_age",
               "children_relation", "prolonged_skin_contact", "above_percent", "exempt_if", "operator", "operator_source", "needs_review"}
-SCOPE_FIELDS = {"product_types", "excluded_product_types", "nanomaterial_covered", "nanomaterial_basis"}
+SCOPE_FIELDS = {"product_types", "excluded_product_types", "nanomaterial_covered", "nanomaterial_basis",
+                "covers_salts", "covers_free_base"}
 NANO_BASIS = {"annex_ii_not_exempted": "Ek II: ön açıklama (3) istisnası uygulanmaz (yasaklı maddenin nano formu da yasak)",
               "explicitly_mentioned": "nano formu kayıtta açıkça anılıyor",
               "preamble_exemption": "ön açıklama (3): Ek III–VI maddeleri, belirtilmedikçe nanomateryali kapsamaz"}
@@ -200,13 +201,14 @@ REQ = {
 }
 FOOTNOTE_KIND = {
     "transitional_dates": "geçiş tarihi (Tarihler'e işlendi)", "cross_reference": "çapraz atıf (koşul değil)",
-    "informative": "bilgi (koşul değil)", "salts_permitted": "serbest baz ve tuzları da izinli (bilgi)",
+    "informative": "bilgi (koşul değil)", "salts_permitted": "serbest baz ve tuzları da kapsanır (kapsam genişletir)",
     "substance_not_product": "sınır maddeye uygulanır", "children_products_only": "uyarı yalnız çocuk ürünlerinde",
     "large_body_area": "vücudun büyük bölümüne uygulanan ürünler", "label_threshold": "uyarı eşiği",
     "label_exemption": "uyarı muafiyeti", "combined_use_sum": "birlikte kullanım toplamı",
     "sum_of_ratios": "oranlar toplamı ≤ 1", "hydroxide_basis": "NaOH ağırlığı esası", "mutually_exclusive": "birbirini dışlar",
     "subject_to_entry": "başka maddenin kısıtlamasına tabi", "unrecognized": "TANINMADI"}
-FOOTNOTE_EFFECT = {"applied": "işlendi", "informative": "bilgi", "dates": "tarihlere işlendi",
+FOOTNOTE_EFFECT = {"applied": "işlendi", "informative": "bilgi (hukuki sonuç yok)", "dates": "tarihlere işlendi",
+                   "scope_extension": "kapsamı genişletir", "scope_restriction": "kapsamdan ürün/form çıkarır",
                    "unstructured": "İŞLENEMEDİ (elle)"}
 
 
@@ -326,6 +328,10 @@ def render_json(rule):
     items = ["Geçerli: " + ", ".join(E(pt(x)) for x in sc["product_types"])]
     if sc.get("excluded_product_types"):
         items.append("Hariç (tüm kural için): " + ", ".join(E(pt(x)) for x in sc["excluded_product_types"]))
+    ext = [lab for k, lab in (("covers_free_base", "serbest bazı"), ("covers_salts", "tuzları")) if sc.get(k)]
+    if ext:
+        items.append("Kapsam genişlemesi (dipnot): maddenin " + " ve ".join(ext) + " da kapsanır "
+                     "(Ek II yasağı her zaman önce gelir: definitions/precedence.json)")
     if "nanomaterial_covered" in sc:
         items.append(("Nano formu KAPSAR" if sc["nanomaterial_covered"] else "Nano formu KAPSAMAZ")
                      + " — " + NANO_BASIS.get(sc.get("nanomaterial_basis"), E(str(sc.get("nanomaterial_basis")))))

@@ -14,6 +14,8 @@ rules/ klasorundeki tum kural dosyalarini kontrol eder.
    - (BILGI) ust tip genislemesi: f'te alt tipi olan urun adi var ama kapsamda/sinirda yalniz ust tipi var
    - v1.0: value'lu requirement'ta operator var mi (needs_review muaf), eski inclusive alaniyla celisiyor mu?
    - v1.2: Ek II'de nanomaterial_covered=false, form=nano iken false, ya da nano anilmadan explicitly_mentioned -> HATA
+   - v1.3: informative dipnotta hukum ifadesi, scope_extension <-> covers_* tutarsizligi -> HATA;
+           definitions/precedence.json (Ek II onceligi) yok ya da bicimi bozuk -> dur
    - raw_columns.other icinde inhalasyon/sprey yasagi varken kor limit uretilmis mi?
    - Word satir kirilmasindan bolunmus tek kelimelik INCI parcasi veya dipnot artigi var mi?
 
@@ -109,6 +111,32 @@ def widened_subtypes(text, types):
         if parents:
             out.append((sub, parents))
     return out
+
+
+# v1.3 (H6): hukum ifadesi. effect=informative ("hicbir hukuki sonuc dogurmaz") olan dipnotta gecmemeli.
+LEGAL_EFFECT_RE = re.compile(r"\b(?:permitted|shall|must)\b|izin verilir|olmalıdır|kullanılmaz|edilemez", re.I)
+
+
+def check_precedence(path: Path) -> list[str]:
+    """definitions/precedence.json: Ek II onceligi genel kural (kayit bazinda yazilmaz). Sorun listesi doner."""
+    if not path.exists():
+        return ["dosya yok (Ek II onceligi genel kural olarak tanimlanmali)"]
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as e:
+        return [f"JSON bozuk: {e}"]
+    rule = data.get("annex_ii_overrides")
+    if not isinstance(rule, dict):
+        return ["annex_ii_overrides nesnesi yok"]
+    bad = [f"{k} bos ya da metin degil" for k in ("rule", "basis", "EU", "TR")
+           if not (isinstance(rule.get(k), str) and rule[k].strip())]
+    if rule.get("applies_to_annexes") != ["III", "IV", "V", "VI"]:
+        bad.append(f"applies_to_annexes {rule.get('applies_to_annexes')} != ['III', 'IV', 'V', 'VI']")
+    if "14(1)(a)" not in str(rule.get("basis", "")) or "17(1)(a)" not in str(rule.get("basis", "")):
+        bad.append("basis AB Article 14(1)(a) ve TR Madde 17(1)(a) dayanaklarini anmiyor")
+    if "Annex II" not in str(rule.get("EU", "")) or "Ek II" not in str(rule.get("TR", "")):
+        bad.append("EU/TR dayanak metni Ek II'yi anmiyor")
+    return bad
 
 
 def _hint_categories(text):
@@ -378,6 +406,9 @@ def main():
         if bad or missing:
             sys.exit(f"HATA: definitions/preamble.json tutarsiz: sozlukte olmayan urun tipi {bad}, metni eksik {missing}")
     exempt_annexes()  # v1.2: nano hukmunun ek listesi metindeki "Annexes III to VI" ile tutarli mi (degilse durur)
+    bad = check_precedence(Path("definitions/precedence.json"))  # v1.3: Ek II onceligi genel kural olarak tanimli mi
+    if bad:
+        sys.exit("HATA: definitions/precedence.json: " + "; ".join(bad))
     hier_path = Path("definitions/product_type_hierarchy.json")
     if hier_path.exists():
         known = set(schema["$defs"]["product_type"]["enum"])
@@ -468,6 +499,20 @@ def main():
             cr = q.get("concentration_range")
             if cr and cr["min_percent"] > cr["max_percent"]:
                 problems.append(f"requirements[{i}].concentration_range: min > max")
+        # v1.3 (H6): dipnot etkisi siniflamasi
+        exts = [n for n in rule.get("footnotes", []) if n.get("effect") == "scope_extension"]
+        covers = [k for k in ("covers_salts", "covers_free_base") if rule.get("scope", {}).get(k)]
+        if exts and not covers:
+            problems.append(f"dipnot ({exts[0]['no']}) effect=scope_extension ama scope.covers_salts/covers_free_base yok")
+        if covers and not exts:
+            problems.append(f"scope.{covers[0]}=true ama scope_extension etkili dipnot yok (dayanaksiz genisleme)")
+        for i, n in enumerate(rule.get("footnotes", [])):
+            if n.get("effect") == "informative" and LEGAL_EFFECT_RE.search(n.get("text", "")):
+                problems.append(f"footnotes[{i}] dipnot ({n['no']}) effect=informative ama metni hukum doguruyor "
+                                f"('{LEGAL_EFFECT_RE.search(n['text']).group(0)}')")
+            if n.get("effect") == "scope_restriction":
+                notes.append(f"footnotes[{i}] dipnot ({n['no']}) effect=scope_restriction: veride ilk ornek olabilir "
+                             f"(DECISIONS: kayda deger olay), kapsamdan cikarma modellendi mi?")
         for i, n in enumerate(rule.get("footnotes", [])):
             if n.get("effect") == "unstructured" and not any(
                     f"dipnot ({n['no']})" in u for u in rule.get("structuring", {}).get("unparsed", [])):

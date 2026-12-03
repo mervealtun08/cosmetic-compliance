@@ -19,13 +19,20 @@ Dipnot metni once siniflandirilir (kind), sonra etkisi isaretin bulundugu sutun/
                           group_total_max (ayni turden dipnot tasiyan satirlar)
   mutually_exclusive      "also regulated in entry 57 ... mutually exclusive" -> mutually_exclusive_with
   subject_to_entry        "subject to the restriction on peroxide value set out in entry 130" -> subject_to_entry
-  cross_reference / informative / salts_permitted / transitional_dates -> yalniz kayit (etkisi yok ya da baska adimda)
+  salts_permitted         "The free base and salts of this hair colouring ingredient ... are permitted" (III dipnot 17)
+                          -> effect=scope_extension, scope.covers_salts / covers_free_base (v1.3)
+  cross_reference / informative -> yalniz kayit (hukuki sonuc yok; capraz atifin hedefi related_entries'te)
+  transitional_dates      -> effect=dates (tarihler enrich_dates'te)
 Taninmayan ya da hedefi bulunamayan dipnot effect=unstructured olur ve structuring.unparsed'a yazilir.
+effect tanimlari: schema/rule.schema.json footnotes.effect.
 """
 import re
 from pathlib import Path
 
 NUM = r"\d+(?:[.,]\d+)?"
+# salts_permitted: kapsama giren bicimler (dipnot metninden)
+SALTS_RE = re.compile(r"\bsalts?\b|\btuz\w*", re.I)
+FREE_BASE_RE = re.compile(r"\bfree base\b|\bserbest baz\w*", re.I)
 TR_DOCX = Path("sources/raw/tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx")
 ANNEXES = ("II", "III", "IV", "V", "VI")
 
@@ -236,10 +243,19 @@ def apply_footnotes(rule, index, split_subparts, except_types, footnote_dates):
         effect = "unstructured"
         if kind == "transitional_dates":
             effect = "dates"
-        elif kind in ("cross_reference", "informative", "salts_permitted"):
+        elif kind in ("cross_reference", "informative"):
             effect = "informative"
             if p.get("related_entries"):
                 rec["related_entries"] = p["related_entries"]
+        elif kind == "salts_permitted":
+            # v1.3 (H6): "The free base and salts of this hair colouring ingredient, unless prohibited under Annex II,
+            # are permitted for use." -> kapsam GENISLETICI. Kapsanan bicimler metinden okunur. "unless prohibited
+            # under Annex II" kayda yazilmaz: Ek II onceligi geneldir (definitions/precedence.json).
+            ext = {k: True for k, rx_ in (("covers_salts", SALTS_RE), ("covers_free_base", FREE_BASE_RE))
+                   if rx_.search(text)}
+            if ext:
+                rule.setdefault("scope", {}).update(ext)
+                effect = "scope_extension"
         elif kind == "substance_not_product":
             cand = [q for q in reqs if q["type"] != "label_warning"]
             ts = [q for q in cand if rx.search(q.get("source_text", ""))] or \

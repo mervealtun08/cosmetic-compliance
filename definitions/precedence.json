@@ -1,0 +1,15 @@
+{
+  "description": "Kurallar arasi genel oncelik hukumleri (makine-okunur). Kayit bazinda tekrarlanmaz: bir hukum burada tanimliysa HER kayit icin gecerlidir; alanin bir kayitta bulunmamasi o kayitta hukmun olmadigi anlamina gelmez. validate_rules.py varligini ve seklini denetler.",
+  "sources": {
+    "EU": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html (Article 14(1)(a))",
+    "TR": "tr_yonetmelik_konsolide_madde-metni_mevzuat-gov-tr.pdf (Madde 17(1)(a))"
+  },
+  "annex_ii_overrides": {
+    "rule": "Ek II yasağı, Ek III-VI'daki her izni geçersiz kılar",
+    "basis": "Article 14(1)(a), Regulation (EC) No 1223/2009 / Kozmetik Yönetmeliği Madde 17(1)(a)",
+    "applies_to_annexes": ["III", "IV", "V", "VI"],
+    "EU": "Without prejudice to Article 3, cosmetic products shall not contain any of the following: (a) prohibited substances — prohibited substances listed in Annex II;",
+    "TR": "Kozmetik ürünler, 5 inci madde hükümleri saklı kalmak koşuluyla, aşağıdakilerden herhangi birini içermez: a) Ek II’de listelenen yasaklı maddeleri.",
+    "examples": "Ek III dipnot (17) 'unless prohibited under Annex II' / 'Ek II’de bir kısıtlama olmadıkça' bu genel hükmü hatırlatır; scope.covers_salts / covers_free_base genişlemesi Ek II'de yasaklı bir tuza izin vermez."
+  }
+}
