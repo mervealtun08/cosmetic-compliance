@@ -31,7 +31,7 @@
     {
       "applies_to_substances": ["Salicylic acid"],
       "excluded_user_groups": ["children_under_3"],
-      "excluded_product_types": ["oral_products", "inhalation_exposure"]
+      "excluded_product_types": ["oral_products", "inhalation_exposure_products"]
     },
     {
       "applies_to_substances": ["Calcium salicylate", "Magnesium salicylate", "MEA-salicylate", "Sodium salicylate", "Potassium salicylate", "TEA-salicylate"],

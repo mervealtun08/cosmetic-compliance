@@ -53,7 +53,7 @@ Not: Koşul metinleri farklı dilde olduğu için içerik değil, sütunun dolu/
 | No | AB | TR | Madde |
 |---|---|---|---|
 | 70 | {'product_types': ['lip_products', 'eye_products', 'oral_products', 'nail_products', 'rinse_off_products', 'leave_on_products', 'deodorants_antiperspirants', 'face_products', 'hair_products'], 'nanomaterial_covered': False, 'nanomaterial_basis': 'preamble_exemption'} | {'product_types': ['all'], 'nanomaterial_covered': False, 'nanomaterial_basis': 'preamble_exemption'} | 3,7-Dimethyl-2,6-octadienal  (E)-3,7- dimethylocta-2,6- dien… |
-| 75 | {'product_types': ['body_lotion', 'oral_products', 'rinse_off_products', 'leave_on_products', 'deodorants_antiperspirants', 'face_products', 'hair_products'], 'nanomaterial_covered': False, 'nanomaterial_basis': 'preamble_exemption'} | {'product_types': ['all'], 'nanomaterial_covered': False, 'nanomaterial_basis': 'preamble_exemption'} | 2-hydroxybenzoic acid phenylmethyl ester |
+| 75 | {'product_types': ['bath_shower_products', 'body_lotion', 'oral_products', 'rinse_off_products', 'leave_on_products', 'deodorants_antiperspirants', 'face_products', 'hair_products'], 'nanomaterial_covered': False, 'nanomaterial_basis': 'preamble_exemption'} | {'product_types': ['all'], 'nanomaterial_covered': False, 'nanomaterial_basis': 'preamble_exemption'} | 2-hydroxybenzoic acid phenylmethyl ester |
 
 ## Koşul sütunu farkları
 

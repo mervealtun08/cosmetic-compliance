@@ -20,6 +20,10 @@
     "hair_lotion": [
       "hair_products"
     ],
+    "face_cream": [
+      "face_products",
+      "leave_on_products"
+    ],
     "antidandruff_shampoo": [
       "shampoo",
       "hair_products",

@@ -79,6 +79,7 @@ SUBTYPE_HINTS = {
     "shampoo": r"shampoo|şampuan",
     "antidandruff_shampoo": r"anti-?dandruff shampoo|kepek önleyici şampuan|kepeğe karşı şampuan",
     "hair_lotion": r"hair lotion|saç losyon",
+    "face_cream": r"face creams?|yüz krem",
     "mouthwash": r"mouthwash|mouth ?rinse|ağız çalkalama|gargara",
     "soap": r"\bsoaps?\b|sabun",
     "body_lotion": r"body lotion|vücut losyon",
@@ -355,12 +356,10 @@ def check_semantic_consistency(rule: dict) -> tuple[list[str], list[str]]:
                     or (q.get("type") == "excluded_product_types"
                         and "inhalation_exposure_products" in q.get("product_types", []))
                     for q in rule.get("requirements", []))
-    # Elle modellenmis pilot kurallar yasagi eski sozluk degeriyle ("inhalation_exposure") scope'ta ya da
-    # conditions[] icinde tasir (EU-VI-27a, EU/TR-V-3). v1.4'te raw_columns kaynaktan geldigi icin kontrol ilk kez
-    # bu dosyalarda calisiyor; yasak temsil edilmis sayilir.
-    inhal_req = inhal_req or "inhalation_exposure" in excluded or any(
-        {"inhalation_exposure", "inhalation_exposure_products"} & set(c.get("excluded_product_types", []))
-        for c in rule.get("conditions", []))
+    # Elle modellenmis pilot kurallar yasagi conditions[] icinde tasiyabilir (EU/TR-V-3). v1.5: yalniz kanonik deger
+    # (inhalation_exposure_products) taninir; esanlamli "inhalation_exposure" sozlukten kaldirildi.
+    inhal_req = inhal_req or any(
+        "inhalation_exposure_products" in c.get("excluded_product_types", []) for c in rule.get("conditions", []))
     if INHALATION_RE.search(other_txt) and "inhalation_exposure_products" not in excluded and rule.get("limits") \
             and not inhal_req:
         problems.append(

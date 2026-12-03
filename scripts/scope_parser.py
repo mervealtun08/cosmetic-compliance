@@ -77,6 +77,10 @@ SPECIFIC_PATTERNS = [
     (re.compile(r"\b(?:rinse[- ]?off\s+|durulanan\s+)?(shampoo\w*|şampuan\w*)", re.I), "shampoo"),
     (re.compile(r"\b(tooth ?pastes?|diş macun\w*)", re.I), "toothpaste"),  # AB III-12: "tooth paste"
     (re.compile(r"\b(hair lotions?|saç losyon\w*)", re.I), "hair_lotion"),
+    # v1.5: sozlukte alt tipi olan adlar ust tipe genisletilmez (bath_shower_products zaten vardi, kullanilmiyordu)
+    (re.compile(r"\b(shower gels?(?:\s*/\s*bath products?)?|bath products?(?:\s*/\s*shower gels?)?|"
+                r"duş jel\w*|banyo ürün\w*)", re.I), "bath_shower_products"),
+    (re.compile(r"\b(face creams?|yüz krem\w*)", re.I), "face_cream"),
     (re.compile(r"(?<!hand )(?<!el )\b(soaps?|sabun\w*)\b", re.I), "soap"),
     (re.compile(r"\b(fine fragrance\w*|saf koku\w*)", re.I), "fine_fragrance"),
     (re.compile(r"\b(eau de toilette|tuvalet su\w*)", re.I), "eau_de_toilette"),
