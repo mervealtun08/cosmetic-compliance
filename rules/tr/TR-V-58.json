@@ -62,9 +62,15 @@
       "source_text": "10 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır"
     },
     {
+      "type": "no_aerosol_spray",
+      "subparts": [
+        "b"
+      ],
+      "source_text": "Dudak ürünleri, ağız bakım ürünleri (ağız çalkalama suları hariç), ve sprey ürünlerde kullanılmamalıdır"
+    },
+    {
       "type": "excluded_product_types",
       "product_types": [
-        "inhalation_exposure_products",
         "lip_products",
         "mouthwash",
         "oral_products"

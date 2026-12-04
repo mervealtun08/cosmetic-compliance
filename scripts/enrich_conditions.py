@@ -28,6 +28,7 @@ from collections import Counter
 from pathlib import Path
 
 import footnotes as FN
+import product_forms as PF
 from nanomaterial import insert_scope_keys, set_nano_scope
 from operators import comparison_operator, direction_ops
 from rule_protection import Guard, diff_paths, protection_reason
@@ -186,6 +187,12 @@ def product_types_for(text):
     t = (text or "").strip()
     # EU-V-58 / V-1: f hucresine deger karismis ("Other products: (b) 0,4 %") -> urun metni yalniz iki noktadan once
     t = re.sub(rf"\s*:\s*(?:\([a-z]\)\s*)?(?:%\s*{NUM}|{NUM}\s*%).*$", "", t)
+    # v1.7: kip ifadeleri tip eslemesinden once silinir (kip limits[].product_form'a ayrica yazilir):
+    # "Leave-on hair products (spray/aerosol)" -> kesisim, "Other non-spray cosmetic products" -> other_products
+    t = re.sub(r"\(\s*\)", " ", PF.strip_forms(t))
+    t = re.sub(r"\s*,?\s*(?:excluding|with the exception of|except)\s+products\b", "", t, flags=re.I).strip(" ,")
+    if re.fullmatch(r"(?:the following\s+)?(?:products?|ürün\w*)", t, re.I):
+        return ["all"]  # VI-10 (a) "Propellant spray products": urun tipi kisiti yok, yalniz kip
     if OTHER_PRODUCTS_RE.fullmatch(t):
         return ["other_products"]
     exc = except_limit_target(t)
@@ -614,12 +621,23 @@ OXIDATIVE_RE = re.compile(r"oxidative|okside edici|oksidatif|eyelash|kirpik", re
 NON_OXIDATIVE_RE = re.compile(r"non-oxidative|okside edici olmayan|oksidatif olmayan", re.I)
 
 
+EXPOSURE_WORDS_RE = re.compile(r"inhalation|lungs|solunum|akciğer", re.I)
+EXPOSURE_QUALIFIED_RE = re.compile(r"(?:products?|ürün\w*)\s+(?:that|which)\s+may\s+lead\s+to\s+(?:the\s+)?exposure|"
+                                   r"maruz kalmasına neden olabilecek\s+\w*\s*ürün", re.I)
+
+
 def build_requirements_h(rule, h, fmap):
+    """-> (requirements, limits, unparsed, form_consumed). form_consumed: h parcasi kural duzeyi kipte (scope.product_form)
+    karsilandi ve ayrica kosul yazilmadi (v1.7; ayni yasak iki yerde tutulmaz)."""
     reqs, limits, unparsed, extra = [], [], [], []
+    form_consumed = False
+    rule_form = (rule.get("scope") or {}).get("product_form")
+    f_labels = {k for k in fmap if k != "*"}
     for labels, seg in split_subparts(h):
         if ROMAN_NESTED_RE.search(seg):  # (i)/(ii) ic ice bentler: kosulu hangi alt-alt bende ait belirsiz
             unparsed.append(f"h: {('(' + ','.join(labels) + ') ') if labels else ''}{seg.strip()}")
             continue
+        covers_rule = not labels or (bool(f_labels) and f_labels <= set(labels))  # kuralin tum bentleri
         rest = seg
         for kind, pat in H_PATTERNS:
             while True:
@@ -655,6 +673,9 @@ def build_requirements_h(rule, h, fmap):
                         if gd.get("alt_v") or gd.get("alt_v_tr"):
                             limits.append(alt_limit(lim, (to_float(gd.get("alt_v") or gd["alt_v_tr"]),
                                                           (gd.get("alt_eq") or gd["alt_eq_tr"]).strip())))
+                    continue
+                if kind == "no_aerosol_spray" and covers_rule and rule_form in ("non_spray", "non_aerosol"):
+                    form_consumed = True  # v1.7: kural geneline bicim yasagi scope.product_form'da; ikinci kayit yazilmaz
                     continue
                 r = {"type": kind}
                 if kind == "ingredient_list_declaration":
@@ -750,12 +771,34 @@ def build_requirements_h(rule, h, fmap):
                 continue  # "bebek bezi bolgesine uygulanan ..." gibi daraltici niteleme: urun tipine indirgenemez
             sc, _ = parse_scope("", src)
             tags = sc.get("excluded_product_types", [])
+            # v1.7 BICIM yasagi: cumlenin tamami ("Not to be used in aerosols (sprays)") ya da listedeki bir kalem
+            # (V-58 (b) "... lip products, oral products ..., and spray products"). Kural geneline aitse
+            # scope.product_form tasiyor (iki yere yazilmaz, DECISIONS 76); alt bende aitse no_aerosol_spray.
+            import scope_parser as SP
+            form_items = [it for it in SP.ITEM_SPLIT_RE.split(src) if PF.ban_form(it)
+                          and not EXPOSURE_WORDS_RE.search(it) and not SP._categories(PF.strip_forms(it))]
+            if form_items:
+                bf = PF.ban_form(form_items[0])
+                if covers_rule and rule_form and not PF.compatible(rule_form, bf):
+                    form_consumed = True  # scope.product_form karsiliyor
+                else:
+                    reqs.append({"type": "no_aerosol_spray", **({"subparts": labels} if labels else {}),
+                                 "source_text": src})
+                if not tags:
+                    rest = rest.replace(m.group(0), " ", 1)
+                    continue
             if not tags:
                 continue
             if "children_under_3_products" in tags and len(tags) > 1 or                     "children_under_3_products" in tags and re.search(r"toothpaste|diş macun", src, re.I):
                 # "cocuklara yonelik dis macunu" gibi: cocuk niteleyicisi baska bir urune bagli olabilir -> elle kontrol
                 continue
-            r = {"type": "excluded_product_types", "product_types": tags}
+            others = [t for t in tags if t != "inhalation_exposure_products"]
+            if "inhalation_exposure_products" in tags and others and EXPOSURE_QUALIFIED_RE.search(src):
+                # v1.7: "X products that may lead to exposure ... by inhalation" = X ∩ solunumla maruziyet (KESISIM);
+                # birlesim (q) icindeki butun X'leri yasaklardi (EU-III-381 (q) sunscreen)
+                r = {"type": "excluded_product_types", "product_types_all_of": others + ["inhalation_exposure_products"]}
+            else:
+                r = {"type": "excluded_product_types", "product_types": tags}
             if labels:
                 r["subparts"] = labels
             r["source_text"] = src
@@ -770,7 +813,7 @@ def build_requirements_h(rule, h, fmap):
             left = ""
         if re.search(r"[A-Za-zÇĞİÖŞÜçğıöşü]{3,}|\d", left):
             unparsed.append(f"h: {('(' + ','.join(labels) + ') ') if labels else ''}{re.sub(r'\s+', ' ', rest).strip(' .;,')}")
-    return dedupe(reqs), limits, unparsed
+    return dedupe(reqs), limits, unparsed, form_consumed
 
 
 def _squash(s):
@@ -868,6 +911,8 @@ def strip_own(rule):
     new = json.loads(json.dumps(rule))
     if "limits" in new:
         kept = [x for x in new["limits"] if "source_text" not in x]
+        for x in kept:  # v1.7: kip her calismada kaynak metinden yeniden yazilir
+            x.pop("product_form", None)
         if kept:
             new["limits"] = kept
         else:
@@ -1054,6 +1099,28 @@ def normalize_texts(base):
     return base
 
 
+def assign_limit_forms(base):
+    """
+    v1.7 limits[].product_form: kip, sinirin alt bent metninden (product_text; alt bentsiz kuralda f'in tamami).
+    Bendin tamamina bagli kip ("(c) deodorants, not in form of spray") bentteki her sinira; listedeki tek tipe bagli
+    kip (V-25 "Deodorants (non-spray)") yalniz o tipin sinirina. "spray and non-spray" -> kip yazilmaz.
+    scope.product_form ile ayni kip tekrar yazilmaz (kural duzeyi zaten kapsiyor).
+    """
+    import scope_parser as SP
+    raw = base.get("raw_columns") or {}
+    f = raw.get("product_type_body_parts", "")
+    labelled = any(labels for labels, _ in split_subparts(f))
+    rule_form = base.get("scope", {}).get("product_form")
+    for lim in base.get("limits", []):
+        seg = lim.get("product_text") or ("" if labelled else f)
+        if not seg:
+            continue
+        target = set(lim.get("applies_to_all_of") or [lim.get("applies_to")])
+        for tags, form in PF.item_bindings(seg, SP._split, SP._categories):
+            if (tags is None or target & set(tags)) and form != rule_form:
+                lim["product_form"] = form
+
+
 # g sutunu = "Maximum concentration in ready for use preparation" olan ekler (Ek IV'te bu baslik h sutunundadir)
 G_IS_MAX_CONCENTRATION = ("III", "V", "VI")
 
@@ -1130,7 +1197,7 @@ def enrich_core(rule):
     unparsed = []
 
     limits_g, un_g, reqs_g = ([], [], []) if owned_limits else build_limits(base, raw)
-    reqs_h, limits_h, un_h = build_requirements_h(base, raw.get("other", ""), fmap)
+    reqs_h, limits_h, un_h, consumed_h = build_requirements_h(base, raw.get("other", ""), fmap)
     reqs_i = build_label_warnings(raw.get("label_warnings", ""))
     if owned_limits:
         limits_h = [l for l in limits_h if not any(
@@ -1141,6 +1208,7 @@ def enrich_core(rule):
     new_limits = (base.get("limits") or []) + limits_g + limits_h
     if new_limits:
         base["limits"] = new_limits
+        assign_limit_forms(base)
     reqs = reqs_g + reqs_h + reqs_i
     f_txt = raw.get("product_type_body_parts", "")
     if FUNCTION_ONLY_RE.match(f_txt):  # EU-III-17 "Rust inhibitor": urun degil kullanim amaci
@@ -1150,7 +1218,7 @@ def enrich_core(rule):
         base["requirements"] = reqs
     st = {
         "limits": status(bool(raw.get("max_concentration")), owned_limits or bool(limits_g), bool(un_g)),
-        "other_conditions": status(bool(raw.get("other")), bool(reqs_h or limits_h), bool(un_h)),
+        "other_conditions": status(bool(raw.get("other")), bool(reqs_h or limits_h or consumed_h), bool(un_h)),
         "label_warnings": status(bool(raw.get("label_warnings")), bool(reqs_i), False),
     }
     if any(l.get("applies_to") == "unmapped_scope" for l in limits_g + limits_h):

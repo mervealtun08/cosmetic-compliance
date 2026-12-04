@@ -14,6 +14,6 @@
 | III-75 | limits: partial / not_applicable | gercek_fark | AB 2023/1545 urun tipine gore sinirlar ekledi; TR metninde g sutunu bos (docs/eu-tr-differences.md). |
 | IV-142 | limits: complete / not_applicable; other_conditions: not_applicable / complete | gercek_fark | AB dudak urunleri/far icin %0,2 sinir getirdi; TR satirinda yalniz 'E 174(*)' saflik olcutu var. |
 | V-23 | label_warnings: complete / not_applicable | gercek_fark | AB '6 yas alti cocuklar icin dis macununda kullanilmaz' kosulu ve etiket uyarisi var; TR'de yok. |
-| V-25 | limits: complete / partial; other_conditions: complete / not_applicable; label_warnings: complete / not_applicable | gercek_fark | TR eski metin: (b) agiz calkalama suyu %0,2 hala izinli, dis macunu/cocuk kosulu ve etiket yok; TR (a) bendinde urunler noktalamasiz siralandigi icin sinir urun tipine baglanamadi. |
+| V-25 | other_conditions: complete / not_applicable; label_warnings: complete / not_applicable | gercek_fark | TR eski metin: (b) agiz calkalama suyu %0,2 hala izinli, dis macunu/cocuk kosulu ve etiket yok; TR (a) bendinde urunler noktalamasiz siralandigi icin sinir urun tipine baglanamadi. |
 | V-7 | other_conditions: complete / not_applicable | gercek_fark | AB h sutununda birlesik konsantrasyon, inhalasyon ve agiz urunu yasagi var; TR satirinda h bos. |
 | VI-28 | other_conditions: complete / not_applicable | gercek_fark | AB DnHexP safsizlik siniri (10 ppm) ekledi; TR'de h bos (docs/eu-tr-differences.md). |

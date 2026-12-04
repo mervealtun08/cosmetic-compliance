@@ -39,7 +39,18 @@ def split_subparts(text):
     if not text:
         return []
     text = expand_ranges(text)
+    # v1.7: metnin BASINDAKI "For (q):" / "(q) için:" oneki, harf (a)-(n) disinda olsa da alt bent etiketidir
+    # (EU-III-381 h "For (q): Not to be used in sunscreen products ..."). LABEL_RE'nin (a)-(n) siniri bilerek
+    # genisletilmedi: (o)-(r) bent bolmesi ayri is (III-381 (n)-(r) sinirlari, acik konu).
+    m = LEADING_FOR_RE.match(text)
+    if m and any(c > "n" for c in re.findall(r"\(\s*([a-z])\s*\)", m.group(0))) \
+            and not LABEL_RE.search(text[m.end():]):
+        return [(re.findall(r"\(\s*([a-z])\s*\)", m.group(0)), restore_refs(text[m.end():].strip()))]
     return [(labels, restore_refs(seg)) for labels, seg in _split(text)]
+
+
+LEADING_FOR_RE = re.compile(r"^\s*(?:For\s+)?\(\s*[a-z]\s*\)(?:\s*(?:,|and|ve)\s*\(\s*[a-z]\s*\))*\s*(?:için\s*)?:\s*",
+                            re.I)
 
 
 RANGE_RE = re.compile(r"\(\s*([a-n])\s*\)\s*(?:to|-|–|[’']?\s*(?:dan|den|tan|ten))\s*\(\s*([a-n])\s*\)"

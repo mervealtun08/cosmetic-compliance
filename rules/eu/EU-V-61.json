@@ -20,6 +20,9 @@
     "product_types": [
       "deodorants_antiperspirants"
     ],
+    "product_type_forms": {
+      "deodorants_antiperspirants": "spray"
+    },
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
   },
@@ -37,7 +40,8 @@
       "concentration_in": "ready_for_use_preparation",
       "subpart": "a",
       "product_text": "Deodorant spray",
-      "source_text": "1 %"
+      "source_text": "1 %",
+      "product_form": "spray"
     },
     {
       "applies_to": "unmapped_scope",

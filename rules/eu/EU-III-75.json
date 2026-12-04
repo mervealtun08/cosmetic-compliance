@@ -71,16 +71,21 @@
       "concentration_in": "ready_for_use_preparation",
       "subpart": "d",
       "product_text": "Leave-on skin and hair products (non-spray/non-aerosol) (except body lotion)",
-      "source_text": "0,5 %"
+      "source_text": "0,5 %",
+      "product_form": "non_spray"
     },
     {
-      "applies_to": "unmapped_scope",
+      "applies_to_all_of": [
+        "leave_on_products",
+        "hair_products"
+      ],
       "max_percent": 0.5,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
       "subpart": "e",
       "product_text": "Leave-on hair products (spray/aerosol)",
-      "source_text": "0,5 %"
+      "source_text": "0,5 %",
+      "product_form": "spray"
     },
     {
       "applies_to": "body_lotion",
@@ -116,7 +121,8 @@
       "concentration_in": "ready_for_use_preparation",
       "subpart": "i",
       "product_text": "Deodorant products (spray/aerosol)",
-      "source_text": "0,91 %"
+      "source_text": "0,91 %",
+      "product_form": "spray"
     }
   ],
   "requirements": [

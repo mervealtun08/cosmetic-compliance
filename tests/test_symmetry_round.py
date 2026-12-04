@@ -104,7 +104,7 @@ class S4S5S6Conditions(unittest.TestCase):
 
     def test_tr_variants(self):
         cases = [
-            ("Aerosollerde (spreylerde) kullanılmamalıdır.", "excluded_product_types"),
+            ("Aerosollerde (spreylerde) kullanılmamalıdır.", "no_aerosol_spray"),  # v1.7: bicim yasagi
             ("Nihai kullanıcının akciğerlerinin solunum yoluyla maruziyetine yol açabilecek uygulamalarda kullanılmamalıdır.",
              "no_inhalation_exposure"),
             ("Sekonder ve/veya tersiyer aminlerle ya da nitrozamin oluşturabilecek diğer maddelerle kullanılmamalıdır.",

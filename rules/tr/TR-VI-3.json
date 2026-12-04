@@ -20,9 +20,7 @@
     "product_types": [
       "face_products"
     ],
-    "excluded_product_types": [
-      "inhalation_exposure_products"
-    ],
+    "product_form": "non_aerosol",
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
   },
