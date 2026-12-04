@@ -1,0 +1,23 @@
+{
+  "description": "Ürün biçimi (kip) sözlüğü ve ilişkileri. Bir kip, ürünün sunuluş DURUMLARINDAN hangilerini kabul ettiğini söyler. Motor ürün için yalnız iki olguyu bilir: sprey mi, aerosol (itici gazlı) mı; aerosol her zaman spreydir. Bu üç durumdan birine düşer. Kaynak ifadeler: 'non-spray / sprey olmayan / not in form of spray' -> non_spray; 'non-aerosol' -> non_aerosol; 'aerosol / propellant spray / itici sprey' -> aerosol; 'spray / sprey / spray/aerosol / propellant and pump spray' -> spray; 'spray and non-spray', 'including ... spray' -> kip yazılmaz (bütün durumlar). Üç alanda kullanılır: scope.product_form, scope.product_type_forms, limits[].product_form; birleşim kuralı combination_rule'da (DEĞİŞMEZ).",
+  "states": {
+    "not_sprayed": "sprey değil (krem, roll-on, stick, toz ...)",
+    "pump_spray": "itici gazsız sprey (pompalı)",
+    "aerosol": "itici gazlı sprey (aerosol dağıtıcı)"
+  },
+  "forms": {
+    "spray": {"admits": ["pump_spray", "aerosol"]},
+    "aerosol": {"admits": ["aerosol"], "implies": "spray"},
+    "non_spray": {"admits": ["not_sprayed"], "implies": "non_aerosol", "complement_of": "spray"},
+    "non_aerosol": {"admits": ["not_sprayed", "pump_spray"], "complement_of": "aerosol"}
+  },
+  "combination_rule": [
+    "1. Alanın YOKLUĞU = kip kısıtı yok (bütün durumlar). product_type_forms'ta bir tipin anahtarı yoksa o tip için de kısıt yoktur.",
+    "2. Etkin durum kümesi = scope.product_form ∩ product_type_forms[T] ∩ limits[].product_form (KESİŞİM). Öncelik sırası yoktur; dar düzey yalnız daraltır, hiçbir düzey ötekinin dışarıda bıraktığı durumu geri ALAMAZ.",
+    "3. Kapsam: ürün kuralın kapsamındadır ancak scope.product_form'u sağlıyorsa VE scope.product_types'tan, ürünün ait olduğu bir T için (T ∧ product_type_forms[T]) sağlanıyorsa ('all' ise tip koşulu yok). Ürün birden çok kapsam tipine aitse birini sağlaması yeter.",
+    "4. Sınır: ürün kapsamdaysa, sınırın hedefi (applies_to / applies_to_all_of) eşleşiyor VE limits[].product_form sağlanıyorsa uygulanır.",
+    "5. other_products: 'öteki bentlerde eşleşmeyen' hedef VE kip birlikte değerlendirilerek hesaplanır; kipi tutmayan ürün o bentle eşleşmemiş sayılır (III-297: sprey olmayan deodorant (e)'ye değil (d)'ye düşer).",
+    "6. Çakışma: bir sınırın etkin durum kümesi boşsa (ör. scope.product_form non_spray, sınır spray) sınır hiçbir ürüne uygulanamaz: VERİ HATASI (validate_rules).",
+    "7. Ek III-VI'da kapsamdaki bir ürüne hiçbir sınır uymuyorsa ve kuralın sınırları ürüne/kipe özelse, madde o üründe izinli DEĞİLDİR (Madde 14(1)(b): kısıtlamalara uygun kullanılmayan madde); motor 'sınırsız' saymaz (III-297: sprey güneş koruyucu ne (d) ne (e))."
+  ]
+}

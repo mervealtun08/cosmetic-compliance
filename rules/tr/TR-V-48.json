@@ -20,9 +20,7 @@
     "product_types": [
       "all"
     ],
-    "excluded_product_types": [
-      "inhalation_exposure_products"
-    ],
+    "product_form": "non_spray",
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
   },
@@ -42,13 +40,6 @@
     }
   ],
   "requirements": [
-    {
-      "type": "excluded_product_types",
-      "product_types": [
-        "inhalation_exposure_products"
-      ],
-      "source_text": "Aerosollerde (spreylerde) kullanılmamalıdır"
-    },
     {
       "type": "label_warning",
       "text": "Glutaral içerir.",

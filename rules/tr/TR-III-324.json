@@ -69,13 +69,17 @@
       "source_text": "% 0,002"
     },
     {
-      "applies_to": "unmapped_scope",
+      "applies_to_all_of": [
+        "leave_on_products",
+        "hair_products"
+      ],
       "max_percent": 0.009,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
       "subpart": "d",
       "product_text": "Durulanmayan saç ürünleri ( sprey/ aerosol)",
-      "source_text": "% 0,009"
+      "source_text": "% 0,009",
+      "product_form": "spray"
     },
     {
       "applies_to": "deodorants_antiperspirants",
@@ -84,7 +88,8 @@
       "concentration_in": "ready_for_use_preparation",
       "subpart": "e",
       "product_text": "Deodorant sprey/aerosol",
-      "source_text": "% 0,003"
+      "source_text": "% 0,003",
+      "product_form": "spray"
     },
     {
       "applies_to": "body_lotion",
@@ -93,7 +98,8 @@
       "concentration_in": "ready_for_use_preparation",
       "subpart": "f",
       "product_text": "Vücut losyon sprey/aerosol",
-      "source_text": "% 0,04"
+      "source_text": "% 0,04",
+      "product_form": "spray"
     },
     {
       "applies_to": "unmapped_scope",
@@ -165,7 +171,8 @@
       "concentration_in": "ready_for_use_preparation",
       "subpart": "n",
       "product_text": "Ağız spreyi",
-      "source_text": "% 0,65"
+      "source_text": "% 0,65",
+      "product_form": "spray"
     }
   ],
   "requirements": [

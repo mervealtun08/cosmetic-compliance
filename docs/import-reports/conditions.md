@@ -4,8 +4,8 @@
 
 | Sütun | tam | kısmi | hiç | uygulanamaz |
 |---|---|---|---|---|
-| Maks. konsantrasyon (g) | 532 | 36 | 25 | 1082 |
-| Diğer koşullar (h) | 1288 | 44 | 28 | 315 |
+| Maks. konsantrasyon (g) | 539 | 29 | 25 | 1082 |
+| Diğer koşullar (h) | 1289 | 43 | 28 | 315 |
 | Etiket uyarıları (i) | 314 | 0 | 0 | 1361 |
 
 ## Üretilen koşul tipleri
@@ -23,20 +23,20 @@
 - max_peroxide_value: 58
 - max_impurity_content: 57
 - max_free_allyl_alcohol_in_ester: 36
-- excluded_product_types: 30
+- excluded_product_types: 26
 - no_inhalation_exposure: 23
 - not_for_children_under_age: 21
 - purpose_not_preservative: 20
 - purpose_apparent_from_presentation: 20
 - ph_max: 18
 - general_use: 15
-- no_aerosol_spray: 12
 - max_secondary_amine_content: 10
 - ph_range: 9
 - min_purity: 8
 - sum_of_ratios_max: 6
 - free_from: 6
 - permitted_use_purpose: 4
+- no_aerosol_spray: 4
 - atom_ratio_range: 4
 - avoid_nitrosamine_formation: 4
 - mutually_exclusive_with: 4
@@ -74,7 +74,6 @@ Yok.
 - EU-III-287: g: (a) 5,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride 
 - EU-III-287: g: (b) 3,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride 
 - EU-III-287: g: (c) 3,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride 
-- EU-III-297: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
 - EU-III-2a: g: (a) (i) 8 % (ii) 11 %
 - EU-III-2a: h: (a) (i) General use ready for use pH 7 to 9,5 (ii) Professional use ready for use pH 7 to 9,5
 - EU-III-2a: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
@@ -91,7 +90,6 @@ Yok.
 - EU-III-380: h: with the exception of (d) ‘Toothpaste’ and
 - EU-III-380: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
 - EU-III-381: g: (n) 3,13 % (As Al) (o) 10,59 % (as Al) (p) 0,86 % (as Al) (q) 3,81 % (as Al) (r) 2,0 % (as Al)
-- EU-III-381: h: For (q):
 - EU-III-381: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
 - EU-III-382: h: (a,b,c,d,e) stabilised with 1 % alpha- tocopherol (applies to raw materials)
 - EU-III-382: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
@@ -127,7 +125,6 @@ Yok.
 - EU-V-59: g: 0,2 %, corresponding to 0,0024 % of silver
 - EU-V-61: h: (a,b) the silver content in Ammonium Silver Zinc Aluminium Silicate must not exceed 2,5 %
 - EU-V-61: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
-- EU-VI-10: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
 - EU-VI-10: dipnot (7): Benzophenone as an impurity and/or degradation product of Octocrylene shall be kept at trace level.
 - EU-VI-23a: h: Only nanomaterials having the following characteristics are allowed: — , with 2,2′-methylene-bis-(6(2H-benzotriazol-2-yl)-4-(isooctyl)phenol) isomer fraction not exceeding 1,5 %; — Solubility < 5 ng/L in water at 25 °C; — Partition coefficient (Log Pow): 12,7 at 25 °C; — Uncoated; — Median partic
 - EU-VI-27: h: Titanium dioxide in powder form containing 1 % or more of particles with aerodynamic diameter ≤ 10 μm, to be used in compliance with Annex III, No 321. For the product types under letter
@@ -140,7 +137,6 @@ Yok.
 - EU-VI-4: h: (a,b) Not more than 0,5 % to protect product formulation
 - EU-VI-4: h: (a) If used at 0,5 % to protect product formulation, the levels used as UV filter must not exceed 5,5 %
 - EU-VI-4: h: (b) If used at 0,5 % to protect product formulation, the levels used as UV filter must not exceed 1,7 %
-- EU-VI-4: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
 - TR-III-12: g: (a) % 12 H2O2 (40 volüm), mevcut veya açığa çıkan
 - TR-III-12: g: (b) % 4 H2O2, mevcut veya açığa çıkan
 - TR-III-12: g: (c) % 2 H2O2, mevcut veya açığa çıkan
@@ -171,7 +167,6 @@ Yok.
 - TR-III-287: g: (a) Tek başına behentrimonyum klorür konsantrasyonu veya setrimonyum klorür, steartrimonyum klorür ve klorürün tek başına konsantrasyonları nın toplamı için % 5,0. Aynı zamanda 286 numaralı satırda düzenlenen setrimonyum klorürün toplamı için belirlenen maksimum konsantrasyona uyulmalıdır.
 - TR-III-287: g: (b) Tek başına başına konsantrasyonları nın toplamı için % 3,0. Aynı zamanda 286 numaralı satırda düzenlenen setrimonyum klorür ve steartrimonyum klorürün toplamı için belirtilen maksimum konsantrasyona uyulmalıdır.
 - TR-III-287: g: (c) Tek başına behentrimonyum klorür konsantrasyonu veya setrimonyum klorür ve steartrimonium klorür ve behentrimonium klorürün tek başına konsantrasyonları nın toplamı için % 3.0. Aynı zamanda 286 numaralı satırda düzenlenen setrimonyum klorür ve steartrimonyum klorürün toplamı için belirtilen m
-- TR-III-297: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
 - TR-III-2a: g: (a) (i) % 8 (ii) % 11
 - TR-III-2a: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
 - TR-III-307: h: Hidrolizatların içindeki peptitlerin maksimum moleküler kütle ağırlık ortalaması: 3,5 kDa
@@ -208,11 +203,9 @@ Yok.
 - TR-IV-77: h: Dudak ürünlerinde kullanıldığında yalnızca serbest asit formunda
 - TR-IV-78: h: %1’den fazla 2- (6- hidroksi-3- okso-3Η ksanten- 9-il) benzoik asit ve %2 2-(bromo- 6-hidroksi-3- okso- 3H- ksanten-9-il) benzoik asit olmamalıdır
 - TR-IV-79: h: %1’den fazla 2- (6- hidroksi-3- okso-3Η ksanten- 9-il) benzoik asit ve %2 2-(bromo- 6-hidroksi-3- okso- 3H- ksanten-9-il) benzoik asit olmamalıdır
-- TR-V-25: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
 - TR-V-51: h: Kaynağına bakılmaksızın, piyasay a/a olduğu kanıtlanmadan kullanılmamalıdır
 - TR-V-52: h: TiO2 üzerinde % 20 (a/a) AgCl
 - TR-V-59: g: % 0,2 (% 0,0024 gümüşe denk gelen)
-- TR-VI-10: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
 - TR-VI-10: dipnot (7): Oktokrilen’in bir safsızlık ve/veya bozunma ürünü olarak benzofenon eser düzeyde olmalıdır.
 - TR-VI-23a: h: Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: - Saflık ≥ 98.5 olmalı ve 2,2′-metilen- bis- (6 (2H-benzotriazol-2-il) -4- (izooktil) fenol) izomer fraksiyonu % 1.5’u geçmemelidir; - 25 ° C'de suda çözünürlük <5 ng/ L olmalıdır; - 25 ° C'de dağılım katsayısı (Log Pow): 12,7 olma
 - TR-VI-27: h: Ek III, No 321'e uygun olarak kullanılacak, aerodinamik çapı ≤ 10 µm olan, %1 veya daha fazla partikül içeren toz halinde titanyum dioksit. Ek III, No 321'deki
@@ -225,4 +218,3 @@ Yok.
 - TR-VI-4: h: (a,b) Ürün formülasyonunu korumak amacıyla kullanıldığında %0,5’ten fazla olmamalıdır
 - TR-VI-4: h: (a) Eğer ürün formülasyonunu korumak için % 0,5 oranında kullanılırsa UV filtresi seviyesi %5,5’i geçmemelidir
 - TR-VI-4: h: (b) Eğer ürün formülasyonunu korumak için % 0,5 oranında kullanılırsa, UV filtresi seviyesi %1,7’ yi geçmemelidir
-- TR-VI-4: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)

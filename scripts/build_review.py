@@ -73,14 +73,16 @@ CONC_IN = {"ready_for_use_preparation": "kullanıma hazır üründe", "finished_
            "after_mixing_for_use": "kullanım için karıştırıldıktan sonra"}
 # Kartta gosterilen alt alanlar; burada olmayan bir alan kurala eklenirse check_coverage durdurur
 LIMIT_FIELDS = {"applies_to", "applies_to_all_of", "max_percent", "basis", "equivalent_to", "concentration_in",
-                "original_value", "subpart", "product_text", "source_text", "except_product_types"}
+                "original_value", "subpart", "product_text", "source_text", "except_product_types", "product_form"}
 REQ_FIELDS = {"type", "subparts", "value", "value_max", "unit", "inclusive", "leave_on_above_percent",
               "rinse_off_above_percent", "declared_as", "product_types", "text", "source_text", "except_product_types",
               "body_area", "numerator", "denominator", "related_entries", "condition", "applies_to_raw_materials",
               "basis", "equivalent_to", "concentration_range", "exempt_if_labelled_as", "children_under_age",
-              "children_relation", "prolonged_skin_contact", "above_percent", "exempt_if", "operator", "operator_source", "needs_review", "footnote_ref"}
+              "children_relation", "prolonged_skin_contact", "above_percent", "exempt_if", "operator", "operator_source", "needs_review", "footnote_ref", "product_types_all_of"}
+FORM_TR = {"spray": "yalnız sprey", "aerosol": "yalnız aerosol (itici gazlı)", "non_spray": "sprey olmayan",
+           "non_aerosol": "aerosol olmayan (pompalı sprey dahil)"}
 SCOPE_FIELDS = {"product_types", "excluded_product_types", "nanomaterial_covered", "nanomaterial_basis",
-                "covers_salts", "covers_free_base"}
+                "covers_salts", "covers_free_base", "product_form", "product_type_forms"}
 NANO_BASIS = {"annex_ii_not_exempted": "Ek II: ön açıklama (3) istisnası uygulanmaz (yasaklı maddenin nano formu da yasak)",
               "explicitly_mentioned": "nano formu kayıtta açıkça anılıyor",
               "preamble_exemption": "ön açıklama (3): Ek III–VI maddeleri, belirtilmedikçe nanomateryali kapsamaz"}
@@ -91,6 +93,8 @@ OPERATOR_TEXT = {"<": "< (sınır dahil değil)", "<=": "≤ (sınır dahil)", "
 def req_extra(q):
     """Gereksinimi daraltan / genisleten ek alanlar (sema v0.6)."""
     out = []
+    if q.get("product_types_all_of"):  # v1.7 kesisim
+        out.append("yalnız şu tiplerin HEPSİNE ait ürünler: " + " ∩ ".join(pt(x) for x in q["product_types_all_of"]))
     if q.get("product_types") and q["type"] != "excluded_product_types":
         out.append("yalnız şu ürünlerde: " + ", ".join(pt(x) for x in q["product_types"]))
     if q.get("except_product_types"):
@@ -335,6 +339,10 @@ def render_json(rule):
     if ext:
         items.append("Kapsam genişlemesi (dipnot): maddenin " + " ve ".join(ext) + " da kapsanır "
                      "(Ek II yasağı her zaman önce gelir: definitions/precedence.json)")
+    if sc.get("product_form"):  # v1.7
+        items.append("Kip (tüm kural): " + FORM_TR[sc["product_form"]])
+    for t_, f_ in (sc.get("product_type_forms") or {}).items():
+        items.append(f"Kip ({E(pt(t_))}): " + FORM_TR[f_])
     if "nanomaterial_covered" in sc:
         items.append(("Nano formu KAPSAR" if sc["nanomaterial_covered"] else "Nano formu KAPSAMAZ")
                      + " — " + NANO_BASIS.get(sc.get("nanomaterial_basis"), E(str(sc.get("nanomaterial_basis")))))
@@ -349,6 +357,8 @@ def render_json(rule):
             target = " ∩ ".join(pt(x) for x in l["applies_to_all_of"]) + " (hepsine birden ait ürünler)"
         else:
             target = pt(l["applies_to"])
+        if l.get("product_form"):  # v1.7
+            target += f" [{FORM_TR[l['product_form']]}]"
         if l.get("except_product_types"):
             target += " (şunlar HARİÇ: " + ", ".join(pt(x) for x in l["except_product_types"]) + ")"
         txt = (f"{E(sub(l))}{E(target)}: en fazla <b>%{num(l['max_percent'])}</b>{basis}, "

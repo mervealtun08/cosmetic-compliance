@@ -38,6 +38,8 @@ except ImportError:
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from nanomaterial import NANO_WORD_RE, exempt_annexes, nano_texts  # noqa: E402
+import product_forms as PF  # noqa: E402
+from subparts import split_subparts  # noqa: E402
 
 SCHEMA_PATH = Path("schema/rule.schema.json")
 RULES_DIR = Path("rules")
@@ -54,6 +56,13 @@ SCOPE_HINTS = {
 }
 
 INHALATION_RE = re.compile(r"inhalation|lungs by inhalation|solunum|akciğer|spray|aerosol", re.I)
+# v1.7: maruziyet yolu ile bicim yasagi ayrildi
+EXPOSURE_RE_V = re.compile(r"inhalation|lungs|solunum|akciğer", re.I)
+FORM_BAN_RE = re.compile(r"(?:not to be used in|no use in|do not use in)[^.;]*?\b(?:aerosol|spray)\w*|"
+                         r"(?:aerosol\w*|sprey\w*)[^.;]{0,40}?kullanılma", re.I)
+BAN_SEG_RE = re.compile(r"(?:not to be used|no use|do not use|kullanılma|kullanılmaz)[^.;]*?"
+                        r"(?:inhalation|lungs|solunum|akciğer|aerosol|spray|sprey)|"
+                        r"(?:inhalation|lungs|solunum|akciğer|aerosol|spray|sprey)[^.;]*?(?:kullanılma|kullanılmaz)", re.I)
 SUBGROUP_EXCLUSION_RE = re.compile(r"children under (?:three|\d+)|\d+ yaş altı|üç yaşın alt|yaşın altındaki|nappy area|bebek bezi|bez bölge", re.I)
 FOOTNOTE_RESIDUE_RE = re.compile(r"\(\s*\d{1,2}\s*\)")
 BROKEN_INCI_TOKENS = {"bromide", "chloride", "saccharinate", "sodium", "potassium", "acid", "salts", "ester"}
@@ -138,11 +147,30 @@ VOCAB_LOCATIONS = {
     "requirements.product_types": lambda r: [t for q in r.get("requirements", []) for t in q.get("product_types", [])],
     "requirements.except_product_types": lambda r: [t for q in r.get("requirements", [])
                                                      for t in q.get("except_product_types", [])],
+    "requirements.product_types_all_of": lambda r: [t for q in r.get("requirements", [])
+                                                     for t in q.get("product_types_all_of", [])],
+    "scope.product_type_forms": lambda r: list(r.get("scope", {}).get("product_type_forms", {})),
     "conditions.excluded_product_types": lambda r: [t for c in r.get("conditions", [])
                                                      for t in c.get("excluded_product_types", [])],
     "conditions.exception_product_types": lambda r: [t for c in r.get("conditions", [])
                                                       for t in c.get("exception_product_types", [])],
 }
+
+
+def subpart_ban_problems(rule: dict) -> list[str]:
+    """v1.7: alt bende ait (onekli) yasaktan kural duzeyinde dislama yazilmis mi?"""
+    sc = rule.get("scope", {})
+    raw = rule.get("raw_columns") or {}
+    rule_level = "inhalation_exposure_products" in sc.get("excluded_product_types", []) or sc.get("product_form")
+    f_labels = {lab for labels, _ in split_subparts(raw.get("product_type_body_parts", "")) for lab in labels}
+    if not rule_level or not f_labels:
+        return []
+    bans = [(labels, seg) for labels, seg in split_subparts(raw.get("other", "")) if BAN_SEG_RE.search(seg)]
+    if bans and not any(not labels or f_labels <= set(labels) for labels, _ in bans):
+        lab = ", ".join("(" + ",".join(l) + ")" for l, _ in bans)
+        return [f"alt bende ait yasak {lab} kural duzeyinde dislama olarak yazilmis (onek tum bentleri kapsamiyor; "
+                f"f bentleri {sorted(f_labels)})"]
+    return []
 
 
 def marker_problems(rule: dict, kinds: dict) -> list[str]:
@@ -427,11 +455,37 @@ def check_semantic_consistency(rule: dict) -> tuple[list[str], list[str]]:
     # (inhalation_exposure_products) taninir; esanlamli "inhalation_exposure" sozlukten kaldirildi.
     inhal_req = inhal_req or any(
         "inhalation_exposure_products" in c.get("excluded_product_types", []) for c in rule.get("conditions", []))
-    if INHALATION_RE.search(other_txt) and "inhalation_exposure_products" not in excluded and rule.get("limits") \
+    inhal_req = inhal_req or any(q.get("type") == "excluded_product_types"
+                                 and "inhalation_exposure_products" in q.get("product_types_all_of", [])
+                                 for q in rule.get("requirements", []))
+    # v1.7: maruziyet yolu yasagi (lungs / inhalation) -> inhalation_exposure_products; BICIM yasagi
+    # ("aerosol dispensers (sprays)") -> kip (scope.product_form, limits[].product_form ya da no_aerosol_spray)
+    form_req = scope.get("product_form") in ("non_spray", "non_aerosol") or any(
+        q.get("type") == "no_aerosol_spray" for q in rule.get("requirements", []))
+    if EXPOSURE_RE_V.search(other_txt) and "inhalation_exposure_products" not in excluded and rule.get("limits") \
             and not inhal_req:
-        problems.append(
-            "eksik kisit: raw_columns.other icinde inhalasyon/sprey yasagi var ama limits tanimlanmis ve scope kisitlanmamis"
-        )
+        problems.append("eksik kisit: raw_columns.other icinde solunum maruziyeti yasagi var ama limits tanimlanmis ve "
+                        "scope kisitlanmamis")
+    if FORM_BAN_RE.search(other_txt) and rule.get("limits") and not (form_req or inhal_req
+                                                                     or "inhalation_exposure_products" in excluded):
+        problems.append("eksik kisit: raw_columns.other icinde sprey/aerosol BICIM yasagi var ama kip "
+                        "(scope.product_form / no_aerosol_spray) yazilmamis")
+
+    # 5b) v1.7 DENETIM KURALI: h'deki yasak bir alt bent onekiyle sinirliysa ve onek kuralin TUM bentlerini
+    #     kapsamiyorsa kural duzeyinde dislama (inhalation_exposure_products / scope.product_form) HATA.
+    #     ("(a) to (e):" ve "For (a) and (b):" tum bentleri kapsar; EU-III-381 "For (q):" kapsamaz.)
+    problems += subpart_ban_problems(rule)
+
+    # 5c) v1.7 kip alanlari: birlesim degismezine uygunluk (definitions/product_forms.json combination_rule)
+    tf = scope.get("product_type_forms", {})
+    for t in tf:
+        if t not in ptypes:
+            problems.append(f"product_type_forms[{t}]: tip scope.product_types icinde yok")
+    problems += PF.contradictions(rule)
+    for i, lim in enumerate(rule.get("limits", [])):
+        if lim.get("product_form") and PF.ALL_FORMS_RE.search(lim.get("product_text", "")):
+            problems.append(f"limits[{i}]: kaynak 'spray and non-spray' (butun bicimler) diyor ama product_form="
+                            f"{lim['product_form']} yazilmis")
 
     # 6) INCI bolunme hatasi ve dipnot artigi kontrolu
     sub = rule.get("substance", {})
@@ -495,6 +549,11 @@ def main():
     bad = check_precedence(Path("definitions/precedence.json"))  # v1.3: Ek II onceligi genel kural olarak tanimli mi
     if bad:
         sys.exit("HATA: definitions/precedence.json: " + "; ".join(bad))
+    # v1.7: kip sozlugu definitions/product_forms.json ile birebir
+    pf_defs = json.loads(Path("definitions/product_forms.json").read_text(encoding="utf-8"))
+    if set(pf_defs["forms"]) != set(schema["$defs"]["product_form"]["enum"]) or any(
+            not set(v["admits"]) <= set(pf_defs["states"]) for v in pf_defs["forms"].values()):
+        sys.exit("HATA: definitions/product_forms.json sema $defs/product_form ile tutarsiz")
     # v1.6: tek sozluk + tur siniflamasi
     bad = check_vocabulary(schema, Path("definitions/product_type_kinds.json"))
     if bad:

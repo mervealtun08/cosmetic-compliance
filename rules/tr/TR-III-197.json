@@ -22,6 +22,9 @@
       "soap",
       "deodorants_antiperspirants"
     ],
+    "product_type_forms": {
+      "deodorants_antiperspirants": "non_spray"
+    },
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
   },
@@ -57,7 +60,8 @@
       "concentration_in": "ready_for_use_preparation",
       "subpart": "c",
       "product_text": "Sprey formunda olmayan deodorantlar",
-      "source_text": "% 0,8"
+      "source_text": "% 0,8",
+      "product_form": "non_spray"
     }
   ],
   "requirements": [

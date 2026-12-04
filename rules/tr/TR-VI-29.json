@@ -20,9 +20,7 @@
     "product_types": [
       "all"
     ],
-    "excluded_product_types": [
-      "inhalation_exposure_products"
-    ],
+    "product_form": "non_spray",
     "nanomaterial_covered": true,
     "nanomaterial_basis": "explicitly_mentioned"
   },
@@ -39,15 +37,6 @@
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
       "source_text": "%10"
-    }
-  ],
-  "requirements": [
-    {
-      "type": "excluded_product_types",
-      "product_types": [
-        "inhalation_exposure_products"
-      ],
-      "source_text": "Spreylerde kullanılmamalıdır"
     }
   ],
   "structuring": {

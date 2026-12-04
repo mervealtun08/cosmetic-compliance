@@ -16,9 +16,7 @@
     "product_types": [
       "deodorants_antiperspirants"
     ],
-    "excluded_product_types": [
-      "inhalation_exposure_products"
-    ],
+    "product_form": "non_spray",
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
   },
@@ -66,10 +64,6 @@
       "operator": "between",
       "operator_source": "condition_text",
       "source_text": "The ratio of the number of (Al + Zr) atoms to that of chlorine atoms must be between 0,9 and 2,1"
-    },
-    {
-      "type": "no_aerosol_spray",
-      "source_text": "Not to be used in aerosol dispensers (sprays)"
     },
     {
       "type": "label_warning",

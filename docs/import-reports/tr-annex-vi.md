@@ -18,7 +18,7 @@
 |---|---|---|
 | TR-VI-3 | Benzoik asit, 2-hidroksi-, 3,3,5- trimetilsiklohekzil ester/… | urun tipi kosulu var (f) |
 | TR-VI-4 | 2-Hidroksi-4- metoksibenzofenon/ Oksibenzon | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i) |
-| TR-VI-10 | 2-Siyano-3,3-difenil akrilic asit, 2- etilhekzil ester/Oktok… | urun tipi eslestirilemedi ('all' atanmadi): 'a) İtici sprey ürünleri b) Diğer ürünler'; sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f) |
+| TR-VI-10 | 2-Siyano-3,3-difenil akrilic asit, 2- etilhekzil ester/Oktok… | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f) |
 | TR-VI-23a | 2,2′-Metilen- bis(6-(2H-benzotriazol-2-il)-4-(1,1,3,3- tetra… | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h) |
 | TR-VI-27 | Titanyum dioksit | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h) |
 | TR-VI-29 | 1,3,5-Triazin, 2,4,6- tris[1,1'-bifenil]-4-il-, nanomateryal… | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h) |

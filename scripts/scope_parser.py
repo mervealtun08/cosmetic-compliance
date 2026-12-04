@@ -30,6 +30,8 @@ import re
 from functools import lru_cache
 from pathlib import Path
 
+import product_forms as PF
+
 HIERARCHY_PATH = Path(__file__).resolve().parent.parent / "definitions" / "product_type_hierarchy.json"
 
 
@@ -102,7 +104,9 @@ CATEGORY_PATTERNS = [
     (re.compile(r"\b(deodorants?|anti-?perspirants?|deodorant\w*|terlemeyi önleyici\w*|ter önleyici\w*)\b", re.I), "deodorants_antiperspirants"),
     (re.compile(r"\b(face|facial|yüz)\b", re.I), "face_products"),
     # "el" Türkçede "el yapımı" gibi ifadelerde de geçer; yalnızca ürün bağlamında eşleştir
-    (re.compile(r"\b(hands?|el ürün\w*|el sabun\w*|el krem\w*|el yıkama\w*|eller\w*)\b", re.I), "hand_products"),
+    # v1.7: siralanmis listede "yüz, el ve dudak ürünleri" (TR-VI-4 (a)) -> el; "El ve ayak tırnaklarının" degil
+    (re.compile(r"\b(hands?|el ürün\w*|el sabun\w*|el krem\w*|el yıkama\w*|eller\w*|"
+                r"el(?=\s*(?:,|\s+ve\b|\s+veya\b)\s*[^\s,]+\s+ürün))\b", re.I), "hand_products"),
     (re.compile(r"\b(foot|feet|ayak(?! tırnak)\w*)\b", re.I), "foot_products"),
     (re.compile(r"\b(body|vücut\w*)\b", re.I), "body_products"),
     (re.compile(r"\b(hair|saç\w*)\b", re.I), "hair_products"),
@@ -112,6 +116,7 @@ CHILDREN_RE = re.compile(
     r"(children under (3|three)|children below (3|three)|3 yaş(ın)? alt\w*|üç yaş(ın)? alt\w*)", re.I
 )
 INHALATION_RE = re.compile(r"(inhalation|lungs|solunum|akciğer\w*|aerosol\w*|spray\w*|sprey\w*)", re.I)
+EXPOSURE_RE = re.compile(r"inhalation|lungs|solunum|akciğer\w*", re.I)  # v1.7: maruziyet yolu (bicim degil)
 MUCOUS_RE = re.compile(r"(mucu?ous membranes?|mukoz membran\w*)", re.I)
 
 # "children under 3 ... toothpaste" gibi nitelikli dışlamalar tüm kategoriyi dışlamaz
@@ -204,7 +209,9 @@ def _categories(text: str) -> list[str]:
 
 def _special_excl_tags(span: str) -> list[str]:
     tags: list[str] = []
-    if INHALATION_RE.search(span) and not NON_SPRAY_RE.search(span):
+    # v1.7: inhalation_exposure_products YALNIZ maruziyet yolu ifadesinden (lungs / inhalation / solunum / akciger).
+    # "aerosol dispensers (sprays)" bir BICIM yasagidir -> scope.product_form (product_forms.py), maruziyet degil.
+    if EXPOSURE_RE.search(span):
         tags.append("inhalation_exposure_products")
     if MUCOUS_RE.search(span):
         tags.append("mucous_membrane_products")
@@ -340,19 +347,16 @@ def parse_scope(product_col: str, other_col: str = "", is_annex_ii: bool = False
     p_excl_parts = _excl_parts_for_all_subparts(p_clean, p_excl_parts)
     _, o_excl_parts = _split(o_clean)
 
-    included = _categories(p_residue)
+    included = _categories(PF.strip_forms(p_residue))
     excluded = _excluded_tags(p_excl_parts + o_excl_parts)
 
-    # Ürün tipi sütununda "non-spray" -> sprey ürünler dışlanır
-    # v0.9: "non-spray" bir YASAK değil, bir kalemin daraltmasıdır. Aynı sütun spreye başka yerde izin veriyorsa
-    # (III-297 (e) "The following spray products", III-70/75/382 "spray and non-spray") genel dışlama yazılmaz.
-    # İzin yoksa (V-25 "Deodorants (non-spray)") ihtiyatlı olarak dışlanır ama kaynaktan geniş olabileceği için
-    # elle kontrole düşer: dışlamayı kaldırmak sprey deodorantı izinli gösterirdi.
-    if NON_SPRAY_RE.search(p_clean) and "inhalation_exposure_products" not in excluded \
-            and not _spray_permitted(p_residue):
-        excluded.append("inhalation_exposure_products")
-        flags.append("sprey dislamasi f'teki 'non-spray' niteleyicisinden cikarildi, kaynakta acik yasak yok; "
-                     "niteleyici yalniz bir kalemi daraltiyorsa genel dislama kaynaktan genis (elle kontrol)")
+    # v1.7: f'teki "non-spray" artik genel inhalasyon dislamasi URETMEZ (v0.9'daki ihtiyatli cikarim kaldirildi);
+    # kip baglandigi yere yazilir: kural (scope.product_form), tek tip (product_type_forms), alt bent (limits).
+    rule_form = _rule_level_form(p_excl_parts + o_excl_parts)
+    if rule_form and _spray_permitted(p_residue):
+        # Kural geneline bicim yasagi ama f bir bende spreye acikca izin veriyor: yasak o bentlere ait olmali
+        flags.append(f"kural duzeyi kip ({rule_form}) f'te spreye izin veren bentle celisiyor; yazilmadi (elle kontrol)")
+        rule_form = None
 
     # Bir bölümde sprey dışlanıp başka bölümde "sprey dahil" deniyorsa genel dışlama yapılmaz
     if "inhalation_exposure_products" in excluded and INCLUDING_SPRAY_RE.search(p_clean):
@@ -369,11 +373,17 @@ def parse_scope(product_col: str, other_col: str = "", is_annex_ii: bool = False
 
     has_other = bool(OTHER_RE.search(p_residue))
     has_all = bool(ALL_RE.search(p_residue))
+    # v1.7: kipten arindirilmis bent yalniz "products/urunler" ise (VI-10 "(a) Propellant spray products") urun
+    # tipi kisiti yoktur; "Other products" ile birlikte tum urunler
+    # Kip ifadesi GERCEKTEN bulunmali: "Other products except body lotion, ..." (III-98 (b)) kip tasimaz -> unmapped kalir
+    form_only = has_other and not included and PF.FORM_WORDS_RE.search(p_residue) and re.fullmatch(
+        r"[\s\W\d_]*", re.sub(r"\b[a-z]\)|\b(?:the following|products?|ürün\w*)\b", " ",
+                              OTHER_RE.sub(" ", PF.strip_forms(p_residue)), flags=re.I))
 
     scope: dict = {}
     if not p_clean or has_all:
         scope["product_types"] = ["all"]
-    elif has_other and included:
+    elif has_other and (included or form_only):
         # "(a) X (b) Diger urunler": bentler birlikte tum urunleri kapsar; bende ozgu sinirlar limits'te
         scope["product_types"] = ["all"]
     elif included:
@@ -391,5 +401,64 @@ def parse_scope(product_col: str, other_col: str = "", is_annex_ii: bool = False
 
     if excluded:
         scope["excluded_product_types"] = excluded
+    if rule_form:
+        scope["product_form"] = rule_form
+    # Kural duzeyindeki kipi tekrar eden tip girdisi yazilmaz (VI-3: tek tip, kip zaten scope.product_form'da)
+    type_forms = {t: f for t, f in _product_type_forms(p_clean, scope).items() if f != rule_form}
+    if type_forms:
+        scope["product_type_forms"] = type_forms
 
     return scope, flags
+
+
+MODALITY_TYPES = {"rinse_off_products", "leave_on_products"}
+
+
+def _rule_level_form(excl_parts):
+    """
+    Kural geneline ait BICIM yasagi -> tumleyen kip. Disleme parcasi kalemlere bolunur; urun tipi icermeyen ve kip
+    ifadesi tasiyan kalem bicim yasagidir: "Not to be used in aerosol dispensers (sprays)" -> non_spray,
+    "with the exception of propellent spray products" -> non_aerosol, "..., and spray products" -> non_spray.
+    Maruziyet yolu ifadesi (lungs / inhalation) bicim degildir (inhalation_exposure_products).
+    """
+    found = []
+    for part in excl_parts:
+        if EXPOSURE_RE.search(part):
+            continue
+        for item in ITEM_SPLIT_RE.split(part):
+            f = PF.ban_form(item)
+            if f and not _categories(PF.strip_forms(item)):
+                found.append(PF.complement(f))
+    if not found:
+        return None
+    # birden cok bicim yasagi: en kisitlayici (non_spray, non_aerosol'u da kapsar)
+    return "non_spray" if "non_spray" in found else found[0]
+
+
+def _product_type_forms(p_clean, scope):
+    """
+    scope.product_type_forms: kip YALNIZ tek bir tipe bagliysa ve kuralda o urunu kapsayabilecek BASKA kalem yoksa.
+    Olcut: kapsam all / unmapped / diger urunler degil; kapsamda kip tipi (durulanan/durulanmayan) yok; tip tek bir
+    kalemde geciyor; kapsamdaki hicbir tip onun ust tipi degil. Aksi halde kip yalniz limits[]'te durur.
+    """
+    from subparts import split_subparts
+    pts = scope.get("product_types", [])
+    if not pts or {"all", "unmapped_scope"} & set(pts) or MODALITY_TYPES & set(pts) or OTHER_RE.search(p_clean):
+        return {}
+    items, cands = [], {}
+    for _, seg in split_subparts(p_clean) or [([], p_clean)]:
+        parts = seg.split(";") if ";" in seg else [seg]
+        items += [set(_categories(PF.strip_forms(_split(x)[0]))) for x in parts]
+        for tags, f in PF.item_bindings(seg, _split, lambda t: _categories(t)):
+            if tags is None:
+                tags = _categories(PF.strip_forms(_split(seg)[0]))
+                if len(tags) != 1:
+                    continue
+            for t in tags:
+                cands[t] = f
+    out = {}
+    for t, f in cands.items():
+        if t in pts and sum(t in it for it in items) == 1 and not any(t in _parents().get(x, []) or
+                                                                       x in _parents().get(t, []) for x in pts if x != t):
+            out[t] = f
+    return out

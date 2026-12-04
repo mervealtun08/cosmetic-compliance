@@ -73,7 +73,10 @@ class TestExceptionsEnglish(unittest.TestCase):
     def test_homosalate_face_except_spray(self):  # EU-VI-3
         s, _ = parse_scope("Face products with the exception of propellent spray products")
         self.assertEqual(pt(s), ["face_products"])
-        self.assertIn("inhalation_exposure_products", ex(s))
+        # v1.7: "propellent spray" = itici gazli (aerosol); pompali sprey izinli -> kural duzeyi kip non_aerosol,
+        # maruziyet dislamasi DEGIL (eskiden butun spreyleri yasaklayan inhalation_exposure_products yaziliyordu)
+        self.assertEqual(ex(s), [])
+        self.assertEqual(s["product_form"], "non_aerosol")
 
     def test_benzoic_acid_oral_positive_not_excluded(self):  # EU-V-1
         s, _ = parse_scope(
@@ -143,7 +146,7 @@ class TestExceptionsTurkish(unittest.TestCase):
     def test_tr_face_except_spray(self):  # TR-VI-3
         s, _ = parse_scope("İtici sprey ürünleri hariç yüz ürünleri")
         self.assertEqual(pt(s), ["face_products"])
-        self.assertIn("inhalation_exposure_products", ex(s))
+        self.assertEqual((ex(s), s["product_form"]), ([], "non_aerosol"))  # v1.7: itici sprey = aerosol
 
     def test_tr_leave_on_other_than_oral(self):  # TR-V-53
         s, _ = parse_scope("a) Durulanan ürünler b) Ağız bakım ürünleri dışındaki durulanmayan ürünler")
@@ -164,13 +167,16 @@ class TestTurkishMorphologyAndBoundaries(unittest.TestCase):
 
     def test_parenthesis_does_not_cut_tr_span(self):  # TR-V-11, TR-III-44, TR-III-50
         s, _ = parse_scope("", "Aerosol dağıtıcılarda (spreylerde) kullanılmamalıdır.")
-        self.assertEqual(ex(s), ["inhalation_exposure_products"])
+        # v1.7: bicim yasagi -> kural duzeyi kip; parantez yasak araligini kesmez
+        self.assertEqual((ex(s), s["product_form"]), ([], "non_spray"))
 
     def test_parenthesis_does_not_cut_en_span(self):  # EU-V-58
         # Parantez dislama araligini kesmez (etiketsiz hali); etiketli halde dislama yalniz (b) bendine aittir
         s, _ = parse_scope("", "Not to be used in lip products, oral products (other than mouthwashes), and spray products")
         self.assertIn("lip_products", ex(s))
-        self.assertIn("inhalation_exposure_products", ex(s))
+        # v1.7: listedeki "spray products" kalemi bicim yasagidir -> kip (maruziyet dislamasi degil)
+        self.assertNotIn("inhalation_exposure_products", ex(s))
+        self.assertEqual(s["product_form"], "non_spray")
 
     def test_subpart_only_exclusion_not_global(self):  # EU-V-58, TR-III-44 (2026-11-25)
         s, _ = parse_scope(
@@ -182,7 +188,8 @@ class TestTurkishMorphologyAndBoundaries(unittest.TestCase):
                            "(a) Aerosol dağıtıcılarda (spreylerde) kullanılmamalıdır. (b) pH < 4")
         self.assertEqual(ex(s), [])
         s, _ = parse_scope("(a) Hair products (b) Nail products", "(a) (b) Not to be used in aerosol dispensers (sprays)")
-        self.assertEqual(ex(s), ["inhalation_exposure_products"])
+        # (a) (b) tum bentleri kapsar -> kural duzeyi; v1.7: bicim yasagi kip olarak
+        self.assertEqual((ex(s), s.get("product_form")), ([], "non_spray"))
 
     def test_tr_parenthetical_hariç(self):  # TR-V-58
         s, _ = parse_scope(
@@ -190,7 +197,7 @@ class TestTurkishMorphologyAndBoundaries(unittest.TestCase):
             "Dudak ürünleri, ağız bakım ürünleri (ağız çalkalama suları hariç), ve sprey ürünlerde kullanılmamalıdır.",
         )
         self.assertIn("lip_products", ex(s))
-        self.assertIn("inhalation_exposure_products", ex(s))
+        self.assertEqual(s.get("product_form"), "non_spray")  # v1.7: "sprey ürünler" kalemi bicim yasagi
 
     def test_line_break_hyphen(self):  # TR-V-7
         s, _ = parse_scope("(a)Durulanan ürünler (b)Durulanma- yan ürünler")
@@ -234,7 +241,8 @@ class TestTurkishMorphologyAndBoundaries(unittest.TestCase):
 
     def test_no_use_in(self):  # EU-III-187
         s, _ = parse_scope("Solvent in hair dye products", "No use in aerosol dispensers (sprays)")
-        self.assertIn("inhalation_exposure_products", ex(s))
+        # EU-III-187 h "No use in aerosol dispensers (sprays)" -> v1.7: kural duzeyi kip non_spray
+        self.assertEqual((ex(s), s.get("product_form")), ([], "non_spray"))
 
     def test_eyelashes_eyebrows_en_tr(self):  # III-48
         s_en, _ = parse_scope("Only for colouring eyelashes and eyebrows")
@@ -458,18 +466,20 @@ class TestNonSprayIsNotProhibition(unittest.TestCase):
                            "(e) Leave-on hair products (spray/aerosol)")
         self.assertNotIn("inhalation_exposure_products", ex(s))
 
-    def test_only_non_spray_keeps_exclusion_with_flag(self):  # EU/TR-V-25 (kullanıcı kararı: koru + elle kontrol)
+    def test_only_non_spray_binds_to_its_item(self):  # EU/TR-V-25 (v1.7: v0.9 ihtiyatli dislama kapandi)
+        # "Deodorants (non-spray)" kip YALNIZ deodoranta ait: genel inhalasyon dislamasi yok, tip haritasi var
         s, flags = parse_scope("Toothpastes; Hand soaps; Deodorants (non-spray); Face powders")
-        self.assertIn("inhalation_exposure_products", ex(s))
-        self.assertTrue(any("non-spray" in f and "elle kontrol" in f for f in flags))
-        s, flags = parse_scope("(a) Diş macunları El sabunları Deodorantlar (sprey olmayan)")
-        self.assertIn("inhalation_exposure_products", ex(s))
-        self.assertTrue(any("non-spray" in f for f in flags))
+        self.assertNotIn("inhalation_exposure_products", ex(s))
+        self.assertEqual(s["product_type_forms"], {"deodorants_antiperspirants": "non_spray"})
+        self.assertFalse(flags)
+        s, _ = parse_scope("(a) Diş macunları El sabunları Vücut sabunları/Duş jelleri Deodorantlar (sprey olmayan) "
+                           "Yüz pudraları")
+        self.assertEqual(s["product_type_forms"], {"deodorants_antiperspirants": "non_spray"})  # duş jeli değil
 
     def test_explicit_prohibition_still_excludes(self):
         s, flags = parse_scope("Hair products", "Not to be used in aerosol dispensers (sprays)")
-        self.assertIn("inhalation_exposure_products", ex(s))
-        self.assertFalse(any("non-spray" in f for f in flags))
+        # v1.7: acik BICIM yasagi -> kural duzeyi kip; maruziyet yolu yasagi (asagida) inhalasyon dislamasi kalir
+        self.assertEqual((ex(s), s.get("product_form")), ([], "non_spray"))
         s, _ = parse_scope("", "Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek "
                                "uygulamalarda kullanılmamalıdır.")
         self.assertIn("inhalation_exposure_products", ex(s))

@@ -62,9 +62,15 @@
       "source_text": "Not to be used in preparations for children under 10 years of age"
     },
     {
+      "type": "no_aerosol_spray",
+      "subparts": [
+        "b"
+      ],
+      "source_text": "Not to be used in lip products, oral products (other than mouthwashes), and spray products"
+    },
+    {
       "type": "excluded_product_types",
       "product_types": [
-        "inhalation_exposure_products",
         "lip_products",
         "mouthwash",
         "oral_products"

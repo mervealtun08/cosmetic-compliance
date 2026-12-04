@@ -28,9 +28,11 @@
       "body_products"
     ],
     "excluded_product_types": [
-      "children_under_3_products",
-      "inhalation_exposure_products"
+      "children_under_3_products"
     ],
+    "product_type_forms": {
+      "deodorants_antiperspirants": "non_spray"
+    },
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
   },
@@ -79,7 +81,8 @@
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
       "product_text": "Toothpastes; Hand soaps; Body soaps/Shower gels; Deodorants (non-spray); Face powders and blemish concealers; Nail products for cleaning the fingernails and toenails before the application of artificial nail systems;",
-      "source_text": "0,3 %"
+      "source_text": "0,3 %",
+      "product_form": "non_spray"
     },
     {
       "applies_to": "face_products",
@@ -147,7 +150,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M51; dipnot (22) (sources/eu_amendment_dates.json). ELLE KONTROL: sprey dislamasi f'teki 'non-spray' niteleyicisinden cikarildi, kaynakta acik yasak yok; niteleyici yalniz bir kalemi daraltiyorsa genel dislama kaynaktan genis (elle kontrol).",
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M51; dipnot (22) (sources/eu_amendment_dates.json).",
   "footnotes": [
     {
       "no": "22",
