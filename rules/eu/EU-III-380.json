@@ -166,6 +166,7 @@
     "limits": "partial",
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
+    "footnotes": "not_applicable",
     "unparsed": [
       "h: with the exception of (d) ‘Toothpaste’ and",
       "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"

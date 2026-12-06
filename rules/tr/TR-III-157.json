@@ -157,7 +157,8 @@
   "structuring": {
     "limits": "complete",
     "other_conditions": "complete",
-    "label_warnings": "not_applicable"
+    "label_warnings": "not_applicable",
+    "footnotes": "complete"
   },
   "dates": {
     "applies_from": "2024-03-05",

@@ -92,7 +92,8 @@
   "structuring": {
     "limits": "complete",
     "other_conditions": "complete",
-    "label_warnings": "complete"
+    "label_warnings": "complete",
+    "footnotes": "complete"
   },
   "dates": {
     "applies_from": "2023-11-08",

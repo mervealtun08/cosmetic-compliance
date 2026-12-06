@@ -52,6 +52,7 @@
     "limits": "complete",
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
+    "footnotes": "not_applicable",
     "unparsed": [
       "h: Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: — Ortalama (medyan) primer partikül büyüklüğü > 80 nm; — ; — Kaplanmamış"
     ]

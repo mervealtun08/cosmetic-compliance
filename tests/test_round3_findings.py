@@ -219,7 +219,10 @@ class Footnotes(unittest.TestCase):
             new, st = E.enrich(r)
         finally:
             E.FOOTNOTES = old
-        self.assertEqual(st["other_conditions"], "none")
+        # v1.9: satir dipnotu yalniz structuring.footnotes'u dusurur; h sutunu bos -> other_conditions not_applicable
+        # (eskiden "none" yaziyordu: icerik yokken "kacirildi" diyordu)
+        self.assertEqual(st["other_conditions"], "not_applicable")
+        self.assertEqual(st["footnotes"], "none")
         self.assertTrue(any(u.startswith("dipnot (7)") for u in st["unparsed"]))
 
     def test_combined_use_members_from_shared_footnote(self):  # VI-30 / VI-30a

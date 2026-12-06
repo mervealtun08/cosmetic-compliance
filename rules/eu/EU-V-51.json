@@ -54,6 +54,7 @@
     "limits": "complete",
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
+    "footnotes": "not_applicable",
     "unparsed": [
       "h: Not to be used unless it can be shown that the maximum theoretical concentration of rel w/w"
     ]

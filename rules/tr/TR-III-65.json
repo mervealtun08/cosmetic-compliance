@@ -133,6 +133,7 @@
     "limits": "complete",
     "other_conditions": "partial",
     "label_warnings": "complete",
+    "footnotes": "complete",
     "unparsed": [
       "h: Bitmiş üründe C14 veya daha az uzunlukta alkil zinciri olan benzalkonyum klorür, bromür ve sakkarinat konsantrasyonları % 0,1’i geçmemelidir (benzalkonyum klorür olarak)"
     ]

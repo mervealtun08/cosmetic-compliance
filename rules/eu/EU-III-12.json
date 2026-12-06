@@ -84,6 +84,7 @@
     "limits": "none",
     "other_conditions": "partial",
     "label_warnings": "complete",
+    "footnotes": "complete",
     "unparsed": [
       "g: (a) 12 % of H 2 O 2 (40 volumes), present or released",
       "g: (b) 4 % of H 2 O 2 , present or released",

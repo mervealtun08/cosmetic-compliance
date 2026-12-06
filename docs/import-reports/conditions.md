@@ -5,8 +5,9 @@
 | Sütun | tam | kısmi | hiç | uygulanamaz |
 |---|---|---|---|---|
 | Maks. konsantrasyon (g) | 542 | 28 | 23 | 1082 |
-| Diğer koşullar (h) | 1291 | 41 | 28 | 315 |
+| Diğer koşullar (h) | 1291 | 41 | 26 | 317 |
 | Etiket uyarıları (i) | 314 | 0 | 0 | 1361 |
+| Satır dipnotları | 295 | 3 | 2 | 1375 |
 
 ## Üretilen koşul tipleri
 

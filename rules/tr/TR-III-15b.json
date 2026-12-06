@@ -76,6 +76,7 @@
     "limits": "none",
     "other_conditions": "complete",
     "label_warnings": "complete",
+    "footnotes": "none",
     "unparsed": [
       "g: % 2 ( 5) % 4,5 ( 5)",
       "dipnot (5): Sodyum, potasyum veya lityum hidroksit konsantrasyonları sodyum hidroksit ağırlığı cinsinden ifade edilmiştir. Karışım halinde, toplamları g sütununda verilen sınırı geçmemelidir."

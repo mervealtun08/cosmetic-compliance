@@ -98,6 +98,7 @@
     "limits": "complete",
     "other_conditions": "none",
     "label_warnings": "complete",
+    "footnotes": "complete",
     "unparsed": [
       "h: (a,b) Not more than 0,5 % to protect product formulation",
       "h: (a) If used at 0,5 % to protect product formulation, the levels used as UV filter must not exceed 5,5 %",

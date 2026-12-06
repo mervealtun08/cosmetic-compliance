@@ -180,6 +180,7 @@
     "limits": "partial",
     "other_conditions": "complete",
     "label_warnings": "not_applicable",
+    "footnotes": "complete",
     "unparsed": [
       "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
     ]

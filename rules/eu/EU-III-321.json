@@ -83,6 +83,7 @@
     "limits": "partial",
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
+    "footnotes": "not_applicable",
     "unparsed": [
       "g: (b) 1,4 % for general consumers, and 1.1 % for professional use.",
       "h: (a,b) Only in the pigmentary form"

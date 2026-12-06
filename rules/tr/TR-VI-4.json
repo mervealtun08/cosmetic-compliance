@@ -98,6 +98,7 @@
     "limits": "complete",
     "other_conditions": "none",
     "label_warnings": "complete",
+    "footnotes": "complete",
     "unparsed": [
       "h: (a,b) Ürün formülasyonunu korumak amacıyla kullanıldığında %0,5’ten fazla olmamalıdır",
       "h: (a) Eğer ürün formülasyonunu korumak için % 0,5 oranında kullanılırsa UV filtresi seviyesi %5,5’i geçmemelidir",

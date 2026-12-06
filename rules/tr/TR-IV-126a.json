@@ -118,6 +118,7 @@
     "limits": "complete",
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
+    "footnotes": "not_applicable",
     "unparsed": [
       "h: Yalnızca aşağıdaki nitelikleri taşıyan nanomateryallere izin verilir: — , safsızlık profili: , , toplam PAH (polisiklik aromatik hidrokarbon) ≤ 500 ppb ve benzo(a)piren ≤ 5 ppb, dibenz(a",
       "h: (h) antrasen ≤ , , ; — Primer partikül boyutu ≥ 20 nm"

@@ -83,6 +83,7 @@
     "limits": "partial",
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
+    "footnotes": "not_applicable",
     "unparsed": [
       "g: (b) Genel tüketiciler için %1,4 ve profesyonel kullanım için % 1,1",
       "h: (a,b) Sadece pigment formunda"

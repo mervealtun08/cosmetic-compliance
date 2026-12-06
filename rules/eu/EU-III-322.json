@@ -53,7 +53,8 @@
   "structuring": {
     "limits": "complete",
     "other_conditions": "not_applicable",
-    "label_warnings": "not_applicable"
+    "label_warnings": "not_applicable",
+    "footnotes": "complete"
   },
   "dates": {
     "applies_from": "2021-07-26",

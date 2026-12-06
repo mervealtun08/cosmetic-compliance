@@ -74,6 +74,7 @@
     "limits": "complete",
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
+    "footnotes": "complete",
     "unparsed": [
       "h: Only nanomaterials having the following characteristics are allowed: — — Median particle size D50 (50 % of the number below this diameter): ≥ 50 nm of number size distribution"
     ]

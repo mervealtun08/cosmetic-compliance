@@ -44,6 +44,7 @@
     "limits": "partial",
     "other_conditions": "not_applicable",
     "label_warnings": "not_applicable",
+    "footnotes": "not_applicable",
     "unparsed": [
       "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
     ]

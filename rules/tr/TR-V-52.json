@@ -68,6 +68,7 @@
     "limits": "complete",
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
+    "footnotes": "not_applicable",
     "unparsed": [
       "h: TiO2 üzerinde % 20 (a/a) AgCl"
     ]
