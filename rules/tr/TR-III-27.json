@@ -140,7 +140,8 @@
   "structuring": {
     "limits": "complete",
     "other_conditions": "not_applicable",
-    "label_warnings": "complete"
+    "label_warnings": "complete",
+    "footnotes": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",

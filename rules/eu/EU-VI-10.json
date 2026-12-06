@@ -52,8 +52,9 @@
   ],
   "structuring": {
     "limits": "complete",
-    "other_conditions": "none",
+    "other_conditions": "not_applicable",
     "label_warnings": "not_applicable",
+    "footnotes": "partial",
     "unparsed": [
       "dipnot (7): Benzophenone as an impurity and/or degradation product of Octocrylene shall be kept at trace level."
     ]

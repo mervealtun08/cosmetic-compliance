@@ -204,6 +204,7 @@
     "limits": "partial",
     "other_conditions": "complete",
     "label_warnings": "complete",
+    "footnotes": "complete",
     "unparsed": [
       "g: (n) 3,13 % (As Al) (o) 10,59 % (as Al) (p) 0,86 % (as Al) (q) 3,81 % (as Al) (r) 2,0 % (as Al)",
       "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"

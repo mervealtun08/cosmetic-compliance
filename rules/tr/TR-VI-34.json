@@ -74,6 +74,7 @@
     "limits": "complete",
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
+    "footnotes": "complete",
     "unparsed": [
       "h: Yalnızca aşağıdaki özelliklere sahip nanomalzemelere izin verilir: — — Medyan partikül boyutu D50 (Bu çapın altındaki sayının %50'si): ≥50nm boyut dağılımının sayısı -"
     ]

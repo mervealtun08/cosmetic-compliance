@@ -55,7 +55,8 @@
   "structuring": {
     "limits": "complete",
     "other_conditions": "not_applicable",
-    "label_warnings": "not_applicable"
+    "label_warnings": "not_applicable",
+    "footnotes": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",

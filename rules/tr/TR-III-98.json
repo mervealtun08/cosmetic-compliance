@@ -154,6 +154,7 @@
     "limits": "partial",
     "other_conditions": "partial",
     "label_warnings": "complete",
+    "footnotes": "complete",
     "unparsed": [
       "h: (a,b,c) Nihai kullanıcının solunum yolu ile akciğerlerinin maruziyetine neden olabilecek uygulamalarda kullanılmamalıdır. . . . Bu seviyeler her çeşit salisilik asit kullanımı için geçerlidir",
       "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"

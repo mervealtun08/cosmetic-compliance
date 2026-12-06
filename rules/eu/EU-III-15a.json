@@ -102,6 +102,7 @@
     "limits": "none",
     "other_conditions": "complete",
     "label_warnings": "complete",
+    "footnotes": "partial",
     "unparsed": [
       "g: (a) 5 % ( 4 ) 2 % ( 4 ) 4,5 % ( 4 )",
       "dipnot (4): The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g."

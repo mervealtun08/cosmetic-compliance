@@ -198,7 +198,9 @@ def load_tr_notes():
 # ---------------- kurala uygulama ----------------
 
 COLUMNS = ("label_warnings", "other", "max_concentration", "product_type_body_parts")
-DIMENSION = {"max_concentration": "limits", "label_warnings": "label_warnings"}
+# Sutuna bagli dipnot o sutunun boyutunu da dusurur; satir duzeyindeki dipnot YALNIZ structuring.footnotes'u (v1.9).
+# (Eskiden satir dipnotu other_conditions'a dusuyordu: EU/TR-VI-10'da h sutunu bosken "none" yaziyordu.)
+DIMENSION = {"max_concentration": "limits", "other": "other_conditions", "label_warnings": "label_warnings"}
 
 
 def locate(rule, no, split_subparts):
@@ -328,7 +330,7 @@ def apply_footnotes(rule, index, split_subparts, except_types, footnote_dates):
         rec["effect"] = effect
         records.append(rec)
         if effect == "unstructured":
-            unparsed.append((DIMENSION.get(col, "other_conditions"), f"dipnot ({no}): {text}"))
+            unparsed.append((DIMENSION.get(col, "footnotes"), f"dipnot ({no}): {text}"))
     if not reqs:
         rule.pop("requirements")
     rule["footnotes"] = records

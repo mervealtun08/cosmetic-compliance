@@ -52,8 +52,9 @@
   ],
   "structuring": {
     "limits": "complete",
-    "other_conditions": "none",
+    "other_conditions": "not_applicable",
     "label_warnings": "not_applicable",
+    "footnotes": "partial",
     "unparsed": [
       "dipnot (7): Oktokrilen’in bir safsızlık ve/veya bozunma ürünü olarak benzofenon eser düzeyde olmalıdır."
     ]

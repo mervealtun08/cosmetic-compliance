@@ -119,7 +119,8 @@
   "structuring": {
     "limits": "not_applicable",
     "other_conditions": "complete",
-    "label_warnings": "complete"
+    "label_warnings": "complete",
+    "footnotes": "not_applicable"
   },
   "dates": {
     "applies_from": "2020-12-03",

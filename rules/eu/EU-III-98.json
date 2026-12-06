@@ -163,6 +163,7 @@
     "limits": "partial",
     "other_conditions": "partial",
     "label_warnings": "complete",
+    "footnotes": "complete",
     "unparsed": [
       "h: (a,b,c) These levels are inclusive of any use of salicylic acid",
       "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"

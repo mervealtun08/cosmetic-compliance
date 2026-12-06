@@ -1182,13 +1182,29 @@ def footnote_dates(text):
     return enrich_dates.footnote_dates(text) or enrich_dates.tr_footnote_dates(text)
 
 
+def footnote_status(footnotes):
+    """v1.9 structuring.footnotes: dipnot yok -> not_applicable; hepsi unstructured -> none; bazisi -> partial;
+    hicbiri -> complete (footnotes[].effect'ten)."""
+    if not footnotes:
+        return "not_applicable"
+    un = sum(f.get("effect") == "unstructured" for f in footnotes)
+    return "none" if un == len(footnotes) else "partial" if un else "complete"
+
+
 def merge_footnotes(base, st):
-    """Dipnotlari uygular; islenemeyenleri ilgili boyutta kismi/hic yapar."""
+    """Dipnotlari uygular. Islenemeyen dipnot unparsed'a yazilir; sutuna bagliysa (g/h/i) o sutunun boyutu da
+    kismi/hic olur; satir duzeyindeyse yalniz structuring.footnotes'a yansir (v1.9)."""
     for dim, msg in FN.apply_footnotes(base, FOOTNOTES, split_subparts, except_types, footnote_dates):
         if st is None:
             continue
-        st[dim] = {"complete": "partial", "not_applicable": "none"}.get(st[dim], st[dim])
+        if dim != "footnotes":
+            st[dim] = {"complete": "partial", "not_applicable": "none"}.get(st[dim], st[dim])
         st.setdefault("unparsed", []).append(msg)
+    if st is not None:
+        unparsed = st.pop("unparsed", None)
+        st["footnotes"] = footnote_status(base.get("footnotes"))
+        if unparsed:
+            st["unparsed"] = unparsed
     return st
 
 
@@ -1383,7 +1399,7 @@ def main():
     import enrich_dates
     tr_rules = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(Path("rules/tr").glob("*.json"))]
     FOOTNOTES = FN.FootnoteIndex(enrich_dates.consolidated_footnotes(), FN.load_tr_notes(), tr_rules)
-    counts = {"limits": Counter(), "other_conditions": Counter(), "label_warnings": Counter()}
+    counts = {"limits": Counter(), "other_conditions": Counter(), "label_warnings": Counter(), "footnotes": Counter()}
     req_types, manual, written = Counter(), [], 0
     unparsed_examples = []
     guard = Guard("enrich_conditions.py")  # korunan dosyaya yalniz sema geregi eklemeler, kayitli
@@ -1422,7 +1438,7 @@ def main():
              "Üreten: `scripts/enrich_conditions.py`. Her kuralın `structuring` alanı ayrıntıyı verir.", "",
              "| Sütun | tam | kısmi | hiç | uygulanamaz |", "|---|---|---|---|---|"]
     names = {"limits": "Maks. konsantrasyon (g)", "other_conditions": "Diğer koşullar (h)",
-             "label_warnings": "Etiket uyarıları (i)"}
+             "label_warnings": "Etiket uyarıları (i)", "footnotes": "Satır dipnotları"}
     for k, c in counts.items():
         lines.append(f"| {names[k]} | {c['complete']} | {c['partial']} | {c['none']} | {c['not_applicable']} |")
     lines += ["", "## Üretilen koşul tipleri", ""] + [f"- {t}: {n}" for t, n in req_types.most_common()]

@@ -416,7 +416,7 @@ def render_json(rule):
     if st:
         tr = {"complete": "tam", "partial": "KISMİ", "none": "YOK", "not_applicable": "—"}
         items = [f"Sınırlar: {tr[st['limits']]}, diğer koşullar: {tr[st['other_conditions']]}, "
-                 f"uyarılar: {tr[st['label_warnings']]}"]
+                 f"uyarılar: {tr[st['label_warnings']]}, dipnotlar: {tr[st.get('footnotes', 'not_applicable')]}"]
         items += [f"<span class='bad'>Ayrıştırılamadı:</span> {E(u)}" for u in st.get("unparsed", [])]
         sec("Yapılandırma durumu", items)
     m = re.search(r"ELLE KONTROL:(.*)", rule.get("notes", ""))

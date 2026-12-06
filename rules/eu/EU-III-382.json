@@ -102,6 +102,7 @@
     "limits": "partial",
     "other_conditions": "none",
     "label_warnings": "not_applicable",
+    "footnotes": "complete",
     "unparsed": [
       "h: (a,b,c,d,e) stabilised with 1 % alpha- tocopherol (applies to raw materials)",
       "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"

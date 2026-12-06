@@ -74,6 +74,7 @@
     "limits": "complete",
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
+    "footnotes": "complete",
     "unparsed": [
       "h: Only nanomaterials having the following characteristics are allowed: — , with 2,2′-methylene-bis-(6(2H-benzotriazol-2-yl)-4-(isooctyl)phenol) isomer fraction not exceeding 1,5 %; — Solubility < 5 ng/L in water at 25 °C; — Partition coefficient (Log Pow): 12,7 at 25 °C; — Uncoated; — Median particle size D50 (50 % of the number below this diameter): ≥ 120 nm of mass distribution and/or ≥ 60 nm of number size distribution"
     ]

@@ -65,6 +65,7 @@
     "limits": "complete",
     "other_conditions": "partial",
     "label_warnings": "complete",
+    "footnotes": "not_applicable",
     "unparsed": [
       "h: Tüm ürünler hidrojen peroksit açığa çıkarma gerekliliklerini karşılamalıdır"
     ]

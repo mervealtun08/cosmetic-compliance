@@ -68,6 +68,7 @@
     "limits": "complete",
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
+    "footnotes": "complete",
     "unparsed": [
       "h: (a,b) Only nanomaterials having the following characteristics are allowed: — [composed of] rod-shaped particles of which at least 95,8 % (in particle number) have an aspect ratio less than 3, and the remaining 4,2 % have an aspect ratio not exceeding 4,9; — the particles are not coated or surface modified"
     ]

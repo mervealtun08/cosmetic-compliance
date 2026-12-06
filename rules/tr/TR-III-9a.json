@@ -162,6 +162,7 @@
     "limits": "not_applicable",
     "other_conditions": "partial",
     "label_warnings": "complete",
+    "footnotes": "complete",
     "unparsed": [
       "h: (a,b) ’yi veya sülfat tuzu olarak hesplanan maksimum konsantrasyon % 3,6’yı aşmamalıdır"
     ]

@@ -483,5 +483,15 @@
     "schema_version": "v1.4",
     "script": "import_tr_annex_v_vi.py VI",
     "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-07",
+    "rule_id": "EU-V-56",
+    "file": "rules/eu/EU-V-56.json",
+    "path": "structuring.footnotes",
+    "value": "complete",
+    "schema_version": "v1.9",
+    "script": "enrich_conditions.py",
+    "protection": "status=auto_checked"
   }
 ]

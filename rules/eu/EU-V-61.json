@@ -57,6 +57,7 @@
     "limits": "partial",
     "other_conditions": "none",
     "label_warnings": "not_applicable",
+    "footnotes": "not_applicable",
     "unparsed": [
       "h: (a,b) the silver content in Ammonium Silver Zinc Aluminium Silicate must not exceed 2,5 %",
       "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"

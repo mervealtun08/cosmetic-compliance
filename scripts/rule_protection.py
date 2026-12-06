@@ -47,6 +47,7 @@ SCHEMA_REQUIRED_ADDITIONS = {
     "raw_columns.max_concentration": "v1.4",
     "raw_columns.other": "v1.4",
     "raw_columns.label_warnings": "v1.4",
+    "structuring.footnotes": "v1.9",  # dipnotlarin yapilandirilma durumu (structuring icinde zorunlu)
 }
 
 LEDGER = Path("docs/import-reports/protected-additions.json")

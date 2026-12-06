@@ -157,6 +157,35 @@ VOCAB_LOCATIONS = {
 }
 
 
+STRUCTURING_COLUMNS = {"limits": "max_concentration", "other_conditions": "other", "label_warnings": "label_warnings"}
+
+
+def structuring_value_problems(rule: dict) -> list[str]:
+    """
+    v1.9 structuring dort deger (sema aciklamasi): none = icerik VAR ama yapilandirilmadi; not_applicable = icerik YOK.
+    Iki yonlu: kaynak sutun bos ama "none" -> HATA; kaynak sutun dolu ama "not_applicable" -> HATA (Ek III-VI,
+    raw_columns olan kayitlar). structuring.footnotes footnotes[].effect'ten hesaplananla ayni olmali.
+    """
+    st = rule.get("structuring")
+    if not st:
+        return []
+    out = []
+    raw = rule.get("raw_columns")
+    if raw is not None:
+        for dim, col in STRUCTURING_COLUMNS.items():
+            empty = not (raw.get(col) or "").strip()
+            if empty and st.get(dim) == "none":
+                out.append(f"structuring.{dim}=none ama kaynak sutun (raw_columns.{col}) bos: icerik yoksa not_applicable")
+            if not empty and st.get(dim) == "not_applicable":
+                out.append(f"structuring.{dim}=not_applicable ama kaynak sutun (raw_columns.{col}) dolu: icerik var")
+    fns = rule.get("footnotes") or []
+    un = sum(f.get("effect") == "unstructured" for f in fns)
+    want = "not_applicable" if not fns else "none" if un == len(fns) else "partial" if un else "complete"
+    if st.get("footnotes") != want:
+        out.append(f"structuring.footnotes={st.get('footnotes')} ama footnotes[].effect'e gore {want} olmali")
+    return out
+
+
 def subpart_ban_problems(rule: dict) -> list[str]:
     """v1.7: alt bende ait (onekli) yasaktan kural duzeyinde dislama yazilmis mi?"""
     sc = rule.get("scope", {})
@@ -700,6 +729,7 @@ def main():
             if n.get("effect") == "unstructured" and not any(
                     f"dipnot ({n['no']})" in u for u in rule.get("structuring", {}).get("unparsed", [])):
                 problems.append(f"footnotes[{i}]: islenemeyen dipnot ({n['no']}) structuring.unparsed'da yok")
+        problems.extend(structuring_value_problems(rule))
 
         # 3) Anlamsal kapsam / limit / INCI tutarlilik kontrolleri
         sem_problems, sem_notes = check_semantic_consistency(rule)

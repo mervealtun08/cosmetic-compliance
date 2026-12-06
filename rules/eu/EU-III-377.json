@@ -54,6 +54,7 @@
     "limits": "complete",
     "other_conditions": "none",
     "label_warnings": "not_applicable",
+    "footnotes": "complete",
     "unparsed": [
       "h: Hydroquinone levels shall remain as low as possible in formulations containing alpha-Arbutin and shall not be higher than the unavoidable trace level"
     ]

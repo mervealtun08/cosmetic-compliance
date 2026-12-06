@@ -164,6 +164,7 @@
     "limits": "not_applicable",
     "other_conditions": "partial",
     "label_warnings": "complete",
+    "footnotes": "complete",
     "unparsed": [
       "h: (a,b) or 3,6 % (calculated as sulfate salt)"
     ]

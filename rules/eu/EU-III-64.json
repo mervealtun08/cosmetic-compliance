@@ -65,6 +65,7 @@
     "limits": "complete",
     "other_conditions": "partial",
     "label_warnings": "complete",
+    "footnotes": "not_applicable",
     "unparsed": [
       "h: All products must meet the hydrogen peroxide release requirements"
     ]

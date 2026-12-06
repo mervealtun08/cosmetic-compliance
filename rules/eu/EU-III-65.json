@@ -134,6 +134,7 @@
     "limits": "complete",
     "other_conditions": "partial",
     "label_warnings": "complete",
+    "footnotes": "complete",
     "unparsed": [
       "h: In the final products the concentrations of benzalkonium chloride, bromide and saccharinate with an alkyl chain of C 14 , or less must not exceed 0,1 % (as benzalkonium chloride)"
     ]

@@ -110,6 +110,7 @@
     "limits": "complete",
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
+    "footnotes": "not_applicable",
     "unparsed": [
       "h: Only nanomaterials having the following characteristics are allowed: — Purity > 97 %, with the following impurity profile: , , total PAH ≤ 500 ppb and benzo(a)pyrene ≤ 5 ppb, dibenz(a",
       "h: (h) anthracene ≤ , , ; — Primary particle size ≥ 20 nm"

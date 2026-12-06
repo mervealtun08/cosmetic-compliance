@@ -73,7 +73,8 @@
   "structuring": {
     "limits": "complete",
     "other_conditions": "complete",
-    "label_warnings": "complete"
+    "label_warnings": "complete",
+    "footnotes": "not_applicable"
   },
   "dates": {
     "applies_from": "2014-07-01",

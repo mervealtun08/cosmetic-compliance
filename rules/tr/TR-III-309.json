@@ -105,6 +105,7 @@
     "limits": "complete",
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
+    "footnotes": "not_applicable",
     "unparsed": [
       "h: (a,b) 308 numaralı satırda yer alan Tagetes minuta ile kombine olarak kullanılması halinde, Tagetes’in kullanıma hazır üründeki toplam miktarı",
       "h: (g) sütununda belirtilen maksimum konsantrasyon düzeylerini geçmemelidir"

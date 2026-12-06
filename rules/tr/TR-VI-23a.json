@@ -74,6 +74,7 @@
     "limits": "complete",
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
+    "footnotes": "complete",
     "unparsed": [
       "h: Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: - olmalı ve 2,2′-metilen- bis- (6 (2H-benzotriazol-2-il) -4- (izooktil) fenol) izomer fraksiyonu % 1.5’u geçmemelidir; - 25 ° C'de suda çözünürlük <5 ng/ L olmalıdır; - 25 ° C'de dağılım katsayısı (Log Pow): 12,7 olmalıdır; - Kaplamasız olmalıdır; -Medyan partikül boyutu D50 (bu çapın altındaki sayının % 50'si) ≥ 120 nm kütle dağılımı ve / veya ≥ 60 nm sayı boyutu dağılımı olmalıdır"
     ]

@@ -66,6 +66,7 @@
     "limits": "complete",
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
+    "footnotes": "complete",
     "unparsed": [
       "h: Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: — Saflığı ≥% 96 olmalı, vurtzit kristal yapılı ve çubuk benzeri, yıldız benzeri ve / veya izometrik şekillerde kümeler halinde fiziksel görünümü olmalı, sadece karbondioksit ve sudan oluşan safsızlıklar ile diğer safsızlıklar toplamda % 1'den az olmalı, - Partikül sayı boyut dağılımının medyan çapı D50 (bu çapın altındaki sayının % 50'si)> 30 nm ve D1 (bu boyutun altındaki %1)> 20 nm olmalı, - Suda çözünürlük <50 mg / L olmalı, -Kaplanmamış veya trietoksikaprililsilan, dimetikon, dimetoksidifenilsilantrietoksikaprililsilan cross-polimer veya oktil trietoksisilan"
     ]
