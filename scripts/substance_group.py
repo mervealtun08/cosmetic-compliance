@@ -13,9 +13,11 @@ UVCB / tanimli karisim), aile degil: icindeki cogul SINIF kelimeleri grup sayilm
 import re
 
 # Acik aile ifadeleri. Tekil tuz ("X, sodium salt", "and its tetrahydrochloride salt") belirli maddedir, aile degil.
+# Aile kelimesi bilesik kelimenin SONUNDA da taninir, YALNIZ COGUL bicimde: "di-C6-8-branched alkylesters" (EU-II-1485),
+# "Nitroderivatives" (EU-II-72) aile; "dipentylester" (II-1151), "diester of ..." tekil, belirli madde.
 FAMILY_EN = re.compile(
-    r"\b(?:and|or)\s+(?:its|their)\s+(?:[\w-]+\s+)?salts\b|\bcompounds\b|\b\w*derivatives\b|\bderivs\b"
-    r"|\bisomers\b|\besters\b|\bsalts\b", re.I)
+    r"\b(?:and|or)\s+(?:its|their)\s+(?:[\w-]+\s+)?salts\b|\b\w*(?:compounds|derivatives|isomers|esters|salts)\b"
+    r"|\bderivs\b", re.I)
 # Cogul kimyasal sinif adlari tek tek (genel cogul eki KULLANILMAZ: "Anamirta cocculus", "Strontium polycarboxylate"
 # tekildir). "galenical preparations" bitkinin bicimidir, madde ailesi degil.
 CLASS_EN = re.compile(
@@ -28,8 +30,10 @@ CLASS_EN = re.compile(
 # Turkce karsiliklari (AB-TR ayni girdide ayni sonuc vermeli); cogul + iyelik eki ("bileşikler", "bileşikleri").
 # "tuzu" (tekil: "sodyum tuzu") aile DEGILDIR; "saç boyalarında" (urun baglami) sinif adi degildir.
 FAMILY_TR = re.compile(
-    # "piroliz-türevleri" (AB "pyrolysis-derived") tireyle bagli niteleyicidir, aile degil (EU/TR-II-633..635)
-    r"\btuzlar\w*|\bbileşikler\w*|(?<!-)\b\w*türevler\w*|\bizomerler\w*|\besterler\w*", re.I)
+    # Bilesik kelime sonunda da (yalniz cogul "-ler"): "alkilesterleri" (TR-II-1485) aile; "dipentilester" (TR-II-1151),
+    # "Hekzilester" (TR-VI-28), "tuzu" tekil. "piroliz-türevleri" (AB "pyrolysis-derived") tireyle bagli niteleyicidir,
+    # aile degil (EU/TR-II-633..635)
+    r"\b\w*(?:tuzlar|bileşikler|izomerler|esterler)\w*|(?<!-)\b\w*türevler\w*", re.I)
 CLASS_TR = re.compile(
     r"\bkompleksler\w*|\btürleri\b|\bspecies\b|\bmaddeler\b|\bboyalar[ıi]?\b|\bmikrofiberler\w*"
     r"|\b[\wçğıöşü’'-]*(?:jenler|oi[dt]ler|biyotikler|otikler|uratlar|boratlar|benzoatlar|sülfürler"
