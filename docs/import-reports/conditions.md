@@ -10,8 +10,8 @@
 
 ## Üretilen koşul tipleri
 
+- label_warning: 647
 - prohibited_if_content_above: 576
-- label_warning: 445
 - ingredient_list_declaration: 160
 - exception_known_refining_history_non_carcinogen: 92
 - no_nitrosating_agents: 92

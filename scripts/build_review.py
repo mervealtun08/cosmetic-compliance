@@ -78,7 +78,8 @@ REQ_FIELDS = {"type", "subparts", "value", "value_max", "unit", "inclusive", "le
               "rinse_off_above_percent", "declared_as", "product_types", "text", "source_text", "except_product_types",
               "body_area", "numerator", "denominator", "related_entries", "condition", "applies_to_raw_materials",
               "basis", "equivalent_to", "concentration_range", "exempt_if_labelled_as", "children_under_age",
-              "children_relation", "prolonged_skin_contact", "above_percent", "exempt_if", "operator", "operator_source", "needs_review", "footnote_ref", "product_types_all_of"}
+              "children_relation", "prolonged_skin_contact", "above_percent", "exempt_if", "operator", "operator_source", "needs_review", "footnote_ref", "product_types_all_of",
+              "effective_from"}
 FORM_TR = {"spray": "yalnız sprey", "aerosol": "yalnız aerosol (itici gazlı)", "non_spray": "sprey olmayan",
            "non_aerosol": "aerosol olmayan (pompalı sprey dahil)"}
 SCOPE_FIELDS = {"product_types", "excluded_product_types", "nanomaterial_covered", "nanomaterial_basis",
@@ -93,6 +94,8 @@ OPERATOR_TEXT = {"<": "< (sınır dahil değil)", "<=": "≤ (sınır dahil)", "
 def req_extra(q):
     """Gereksinimi daraltan / genisleten ek alanlar (sema v0.6)."""
     out = []
+    if q.get("effective_from"):  # v1.8 "As from <tarih>, to be printed on the label"
+        out.append(f"{q['effective_from']} tarihinden itibaren")
     if q.get("product_types_all_of"):  # v1.7 kesisim
         out.append("yalnız şu tiplerin HEPSİNE ait ürünler: " + " ∩ ".join(pt(x) for x in q["product_types_all_of"]))
     if q.get("product_types") and q["type"] != "excluded_product_types":

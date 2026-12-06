@@ -929,6 +929,65 @@ LABEL_HEADER_RE = re.compile(r"(?:Conditions of use|Warnings to be printed on th
                              r"Etikette belirtilecek uyarılar|Uyarılar)\s*:", re.I)
 
 
+# Ek III sac boyasi uyarilari (v1.8): "To be printed on the label:" / "Aşağıdakiler etikette belirtilmelidir:" bolum
+# basligidir, zorunlu metin degil. Ardindaki "The mixing ratio." / "Karışım oranı." ve tirnakli birebir metin AYRI
+# label_warning'lerdir. "As from 3 March 2018, to be printed ..." tarihi requirements[].effective_from'a gider.
+# TR-III-8 / 8a / 8b basligi noktayla yaziyor ("belirtilmelidir. Karışım oranı."): ayni baslik.
+PRINT_HEADER_RE = re.compile(r"^(?:As from (?P<date>\d{1,2} \w+ \d{4}),\s*)?"
+                             r"(?:To be printed on the label|Aşağıdakiler etikette belirtilmelidir)\s*[:.]\s*", re.I)
+PRINT_HEADER_ANY_RE = re.compile(r"To be printed on the label|Aşağıdakiler etikette belirtilmelidir", re.I)
+MIXING_RATIO_RE = re.compile(r"^(?:The mixing ratio|Karışım oranı)\s*\.?", re.I)
+MONTHS_EN = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august",
+                                         "september", "october", "november", "december"], 1)}
+QUOTE_PAIRS = {"‘": "’", "“": "”"}
+
+
+def unquote_block(text):
+    """
+    Tirnak isaretleri zorunlu metnin SINIRIDIR: acilis metnin basinda, ESI kapanis metnin sonunda (ardindan yalniz
+    nokta) ve aradaki tirnaklar dengeliyse ikisi de (acilistan sonraki bosluk dahil) atilir. Aksi halde (tek tarafli,
+    karisik tur, blok ortada kapaniyor, ic tirnak eksik) metne DOKUNULMAZ: eksik tirnak tahmin edilmez.
+    -> (metin, tirnak_atildi_mi)
+    """
+    o = text[:1]
+    c = QUOTE_PAIRS.get(o)
+    if not c or text.count(o) != text.count(c):
+        return text, False
+    depth = 0
+    for i, ch in enumerate(text):
+        depth += (ch == o) - (ch == c)
+        if depth == 0:
+            if text[i + 1:].strip(" ") not in ("", "."):
+                return text, False  # blok metin bitmeden kapandi (TR-III-203 (c) iki blok)
+            return (text[1:i].strip() + text[i + 1:].strip(" ")).strip(), True
+    return text, False
+
+
+def split_print_block(seg):
+    """-> None (kalip degil / kaynak artigi) ya da ([(text, source_text, tirnak_atildi_mi)], effective_from)."""
+    m = PRINT_HEADER_RE.match(seg)
+    if not m:
+        return None  # TR-III-8c '“ , Aşağıdakiler ...': baslik basta degil, onceki uyaridan artik -> dokunulmaz
+    rest = seg[m.end():].strip()
+    if PRINT_HEADER_ANY_RE.search(rest):
+        return None  # TR-III-16: baslik iki kez yazilmis (kaynak artigi) -> dokunulmaz
+    parts = []
+    mr = MIXING_RATIO_RE.match(rest)
+    if mr:
+        parts.append((mr.group(0).strip(), mr.group(0).strip(), False))
+        rest = rest[mr.end():].strip()
+    if rest:
+        txt, unq = unquote_block(rest)
+        parts.append((txt, rest, unq))
+    if not parts:
+        return None
+    eff = None
+    if m.group("date"):
+        d, mon, y = m.group("date").split()
+        eff = f"{int(y):04d}-{MONTHS_EN[mon.lower()]:02d}-{int(d):02d}"
+    return parts, eff
+
+
 def build_label_warnings(i_text):
     reqs = []
     for labels, seg in [x for sec in LABEL_HEADER_RE.split(i_text or "") for x in split_subparts(sec)]:
@@ -936,6 +995,13 @@ def build_label_warnings(i_text):
         if not re.search(r"[A-Za-zÇĞİÖŞÜçğıöşü]{3,}", seg):
             continue
         sub = {"subparts": labels} if labels else {}
+        block = split_print_block(seg)
+        if block is not None:
+            parts, eff = block
+            for txt, src, _ in parts:
+                reqs.append({"type": "label_warning", **sub, "text": FOOTNOTE_MARK_RE.sub("", txt),
+                             **({"effective_from": eff} if eff else {}), "source_text": src})
+            continue
         m = FLUORIDE_LABEL_RE.match(seg)
         if m:
             g = m.groupdict()
@@ -966,6 +1032,10 @@ def build_label_warnings(i_text):
             else:
                 r["above_percent"] = to_float(g.get("v") or g.get("v_tr"))
             break
+        # Tirnak siniri kurali TUM label_warning'lere (baslikli/basliksiz ayrimi yok): EU/TR-III-207 "(a) (b) “ Saç
+        # boyaları ...”". Baslik ifadesi iceren metin kaynak artigidir (TR-III-8c '“ , Aşağıdakiler ...'): dokunulmaz.
+        if not PRINT_HEADER_ANY_RE.search(r["text"]):
+            r["text"] = unquote_block(r["text"])[0]
         reqs.append(r)
     return reqs
 
