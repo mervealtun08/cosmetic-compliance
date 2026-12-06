@@ -76,8 +76,8 @@
       "subparts": [
         "f"
       ],
-      "text": "To be printed on the label: ‘For professional use only. Avoid contact with eyes. Rinse eyes immediately if product comes into contact with them. Contains hydrogen peroxide’",
-      "source_text": "To be printed on the label: ‘For professional use only. Avoid contact with eyes. Rinse eyes immediately if product comes into contact with them. Contains hydrogen peroxide’"
+      "text": "For professional use only. Avoid contact with eyes. Rinse eyes immediately if product comes into contact with them. Contains hydrogen peroxide",
+      "source_text": "‘For professional use only. Avoid contact with eyes. Rinse eyes immediately if product comes into contact with them. Contains hydrogen peroxide’"
     }
   ],
   "structuring": {
