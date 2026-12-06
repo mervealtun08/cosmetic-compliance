@@ -140,6 +140,20 @@ class GroupAndMatching(unittest.TestCase):
         self.assertFalse(is_group_name("Nitric acid, nickel salt", "EU"))  # tekil tuz: belirli madde
         self.assertFalse(is_group_name("Reaction mass of: Ca salicylates ...; Ca phenates ...", "EU"))  # tek UVCB
 
+    def test_compound_word_plural_family(self):
+        # EU-II-1485 "1,2-Benzenedicarboxylic acid; di-C6-8-branched alkylesters, C7-rich" / TR-II-1485 "... di-C6-8-dallı
+        # yapıda alkilesterleri ..." -> bilesik kelime sonunda COGUL aile ifadesi: grup (AB-TR simetrik)
+        for rid in ("EU-II-1485", "TR-II-1485"):
+            self.assertTrue(load(rid)["substance"].get("is_group"), rid)
+        self.assertTrue(is_group_name("Nitroderivatives of carbazole", "EU"))  # EU-II-72
+
+    def test_compound_word_singular_is_specific(self):
+        # EU-II-1151 "dipentylester", TR-II-1151 "dipentilester", TR-VI-28 "Hekzilester", EU-II-1486 "diester of ..."
+        # -> tekil bicim belirli maddedir, grup degil
+        for rid in ("EU-II-1151", "TR-II-1151", "TR-VI-28", "EU-II-1486"):
+            self.assertNotIn("is_group", load(rid)["substance"], rid)
+        self.assertFalse(is_group_name("Benzoik asit, 2-[-4-(dietilamino)-2-hidroksibenzoil]-. Hekzilester", "TR"))
+
     def test_eu_ii_1155_not_group_but_manual(self):
         # EU-II-1155 tekil azo boyasi; CAS yok, EC var -> grup DEGIL; CAS ve INCI yok -> manual_review
         s = load("EU-II-1155")["substance"]
