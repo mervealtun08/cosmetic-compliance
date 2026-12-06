@@ -12,7 +12,8 @@
     "cas": [
       "56039-58-8"
     ],
-    "ec": []
+    "ec": [],
+    "is_group": true
   },
   "scope": {
     "product_types": [

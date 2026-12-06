@@ -12,7 +12,8 @@
     ],
     "ec": [
       "200-249-7"
-    ]
+    ],
+    "is_group": true
   },
   "scope": {
     "product_types": [

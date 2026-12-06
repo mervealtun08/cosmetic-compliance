@@ -79,9 +79,16 @@
     {
       "type": "general_use",
       "subparts": [
-        "a"
+        "a(i)"
       ],
       "source_text": "Genel kullanım"
+    },
+    {
+      "type": "professional_use_only",
+      "subparts": [
+        "a(ii)"
+      ],
+      "source_text": "Profesyonel kullanım"
     },
     {
       "type": "professional_use_only",
@@ -101,18 +108,18 @@
     {
       "type": "label_warning",
       "subparts": [
-        "a"
+        "a(i)"
       ],
-      "text": "(i) Kirpik boyamak için kullanmayınız.",
-      "source_text": "(i) Kirpik boyamak için kullanmayınız."
+      "text": "Kirpik boyamak için kullanmayınız.",
+      "source_text": "Kirpik boyamak için kullanmayınız."
     },
     {
       "type": "label_warning",
       "subparts": [
-        "a"
+        "a(ii)"
       ],
-      "text": "(ii) Uygun eldiven kullanınız. “Sadece profesyonel kullanım içindir.”",
-      "source_text": "(ii) Uygun eldiven kullanınız. “Sadece profesyonel kullanım içindir.”"
+      "text": "Uygun eldiven kullanınız. “Sadece profesyonel kullanım içindir.”",
+      "source_text": "Uygun eldiven kullanınız. “Sadece profesyonel kullanım içindir.”"
     },
     {
       "type": "label_warning",
@@ -140,7 +147,6 @@
     "other_conditions": "partial",
     "label_warnings": "complete",
     "unparsed": [
-      "h: (a) (ii) Profesyonel kullanım",
       "h: (a,b) ’yi veya sülfat tuzu olarak hesplanan maksimum konsantrasyon % 3,6’yı aşmamalıdır"
     ]
   },

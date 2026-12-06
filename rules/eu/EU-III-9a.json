@@ -79,9 +79,16 @@
     {
       "type": "general_use",
       "subparts": [
-        "a"
+        "a(i)"
       ],
       "source_text": "General use"
+    },
+    {
+      "type": "professional_use_only",
+      "subparts": [
+        "a(ii)"
+      ],
+      "source_text": "Professional use"
     },
     {
       "type": "professional_use_only",
@@ -101,18 +108,18 @@
     {
       "type": "label_warning",
       "subparts": [
-        "a"
+        "a(i)"
       ],
-      "text": "(i) Do not use to dye eyelashes.",
-      "source_text": "(i) Do not use to dye eyelashes."
+      "text": "Do not use to dye eyelashes.",
+      "source_text": "Do not use to dye eyelashes."
     },
     {
       "type": "label_warning",
       "subparts": [
-        "a"
+        "a(ii)"
       ],
-      "text": "(ii) Wear suitable gloves. For professional use only.’",
-      "source_text": "(ii) Wear suitable gloves. For professional use only.’"
+      "text": "Wear suitable gloves. For professional use only.’",
+      "source_text": "Wear suitable gloves. For professional use only.’"
     },
     {
       "type": "label_warning",
@@ -140,7 +147,6 @@
     "other_conditions": "partial",
     "label_warnings": "complete",
     "unparsed": [
-      "h: (a) (ii) Professional use",
       "h: (a,b) or 3,6 % (calculated as sulfate salt)"
     ]
   },

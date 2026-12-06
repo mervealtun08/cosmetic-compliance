@@ -22,6 +22,7 @@
       "200-125-2",
       "269-475-1"
     ],
+    "is_group": true,
     "cas_ec_pairing": "not_in_source"
   },
   "scope": {

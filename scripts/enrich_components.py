@@ -30,6 +30,7 @@ from bs4 import BeautifulSoup, XMLParsedAsHTMLWarning
 
 from amendments import CONSOLIDATED_HTML
 from rule_protection import Guard
+from source_text import split_inci_joiners
 
 warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
@@ -76,7 +77,8 @@ def inci_tokens(parts):
     """INCI parcalari (AB: <p> paragraflari) -> ';' ile de bolunmus, temizlenmis ad listesi."""
     out = []
     for part in parts or []:
-        for x in part.split(";"):
+        # "+" / "," baglac artigi ad parcasi degildir (EU-III-250 "HC Red No 10 +", V-17 "Phenyl Mercuric Acetate,")
+        for x in [y for z in part.split(";") for y in split_inci_joiners(z)]:
             x = clean_name(x) if x.strip() else None
             if not x:
                 continue
@@ -85,7 +87,8 @@ def inci_tokens(parts):
             mrep = re.match(r"^((\S+ \S+)\b.*?)\s+(\2\b.*)$", x)
             if mrep and not x.startswith("("):
                 first, second = mrep.group(1).strip(), mrep.group(3).strip()
-                for y in (first, second):
+                # V-17 "Phenyl Mercuric Acetate, Phenyl Mercuric Benzoate": ayirici virgul ilk ada ait degil
+                for y in [z for w in (first, second) for z in split_inci_joiners(w)]:
                     if y not in out:
                         out.append(y)
                 continue
@@ -416,8 +419,9 @@ def tr_inci_from_eu(comps, eu_comps):
 
 
 def squash(s):
-    """Icerik karsilastirmasi: bosluk, ';', ',', tire ve ayri duran 'and'/'ve' baglaclari yok sayilir."""
+    """Icerik karsilastirmasi: bosluk, ';', ',', tire, ayri duran '+' ve 'and'/'ve' baglaclari yok sayilir."""
     s = re.sub(r"(?:^|\s)\(?(?:and|ve)\)?(?=\s)", " ", s or "", flags=re.I)  # "(and)" de baglactir (EU-V-39)
+    s = re.sub(r"(?:^|\s)\+(?=\s|$)", " ", s)  # TR-III-250 "HC Red No 10 HC Red No 11 +" (baglac yeri kaymis)
     return re.sub(r"[\s;,\-‐]", "", s).lower()
 
 

@@ -10,7 +10,8 @@
     "cas": [
       "8051-02-3"
     ],
-    "ec": []
+    "ec": [],
+    "is_group": true
   },
   "scope": {
     "product_types": [

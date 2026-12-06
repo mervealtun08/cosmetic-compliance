@@ -18,11 +18,12 @@ import sys
 import warnings
 from pathlib import Path
 
-from nanomaterial import NANO_WORD_RE, set_nano_scope
+from nanomaterial import nano_only_form, set_nano_scope
 from rawcols import add_missing_raw_columns, raw_columns
 from rule_protection import Guard, is_protected
 from amendments import default_index, introduced_by as amendment_introduced_by
-from source_text import strip_markers
+from source_text import strip_markers, split_inci_joiners
+from substance_group import set_group_fields
 
 try:
     import docx
@@ -305,12 +306,11 @@ def build(jur, e, names):
         inci = [x.strip() for x in re.split(r",\s+(?=[A-Za-z])", c_clean) if x.strip()]
     else:
         inci = [c_clean] if c_clean else None
+    inci = [y for x in inci for y in split_inci_joiners(x)] or None if inci else None  # "+"/"," baglac artigi (III-250)
     substance = {"name": b_clean or c_clean, "inci": inci, "cas": cas, "ec": ec}
-    if NANO_WORD_RE.search(c):  # kelime basi: EU/TR-III-149 "Allyl nonanoate" nano DEGIL (eski alt dize hatasi)
+    if nano_only_form(substance["name"], c):  # kelime basi: EU/TR-III-149 "Allyl nonanoate" nano DEGIL (eski alt dize hatasi); 'including as nanomaterial' -> form yok (VI-29)
         substance["form"] = "nano"
-    if not cas:
-        substance["is_group"] = True
-        substance["matching"] = "manual_review"
+    set_group_fields(substance, jur)  # is_group adin metninden, matching tanimlayicidan (birbirini belirlemez)
     bad = [x for x in cas if not cas_ok(x)]
     if bad:
         flags.append(f"CAS kontrol hanesi hatali: {', '.join(bad)}")

@@ -60,15 +60,42 @@
       "product_text": "Tırnak eti temizleyicisi",
       "source_text": "% 5 ( 4)",
       "equivalent_to": "sodyum hidroksit"
+    },
+    {
+      "applies_to": "hair_products",
+      "max_percent": 2.0,
+      "basis": "as_equivalent",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b(i)",
+      "product_text": "Saç düzleştirici",
+      "source_text": "% 2 ( 4)",
+      "equivalent_to": "sodyum hidroksit"
+    },
+    {
+      "applies_to": "hair_products",
+      "max_percent": 4.5,
+      "basis": "as_equivalent",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b(ii)",
+      "product_text": "Saç düzleştirici",
+      "source_text": "% 4,5 ( 4)",
+      "equivalent_to": "sodyum hidroksit"
     }
   ],
   "requirements": [
     {
       "type": "general_use",
       "subparts": [
-        "b"
+        "b(i)"
       ],
       "source_text": "Genel Kullanım"
+    },
+    {
+      "type": "professional_use_only",
+      "subparts": [
+        "b(ii)"
+      ],
+      "source_text": "Profesyonel Kullanım"
     },
     {
       "type": "ph_max",
@@ -103,18 +130,18 @@
     {
       "type": "label_warning",
       "subparts": [
-        "b"
+        "b(i)"
       ],
-      "text": "(i) Alkali içerir. Göz ile temasından kaçınınız. Körlüğe neden olabilir. Çocukların erişebileceği yerlerden uzak tutunuz.",
-      "source_text": "(i) Alkali içerir. Göz ile temasından kaçınınız. Körlüğe neden olabilir. Çocukların erişebileceği yerlerden uzak tutunuz."
+      "text": "Alkali içerir. Göz ile temasından kaçınınız. Körlüğe neden olabilir. Çocukların erişebileceği yerlerden uzak tutunuz.",
+      "source_text": "Alkali içerir. Göz ile temasından kaçınınız. Körlüğe neden olabilir. Çocukların erişebileceği yerlerden uzak tutunuz."
     },
     {
       "type": "label_warning",
       "subparts": [
-        "b"
+        "b(ii)"
       ],
-      "text": "(ii) Sadece profesyonel kullanım içindir. Göz ile temasından kaçınınız. Körlüğe neden olabilir.",
-      "source_text": "(ii) Sadece profesyonel kullanım içindir. Göz ile temasından kaçınınız. Körlüğe neden olabilir."
+      "text": "Sadece profesyonel kullanım içindir. Göz ile temasından kaçınınız. Körlüğe neden olabilir.",
+      "source_text": "Sadece profesyonel kullanım içindir. Göz ile temasından kaçınınız. Körlüğe neden olabilir."
     },
     {
       "type": "label_warning",
@@ -142,17 +169,50 @@
       "basis": "as_equivalent",
       "equivalent_to": "sodyum hidroksit",
       "source_text": "Sodyum, potasyum veya lityum hidroksit miktarı sodyum hidroksit ağırlığı cinsinden ifade edilmiştir. Karışım halinde, toplamları g sütununda verilen sınırı geçmemelidir."
+    },
+    {
+      "type": "group_total_max",
+      "subparts": [
+        "b(i)"
+      ],
+      "footnote_ref": "4",
+      "value": 2.0,
+      "operator": "<=",
+      "operator_source": "condition_text",
+      "unit": "%",
+      "related_entries": [
+        "III-15a",
+        "III-15b",
+        "III-15d"
+      ],
+      "basis": "as_equivalent",
+      "equivalent_to": "sodyum hidroksit",
+      "source_text": "Sodyum, potasyum veya lityum hidroksit miktarı sodyum hidroksit ağırlığı cinsinden ifade edilmiştir. Karışım halinde, toplamları g sütununda verilen sınırı geçmemelidir."
+    },
+    {
+      "type": "group_total_max",
+      "subparts": [
+        "b(ii)"
+      ],
+      "footnote_ref": "4",
+      "value": 4.5,
+      "operator": "<=",
+      "operator_source": "condition_text",
+      "unit": "%",
+      "related_entries": [
+        "III-15a",
+        "III-15b",
+        "III-15d"
+      ],
+      "basis": "as_equivalent",
+      "equivalent_to": "sodyum hidroksit",
+      "source_text": "Sodyum, potasyum veya lityum hidroksit miktarı sodyum hidroksit ağırlığı cinsinden ifade edilmiştir. Karışım halinde, toplamları g sütununda verilen sınırı geçmemelidir."
     }
   ],
   "structuring": {
-    "limits": "partial",
-    "other_conditions": "partial",
-    "label_warnings": "complete",
-    "unparsed": [
-      "g: (b) (i) % 2 ( 4)",
-      "g: (b) (ii) % 4,5 ( 4)",
-      "h: (b) (ii) Profesyonel Kullanım"
-    ]
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "complete"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -169,7 +229,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f); diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-15a",
   "footnotes": [
     {

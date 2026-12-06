@@ -29,6 +29,7 @@
       "282-908-9",
       "260-247-7"
     ],
+    "is_group": true,
     "cas_ec_pairing": "not_in_source"
   },
   "scope": {

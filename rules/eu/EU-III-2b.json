@@ -66,17 +66,17 @@
     },
     {
       "type": "label_warning",
-      "text": "Conditions of use",
-      "source_text": "Conditions of use"
-    },
-    {
-      "type": "label_warning",
       "subparts": [
         "a",
         "b"
       ],
-      "text": "May cause sensitization in the event of skin contact Avoid contact with eyes In the event of contact with eyes, rinse immediately with plenty of water and seek medical advice Wear suitable gloves Warnings: Contains thioglycolate Follow the instructions Keep out of reach of children",
-      "source_text": "May cause sensitization in the event of skin contact Avoid contact with eyes In the event of contact with eyes, rinse immediately with plenty of water and seek medical advice Wear suitable gloves Warnings: Contains thioglycolate Follow the instructions Keep out of reach of children"
+      "text": "May cause sensitization in the event of skin contact Avoid contact with eyes In the event of contact with eyes, rinse immediately with plenty of water and seek medical advice Wear suitable gloves",
+      "source_text": "May cause sensitization in the event of skin contact Avoid contact with eyes In the event of contact with eyes, rinse immediately with plenty of water and seek medical advice Wear suitable gloves"
+    },
+    {
+      "type": "label_warning",
+      "text": "Contains thioglycolate Follow the instructions Keep out of reach of children",
+      "source_text": "Contains thioglycolate Follow the instructions Keep out of reach of children"
     },
     {
       "type": "label_warning",

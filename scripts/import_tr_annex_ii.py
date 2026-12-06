@@ -15,6 +15,7 @@ from pathlib import Path
 
 from nanomaterial import set_nano_scope
 from rule_protection import is_protected
+from substance_group import set_group_fields
 
 try:
     import docx
@@ -48,7 +49,6 @@ REVIEW_WORDS = {
 }
 INDEX_NO_RE = re.compile(r"\b\d{3}-\d{3}-\d{2}-[\dX]\b")
 MARKER_RE = re.compile(r"\[\d+\]|[—–-]")
-GROUP_WORDS = re.compile(r"bileşikleri|türevleri|tuzları ve esterleri|izomerleri|ve tuzları", re.I)
 
 
 def clean(text):
@@ -171,9 +171,7 @@ def build_rule(e):
             flags.append(f"EC sutununda taninmayan ifade: '{leftover_ec.strip()}'")
 
     substance = {"name": name, "inci": None, "cas": cas, "ec": ec}
-    if not cas or GROUP_WORDS.search(name):
-        substance["is_group"] = True
-        substance["matching"] = "manual_review"
+    set_group_fields(substance, "TR")  # is_group adin metninden, matching tanimlayicidan (birbirini belirlemez)
 
     rule = {
         "rule_id": f"TR-II-{e['ref']}",

@@ -36,6 +36,14 @@
   },
   "requirements": [
     {
+      "type": "min_purity",
+      "value": 97.0,
+      "operator": ">",
+      "operator_source": "condition_text",
+      "unit": "%",
+      "source_text": "Saflık > % 97"
+    },
+    {
       "type": "max_impurity_content",
       "text": "Kül",
       "value": 0.15,
@@ -95,7 +103,7 @@
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
     "unparsed": [
-      "h: Saflık > % 97, safsızlık profili: , , toplam PAH (Polisiklik aromatik hidrokarbon) ≤ 500 ppb ve benzo(a)piren ≤ 5 ppb, dibenz(a",
+      "h: safsızlık profili: , , toplam PAH (Polisiklik aromatik hidrokarbon) ≤ 500 ppb ve benzo(a)piren ≤ 5 ppb, dibenz(a",
       "h: (h) antrasen ≤"
     ]
   },

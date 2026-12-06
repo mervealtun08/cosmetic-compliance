@@ -18,9 +18,11 @@ from docx_text import cell_text, paragraph_text
 import sys
 from pathlib import Path
 
-from nanomaterial import NANO_WORD_RE, set_nano_scope
+from nanomaterial import nano_only_form, set_nano_scope
 from rawcols import add_missing_raw_columns, raw_columns
 from rule_protection import Guard, is_protected
+from substance_group import set_group_fields
+from source_text import split_inci_joiners
 
 try:
     import docx
@@ -165,12 +167,11 @@ def build_rule(annex, e):
 
     b_clean = FOOTNOTE_RE.sub("", b)
     b_clean = re.sub(r"(?<=\w)-\s+(?=[\d(])", "-", b_clean).strip()
+    inci = [y for x in inci for y in split_inci_joiners(x)] or None if inci else None  # "+"/"," baglac artigi (III-250)
     substance = {"name": b_clean or inci_joined, "inci": inci, "cas": cas, "ec": ec}
-    if NANO_WORD_RE.search(c):  # kelime basi: "Allyl nonanoate" / "Isononanoate" nano DEGIL
+    if nano_only_form(substance["name"], c):  # kelime basi: "Allyl nonanoate" / "Isononanoate" nano DEGIL; 'including as nanomaterial' -> form yok (VI-29)
         substance["form"] = "nano"
-    if not cas:
-        substance["is_group"] = True
-        substance["matching"] = "manual_review"
+    set_group_fields(substance, "TR")  # is_group adin metninden, matching tanimlayicidan (birbirini belirlemez)
 
     bad = [x for x in cas if not cas_ok(x)]
     if bad:

@@ -10,7 +10,8 @@
     "cas": [
       "12167-20-3"
     ],
-    "ec": []
+    "ec": [],
+    "is_group": true
   },
   "scope": {
     "product_types": [

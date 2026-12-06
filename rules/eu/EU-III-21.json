@@ -14,7 +14,8 @@
     ],
     "ec": [
       "205-003-2"
-    ]
+    ],
+    "is_group": true
   },
   "scope": {
     "product_types": [

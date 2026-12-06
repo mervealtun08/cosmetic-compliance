@@ -37,9 +37,10 @@ class Subparts(unittest.TestCase):
         for t in ("(a) to (e): X", "(a) dan (e) ye: X", "(a) – (e) X"):
             self.assertEqual(E.split_subparts(t), [(["a", "b", "c", "d", "e"], "X")], t)
 
-    def test_nested_roman_not_split(self):
+    def test_nested_roman_split(self):
+        # 2026-12-06: EU-III-2a g "(a) (i) 8 % (ii) 11 % (b) 5 %" -> alt-alt bent etiketleri (onceden bolunmuyordu)
         out = E.split_subparts("(a) (i) 8 % (ii) 11 % (b) 5 %")
-        self.assertEqual(out, [(["a"], "(i) 8 % (ii) 11 %"), (["b"], "5 %")])
+        self.assertEqual(out, [(["a(i)"], "8 %"), (["a(ii)"], "11 %"), (["b"], "5 %")])
 
 
 class Values(unittest.TestCase):
@@ -146,9 +147,13 @@ class OtherConditions(unittest.TestCase):
         _, st2 = E.enrich(rule(h="Not more than 1 % 2-(6-hydroxy-3-oxo-3H-xanthen-9-yl) benzoic acid"))
         self.assertEqual(st2["other_conditions"], "none")
 
-    def test_nested_roman_in_h_left_for_review(self):
-        _, st = E.enrich(rule("(a) Hair waving", h="(a) (i) General use ready for use pH 7 to 9,5 (ii) Professional use"))
-        self.assertEqual(st["other_conditions"], "none")
+    def test_nested_roman_in_h_structured(self):
+        # 2026-12-06: iki kademeli h artik alt-alt bentlere baglanir (EU-III-2a h "(a) (i) General use ready for use
+        # pH 7 to 9,5 (ii) Professional use ..."); onceden elle kontrole birakiliyordu
+        new, st = E.enrich(rule("(a) Hair waving", h="(a) (i) General use ready for use pH 7 to 9,5 (ii) Professional use"))
+        self.assertEqual(st["other_conditions"], "complete")
+        self.assertEqual([(q["type"], q["subparts"]) for q in new["requirements"]],
+                         [("ph_range", ["a(i)"]), ("general_use", ["a(i)"]), ("professional_use_only", ["a(ii)"])])
 
 
 class SubpartExclusions(unittest.TestCase):

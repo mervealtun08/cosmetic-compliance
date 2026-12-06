@@ -48,6 +48,14 @@
   ],
   "requirements": [
     {
+      "type": "min_purity",
+      "value": 97.0,
+      "operator": ">",
+      "operator_source": "condition_text",
+      "unit": "%",
+      "source_text": "Saflık > % 97"
+    },
+    {
       "type": "max_impurity_content",
       "text": "kül",
       "value": 0.15,
@@ -111,7 +119,7 @@
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
     "unparsed": [
-      "h: Yalnızca aşağıdaki nitelikleri taşıyan nanomateryallere izin verilir: — Saflık > % 97, safsızlık profili: , , toplam PAH (polisiklik aromatik hidrokarbon) ≤ 500 ppb ve benzo(a)piren ≤ 5 ppb, dibenz(a",
+      "h: Yalnızca aşağıdaki nitelikleri taşıyan nanomateryallere izin verilir: — , safsızlık profili: , , toplam PAH (polisiklik aromatik hidrokarbon) ≤ 500 ppb ve benzo(a)piren ≤ 5 ppb, dibenz(a",
       "h: (h) antrasen ≤ , , ; — Primer partikül boyutu ≥ 20 nm"
     ]
   },

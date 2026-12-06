@@ -6,7 +6,7 @@
 - Tek bileşen (bir maddeye birden çok CAS/EC; eşleşme kaynakta yok, düz diziler doğru): 78
 - Elle kontrol (kaynak satırları düz dizilerle uyuşmadı): 0
 - Elle biçimlendirilmiş dosya, öneri aşağıda: 7
-- Tek elemanlı inci listesi olan kural (çoğu gerçekten tek INCI): 735
+- Tek elemanlı inci listesi olan kural (çoğu gerçekten tek INCI): 734
 
 ## Elle kontrol
 

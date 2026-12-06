@@ -30,6 +30,18 @@ NANO_WORD_RE = re.compile(r"\bnano", re.I)
 NEGATED_NANO_RE = re.compile(r"\bnon[- ]?nano\w*|\bnot\s+(?:in\s+)?(?:the\s+)?nano\w*|"
                              r"\bnano\w*(?:\s+\w+)?\s+(?:hariç|olmayan|dışında)", re.I)
 
+# EU/TR-VI-29 "1,3,5-Triazine, ..., including as nanomaterial" / "..., nanomateryal olarak içeren": giris HEM konvansiyonel
+# HEM nano formu kapsar (INCI'de iki ad). substance.form = "nano" yazilirsa motor kurali yalniz nano forma uygular,
+# konvansiyonel form kuraldisi kalir (yanlis negatif). Nano kapsami scope.nanomaterial_covered ile zaten belirtilir.
+INCLUDING_NANO_RE = re.compile(r"\bincluding\s+as\s+nano\w*|\bnano\w*\s+olarak\s+içeren", re.I)
+
+
+def nano_only_form(name: str, inci_col: str) -> bool:
+    """substance.form = 'nano' yalniz giris YALNIZ nano formu kapsiyorsa (INCI'de kelime basi 'nano', adda
+    'including as nanomaterial' yok). Ayri non-nano kardes girdisi olan VI-23a/27a/30a gibi kayitlar nano kalir."""
+    return bool(NANO_WORD_RE.search(inci_col or "")) and not INCLUDING_NANO_RE.search(name or "")
+
+
 ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII"]
 
 
