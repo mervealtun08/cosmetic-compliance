@@ -23,7 +23,7 @@ from enrich_components import eu_grid, tr_grid
 
 RULES = Path("rules")
 OUT_DIR = Path("review")
-SEED = 2026
+SEED = 20261204  # 2. bagimsiz dogrulama turu (1. tur: 2026); QUOTAS 1. turla ayni
 
 # (yetki, ek) -> ornek sayisi
 QUOTAS = {("EU", "II"): 10, ("TR", "II"): 10, ("EU", "III"): 15, ("TR", "III"): 15,
