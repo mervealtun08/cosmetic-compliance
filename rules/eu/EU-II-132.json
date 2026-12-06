@@ -12,7 +12,8 @@
     ],
     "ec": [
       "204-107-5"
-    ]
+    ],
+    "is_group": true
   },
   "scope": {
     "product_types": [

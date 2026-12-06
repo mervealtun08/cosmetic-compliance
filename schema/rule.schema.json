@@ -261,7 +261,7 @@
               "sum_of_ratios_max", "mutually_exclusive_with", "subject_to_entry"
             ]
           },
-          "subparts": { "type": "array", "items": { "type": "string", "pattern": "^[a-z]$" } },
+          "subparts": { "type": "array", "description": "Alt bent etiketleri: harf (a) ya da iki kademeli alt-alt bent (a(i), a(ii)); ust bent 'a' alt-alt bentlerini de kapsar.", "items": { "type": "string", "pattern": "^[a-z](\\((i|ii|iii|iv|v)\\))?$" } },
           "value": { "type": "number" },
           "value_max": { "type": "number" },
           "operator": {
@@ -548,7 +548,7 @@
           "description": "v1.7 BU SINIRA (alt bende ya da listedeki tek tipin sinirina) bagli kip: sinir yalniz bu bicimdeki urune uygulanir (or. III-197 (c) 'deodorants, not in form of spray' -> non_spray; III-381 (a) non_aerosol / (b) aerosol). 'spray and non-spray' -> yazilmaz. ALANIN YOKLUGU = kip kisiti yok (butun bicimler). Birlesim (DEGISMEZ, definitions/product_forms.json combination_rule): etkin durum = scope.product_form ∩ product_type_forms[T] ∩ limits[].product_form; dar duzey yalniz daraltir, hicbir duzey ötekinin disladigini geri alamaz.",
           "$ref": "#/$defs/product_form"
         },
-        "subpart": { "description": "Kaynaktaki alt bent harfi (a, b, ...).", "type": "string", "pattern": "^[a-z]$" },
+        "subpart": { "description": "Kaynaktaki alt bent harfi (a, b, ...) ya da iki kademeli alt-alt bent (a(i), a(ii)): kaynak '(a) (i) 8 % (ii) 11 %'.", "type": "string", "pattern": "^[a-z](\\((i|ii|iii|iv|v)\\))?$" },
         "product_text": { "description": "Alt bendin kaynaktaki urun tipi metni.", "type": "string" },
         "source_text": { "description": "Sinirin alindigi kaynak parcasi (enrich_conditions.py uretir).", "type": "string", "minLength": 1 }
       }

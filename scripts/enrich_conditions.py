@@ -34,7 +34,7 @@ from operators import comparison_operator, direction_ops
 from rule_protection import Guard, diff_paths, protection_reason
 from scope_parser import parse_scope
 from subparts import (LABEL_RE, ROMAN_NESTED_RE, split_subparts,  # noqa: F401
-                      subpart_map, protect_refs, restore_refs)
+                      subpart_map, protect_refs, restore_refs, base_label)
 
 REPORT = Path("docs/import-reports/conditions.md")
 FOOTNOTES = None  # main() doldurur: footnotes.FootnoteIndex (testlerde None -> dipnot uygulanmaz)
@@ -49,7 +49,9 @@ def to_float(s):
 
 
 PCT_RE = re.compile(rf"^(?:max(?:imum)?\.?\s*)?(?:%\s*({NUM})|({NUM})\s*%)")
-PPM_RE = re.compile(rf"^({NUM})\s*ppm\b", re.I)
+# Kutle orani birimleri -> yuzde: 1 ppm = 1 mg/kg = %0,0001. Kaynak birim limits[].source_text'te kalir
+# (EU/TR-III-194 g "100 mg/kg" -> max_percent 0.01; ayri unit alani sema turuna birakildi).
+PPM_RE = re.compile(rf"^({NUM})\s*(?:ppm\b|mg\s*/\s*kg\b)", re.I)
 
 
 def parse_value(seg):
@@ -399,7 +401,7 @@ def build_limits(rule, raw):
             unparsed[-1] = f"g: etiketsiz birden cok deger, yapilandirilmadi: {seg.strip()}"
             continue
         for lab in targets:
-            ptext = in_text or fmap.get(lab) or fmap.get("*") or ""
+            ptext = in_text or fmap.get(lab) or fmap.get(base_label(lab)) or fmap.get("*") or ""
             if lab == "*" and not in_text:
                 pts = rule["scope"]["product_types"]
                 applies_list = pts if "unmapped_scope" not in pts else ["unmapped_scope"]
@@ -560,6 +562,10 @@ H_PATTERNS = [
     ("ph_max", re.compile(rf"pH(?: value)?\s*(<|≤|=<)\s*({NUM})", re.I)),
     ("free_from", re.compile(r"free from ([\w\s-]+?ions?)\b|([\wçğıöşü\s]+? iyonu) içermemeli(?:dir)?", re.I)),
     ("min_purity", re.compile(rf"(?:Minimum purity|Purity)\s*(?::|≥|>=)\s*({NUM})\s*%|Minimum saflık\s*:?\s*%\s*({NUM})", re.I)),
+    # TR saflik esigi: "Saflık > % 97", "Saflık ≥ % 98", "Saflık ≥ 97 %", "Saflık ≥ 98.5 olmalı" (yuzde isareti yok).
+    # Yazim bicimi normalize_purity ile tek bicime indirilir. "Saflık kriterleri: ... ≤ %0,2" esik degil, safsizlik
+    # listesidir (max_impurity_content): kalip "Saflık"tan hemen sonra karsilastirma isareti ister.
+    ("min_purity_tr", re.compile(rf"Saflık\s*(?:≥|>=|>)\s*(?:%\s*{NUM}|{NUM}\s*%|{NUM})", re.I)),
     ("max_impurity_generic", re.compile(
         rf"(?P<what>[\dA-Za-z][\w,'’\-\[\]\(\)/ ]{{2,90}}?)\s*(?:content(?: in the [\w/]+)?\s*)?(?P<op>≤|<=|<)\s*(?P<v>{NUM})\s*(?P<u>ppm|%)"
         rf"|(?P<what_tr>[A-Za-zÇĞİÖŞÜçğıöşü][\wçğıöşü/\(\) ]{{2,90}}?) (?:konsantrasyonu|miktarı|içeriği|seviyesi) "
@@ -626,6 +632,53 @@ EXPOSURE_QUALIFIED_RE = re.compile(r"(?:products?|ürün\w*)\s+(?:that|which)\s+
                                    r"maruz kalmasına neden olabilecek\s+\w*\s*ürün", re.I)
 
 
+PURITY_NORM_RE = re.compile(rf"(?P<op>≥|>=|>)\s*(?:%\s*(?P<v1>{NUM})|(?P<v2>{NUM})\s*%|(?P<v3>{NUM}))")
+
+
+def normalize_purity(text):
+    """
+    TR saflik ifadesini tek bicime indirir -> (deger, operator).
+    Yuzde isaretinin yeri ("% 97" / "97 %") ve ondalik ayraci ("98,5" / "98.5") fark etmez; isaret hic yoksa
+    ("Saflık ≥ 98.5 olmalı", TR-VI-23a; AB karsiligi "Purity ≥ 98,5 %") deger yine yuzdedir.
+    """
+    m = PURITY_NORM_RE.search(text)
+    op = {"≥": ">=", ">=": ">=", ">": ">"}[m.group("op")]
+    return to_float(m.group("v1") or m.group("v2") or m.group("v3")), op
+
+
+USE_START_RE = re.compile(r"(?:General|Professional) use|(?:Genel|Profesyonel) kullanım", re.I)
+
+
+def nested_children(g):
+    """g sutunundaki iki kademeli bentler: {'a': ['a(i)', 'a(ii)']} (sirasiyla)."""
+    out = {}
+    for labels, _ in split_subparts(g):
+        for lab in labels:
+            if "(" in lab:
+                out.setdefault(base_label(lab), []).append(lab)
+    return out
+
+
+def use_split(splits, children):
+    """
+    TR-III-2a h: "(a) Genel kullanım ... pH 7 – 9,5 Profesyonel kullanım ... pH 7 – 9,5" -- h'de (i)/(ii) yazilmamis,
+    g'de ise "(a) (i) % 8 (ii) % 11" var. (a) parcasi kullanim turu basliklarinda TAM OLARAK g'deki alt-alt bent sayisi
+    kadar parcaya bolunuyorsa parcalar sirayla a(i), a(ii)'ye baglanir (AB metni "(a) (i) General use ... (ii)
+    Professional use" ve TR i sutunu "(a) (ii), (d) Sadece profesyonel kullanım içindir" ayni sirayi verir).
+    Sayi tutmazsa parca oldugu gibi kalir.
+    """
+    out = []
+    for labels, seg in splits:
+        kids = children.get(labels[0]) if len(labels) == 1 else None
+        starts = [m.start() for m in USE_START_RE.finditer(seg)]
+        if kids and len(kids) == len(starts) >= 2 and not seg[:starts[0]].strip():
+            bounds = starts + [len(seg)]
+            out += [([kid], seg[bounds[k]:bounds[k + 1]].strip()) for k, kid in enumerate(kids)]
+        else:
+            out.append((labels, seg))
+    return out
+
+
 def build_requirements_h(rule, h, fmap):
     """-> (requirements, limits, unparsed, form_consumed). form_consumed: h parcasi kural duzeyi kipte (scope.product_form)
     karsilandi ve ayrica kosul yazilmadi (v1.7; ayni yasak iki yerde tutulmaz)."""
@@ -633,11 +686,13 @@ def build_requirements_h(rule, h, fmap):
     form_consumed = False
     rule_form = (rule.get("scope") or {}).get("product_form")
     f_labels = {k for k in fmap if k != "*"}
-    for labels, seg in split_subparts(h):
+    g_children = nested_children((rule.get("raw_columns") or {}).get("max_concentration", ""))
+    for labels, seg in use_split(split_subparts(h), g_children):
         if ROMAN_NESTED_RE.search(seg):  # (i)/(ii) ic ice bentler: kosulu hangi alt-alt bende ait belirsiz
             unparsed.append(f"h: {('(' + ','.join(labels) + ') ') if labels else ''}{seg.strip()}")
             continue
-        covers_rule = not labels or (bool(f_labels) and f_labels <= set(labels))  # kuralin tum bentleri
+        # kuralin tum bentleri; "a(i)" ust bent "a"nin tamami DEGILDIR (kati karsilastirma: guvenli yon alt bent kosulu)
+        covers_rule = not labels or (bool(f_labels) and f_labels <= set(labels))
         rest = seg
         for kind, pat in H_PATTERNS:
             while True:
@@ -657,7 +712,7 @@ def build_requirements_h(rule, h, fmap):
                     gd = m.groupdict()
                     eq = next((gd[k] for k in ("eq", "eq2", "pre", "post") if gd.get(k)), None)
                     for lab in targets:
-                        ptext = fmap.get(lab) or fmap.get("*") or ""
+                        ptext = fmap.get(lab) or fmap.get(base_label(lab)) or fmap.get("*") or ""
                         lim = {"applies_to": product_type_for(ptext) if ptext else "hair_dye_products",
                                "max_percent": to_float(gd["v"]),
                                "basis": "as_equivalent" if eq else "as_is"}
@@ -729,6 +784,10 @@ def build_requirements_h(rule, h, fmap):
                 elif kind == "min_purity":
                     r["value"] = to_float(m.group(1) or m.group(2))
                     r["unit"] = "%"
+                elif kind == "min_purity_tr":
+                    r["type"] = "min_purity"
+                    r["value"] = normalize_purity(src)[0]  # operator: assign_operators (kaynak metinden, tek yer)
+                    r["unit"] = "%"  # isaretsiz "≥ 98.5" de yuzde okunur (TR-VI-23a; DECISIONS)
                 elif kind == "max_impurity_generic":
                     r["type"] = "max_impurity_content"
                     r["text"] = re.sub(r"\s+", " ", (m.group("what") or m.group("what_tr") or m.group("what_tr3"))).strip(" ,:-")
@@ -864,9 +923,15 @@ def fluorine_members():
     return next(g["members"] for g in SUBSTANCE_GROUPS if g["id"] == "fluorine_compounds")
 
 
+# i sutunundaki BOLUM BASLIKLARI (III-2a, III-2b): uyari metni degildir, uyariya yapistirilmaz; bolum siniridir --
+# baslik onceki etiket grubunu kapatir, ardindaki etiketsiz metin kuralin tamamina aittir.
+LABEL_HEADER_RE = re.compile(r"(?:Conditions of use|Warnings to be printed on the label|Warnings|Kullanım koşulları|"
+                             r"Etikette belirtilecek uyarılar|Uyarılar)\s*:", re.I)
+
+
 def build_label_warnings(i_text):
     reqs = []
-    for labels, seg in split_subparts(i_text):
+    for labels, seg in [x for sec in LABEL_HEADER_RE.split(i_text or "") for x in split_subparts(sec)]:
         seg = re.sub(r"\s+", " ", seg).strip(" ;")
         if not re.search(r"[A-Za-zÇĞİÖŞÜçğıöşü]{3,}", seg):
             continue

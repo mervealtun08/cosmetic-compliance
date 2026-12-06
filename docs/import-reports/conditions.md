@@ -4,22 +4,22 @@
 
 | Sütun | tam | kısmi | hiç | uygulanamaz |
 |---|---|---|---|---|
-| Maks. konsantrasyon (g) | 539 | 29 | 25 | 1082 |
-| Diğer koşullar (h) | 1289 | 43 | 28 | 315 |
+| Maks. konsantrasyon (g) | 542 | 28 | 23 | 1082 |
+| Diğer koşullar (h) | 1291 | 41 | 28 | 315 |
 | Etiket uyarıları (i) | 314 | 0 | 0 | 1361 |
 
 ## Üretilen koşul tipleri
 
 - prohibited_if_content_above: 576
-- label_warning: 447
+- label_warning: 445
 - ingredient_list_declaration: 160
 - exception_known_refining_history_non_carcinogen: 92
 - no_nitrosating_agents: 92
 - max_nitrosamine_content: 90
 - nitrite_free_container: 89
-- group_total_max: 81
+- group_total_max: 83
 - purity_criteria_reference: 76
-- professional_use_only: 65
+- professional_use_only: 69
 - max_peroxide_value: 58
 - max_impurity_content: 57
 - max_free_allyl_alcohol_in_ester: 36
@@ -29,10 +29,10 @@
 - purpose_not_preservative: 20
 - purpose_apparent_from_presentation: 20
 - ph_max: 18
-- general_use: 15
+- general_use: 16
+- min_purity: 13
+- ph_range: 12
 - max_secondary_amine_content: 10
-- ph_range: 9
-- min_purity: 8
 - sum_of_ratios_max: 6
 - free_from: 6
 - permitted_use_purpose: 4
@@ -67,15 +67,12 @@ Yok.
 - EU-III-182: g: (a) leave-on products: 0,1 % except: hydroalcoholic products: 1 % fine fragrance: 2,5 % fragrance cream: 0,5 %
 - EU-III-182: g: (b) rinse-off products: 0,2 %
 - EU-III-186: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
-- EU-III-194: g: 100 mg/kg
 - EU-III-212: h: (When both 2-Methyl-1-Naphthol and 1-Acetoxy-2-Methylnaphthalene are present in a hair dye formulation, the maximum concentration on the head of 2-Methyl-1-Naphthol should not exceed 2,0 %)
 - EU-III-213: h: (When both 2-Methyl-1-Naphthol and 1-Acetoxy-2-Methylnaphthalene are present in a hair dye formulation, the maximum concentration on the head of 2-Methyl-1-Naphthol should not exceed 2,0 %.)
 - EU-III-23: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
 - EU-III-287: g: (a) 5,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride 
 - EU-III-287: g: (b) 3,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride 
 - EU-III-287: g: (c) 3,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride 
-- EU-III-2a: g: (a) (i) 8 % (ii) 11 %
-- EU-III-2a: h: (a) (i) General use ready for use pH 7 to 9,5 (ii) Professional use ready for use pH 7 to 9,5
 - EU-III-2a: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
 - EU-III-307: h: Maximum molecular weight average of the peptides in hydrolysates: 3,5 kDa ( 23 )
 - EU-III-308: h: (a,b) In case of combined use with Tagetes patula (entry 309), the total combined content of Tagetes in ready for use preparation shall not exceed the maximum concentration limits set out in column
@@ -107,7 +104,6 @@ Yok.
 - EU-III-98: h: (a,b,c) These levels are inclusive of any use of salicylic acid
 - EU-III-98: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
 - EU-III-99: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
-- EU-III-9a: h: (a) (ii) Professional use
 - EU-III-9a: h: (a,b) or 3,6 % (calculated as sulfate salt)
 - EU-IV-126: h: Purity > 97 %, with the following impurity profile: , , total PAH ≤ 500 ppb and benzo(a)pyrene ≤ 5 ppb, dibenz(a
 - EU-IV-126: h: (h) anthracene ≤
@@ -146,9 +142,6 @@ Yok.
 - TR-III-12: h: (e) Sadece diş hekimlerine satılabilir. Her kullanım periyodunun ilk kullanımında diş hekimleri tarafından uygulanır veya diş hekimlerinin uygun görmesi durumunda ilk kullanım ve daha sonra gerekli kullanım süresini tamamlamak için tüketicinin kullanımına sunulabilir. 18 yaşın altındaki kişilerin
 - TR-III-152: h: Bu materyal, herhangi bir başka 2-alkinoik asit ester (örn, metil heptin karbonat) ile kombine halde kullanılmamalıdır
 - TR-III-156: g: (a) % 0,4 kimyon yağı
-- TR-III-15a: g: (b) (i) % 2 ( 4)
-- TR-III-15a: g: (b) (ii) % 4,5 ( 4)
-- TR-III-15a: h: (b) (ii) Profesyonel Kullanım
 - TR-III-15b: g: % 2 ( 5) % 4,5 ( 5)
 - TR-III-15b: dipnot (5): Sodyum, potasyum veya lityum hidroksit konsantrasyonları sodyum hidroksit ağırlığı cinsinden ifade edilmiştir. Karışım halinde, toplamları g sütununda verilen sınırı geçmemelidir.
 - TR-III-15d: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
@@ -156,7 +149,6 @@ Yok.
 - TR-III-182: g: (a) Durulanmayan ürünler: % 0,1 Aşağıdakiler hariç olmak üzere; hidroalkolik ürünler: % 1 saf koku: % 2,5 kokulu krem: % 0,5
 - TR-III-182: g: (b) durulanan ürünler: % 0,2
 - TR-III-186: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
-- TR-III-194: g: 100 mg/kg
 - TR-III-1a: h: (a) Serbest çözünebilir borat konsantrasyonu % 1,5 (borik asit olarak) ‘i aşması durumunda soyucu olarak ya da tahriş olmuş ciltte kullanılmamalıdır
 - TR-III-1a: h: (c) Serbest çözünebilir borat konsantrasyonu % 1,5 (borik asit olarak) ‘i aşması durumunda soyucu olarak ya da tahriş olmuş ciltte kullanılmamalıdır
 - TR-III-1a: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
@@ -167,7 +159,6 @@ Yok.
 - TR-III-287: g: (a) Tek başına behentrimonyum klorür konsantrasyonu veya setrimonyum klorür, steartrimonyum klorür ve klorürün tek başına konsantrasyonları nın toplamı için % 5,0. Aynı zamanda 286 numaralı satırda düzenlenen setrimonyum klorürün toplamı için belirlenen maksimum konsantrasyona uyulmalıdır.
 - TR-III-287: g: (b) Tek başına başına konsantrasyonları nın toplamı için % 3,0. Aynı zamanda 286 numaralı satırda düzenlenen setrimonyum klorür ve steartrimonyum klorürün toplamı için belirtilen maksimum konsantrasyona uyulmalıdır.
 - TR-III-287: g: (c) Tek başına behentrimonyum klorür konsantrasyonu veya setrimonyum klorür ve steartrimonium klorür ve behentrimonium klorürün tek başına konsantrasyonları nın toplamı için % 3.0. Aynı zamanda 286 numaralı satırda düzenlenen setrimonyum klorür ve steartrimonyum klorürün toplamı için belirtilen m
-- TR-III-2a: g: (a) (i) % 8 (ii) % 11
 - TR-III-2a: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
 - TR-III-307: h: Hidrolizatların içindeki peptitlerin maksimum moleküler kütle ağırlık ortalaması: 3,5 kDa
 - TR-III-308: h: (a,b) 309 numaralı satırda yer alan Tagetes patula ile kombine olarak kullanılması halinde, Tagetes’in kullanıma hazır üründeki toplam miktarı
@@ -190,11 +181,10 @@ Yok.
 - TR-III-98: h: (a,b,c) Nihai kullanıcının solunum yolu ile akciğerlerinin maruziyetine neden olabilecek uygulamalarda kullanılmamalıdır. . . . Bu seviyeler her çeşit salisilik asit kullanımı için geçerlidir
 - TR-III-98: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
 - TR-III-99: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
-- TR-III-9a: h: (a) (ii) Profesyonel kullanım
 - TR-III-9a: h: (a,b) ’yi veya sülfat tuzu olarak hesplanan maksimum konsantrasyon % 3,6’yı aşmamalıdır
-- TR-IV-126: h: Saflık > % 97, safsızlık profili: , , toplam PAH (Polisiklik aromatik hidrokarbon) ≤ 500 ppb ve benzo(a)piren ≤ 5 ppb, dibenz(a
+- TR-IV-126: h: safsızlık profili: , , toplam PAH (Polisiklik aromatik hidrokarbon) ≤ 500 ppb ve benzo(a)piren ≤ 5 ppb, dibenz(a
 - TR-IV-126: h: (h) antrasen ≤
-- TR-IV-126a: h: Yalnızca aşağıdaki nitelikleri taşıyan nanomateryallere izin verilir: — Saflık > % 97, safsızlık profili: , , toplam PAH (polisiklik aromatik hidrokarbon) ≤ 500 ppb ve benzo(a)piren ≤ 5 ppb, dibenz(a
+- TR-IV-126a: h: Yalnızca aşağıdaki nitelikleri taşıyan nanomateryallere izin verilir: — , safsızlık profili: , , toplam PAH (polisiklik aromatik hidrokarbon) ≤ 500 ppb ve benzo(a)piren ≤ 5 ppb, dibenz(a
 - TR-IV-126a: h: (h) antrasen ≤ , , ; — Primer partikül boyutu ≥ 20 nm
 - TR-IV-143: h: -Ek III, No 321'e uygun olarak kullanılacak, aerodinamik çapı ≤ 10 µm olan partiküllerin %1 veya daha fazlasını içeren toz halinde titanyum dioksit
 - TR-IV-75: h: %1’den fazla 2-(6- hidroksi-3-okso-3H- ksanten- 9-y1) benzoik asit ve %2 2-(bromo-6- hidroksi-3-okso- 3H-ksanten-9-il) benzoik asit olmamalıdır
@@ -207,14 +197,14 @@ Yok.
 - TR-V-52: h: TiO2 üzerinde % 20 (a/a) AgCl
 - TR-V-59: g: % 0,2 (% 0,0024 gümüşe denk gelen)
 - TR-VI-10: dipnot (7): Oktokrilen’in bir safsızlık ve/veya bozunma ürünü olarak benzofenon eser düzeyde olmalıdır.
-- TR-VI-23a: h: Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: - Saflık ≥ 98.5 olmalı ve 2,2′-metilen- bis- (6 (2H-benzotriazol-2-il) -4- (izooktil) fenol) izomer fraksiyonu % 1.5’u geçmemelidir; - 25 ° C'de suda çözünürlük <5 ng/ L olmalıdır; - 25 ° C'de dağılım katsayısı (Log Pow): 12,7 olma
+- TR-VI-23a: h: Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: - olmalı ve 2,2′-metilen- bis- (6 (2H-benzotriazol-2-il) -4- (izooktil) fenol) izomer fraksiyonu % 1.5’u geçmemelidir; - 25 ° C'de suda çözünürlük <5 ng/ L olmalıdır; - 25 ° C'de dağılım katsayısı (Log Pow): 12,7 olmalıdır; - Kapla
 - TR-VI-27: h: Ek III, No 321'e uygun olarak kullanılacak, aerodinamik çapı ≤ 10 µm olan, %1 veya daha fazla partikül içeren toz halinde titanyum dioksit. Ek III, No 321'deki
 - TR-VI-27: h: (f) sütununun
 - TR-VI-27: h: (c) harfi altındaki ürün türleri için, bu girdinin
 - TR-VI-27: h: (g) sütununda verilen kullanıma hazır müstahzardaki maksimum konsantrasyon geçerlidir
-- TR-VI-29: h: Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: — Ortalama (medyan) primer partikül büyüklüğü > 80 nm; — Saflık ≥ % 98; — Kaplanmamış
+- TR-VI-29: h: Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: — Ortalama (medyan) primer partikül büyüklüğü > 80 nm; — ; — Kaplanmamış
 - TR-VI-30a: h: Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: — Saflığı ≥% 96 olmalı, vurtzit kristal yapılı ve çubuk benzeri, yıldız benzeri ve / veya izometrik şekillerde kümeler halinde fiziksel görünümü olmalı, sadece karbondioksit ve sudan oluşan safsızlıklar ile diğer safsızlıklar topla
-- TR-VI-34: h: Yalnızca aşağıdaki özelliklere sahip nanomalzemelere izin verilir: — Saflık ≥ 97 % — Medyan partikül boyutu D50 (Bu çapın altındaki sayının %50'si): ≥50nm boyut dağılımının sayısı -
+- TR-VI-34: h: Yalnızca aşağıdaki özelliklere sahip nanomalzemelere izin verilir: — — Medyan partikül boyutu D50 (Bu çapın altındaki sayının %50'si): ≥50nm boyut dağılımının sayısı -
 - TR-VI-4: h: (a,b) Ürün formülasyonunu korumak amacıyla kullanıldığında %0,5’ten fazla olmamalıdır
 - TR-VI-4: h: (a) Eğer ürün formülasyonunu korumak için % 0,5 oranında kullanılırsa UV filtresi seviyesi %5,5’i geçmemelidir
 - TR-VI-4: h: (b) Eğer ürün formülasyonunu korumak için % 0,5 oranında kullanılırsa, UV filtresi seviyesi %1,7’ yi geçmemelidir

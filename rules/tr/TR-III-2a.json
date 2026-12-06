@@ -14,7 +14,8 @@
     ],
     "ec": [
       "200-677-4"
-    ]
+    ],
+    "is_group": true
   },
   "scope": {
     "product_types": [
@@ -32,6 +33,26 @@
     "label_warnings": "Kullanım koşulları: (a), (b), (c), (d) Göz ile temasından kaçınınız. Gözle temas halinde derhal bol su ile durulayınız. (a), (c), (d) Uygun eldiven kullanınız. Etikette belirtilecek uyarılar: (a) (i), (b), (c) Tiyoglikolat içerir. Kullanım talimatlarına uyunuz. Çocukların erişebileceği yerlerden uzak tutunuz. (a) (ii), (d) Sadece profesyonel kullanım içindir. Tiyoglikolat içerir. Kullanım talimatlarına uyunuz."
   },
   "limits": [
+    {
+      "applies_to": "hair_products",
+      "max_percent": 8.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "tiyoglikolik asit",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a(i)",
+      "product_text": "Saç dalgalandırıcı veya düzleştirici ürünler",
+      "source_text": "% 8"
+    },
+    {
+      "applies_to": "hair_products",
+      "max_percent": 11.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "tiyoglikolik asit",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a(ii)",
+      "product_text": "Saç dalgalandırıcı veya düzleştirici ürünler",
+      "source_text": "% 11"
+    },
     {
       "applies_to": "unmapped_scope",
       "max_percent": 5.0,
@@ -74,23 +95,34 @@
       "operator": "between",
       "operator_source": "condition_text",
       "subparts": [
-        "a"
+        "a(i)"
+      ],
+      "source_text": "kullanıma hazır üründe pH 7 – 9,5"
+    },
+    {
+      "type": "general_use",
+      "subparts": [
+        "a(i)"
+      ],
+      "source_text": "Genel kullanım"
+    },
+    {
+      "type": "ph_range",
+      "value": 7.0,
+      "value_max": 9.5,
+      "operator": "between",
+      "operator_source": "condition_text",
+      "subparts": [
+        "a(ii)"
       ],
       "source_text": "kullanıma hazır üründe pH 7 – 9,5"
     },
     {
       "type": "professional_use_only",
       "subparts": [
-        "a"
+        "a(ii)"
       ],
       "source_text": "Profesyonel kullanım"
-    },
-    {
-      "type": "general_use",
-      "subparts": [
-        "a"
-      ],
-      "source_text": "Genel kullanım"
     },
     {
       "type": "ph_range",
@@ -134,11 +166,6 @@
     },
     {
       "type": "label_warning",
-      "text": "Kullanım koşulları",
-      "source_text": "Kullanım koşulları"
-    },
-    {
-      "type": "label_warning",
       "subparts": [
         "a",
         "b",
@@ -155,12 +182,13 @@
         "c",
         "d"
       ],
-      "text": "Uygun eldiven kullanınız. Etikette belirtilecek uyarılar:",
-      "source_text": "Uygun eldiven kullanınız. Etikette belirtilecek uyarılar:"
+      "text": "Uygun eldiven kullanınız.",
+      "source_text": "Uygun eldiven kullanınız."
     },
     {
       "type": "label_warning",
       "subparts": [
+        "a(i)",
         "b",
         "c"
       ],
@@ -170,6 +198,7 @@
     {
       "type": "label_warning",
       "subparts": [
+        "a(ii)",
         "d"
       ],
       "text": "Sadece profesyonel kullanım içindir. Tiyoglikolat içerir. Kullanım talimatlarına uyunuz.",
@@ -181,7 +210,6 @@
     "other_conditions": "complete",
     "label_warnings": "complete",
     "unparsed": [
-      "g: (a) (i) % 8 (ii) % 11",
       "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
     ]
   },

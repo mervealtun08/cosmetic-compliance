@@ -3,7 +3,7 @@ Kaynak hucrelerindeki alt bentleri ((a), (b), "For (a) and (b):", "(a) ve (b) i√
 enrich_conditions.py ve scope_parser.py ortak kullanir.
 
 - Madde atiflari ('Article 19(1), point (g)', 'Madde 22 (1)(g)') alt bent sayilmaz.
-- (i)/(ii) ic ice numaralandirma varsa (i) bolunmez.
+- (i)/(ii) ic ice numaralandirma varsa alt-alt bent etiketi "a(i)", "a(ii)" uretilir (ust bent "a" ikisini de kapsar).
 - Kaynaktaki '|' sutun ayiricilari yok sayilir.
 """
 import re
@@ -67,25 +67,61 @@ def expand_ranges(text):
     return RANGE_RE.sub(rep, text)
 
 
+ROMAN = r"(?:iii|ii|iv|i|v)"
+# Iki kademeli alt bent: "(a) (i) 8 % (ii) 11 %", "(a)(i) (b) (c) Contains ...", "(b) (i) % 2 (b) (ii) % 4,5"
+NESTED_LABEL_RE = re.compile(rf"(?<![\w(/\-])\(?\s*([a-n])\s*\)(?:\s*\(\s*({ROMAN})\s*\))?")
+ROMAN_MARK_RE = re.compile(rf"(?<![\w(/\-])\(\s*({ROMAN})\s*\)")
+NESTED_SUBPART_RE = re.compile(rf"^([a-z])\(({ROMAN})\)$")
+
+
+def base_label(label):
+    """'a(i)' -> 'a'; 'a' -> 'a'. Ust bent etiketi (a) alt-alt bentlerini (a(i), a(ii)) de kapsar."""
+    return label.split("(", 1)[0]
+
+
+def _marks(text):
+    """-> [(start, end, etiket)]. (ii) varsa metin iki kademelidir: (i) harf degil roma rakamidir; harften hemen sonra
+    gelen roma rakami o harfe baglanir ("(a) (i)" -> "a(i)"), tek basina gelen roma rakami son harfe ("(ii)" -> "a(ii)").
+    (ii) yoksa (i) dokuzuncu harf bendidir (III-324 "(h) Hand wash (i) Hydroalcoholic-based fragrances")."""
+    if not ROMAN_NESTED_RE.search(text):
+        return [(m.start(), m.end(), m.group(1)) for m in LABEL_RE.finditer(text)]
+    found = []
+    for m in NESTED_LABEL_RE.finditer(text):
+        if m.group(1) == "i" and not m.group(2):
+            continue  # roma rakami (i); asagida ROMAN_MARK_RE ile
+        found.append((m.start(), m.end(), m.group(1), m.group(2)))
+    taken = [(s, e) for s, e, _, _ in found]
+    for m in ROMAN_MARK_RE.finditer(text):
+        if not any(s <= m.start() < e for s, e in taken):
+            found.append((m.start(), m.end(), None, m.group(1)))
+    out, letter = [], None
+    for s, e, let, rom in sorted(found):
+        if let:
+            letter = let
+        if letter is None:
+            continue  # harfsiz roma rakami: etiket degil
+        out.append((s, e, f"{letter}({rom})" if rom else letter))
+    return out
+
+
 def _split(text):
-    nested = bool(ROMAN_NESTED_RE.search(text))
-    marks = [m for m in LABEL_RE.finditer(text) if not (nested and m.group(1) == "i")]
+    marks = _marks(text)
     if not marks:
         return [([], text)]
     out = []
-    head = text[:marks[0].start()]
+    head = text[:marks[0][0]]
     head = FOR_PREFIX_RE.sub("", head).strip(" :;,")
     if head:
         out.append(([], head))
     i = 0
     while i < len(marks):
-        labels = [marks[i].group(1)]
+        labels = [marks[i][2]]
         j = i
-        while j + 1 < len(marks) and GROUP_GLUE_RE.match(text[marks[j].end():marks[j + 1].start()]):
+        while j + 1 < len(marks) and GROUP_GLUE_RE.match(text[marks[j][1]:marks[j + 1][0]]):
             j += 1
-            labels.append(marks[j].group(1))
-        end = marks[j + 1].start() if j + 1 < len(marks) else len(text)
-        seg = text[marks[j].end():end]
+            labels.append(marks[j][2])
+        end = marks[j + 1][0] if j + 1 < len(marks) else len(text)
+        seg = text[marks[j][1]:end]
         seg = re.sub(r"^\s*(?:i√ßin)?\s*:?\s*", "", seg)
         seg = FOR_PREFIX_RE.sub("", seg).strip(" ;,")
         out.append((labels, seg))

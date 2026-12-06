@@ -16,6 +16,7 @@ from pathlib import Path
 from nanomaterial import set_nano_scope
 from rule_protection import is_protected
 from amendments import default_index, introduced_by as amendment_introduced_by
+from substance_group import set_group_fields
 
 try:
     import pdfplumber
@@ -52,7 +53,6 @@ REVIEW_WORDS = {
     "sinir degeri": re.compile(r"ppm|%|mg/kg", re.I),
     "kullanim baglami": re.compile(r"when used|used as", re.I),
 }
-GROUP_WORDS = re.compile(r"compounds|derivatives|and its salts|and their salts|its salts|isomers|esters", re.I)
 
 
 def amendment_names(pdf):
@@ -187,9 +187,7 @@ def build_rule(e, amendments):
         flags.append("madde adi okunamadi")
 
     substance = {"name": name or "(okunamadi)", "inci": None, "cas": cas, "ec": ec}
-    if not cas or GROUP_WORDS.search(name):
-        substance["is_group"] = True
-        substance["matching"] = "manual_review"
+    set_group_fields(substance, "EU")  # is_group adin metninden, matching tanimlayicidan (birbirini belirlemez)
 
     rule = {
         "rule_id": f"EU-II-{e['ref']}",

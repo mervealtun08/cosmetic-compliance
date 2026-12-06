@@ -18,9 +18,10 @@
       "200-532-5",
       "202-331-8"
     ],
+    "is_group": true,
     "components": [
       {
-        "inci": "Phenyl Mercuric Acetate,",
+        "inci": "Phenyl Mercuric Acetate",
         "cas": [
           "62-38-4"
         ],

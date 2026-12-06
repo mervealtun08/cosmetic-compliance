@@ -1,0 +1,523 @@
+{
+  "reviewer": "MERVE Altun",
+  "date": "2026-12-06",
+  "seed": 20261204,
+  "results": {
+    "EU-II-781": {
+      "checks": {
+        "kimlik": "ok",
+        "kapsam": "ok",
+        "sinir": "ok",
+        "tarih": "ok",
+        "uyari": "ok",
+        "kosul": "ok"
+      },
+      "note": ""
+    },
+    "EU-II-324": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "EU-II-1012": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "EU-II-1660": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "EU-II-1155": {
+      "checks": {
+        "kimlik": "err",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": "\"is_group: true yanlış; ad tekil, EC var. İçe aktarıcı CAS boş olduğu için grup saymış.\""
+    },
+    "EU-II-1384": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "EU-II-854": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "EU-II-1191": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "EU-II-1325": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "EU-II-397": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "TR-II-50": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "TR-II-1383": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "TR-II-170": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "TR-II-1331": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "TR-II-484": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "TR-II-654": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "TR-II-1631": {
+      "checks": {
+        "kosul": "ok",
+        "kimlik": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "TR-II-1038": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "TR-II-626": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "TR-II-1142": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "EU-III-39": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "EU-III-286": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "EU-III-194": {
+      "checks": {
+        "sinir": "err",
+        "tarih": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "kosul": "ok",
+        "kimlik": "ok"
+      },
+      "note": "\"eksik ama işaretli: g = 100 mg/kg yapılandırılmamış\""
+    },
+    "EU-III-89": {
+      "checks": {
+        "sinir": "err",
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok"
+      },
+      "note": "Eksik ama işaretli: g sütunundaki sınır yapılandırılmamış\n(structuring.limits = \"none\", ham metin unparsed'da).\nSebep: iç içe grup sınırı — tek başına %0,01, methyl octine\ncarbonate ile birlikte toplam %0,01, bunun içinde methyl octine\ncarbonate %0,002. Ayrıştırıcı bu yapıyı çözemiyor.\nDiğer alanlar doğru."
+    },
+    "EU-III-289": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "EU-III-385": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "EU-III-106": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "EU-III-329": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "EU-III-344": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "EU-III-368": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "EU-III-299": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "EU-III-203": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "EU-III-102": {
+      "checks": {
+        "sinir": "err",
+        "tarih": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "kimlik": "ok",
+        "kosul": "ok"
+      },
+      "note": "Kaynak \"Other leave-on products and oral products\" diyor;\nJSON leave_on_products yazmış, \"Other\" niteleyicisi düşmüş.\nHiyerarşide fine_fragrance -> leave_on_products olduğu için\nparfüm hem %0,01 hem %0,0002 sınırına düşüyor (çakışma).\nother_products işareti kullanılmalıydı (EU-III-376'da öyle yapılmış).\nKütüphane geneli: 29 kayıtta \"Other\" var ama other_products yok;\n22 kayıtta tip/üst tip çakışması mevcut."
+    },
+    "EU-III-250": {
+      "checks": {
+        "kimlik": "err",
+        "kosul": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": "INCI'de ayraç artığı: \"HC Red No 10 +\" (sondaki + isme yapışmış).\nKaynak \"HC Red No 10 + HC Red No 11\" — \"+\" iki maddeyi birleştiren\nbağlaç, isim parçası değil. Bu INCI ile eşleştirme yapılamaz.\nTR-III-250'de daha kötü: iki isim hiç bölünmemiş\n(\"HC Red No 10 HC Red No 11 +\").\nKütüphane geneli: 4 kayıt (EU/TR-III-250, EU/TR-V-17'de sonda virgül).\nDiğer alanlar doğru."
+    },
+    "TR-III-236": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": "Ad alanında kopuk kelime: \"etan ol\" (doğrusu \"etanol\").\nTR .docx'inde satır kaydırması, tire yok, birleştirme boşlukla\nyapılmış. AB karşılığı (EU-III-236) temiz: \"...amino]ethanol\".\nINCI, CAS, EC doğru ve AB ile aynı; eşleştirme etkilenmiyor.\nKütüphane geneli: 6 TR kaydı (III-236, 255, 256, 298, 299, IV-25)."
+    },
+    "TR-III-185": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": ""
+    },
+    "TR-III-340": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "TR-III-124": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "TR-III-40": {
+      "checks": {
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": ""
+    },
+    "TR-III-57": {
+      "checks": {
+        "sinir": "err",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "kimlik": "ok",
+        "kosul": "ok",
+        "tarih": "ok"
+      },
+      "note": "Eksik ama işaretli: g sütunundaki iki değer (%3,5 ve %2,1)\nyapılandırılmamış. Kaynakta değerler (a)/(b) etiketi taşımıyor,\nyalnız satır hizasıyla eşleşiyor; metin akışına düşünce hiza\nkayboluyor. EU-III-57 ile simetrik.\nKütüphane geneli: 6 kayıt (III-15b, III-53, III-57 × AB/TR)."
+    },
+    "EU-VI-10": {
+      "checks": {
+        "kosul": "err",
+        "kimlik": "ok",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": "Diğer koşullar ✗ (eksik ama işaretli): dipnot (7) benzofenon safsızlık\nkoşulu yapılandırılmamış, unparsed'da. Ayrıca structuring.other_conditions\n\"none\" diyor ama unparsed dolu — bayrak tutarsız, \"partial\" olmalı.\nSınırlar ✓: other_products artığı kardeş bendin product_form'undan\nhesaplanmalı (motor tanımı gerekli), kayıt kaynağa sadık."
+    },
+    "TR-VI-29": {
+      "checks": {
+        "kimlik": "err",
+        "kosul": "err",
+        "kapsam": "ok",
+        "uyari": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": "Kimlik ✗ (yanlış bilgi): substance.form \"nano\" — ad \"nanomateryal olarak\niçeren\" (EU: \"including as nanomaterial\"), madde konvansiyonel formu da\nkapsıyor. form=nano konvansiyonel ürünü kural dışı bırakıyor → yanlış\nnegatif. EU-VI-29 ile aynı hata (2 kayıt).\n\nDiğer koşullar ✗ (eksik ama işaretli): > 80 nm / ≥ %98 / kaplanmamış\nyapılandırılmamış. EU eşi saflığı min_purity olarak çıkarmış, TR çıkarmamış\n— TR ayrıştırıcısı \"% 98\" biçimini tanımıyor (6 TR kaydı etkileniyor)."
+    },
+    "EU-III-186": {
+      "checks": {
+        "kapsam": "err",
+        "kimlik": "ok",
+        "kosul": "ok",
+        "uyari": "ok",
+        "sinir": "ok",
+        "tarih": "ok"
+      },
+      "note": "Kapsam ✗ (eksik ama işaretli): f \"As traces in ingredients\" ürün tipi\ndeğil, varlık biçimi koşulu. Kural tüm ürünlere uygulanır; doğrusu\nscope=all + \"yalnızca hammaddede eser, kasıtlı eklenemez\" koşulu.\nunmapped_scope motorda \"uzman incelemesi gerekli\"ye gitmeli.\nAynı sınıf: III-52, III-63 (toplam 6 kayıt)."
+    },
+    "EU-III-308": {
+      "checks": {
+        "kosul": "err",
+        "kimlik": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": "Diğer koşullar ✗ (eksik, İŞARETSİZ): h'deki dışlama iki kollu —\n\"güneşten koruma ürünleri VE doğal/yapay UV ışığına maruz kalmak üzere\npazarlanan ürünler\". Yalnız sunscreen_products yapılandırılmış, ikinci\nkol ne requirements'ta ne unparsed'da. Bayraksız yanlış negatif riski.\nAynı şekil 6 kayıtta: EU/TR-III-308, 309, 323 — altısı da işaretsiz.\n\nAyrıca: alfa tertienil ≤ %0,35 \"ekstrede/yağda\" ölçülüyor, requirement'ta\nreferans tabanı alanı yok (57 max_impurity_content'in tamamında yok).\nBirlikte kullanım toplamı (entry 309) unparsed'da — group_total_max ile\nyapılandırılabilirdi."
+    },
+    "TR-III-99": {
+      "checks": {
+        "kapsam": "err",
+        "sinir": "ok",
+        "tarih": "ok",
+        "uyari": "ok",
+        "kimlik": "ok",
+        "kosul": "ok"
+      },
+      "note": "Kapsam ✗ (yanlış bilgi): (b) \"Saç düzleştirici ürünler\" -> hair_products\nolarak genişletilmiş. Sözlükte saç düzleştirici değeri yok; üst tipe\nbağlanınca oksidatif saç boyası (a) ve (b) ile çakışıyor (%0,67 vs %6,7),\nşampuan hiç hakkı yokken %6,7 alıyor. Bayraksız yanlış negatif.\nAynı kayıtta (c) ise unmapped_scope'a düşmüş (fail-closed, bayraklı) —\naynı kök nedene iki zıt davranış. Politika birleştirilmeli: eşleşmeyen\ntip daima fail-closed.\nEU-III-99 simetrik (2 kayıt)."
+    },
+    "TR-VI-23a": {
+      "checks": {
+        "kosul": "err",
+        "kimlik": "ok",
+        "uyari": "ok",
+        "kapsam": "ok",
+        "tarih": "ok",
+        "sinir": "ok"
+      },
+      "note": "Diğer koşullar ✗ (eksik ama işaretli): \"Sadece şu özelliklere sahip\nnanomateryallere izin verilir\" başlığı altındaki 5 özellik (saflık+izomer,\nçözünürlük, Log Pow, kaplamasız, D50) unparsed'da. İzin önkoşulu olduğu\niçin motor abstention'a yönlendirmeli.\nEU eşi saflığı min_purity olarak çıkarmış, TR çıkarmamış — TR çıkarıcısında\nsaflık kuralı hiç yok (6 TR kaydı, 5 farklı tipografi).\nKaynak kusuru: TR metni \"≥ 98.5\" yazmış, % işareti düşmüş (EU: \"≥ 98,5 %\")."
+    },
+    "TR-III-2a": {
+      "checks": {
+        "sinir": "err",
+        "kosul": "err",
+        "uyari": "err",
+        "kimlik": "ok",
+        "kapsam": "ok"
+      },
+      "note": "Sınırlar ✗ (eksik ama işaretli): (a) alt bendinin sınırı hiç yok,\n(i) %8 / (ii) %11 unparsed'da.\n\nDiğer koşullar ✗ (yanlış bilgi): (a)(i)/(a)(ii) ayrımı kaybolmuş;\nsubpart \"a\"ya hem professional_use_only hem general_use yazılmış\n(çelişki), üstelik other_conditions \"complete\". EU-III-2a aynı\ndurumda \"partial\" deyip çekimser kalmış — TR fail-open.\n\nEtiket uyarıları ✗ (yanlış bilgi): \"Kullanım koşulları\" başlığı uyarı\nolarak kaydedilmiş; \"Etikette belirtilecek uyarılar:\" başlığı eldiven\nuyarısının zorunlu metnine yapışmış; (a)(i) ve (a)(ii) iki uyarı\nlistesinden düşmüş. label_warnings \"complete\" iddiası yanlış.\nKök neden: iki kademeli alt bent (8 kayıt) + i sütununda başlık (4 kayıt)."
+    }
+  }
+}

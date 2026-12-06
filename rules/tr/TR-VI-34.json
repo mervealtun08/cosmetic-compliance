@@ -44,6 +44,14 @@
   ],
   "requirements": [
     {
+      "type": "min_purity",
+      "value": 97.0,
+      "operator": ">=",
+      "operator_source": "condition_text",
+      "unit": "%",
+      "source_text": "Saflık ≥ 97 %"
+    },
+    {
       "type": "no_inhalation_exposure",
       "source_text": "Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır"
     },
@@ -67,7 +75,7 @@
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
     "unparsed": [
-      "h: Yalnızca aşağıdaki özelliklere sahip nanomalzemelere izin verilir: — Saflık ≥ 97 % — Medyan partikül boyutu D50 (Bu çapın altındaki sayının %50'si): ≥50nm boyut dağılımının sayısı -"
+      "h: Yalnızca aşağıdaki özelliklere sahip nanomalzemelere izin verilir: — — Medyan partikül boyutu D50 (Bu çapın altındaki sayının %50'si): ≥50nm boyut dağılımının sayısı -"
     ]
   },
   "dates": {

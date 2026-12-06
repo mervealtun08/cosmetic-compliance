@@ -13,8 +13,7 @@
     "cas": [
       "31274-51-8"
     ],
-    "ec": [],
-    "form": "nano"
+    "ec": []
   },
   "scope": {
     "product_types": [
@@ -39,12 +38,22 @@
       "source_text": "%10"
     }
   ],
+  "requirements": [
+    {
+      "type": "min_purity",
+      "value": 98.0,
+      "operator": ">=",
+      "operator_source": "condition_text",
+      "unit": "%",
+      "source_text": "Saflık ≥ % 98"
+    }
+  ],
   "structuring": {
     "limits": "complete",
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
     "unparsed": [
-      "h: Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: — Ortalama (medyan) primer partikül büyüklüğü > 80 nm; — Saflık ≥ % 98; — Kaplanmamış"
+      "h: Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: — Ortalama (medyan) primer partikül büyüklüğü > 80 nm; — ; — Kaplanmamış"
     ]
   },
   "dates": {

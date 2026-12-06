@@ -10,7 +10,8 @@
     "cas": [
       "1147-98-4"
     ],
-    "ec": []
+    "ec": [],
+    "is_group": true
   },
   "scope": {
     "product_types": [

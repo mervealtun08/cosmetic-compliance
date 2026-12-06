@@ -12,7 +12,8 @@
     ],
     "ec": [
       "224-069-3"
-    ]
+    ],
+    "is_group": true
   },
   "scope": {
     "product_types": [

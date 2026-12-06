@@ -66,17 +66,17 @@
     },
     {
       "type": "label_warning",
-      "text": "Kullanım koşulları",
-      "source_text": "Kullanım koşulları"
-    },
-    {
-      "type": "label_warning",
       "subparts": [
         "a",
         "b"
       ],
-      "text": "Cilde temas etmesi halinde hassasiyete neden olabilir. Göz ile temasından kaçınınız. Gözle temas halinde derhal bol su ile durulayınız ve doktora başvurunuz. Uygun eldiven kullanınız. Uyarılar: Tiyoglikolat içerir. Kullanım talimatlarına uyunuz. Çocukların erişebileceği yerlerden uzak tutunuz.",
-      "source_text": "Cilde temas etmesi halinde hassasiyete neden olabilir. Göz ile temasından kaçınınız. Gözle temas halinde derhal bol su ile durulayınız ve doktora başvurunuz. Uygun eldiven kullanınız. Uyarılar: Tiyoglikolat içerir. Kullanım talimatlarına uyunuz. Çocukların erişebileceği yerlerden uzak tutunuz."
+      "text": "Cilde temas etmesi halinde hassasiyete neden olabilir. Göz ile temasından kaçınınız. Gözle temas halinde derhal bol su ile durulayınız ve doktora başvurunuz. Uygun eldiven kullanınız.",
+      "source_text": "Cilde temas etmesi halinde hassasiyete neden olabilir. Göz ile temasından kaçınınız. Gözle temas halinde derhal bol su ile durulayınız ve doktora başvurunuz. Uygun eldiven kullanınız."
+    },
+    {
+      "type": "label_warning",
+      "text": "Tiyoglikolat içerir. Kullanım talimatlarına uyunuz. Çocukların erişebileceği yerlerden uzak tutunuz.",
+      "source_text": "Tiyoglikolat içerir. Kullanım talimatlarına uyunuz. Çocukların erişebileceği yerlerden uzak tutunuz."
     },
     {
       "type": "label_warning",

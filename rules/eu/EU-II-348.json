@@ -10,7 +10,8 @@
     "cas": [
       "7426-07-5"
     ],
-    "ec": []
+    "ec": [],
+    "is_group": true
   },
   "scope": {
     "product_types": [

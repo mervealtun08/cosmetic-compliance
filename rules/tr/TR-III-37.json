@@ -10,9 +10,7 @@
       "—"
     ],
     "cas": [],
-    "ec": [],
-    "is_group": true,
-    "matching": "manual_review"
+    "ec": []
   },
   "scope": {
     "product_types": [

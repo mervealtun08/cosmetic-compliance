@@ -13,8 +13,7 @@
     "ec": [
       "212-442-3"
     ],
-    "is_group": true,
-    "matching": "manual_review"
+    "is_group": true
   },
   "scope": {
     "product_types": [
