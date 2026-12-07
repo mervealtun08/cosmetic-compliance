@@ -12,7 +12,8 @@
       "305-897-5"
     ],
     "colour_index": "47005",
-    "colour": "yellow"
+    "colour": "yellow",
+    "is_group": true
   },
   "scope": {
     "product_types": [

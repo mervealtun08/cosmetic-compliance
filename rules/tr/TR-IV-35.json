@@ -12,7 +12,8 @@
       "220-036-2"
     ],
     "colour_index": "16255",
-    "colour": "red"
+    "colour": "red",
+    "is_group": true
   },
   "scope": {
     "product_types": [

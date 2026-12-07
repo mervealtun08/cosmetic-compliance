@@ -25,6 +25,12 @@
     "other": "",
     "label_warnings": ""
   },
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable",
+    "footnotes": "not_applicable"
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,

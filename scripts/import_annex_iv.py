@@ -22,6 +22,7 @@ from rawcols import add_missing_raw_columns, raw_columns
 from rule_protection import Guard, is_protected
 from amendments import default_index, introduced_by as amendment_introduced_by
 from source_text import strip_markers
+from substance_group import set_group_fields
 
 try:
     import docx
@@ -179,6 +180,8 @@ def build(jur, e, names=None):
         substance["colour"] = colour
     elif f:
         flags.append(f"renk taninmadi: '{f}'")
+    # is_group adin metninden, matching tanimlayicidan (CAS / INCI / colour_index); diger ekler ile ayni ortak kural
+    set_group_fields(substance, jur)
     bad = [x for x in substance["cas"] if not cas_ok(x)]
     if bad:
         flags.append(f"CAS kontrol hanesi hatali: {', '.join(bad)}")

@@ -10,7 +10,8 @@
     "cas": [],
     "ec": [],
     "colour_index": "45410",
-    "colour": "red"
+    "colour": "red",
+    "is_group": true
   },
   "scope": {
     "product_types": [

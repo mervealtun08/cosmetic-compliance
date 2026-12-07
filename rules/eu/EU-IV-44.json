@@ -12,7 +12,8 @@
       "217-699-5"
     ],
     "colour_index": "19140",
-    "colour": "yellow"
+    "colour": "yellow",
+    "is_group": true
   },
   "scope": {
     "product_types": [
