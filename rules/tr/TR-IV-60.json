@@ -12,7 +12,8 @@
       "222-573-8"
     ],
     "colour_index": "42051",
-    "colour": "blue"
+    "colour": "blue",
+    "is_group": true
   },
   "scope": {
     "product_types": [

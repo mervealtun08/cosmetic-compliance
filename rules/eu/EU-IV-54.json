@@ -10,7 +10,8 @@
     "cas": [],
     "ec": [],
     "colour_index": "40215",
-    "colour": "orange"
+    "colour": "orange",
+    "is_group": true
   },
   "scope": {
     "product_types": [
@@ -24,6 +25,12 @@
     "max_concentration": "",
     "other": "",
     "label_warnings": ""
+  },
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable",
+    "footnotes": "not_applicable"
   },
   "dates": {
     "applies_from": "2013-07-11",

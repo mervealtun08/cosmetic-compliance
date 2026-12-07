@@ -1335,14 +1335,21 @@ def enrich_core(rule):
         merge_footnotes(base, st)
         assign_operators(base, st)
         return base, st
-    if not any(raw.get(k) for k in ("max_concentration", "other", "label_warnings")):
-        return base, None
     if "status" in rule and protection_reason(rule) and "structuring" not in rule:
         # Elle modellenmis pilot kural (kosullar elle: conditions/warnings ...; hic otomatik yapilandirilmamis).
         # v1.4'te raw_columns kaynaktan eklendi; otomatik yapilandirma uygulanmaz (onceki davranis korunur).
         # ("status" sarti: status'suz sentetik kayitlar korunan sayilmaz.)
         # v1.6: kayit OLDUGU GIBI doner (strip_own'suz): elle yazilan requirements (or. V-12 grup toplami) silinmez.
+        # structuring isteğe bagli alan oldugu icin korunan pilota YAZILMAZ (koruma kapisi engellerdi); geri kalan
+        # pilotlar docs/import-reports/protected-pilots-lag.md'de listeli.
         return json.loads(json.dumps(rule)), None
+    if not any(raw.get(k) for k in ("max_concentration", "other", "label_warnings")):
+        # Tekduzelik: her Ek III-VI kaydinda structuring bulunur (motor "structuring var mi?" diye sormaz). Kosul sutunu
+        # yoksa uc boyut not_applicable; dipnot boyutu footnotes[]'ten (Ek IV 194 kayit, hepsi not_applicable).
+        st = {"limits": "not_applicable", "other_conditions": "not_applicable", "label_warnings": "not_applicable"}
+        merge_footnotes(base, st)
+        base["structuring"] = st
+        return base, st
     fmap = subpart_map(raw.get("product_type_body_parts", ""))
     owned_limits = bool(base.get("limits"))  # ice aktarici / elle: dokunma
     unparsed = []

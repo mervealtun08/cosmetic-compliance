@@ -12,7 +12,8 @@
       "220-491-7"
     ],
     "colour_index": "15985",
-    "colour": "yellow"
+    "colour": "yellow",
+    "is_group": true
   },
   "scope": {
     "product_types": [

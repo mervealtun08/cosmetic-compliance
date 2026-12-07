@@ -4,8 +4,12 @@ substance.is_group ve substance.matching iki AYRI sorudur; biri otekini belirlem
 - is_group: girdi bir madde AILESINI mi kapsiyor? Yalniz ADIN METNINDEN okunur ("... and its salts", "... compounds",
   "Barbiturates", "... ve tuzları", "... bileşikleri", "İnorganik sülfitler ve bisülfitler"). Tanimlayici (CAS/EC)
   varligi grup kaniti DEGILDIR: EU-II-1155 tekil bir azo boyasidir, CAS'i yok ama EC'si var -> grup degil.
-- matching: motor maddeyi tanimlayiciyla eslestirebilir mi? Yalniz tanimlayici durumundan: CAS ve INCI ikisi de yoksa
-  "manual_review"; aksi halde alan YAZILMAZ (yokluk = tanimlayiciyla eslestirme; kullanici karari).
+- matching: motor maddeyi tanimlayiciyla eslestirebilir mi? Yalniz tanimlayici durumundan: CAS, INCI ve colour_index
+  UCU de yoksa "manual_review"; aksi halde alan YAZILMAZ (yokluk = tanimlayiciyla eslestirme; kullanici karari).
+  colour_index Ek IV'te kimliktir (281 kaydin tek tanimlayicisi): Ek IV istisna degil, kural genel.
+- Ek IV: "... and its insoluble barium, strontium and zirconium lakes, salts and pigments" ad kuraliyla grup (lakes,
+  pigments; TR lakları / lakeleri / pigmentleri). On aciklamadaki tuz/lak hukmu (preamble.json
+  colorant_salts_and_lakes) kayit bazinda YAZILMAZ: genel kural tek yerde (Ek II onceligi karariyla ayni kalip).
 
 "Reaction mass of ...", "A mixture of: ...", "Reaction product(s) of/with ..." tek bir madde kimligidir (EC numarali
 UVCB / tanimli karisim), aile degil: icindeki cogul SINIF kelimeleri grup sayilmaz.
@@ -16,7 +20,7 @@ import re
 # Aile kelimesi bilesik kelimenin SONUNDA da taninir, YALNIZ COGUL bicimde: "di-C6-8-branched alkylesters" (EU-II-1485),
 # "Nitroderivatives" (EU-II-72) aile; "dipentylester" (II-1151), "diester of ..." tekil, belirli madde.
 FAMILY_EN = re.compile(
-    r"\b(?:and|or)\s+(?:its|their)\s+(?:[\w-]+\s+)?salts\b|\b\w*(?:compounds|derivatives|isomers|esters|salts)\b"
+    r"\b(?:and|or)\s+(?:its|their)\s+(?:[\w-]+\s+)?salts\b|\b\w*(?:compounds|derivatives|isomers|esters|salts|lakes|pigments)\b"
     r"|\bderivs\b", re.I)
 # Cogul kimyasal sinif adlari tek tek (genel cogul eki KULLANILMAZ: "Anamirta cocculus", "Strontium polycarboxylate"
 # tekildir). "galenical preparations" bitkinin bicimidir, madde ailesi degil.
@@ -33,7 +37,7 @@ FAMILY_TR = re.compile(
     # Bilesik kelime sonunda da (yalniz cogul "-ler"): "alkilesterleri" (TR-II-1485) aile; "dipentilester" (TR-II-1151),
     # "Hekzilester" (TR-VI-28), "tuzu" tekil. "piroliz-türevleri" (AB "pyrolysis-derived") tireyle bagli niteleyicidir,
     # aile degil (EU/TR-II-633..635)
-    r"\b\w*(?:tuzlar|bileşikler|izomerler|esterler)\w*|(?<!-)\b\w*türevler\w*", re.I)
+    r"\b\w*(?:tuzlar|bileşikler|izomerler|esterler|laklar|lakeler|pigmentler)\w*|(?<!-)\b\w*türevler\w*", re.I)
 CLASS_TR = re.compile(
     r"\bkompleksler\w*|\btürleri\b|\bspecies\b|\bmaddeler\b|\bboyalar[ıi]?\b|\bmikrofiberler\w*"
     r"|\b[\wçğıöşü’'-]*(?:jenler|oi[dt]ler|biyotikler|otikler|uratlar|boratlar|benzoatlar|sülfürler"
@@ -73,6 +77,6 @@ def set_group_fields(substance: dict, jurisdiction: str) -> dict:
     substance.pop("matching", None)
     if is_group_name(substance.get("name") or "", jurisdiction):
         substance["is_group"] = True
-    if not substance.get("cas") and not substance.get("inci"):
+    if not substance.get("cas") and not substance.get("inci") and not substance.get("colour_index"):
         substance["matching"] = "manual_review"
     return substance

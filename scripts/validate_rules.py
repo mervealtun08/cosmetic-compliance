@@ -40,6 +40,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from nanomaterial import NANO_WORD_RE, exempt_annexes, nano_texts  # noqa: E402
 import product_forms as PF  # noqa: E402
 from subparts import split_subparts  # noqa: E402
+from rule_protection import protection_reason  # noqa: E402
 
 SCHEMA_PATH = Path("schema/rule.schema.json")
 RULES_DIR = Path("rules")
@@ -168,6 +169,10 @@ def structuring_value_problems(rule: dict) -> list[str]:
     """
     st = rule.get("structuring")
     if not st:
+        # Tekduzelik (2026-12-07): her Ek III-VI kaydinda structuring bulunur; yalniz korunan pilotlar geri kalir
+        # (koruma kapisi istege bagli yeni alani engeller; liste docs/import-reports/protected-pilots-lag.md)
+        if rule.get("annex") in ("III", "IV", "V", "VI") and "status" in rule and not protection_reason(rule):
+            return ["structuring yok: Ek III-VI'da her kayitta zorunlu (korunan pilotlar haric)"]
         return []
     out = []
     raw = rule.get("raw_columns")

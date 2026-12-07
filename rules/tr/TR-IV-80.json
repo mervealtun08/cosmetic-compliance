@@ -12,7 +12,8 @@
       "240-474-8"
     ],
     "colour_index": "45430",
-    "colour": "red"
+    "colour": "red",
+    "is_group": true
   },
   "scope": {
     "product_types": [
