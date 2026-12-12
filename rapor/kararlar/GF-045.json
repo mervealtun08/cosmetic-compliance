@@ -1,0 +1,364 @@
+{
+ "vaka_kodu": "GF-045",
+ "karar": "uzman_incelemesi_gerekli",
+ "yetki_alani_sonuclari": {
+  "TR": "uzman_incelemesi_gerekli",
+  "AB": "uzman_incelemesi_gerekli"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "TR-III-12 (HYDROGEN PEROXIDE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.limits=none; structuring.other_conditions=partial; structuring.unparsed (7 metin)); koşul serbest metin olarak kaldı (structuring.limits=none); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "INPUT-KIMYASAL-REAKSIYON: Üretimde kimyasal reaksiyon beyan edilmiş; bitmiş ürün bileşimi girdiden farklıdır",
+   "kural_dogrulanmamis: TR-III-12: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)"
+  ],
+  "AB": [
+   "EU-III-12 (HYDROGEN PEROXIDE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.limits=none; structuring.other_conditions=partial; structuring.unparsed (7 metin)); koşul serbest metin olarak kaldı (structuring.limits=none); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "INPUT-KIMYASAL-REAKSIYON: Üretimde kimyasal reaksiyon beyan edilmiş; bitmiş ürün bileşimi girdiden farklıdır",
+   "kural_dogrulanmamis: EU-III-12: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-III-12",
+   "inci": "HYDROGEN PEROXIDE",
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.limits=none; structuring.other_conditions=partial; structuring.unparsed (7 metin)); koşul serbest metin olarak kaldı (structuring.limits=none); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "hesap_adimlari": [
+    "HM-02: 10 × 30/100 = 3"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "III",
+    "sira": "12",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "12 | Hydrogen peroxide and other compounds or mixtures that release hydrogen peroxide, including carbamide peroxide and zinc peroxide, with the exception of the following substances in Annex II: — No 1397, 1398, 1399 | Hydrogen peroxide | 7722-84-1 | 231-765-0 | (a) Hair products (b) Skin products (c) Nail hardening products (d) Oral products, including mouth rinse, tooth paste and tooth whitening or bleaching products (e) Tooth whitening or bleaching products (f) Products intended for eyelashes | (a) 12 % of H 2 O 2 (40 volumes), present or released (b) 4 % of H 2 O 2 , present or released (c",
+    "konum": "Annex III, reference number 12",
+    "getiren_degisiklik": "Commission Regulation (EU) 2019/831 (M32)"
+   },
+   "yururluk_tarihi": "2019-06-12",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-III-12",
+   "inci": "HYDROGEN PEROXIDE",
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.limits=none; structuring.other_conditions=partial; structuring.unparsed (7 metin)); koşul serbest metin olarak kaldı (structuring.limits=none); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "hesap_adimlari": [
+    "HM-02: 10 × 30/100 = 3"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "III",
+    "sira": "12",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "12 | Hidrojen peroksit ile karbamid peroksit ve çinko peroksit dahil hidrojen peroksit açığa çıkaran diğer bileşikler veya karışımlar | Hydrogen peroxide | 7722-84- 1 | 231-765- 0 | (a) Saç ürünleri (b) Cilt bakım ürünleri (c) Tırnak sertleştirici ürünler (d) Ağız çalkalama ürünleri, diş macunları ve diş beyazlatıcılar veya ağartıcı ürünleri içeren ağız bakım ürünleri (e) Diş beyazlatıcılar veya ağartıcı ürünler f) Kirpiklere uygulanması amaçlanan ürünler | (a) % 12 H2O2 (40 volüm), mevcut veya açığa çıkan (b) % 4 H2O2, mevcut veya açığa çıkan (c) % 2 H2O2, mevcut veya açığa çıkan (d) ≤ % 0,1 ",
+    "konum": "Ek III, referans numarası 12",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  }
+ ],
+ "etiket_yukumlulukleri": [
+  {
+   "yetki_alani": "AB",
+   "inci": "HYDROGEN PEROXIDE",
+   "C": 3.0,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Wear suitable gloves",
+   "gerekce": "AB Ek III s.12",
+   "kural_id": "EU-III-12",
+   "grup_adi": null,
+   "dogrulama_durumu": "taslak"
+  },
+  {
+   "yetki_alani": "AB",
+   "inci": "HYDROGEN PEROXIDE",
+   "C": 3.0,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Contains hydrogen peroxide Avoid contact with eyes Rinse immediately if product comes into contact with them.",
+   "gerekce": "AB Ek III s.12",
+   "kural_id": "EU-III-12",
+   "grup_adi": null,
+   "dogrulama_durumu": "taslak"
+  },
+  {
+   "yetki_alani": "AB",
+   "inci": "HYDROGEN PEROXIDE",
+   "C": 3.0,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Concentration of H 2 O 2 present or released indicated in percentage. Not to be used on a person under 18 years of age. To be only sold to dental practitioners. For each cycle of use, the first use to be only done by dental practitioners or under their direct supervision if an equivalent level of safety is ensured. Afterwards to be provided to the consumer to complete the cycle of use.",
+   "gerekce": "AB Ek III s.12",
+   "kural_id": "EU-III-12",
+   "grup_adi": null,
+   "dogrulama_durumu": "taslak"
+  },
+  {
+   "yetki_alani": "AB",
+   "inci": "HYDROGEN PEROXIDE",
+   "C": 3.0,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "For professional use only. Avoid contact with eyes. Rinse eyes immediately if product comes into contact with them. Contains hydrogen peroxide",
+   "gerekce": "AB Ek III s.12",
+   "kural_id": "EU-III-12",
+   "grup_adi": null,
+   "dogrulama_durumu": "taslak"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "HYDROGEN PEROXIDE",
+   "C": 3.0,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Uygun eldiven kullanınız.",
+   "gerekce": "TR Ek III s.12",
+   "kural_id": "TR-III-12",
+   "grup_adi": null,
+   "dogrulama_durumu": "taslak"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "HYDROGEN PEROXIDE",
+   "C": 3.0,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Hidrojen peroksit İçerir. Gözle temasından kaçınınız. Ürünün gözle teması halinde derhal durulayınız.",
+   "gerekce": "TR Ek III s.12",
+   "kural_id": "TR-III-12",
+   "grup_adi": null,
+   "dogrulama_durumu": "taslak"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "HYDROGEN PEROXIDE",
+   "C": 3.0,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Mevcut veya açığa çıkan H2O2 konsantrasyonu yüzde ile gösterilir. 18 yaşın altındaki kişilerin kullanımına uygun değildir. Sadece diş hekimlerine satılabilir. Her kullanım periyodunun ilk kullanımında diş hekimleri tarafından uygulanır veya diş hekimlerinin uygun görmesi durumunda ilk kullanım ve daha sonra gerekli kullanım süresini tamamlamak için tüketicinin kullanımına sunulabilir.",
+   "gerekce": "TR Ek III s.12",
+   "kural_id": "TR-III-12",
+   "grup_adi": null,
+   "dogrulama_durumu": "taslak"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "HYDROGEN PEROXIDE",
+   "C": 3.0,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "“Sadece profesyonel kullanım içindir.” Gözle temasından kaçınınız. Ürünün gözle teması halinde derhal durulayınız. Hidrojen peroksit içerir.”",
+   "gerekce": "TR Ek III s.12",
+   "kural_id": "TR-III-12",
+   "grup_adi": null,
+   "dogrulama_durumu": "taslak"
+  }
+ ],
+ "uyarilar": [
+  "[AB] EU-III-12 (HYDROGEN PEROXIDE): yalnız profesyonel kullanım — For professional use only",
+  "[TR] TR-III-12 (HYDROGEN PEROXIDE): yalnız profesyonel kullanım — Sadece profesyonel kullanım içindir"
+ ],
+ "cakismalar": [
+  {
+   "yetki_alani": "TR",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "TR-III-12: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "HYDROGEN PEROXIDE"
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "veri_eksik",
+   "aciklama": "HM-04 (Perfume): PARFUM için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "EU-III-12: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "HYDROGEN PEROXIDE"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "veri_eksik",
+   "aciklama": "HM-04 (Perfume): PARFUM için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  }
+ ],
+ "eksik_veriler": [
+  "HM-04 (Perfume): bileşim durumu 'beyan_edilmemis'; 'PARFUM' payı için TDS/bileşim belgesi gerekli",
+  "INPUT-KIMYASAL-REAKSIYON: Üretimde kimyasal reaksiyon beyan edilmiş; bitmiş ürün bileşimi girdiden farklıdır",
+  "[AB] HM-04: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli",
+  "[TR] HM-04: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "hair_products",
+   "rinse_off_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": true,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "HYDROXYETHYL CETYLDIMONIUM PHOSPHATE",
+   "cas": [
+    "89452-22-2"
+   ],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-01: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "HYDROGEN PEROXIDE",
+   "cas": [
+    "7722-84-1"
+   ],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-02: 10 × 30/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-III-12"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-III-12"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "AQUA",
+   "cas": [
+    "7732-18-5"
+   ],
+   "C_min": 94.0,
+   "C_max": 94.0,
+   "C_alerjen_max": 94.0,
+   "hesap_adimlari": [
+    "HM-02: 10 × 70/100 = 7",
+    "HM-03: 87 × 100/100 = 87",
+    "Toplam C(AQUA) = 94"
+   ],
+   "ham_maddeler": [
+    "HM-02",
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PARFUM",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 0.0,
+   "C_alerjen_max": 0.0,
+   "hesap_adimlari": [
+    "HM-04: 0 × 100/100 = 0"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-3152783aac1b3f95",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

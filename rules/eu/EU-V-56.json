@@ -183,5 +183,19 @@
       "kind": "large_body_area",
       "effect": "applied"
     }
-  ]
+  ],
+  "verification": {
+    "status": "taslak",
+    "checks": [
+      "sema",
+      "kaynak",
+      "kapsam",
+      "ab_tr_tutarlilik"
+    ],
+    "failed_checks": [
+      "kisit_tipi: limits[0] hesaplama bazı (basis) yok; limits[1] hesaplama bazı (basis) yok; limits[2] hesaplama bazı (basis) yok"
+    ],
+    "date": "2026-12-11",
+    "by": null
+  }
 }

@@ -1,0 +1,400 @@
+{
+ "vaka_kodu": "GF-026",
+ "karar": "uygun",
+ "yetki_alani_sonuclari": {
+  "TR": "uygun",
+  "AB": "uygun"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+  ],
+  "AB": [
+   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-37",
+   "inci": "BROMOCHLOROPHENE",
+   "C_min": 0.09,
+   "C_max": 0.09,
+   "sinir": 0.1,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.09 <= sınır %0.1",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-20: 0.36 × 25/100 = 0.09"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "37",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "37 | 2,2'-methylenebis(6-bromo-4-chlorophenol) | Bromochlorophene | 15435-29-7 | 239-446-8 |  | 0,1 % |  | ",
+    "konum": "Annex V, reference number 37",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-37",
+   "inci": "BROMOCHLOROPHENE",
+   "C_min": 0.09,
+   "C_max": 0.09,
+   "sinir": 0.1,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.09 <= sınır %0.1",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-20: 0.36 × 25/100 = 0.09"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "37",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "37 | 2,2'-metilenbis(6- bromo-4- kloro fenol) | Bromochlorophene | 15435-29-7 | 239-446-8 |  | % 0,1 |  | ",
+    "konum": "Ek V, referans numarası 37",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  }
+ ],
+ "etiket_yukumlulukleri": [],
+ "uyarilar": [],
+ "cakismalar": [],
+ "eksik_veriler": [],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "face_cream",
+   "face_products",
+   "leave_on_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": false,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "AQUA",
+   "cas": [
+    "7732-18-5"
+   ],
+   "C_min": 82.24,
+   "C_max": 82.24,
+   "C_alerjen_max": 82.24,
+   "hesap_adimlari": [
+    "HM-01: 82.24 × 100/100 = 82.24"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERIN",
+   "cas": [
+    "56-81-5"
+   ],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-02: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "XANTHAN GUM",
+   "cas": [
+    "11138-66-2"
+   ],
+   "C_min": 0.3,
+   "C_max": 0.3,
+   "C_alerjen_max": 0.3,
+   "hesap_adimlari": [
+    "HM-03: 0.3 × 100/100 = 0.3"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CAPRYLIC/CAPRIC TRIGLYCERIDE",
+   "cas": [
+    "65381-09-1"
+   ],
+   "C_min": 8.0,
+   "C_max": 8.0,
+   "C_alerjen_max": 8.0,
+   "hesap_adimlari": [
+    "HM-04: 8 × 100/100 = 8"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERYL STEARATE CITRATE",
+   "cas": [],
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-05: 2 × 100/100 = 2"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CETEARYL ALCOHOL",
+   "cas": [
+    "67762-27-0"
+   ],
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-06: 2 × 100/100 = 2"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SUCROSE STEARATE",
+   "cas": [
+    "25168-73-4"
+   ],
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-07: 2 × 100/100 = 2"
+   ],
+   "ham_maddeler": [
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "DISODIUM EDTA",
+   "cas": [
+    "139-33-3"
+   ],
+   "C_min": 0.1,
+   "C_max": 0.1,
+   "C_alerjen_max": 0.1,
+   "hesap_adimlari": [
+    "HM-08: 0.1 × 100/100 = 0.1"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "BROMOCHLOROPHENE",
+   "cas": [
+    "15435-29-7"
+   ],
+   "C_min": 0.09,
+   "C_max": 0.09,
+   "C_alerjen_max": 0.09,
+   "hesap_adimlari": [
+    "HM-20: 0.36 × 25/100 = 0.09"
+   ],
+   "ham_maddeler": [
+    "HM-20"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-V-37"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-V-37"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PROPYLENE GLYCOL",
+   "cas": [
+    "57-55-6"
+   ],
+   "C_min": 0.27,
+   "C_max": 0.27,
+   "C_alerjen_max": 0.27,
+   "hesap_adimlari": [
+    "HM-20: 0.36 × 75/100 = 0.27"
+   ],
+   "ham_maddeler": [
+    "HM-20"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-84cda6a03fc07531",
+  "degerlendirme_tarihi": "2026-12-10"
+ }
+}

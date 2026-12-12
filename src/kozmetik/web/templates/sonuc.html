@@ -1,0 +1,75 @@
+{% extends "taban.html" %}
+{% set ad = {"uygun": "UYGUN", "uygun_degil": "UYGUN DEĞİL", "uzman_incelemesi_gerekli": "UZMAN İNCELEMESİ GEREKLİ"} %}
+{% block icerik %}
+<h1>Sonuç — {{ p.vaka_kodu or "adsız ürün" }}</h1>
+<div class="karar {{ p.karar }}">{{ ad[p.karar] }}</div>
+<p>
+{% for y, k in p.yetki_alani_sonuclari.items() %}<span class="etiket {{ k }}">{{ y }}: {{ ad[k] }}</span> {% endfor %}
+&nbsp; <a class="dugme ikincil" href="/sonuc/{{ sid }}.pdf">PDF rapor</a> <a class="dugme ikincil" href="/sonuc/{{ sid }}.json">JSON karar paketi</a>
+</p>
+<p class="kucuk">Güvenilirlik kapısı: {{ p.guvenilirlik_kapisi }} · kural sürümü {{ p.surumler.kural_surumu }} · kod {{ p.surumler.kod_surumu }} · değerlendirme tarihi {{ p.surumler.degerlendirme_tarihi }}</p>
+
+<div class="kutu"><b>Karar gerekçesi</b>
+{% for y, g in p.karar_gerekcesi.items() %}<div><b>{{ y }}</b><ul>{% for x in g %}<li>{{ x }}</li>{% endfor %}</ul></div>{% endfor %}
+</div>
+
+<h2>Açıklama ({{ "LLM: " ~ a.model if a.kaynak == "llm" else "şablon — doğrudan kural kaydından" }})</h2>
+<div class="kutu">
+  {% for satir in a.metin.split("\n") %}<div>{{ satir }}</div>{% endfor %}
+  {% for n in a.notlar %}<p class="kucuk">{{ n }}</p>{% endfor %}
+  <table style="margin-top:8px"><tr><th>Atıf</th><th>Durum</th><th>Neden</th></tr>
+  {% for at in a.atiflar %}
+  <tr><td>{{ at.metin }}</td>
+      <td>{% if at.durum == "dogrulandi" %}<span class="etiket rozet-ok">doğrulandı</span>{% else %}<span class="etiket rozet-hata">doğrulanamadı</span>{% endif %}</td>
+      <td class="kucuk">{{ at.neden }}{% if at.durum != "dogrulandi" %} — <span class="uyari">bu ifade uygunluk kararı olarak sunulmaz</span>{% endif %}</td></tr>
+  {% endfor %}
+  </table>
+</div>
+
+<h2>Tetiklenen kurallar ve mevzuat dayanakları</h2>
+<table>
+<tr><th>Yetki</th><th>Kural</th><th>INCI</th><th>C % (min–max)</th><th>Sınır % (≤)</th><th>Sonuç</th><th>Gerekçe</th><th>Mevzuat dayanağı</th></tr>
+{% for t in p.tetiklenen_kurallar %}
+<tr>
+  <td>{{ t.yetki_alani }}</td><td>{{ t.kural_id }}<div class="kucuk">{{ t.dogrulama_durumu }} · {{ t.rol }}</div></td>
+  <td>{{ t.inci }}</td><td>{{ t.C_min }} – {{ t.C_max }}</td><td>{{ t.sinir if t.sinir is not none else "—" }}</td>
+  <td><span class="etiket {{ t.sonuc }}">{{ ad[t.sonuc] }}</span>{% if t.ham_sonuc != t.sonuc %}<div class="kucuk">ham: {{ t.ham_sonuc }}</div>{% endif %}</td>
+  <td>{{ t.gerekce }}{% if t.kapi_notu %}<div class="kucuk">{{ t.kapi_notu }}</div>{% endif %}</td>
+  <td>{{ t.mevzuat_atfi.mevzuat }}, Ek {{ t.mevzuat_atfi.ek }} s.{{ t.mevzuat_atfi.sira }}
+      <div class="kucuk">metin sürümü: {{ t.mevzuat_atfi.metin_surumu }} · yürürlük: {{ t.yururluk_tarihi }} · {{ t.yururluk_durumu or "" }}</div>
+      <div class="alinti">“{{ t.mevzuat_atfi.alinti[:400] }}”</div></td>
+</tr>
+{% else %}<tr><td colspan="8">Hiçbir kural tetiklenmedi.</td></tr>{% endfor %}
+</table>
+
+{% if p.etiket_yukumlulukleri %}
+<h2>Etiket yükümlülükleri</h2>
+<table><tr><th>Yetki</th><th>INCI</th><th>C %</th><th>Eşik %</th><th>Yükümlülük</th><th>Gerekçe</th></tr>
+{% for e in p.etiket_yukumlulukleri %}<tr><td>{{ e.yetki_alani }}</td><td>{{ e.inci }}</td><td>{{ e.C }}</td><td>{{ e.esik }}</td><td>{{ e.metin }}</td><td>{{ e.gerekce }}</td></tr>{% endfor %}
+</table>
+{% endif %}
+
+<h2>INCI eşleştirme ve hesap izlenebilirliği</h2>
+<form action="/sonuc/{{ sid }}/onay" method="post">
+<table>
+<tr><th>INCI</th><th>CAS</th><th>C % (min–max)</th><th>Hesap adımları H(j) × B(i,j) / 100</th><th>Eşleşme</th><th>Kullanıcı onayı / CAS düzeltmesi</th></tr>
+{% for m in p.maddeler %}
+<tr>
+  <td>{{ m.inci }}</td><td>{{ m.cas|join(", ") }}</td><td>{{ m.C_min }} – {{ m.C_max }}</td>
+  <td class="kucuk">{% for s in m.hesap_adimlari %}{{ s }}<br>{% endfor %}</td>
+  <td class="kucuk">{% for y, e in m.eslesme.items() %}<b>{{ y }}</b>: {{ e.yol }} {{ e.kurallar|join(", ") }}
+      {% if e.celiski %}<div class="uyari">çelişki: {{ e.celiski }}</div>{% endif %}
+      {% if e.girdi_belirsiz %}<div class="uyari">{{ e.girdi_belirsiz }}</div>{% endif %}<br>{% endfor %}
+      {% if adaylar.get(m.inci) %}<div>aday öneri (otomatik kabul edilmez): {{ adaylar[m.inci]|join(", ") }}</div>{% endif %}</td>
+  <td><input name="cas_{{ m.inci }}" placeholder="doğru CAS (ops.)"></td>
+</tr>
+{% endfor %}
+</table>
+<p><button>Onaylanan CAS'larla yeniden değerlendir</button></p>
+</form>
+
+{% for baslik, alan in [("Çakışmalar", p.cakismalar), ("Eksik veriler / belge talepleri", p.eksik_veriler), ("Uyarılar", p.uyarilar)] %}
+{% if alan %}<h2>{{ baslik }}</h2><ul>{% for x in alan %}<li>{% if x is mapping %}<b>{{ x.tur }}</b>{% if x.engelleyici %} (kesin kararı engeller){% endif %}: {{ x.aciklama }}{% else %}{{ x }}{% endif %}</li>{% endfor %}</ul>{% endif %}
+{% endfor %}
+<p><a href="/" class="dugme ikincil">Yeni değerlendirme</a></p>
+{% endblock %}

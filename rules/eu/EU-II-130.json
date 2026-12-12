@@ -34,5 +34,18 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2)."
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2).",
+  "verification": {
+    "status": "otomatik_dogrulandi",
+    "checks": [
+      "sema",
+      "kaynak",
+      "kisit_tipi",
+      "kapsam",
+      "ab_tr_tutarlilik"
+    ],
+    "failed_checks": [],
+    "date": "2026-12-11",
+    "by": null
+  }
 }

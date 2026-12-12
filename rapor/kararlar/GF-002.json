@@ -1,0 +1,264 @@
+{
+ "vaka_kodu": "GF-002",
+ "karar": "uzman_incelemesi_gerekli",
+ "yetki_alani_sonuclari": {
+  "TR": "uzman_incelemesi_gerekli"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "TR-III-157 (ROSE KETONES): güvenilirlik kapısı: doğrulama durumu: taslak (ab_tr_tutarlilik: AB–TR CAS farkı (['23696-85-7', '23726-91-2', '23726-92-3', '23726-94-5', '24720-09-0', '43052-87-5', '57378-68-4', '71048-82-3'] / ['23696-85-7', '23726-91-2', '23726-92-2', '23726-94-5', '24720-09-0', '43052-87-5', '57378-68-4', '71048-82-3']))",
+   "kural_dogrulanmamis: TR-III-157: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-III-157",
+   "inci": "ROSE KETONES",
+   "C_min": 0.005,
+   "C_max": 0.005,
+   "sinir": 0.02,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.005 <= sınır %0.02 [b) Diğer ürünler]",
+   "kapi_notu": "güvenilirlik kapısı: doğrulama durumu: taslak (ab_tr_tutarlilik: AB–TR CAS farkı (['23696-85-7', '23726-91-2', '23726-92-3', '23726-94-5', '24720-09-0', '43052-87-5', '57378-68-4', '71048-82-3'] / ['23696-85-7', '23726-91-2', '23726-92-2', '23726-94-5', '24720-09-0', '43052-87-5', '57378-68-4', '71048-82-3']))",
+   "hesap_adimlari": [],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "III",
+    "sira": "157",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "157 (Değişik satır:RG-5/3/2024-32480) | 1-(2,6,6-trimetil-2-siklohekzen-1-il)-2-buten-1-on (38) 1-(2,6,6-Trimetilsiklohekza-1,3-dien-1-il)-2-buten-1-on(16) (38) 1-(2,6,6-Trimetil-3-siklohekzen-1-il)-2-buten-1-on(16) (38) (Z)-1-(2,6,6-trimetil-1-siklohekzen-1-il)-2-buten-1-on (16) (38) (E)-1-(2,6,6-Trimetil-1-siklohekzen-1-il)-2-buten-1-on(16) (38) | Alpha-Damascone; cis-Rose ketone 1 trans-Rose ketone 1 Rose ketone 4 (Damascone) Rose ketone 3 (delta-Damascone) trans-Rose ketone 3 cis-Rose ketone 2 (cis-beta-Damascone) trans-Rose ketone 2 (trans-beta-Damascone) | 43052-87-5/23726-94-5 24720-09-",
+    "konum": "Ek III, referans numarası 157",
+    "getiren_degisiklik": "RG 05.03.2024/32480 (Değişik satır)"
+   },
+   "yururluk_tarihi": "2024-03-05",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-29",
+   "inci": "PHENOXYETHANOL",
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "sinir": 1.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %1 <= sınır %1",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-05: 1 × 100/100 = 1"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "29",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "29 | 2-Fenoksietanol | Phenoxyethanol | 122-99-6 | 204-589-7 |  | % 1,0 |  | ",
+    "konum": "Ek V, referans numarası 29",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  }
+ ],
+ "etiket_yukumlulukleri": [
+  {
+   "yetki_alani": "TR",
+   "inci": "ROSE KETONES",
+   "C": 0.005,
+   "esik": 0.001,
+   "tur": "alerjen_grup",
+   "metin": "Bileşen listesinde 'Rose Ketones' grup adı yazılmalı",
+   "gerekce": "TR Ek III s.157 (grup adı: h sütunu)",
+   "kural_id": "TR-III-157",
+   "grup_adi": "Rose Ketones",
+   "dogrulama_durumu": "taslak"
+  }
+ ],
+ "uyarilar": [],
+ "cakismalar": [
+  {
+   "yetki_alani": "TR",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "TR-III-157: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "ROSE KETONES"
+  }
+ ],
+ "eksik_veriler": [],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "body_lotion",
+   "body_products",
+   "leave_on_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": false,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "AQUA",
+   "cas": [
+    "7732-18-5"
+   ],
+   "C_min": 82.995,
+   "C_max": 82.995,
+   "C_alerjen_max": 82.995,
+   "hesap_adimlari": [
+    "HM-01: 82.995 × 100/100 = 82.995"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERIN",
+   "cas": [
+    "56-81-5"
+   ],
+   "C_min": 4.0,
+   "C_max": 4.0,
+   "C_alerjen_max": 4.0,
+   "hesap_adimlari": [
+    "HM-02: 4 × 100/100 = 4"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CAPRYLIC/CAPRIC TRIGLYCERIDE",
+   "cas": [
+    "73398-61-5"
+   ],
+   "C_min": 9.0,
+   "C_max": 9.0,
+   "C_alerjen_max": 9.0,
+   "hesap_adimlari": [
+    "HM-03: 9 × 100/100 = 9"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CETEARYL ALCOHOL",
+   "cas": [
+    "67762-27-0"
+   ],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-04: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PHENOXYETHANOL",
+   "cas": [
+    "122-99-6"
+   ],
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-05: 1 × 100/100 = 1"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-V-29"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "ROSE KETONES",
+   "cas": [
+    "23696-85-7"
+   ],
+   "C_min": 0.0,
+   "C_max": 0.0,
+   "C_alerjen_max": 0.005,
+   "hesap_adimlari": [],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-III-157"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-62904260f91b1c67",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

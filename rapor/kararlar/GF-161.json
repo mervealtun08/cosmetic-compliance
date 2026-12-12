@@ -1,0 +1,334 @@
+{
+ "vaka_kodu": "GF-161",
+ "karar": "uygun_degil",
+ "yetki_alani_sonuclari": {
+  "AB": "uygun_degil"
+ },
+ "karar_gerekcesi": {
+  "AB": [
+   "EU-III-376 (RETINOL): C %0.2 > sınır %0.05"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-III-376",
+   "inci": "RETINOL",
+   "C_min": 0.2,
+   "C_max": 0.2,
+   "sinir": 0.05,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun_degil",
+   "ham_sonuc": "uygun_degil",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.2 > sınır %0.05",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-10: 0.2 × 100/100 = 0.2"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "III",
+    "sira": "376",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "(a) Body lotion: 0,05 % Retinol Equivalent (RE); (b) other leave-on and rinse-off products: 0,3 % RE | For any cosmetic product containing Retinol, Retinyl Acetate or Retinyl Palmitate the following labelling is obligatory: 'Contains Vitamin A. Consider your daily intake before use'. | (45) From 1 November 2025 ... shall not be placed on the Union market. From 1 May 2027 ...",
+    "konum": "Annex III, reference number 376, footnote (45)",
+    "getiren_degisiklik": "Commission Regulation (EU) 2024/996 (M51)"
+   },
+   "yururluk_tarihi": "2024-04-24",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  }
+ ],
+ "etiket_yukumlulukleri": [],
+ "uyarilar": [],
+ "cakismalar": [],
+ "eksik_veriler": [
+  "HM-09 (Pair2Phase2): bileşim durumu 'beyan_edilmemis'; 'ORYZA SATIVA BRAN CERA' payı için TDS/bileşim belgesi gerekli",
+  "HM-09 (Pair2Phase2): bileşim durumu 'beyan_edilmemis'; 'POTASSIUM CETYL PHOSPHATE' payı için TDS/bileşim belgesi gerekli",
+  "INPUT-VALIDATION-RAW-MATERIAL-SUM: HM-08: 'tam' bileşim toplamı %100 değil (alt %40, üst %40)"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "body_lotion",
+   "body_products",
+   "leave_on_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": false,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "AQUA",
+   "cas": [
+    "7732-18-5"
+   ],
+   "C_min": 79.8,
+   "C_max": 79.8,
+   "C_alerjen_max": 79.8,
+   "hesap_adimlari": [
+    "HM-01: 78.3 × 100/100 = 78.3",
+    "HM-02: 2 × 75/100 = 1.5",
+    "Toplam C(AQUA) = 79.8"
+   ],
+   "ham_maddeler": [
+    "HM-01",
+    "HM-02"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM COCOYL GLUTAMATE",
+   "cas": [
+    "68187-32-6"
+   ],
+   "C_min": 0.5,
+   "C_max": 0.5,
+   "C_alerjen_max": 0.5,
+   "hesap_adimlari": [
+    "HM-02: 2 × 25/100 = 0.5"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERIN",
+   "cas": [
+    "56-81-5"
+   ],
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-03: 2 × 100/100 = 2"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CARBOMER",
+   "cas": [
+    "9003-01-4"
+   ],
+   "C_min": 0.5,
+   "C_max": 0.5,
+   "C_alerjen_max": 0.5,
+   "hesap_adimlari": [
+    "HM-04: 0.5 × 100/100 = 0.5"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "DICAPRYLYL CARBONATE",
+   "cas": [
+    "1680-31-5"
+   ],
+   "C_min": 4.5,
+   "C_max": 4.5,
+   "C_alerjen_max": 4.5,
+   "hesap_adimlari": [
+    "HM-05: 4.5 × 100/100 = 4.5"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "MACADAMIA TERNIFOLIA SEED OIL",
+   "cas": [
+    "129811-19-4"
+   ],
+   "C_min": 4.0,
+   "C_max": 4.0,
+   "C_alerjen_max": 4.0,
+   "hesap_adimlari": [
+    "HM-06: 4 × 100/100 = 4"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SQUALANE",
+   "cas": [
+    "111-01-3"
+   ],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-07: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-07"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERYL OLEATE",
+   "cas": [
+    "25496-72-4"
+   ],
+   "C_min": 1.2,
+   "C_max": 1.2,
+   "C_alerjen_max": 1.2,
+   "hesap_adimlari": [
+    "HM-08: 3 × 40/100 = 1.2"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "POTASSIUM CETYL PHOSPHATE",
+   "cas": [
+    "19035-79-1"
+   ],
+   "C_min": 0.0,
+   "C_max": 2.5,
+   "C_alerjen_max": 2.5,
+   "hesap_adimlari": [
+    "HM-09: 2.5 × [0–100]/100 = [0–2.5] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-09"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "ORYZA SATIVA BRAN CERA",
+   "cas": [
+    "8016-60-2"
+   ],
+   "C_min": 0.0,
+   "C_max": 2.5,
+   "C_alerjen_max": 2.5,
+   "hesap_adimlari": [
+    "HM-09: 2.5 × [0–100]/100 = [0–2.5] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-09"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "RETINOL",
+   "cas": [
+    "68-26-8"
+   ],
+   "C_min": 0.2,
+   "C_max": 0.2,
+   "C_alerjen_max": 0.2,
+   "hesap_adimlari": [
+    "HM-10: 0.2 × 100/100 = 0.2"
+   ],
+   "ham_maddeler": [
+    "HM-10"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-III-376"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-da3277aa24011f4b",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

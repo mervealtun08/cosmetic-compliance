@@ -14,6 +14,7 @@
     "is_group": true
   },
   "scope": {
+    "covers_salts": null,
     "product_types": [
       "all"
     ],
@@ -47,5 +48,19 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.2)."
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2).",
+  "verification": {
+    "status": "taslak",
+    "checks": [
+      "sema",
+      "kaynak",
+      "kisit_tipi",
+      "ab_tr_tutarlilik"
+    ],
+    "failed_checks": [
+      "kapsam: scope.covers_salts belirlenemedi (null)"
+    ],
+    "date": "2026-12-11",
+    "by": null
+  }
 }

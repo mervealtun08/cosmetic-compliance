@@ -49,5 +49,18 @@
   "verified_by": null,
   "verified_date": null,
   "tr_counterpart": null,
-  "notes": "AB–TR FARKI: TR konsolide eklerde (05.03.2024 itibarıyla) retinol satırı bulunamadı. RE hesaplama katsayıları belirlenecek. Retinol için iki CAS/EC var (11103-57-4/234-328-2 ve 68-26-8/200-683-7). Tarihler dipnot 45'ten: 'From 1 November 2025 ... shall not be placed' ifadesi yasağın ilk günü olarak alındı."
+  "notes": "AB–TR FARKI: TR konsolide eklerde (05.03.2024 itibarıyla) retinol satırı bulunamadı. RE hesaplama katsayıları belirlenecek. Retinol için iki CAS/EC var (11103-57-4/234-328-2 ve 68-26-8/200-683-7). Tarihler dipnot 45'ten: 'From 1 November 2025 ... shall not be placed' ifadesi yasağın ilk günü olarak alındı.",
+  "verification": {
+    "status": "otomatik_dogrulandi",
+    "checks": [
+      "sema",
+      "kaynak",
+      "kisit_tipi",
+      "kapsam",
+      "ab_tr_tutarlilik"
+    ],
+    "failed_checks": [],
+    "date": "2026-12-11",
+    "by": null
+  }
 }

@@ -1,0 +1,302 @@
+{
+ "vaka_kodu": "GF-031",
+ "karar": "uzman_incelemesi_gerekli",
+ "yetki_alani_sonuclari": {
+  "TR": "uygun",
+  "AB": "uzman_incelemesi_gerekli"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+  ],
+  "AB": [
+   "kapsam_disi_mevzuat: CYCLOPENTASILOXANE: Tüzük (AT) No 1907/2006 (REACH) Ek XVII — D4/D5/D6 kısıtlaması kapsamında (Commission Regulation (EU) 2018/35, Commission Regulation (EU) 2024/1328); bu mevzuat kozmetik kural kütüphanesinin dışında, koşulları kütüphanede yok — uzman incelemesi"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-VI-21",
+   "inci": "ETHYLHEXYL DIMETHYL PABA",
+   "C_min": 4.0,
+   "C_max": 4.0,
+   "sinir": 8.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %4 <= sınır %8",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-05: 4 × 100/100 = 4"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "VI",
+    "sira": "21",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "21 | 2-Ethylhexyl 4-(dimethylamino)benzoate/Padimate O (USAN:BAN) | Ethylhexyl Dimethyl PABA | 21245-02-3 | 244-289-3 |  | 8 % |  | ",
+    "konum": "Annex VI, reference number 21",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-VI-21",
+   "inci": "ETHYLHEXYL DIMETHYL PABA",
+   "C_min": 4.0,
+   "C_max": 4.0,
+   "sinir": 8.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %4 <= sınır %8",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-05: 4 × 100/100 = 4"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "VI",
+    "sira": "21",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "21 | 2-Etilhekzil 4- (dimetilamino)benzoat/Padima t O (USAN:BAN) | Ethylhexyl Dimethyl PABA | 21245-02- 3 | 244-289-3 |  | %8 |  | ",
+    "konum": "Ek VI, referans numarası 21",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  }
+ ],
+ "etiket_yukumlulukleri": [],
+ "uyarilar": [],
+ "cakismalar": [
+  {
+   "yetki_alani": "AB",
+   "tur": "kapsam_disi_mevzuat",
+   "aciklama": "CYCLOPENTASILOXANE: Tüzük (AT) No 1907/2006 (REACH) Ek XVII — D4/D5/D6 kısıtlaması kapsamında (Commission Regulation (EU) 2018/35, Commission Regulation (EU) 2024/1328); bu mevzuat kozmetik kural kütüphanesinin dışında, koşulları kütüphanede yok — uzman incelemesi",
+   "engelleyici": true,
+   "inci": "CYCLOPENTASILOXANE"
+  },
+  {
+   "tur": "yetki_alani_ayrismasi",
+   "engelleyici": false,
+   "aciklama": "AB ve TR sonuçları farklı: TR=uygun, AB=uzman_incelemesi_gerekli"
+  }
+ ],
+ "eksik_veriler": [
+  "HM-02 (ABIL OSW-12): bileşim durumu 'beyan_edilmemis'; 'DIMETHICONE' payı için TDS/bileşim belgesi gerekli",
+  "HM-02 (ABIL OSW-12): bileşim durumu 'beyan_edilmemis'; 'DIMETHICONOL' payı için TDS/bileşim belgesi gerekli"
+ ],
+ "kapsam_disi": true,
+ "urun_profili": {
+  "tipler": [
+   "body_products",
+   "leave_on_products",
+   "sunscreen_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": false,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "CYCLOPENTASILOXANE",
+   "cas": [
+    "541-02-6"
+   ],
+   "C_min": 56.0,
+   "C_max": 56.0,
+   "C_alerjen_max": 56.0,
+   "hesap_adimlari": [
+    "HM-01: 56 × 100/100 = 56"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "DIMETHICONE",
+   "cas": [
+    "9006-65-9"
+   ],
+   "C_min": 0.0,
+   "C_max": 20.0,
+   "C_alerjen_max": 20.0,
+   "hesap_adimlari": [
+    "HM-02: 20 × [0–100]/100 = [0–20] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "DIMETHICONOL",
+   "cas": [
+    "70131-67-8"
+   ],
+   "C_min": 0.0,
+   "C_max": 20.0,
+   "C_alerjen_max": 20.0,
+   "hesap_adimlari": [
+    "HM-02: 20 × [0–100]/100 = [0–20] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "DIISOPROPYL ADIPATE",
+   "cas": [
+    "6938-94-9"
+   ],
+   "C_min": 10.0,
+   "C_max": 10.0,
+   "C_alerjen_max": 10.0,
+   "hesap_adimlari": [
+    "HM-03: 10 × 100/100 = 10"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "C12-15 ALKYL BENZOATE",
+   "cas": [
+    "68411-27-8"
+   ],
+   "C_min": 10.0,
+   "C_max": 10.0,
+   "C_alerjen_max": 10.0,
+   "hesap_adimlari": [
+    "HM-04: 10 × 100/100 = 10"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "ETHYLHEXYL DIMETHYL PABA",
+   "cas": [
+    "21245-02-3"
+   ],
+   "C_min": 4.0,
+   "C_max": 4.0,
+   "C_alerjen_max": 4.0,
+   "hesap_adimlari": [
+    "HM-05: 4 × 100/100 = 4"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-VI-21"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-VI-21"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-5beac36d6d1001cd",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

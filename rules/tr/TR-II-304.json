@@ -16,6 +16,7 @@
     "is_group": true
   },
   "scope": {
+    "covers_salts": true,
     "product_types": [
       "all"
     ],
@@ -38,5 +39,18 @@
   "verified_by": null,
   "verified_date": null,
   "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
-  "eu_counterpart": "EU-II-304"
+  "eu_counterpart": "EU-II-304",
+  "verification": {
+    "status": "otomatik_dogrulandi",
+    "checks": [
+      "sema",
+      "kaynak",
+      "kisit_tipi",
+      "kapsam",
+      "ab_tr_tutarlilik"
+    ],
+    "failed_checks": [],
+    "date": "2026-12-11",
+    "by": null
+  }
 }

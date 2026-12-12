@@ -1,0 +1,554 @@
+{
+ "vaka_kodu": "GF-124",
+ "karar": "uygun",
+ "yetki_alani_sonuclari": {
+  "TR": "uygun",
+  "AB": "uygun"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+  ],
+  "AB": [
+   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-34",
+   "inci": "BENZYL ALCOHOL",
+   "C_min": 0.4,
+   "C_max": 0.4,
+   "sinir": 1.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.4 <= sınır %1",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-11: 0.4 × 100/100 = 0.4"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "34",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "34 | Benzyl alcohol ( 7 ) | Benzyl Alcohol | 100-51-6 | 202-859-9 |  | 1,0 % |  | ",
+    "konum": "Annex V, reference number 34",
+    "getiren_degisiklik": "Commission Regulation (EU) No 344/2013 (M1)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-50",
+   "inci": "CHLORPHENESIN",
+   "C_min": 0.3,
+   "C_max": 0.3,
+   "sinir": 0.3,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.3 <= sınır %0.3",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-12: 0.3 × 100/100 = 0.3"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "50",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "50 | 3-(p-Chlorophenoxy)-propane-1,2 diol | Chlorphenesin | 104-29-0 | 203-192-6 |  | 0,3 % |  | ",
+    "konum": "Annex V, reference number 50",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-34",
+   "inci": "BENZYL ALCOHOL",
+   "C_min": 0.4,
+   "C_max": 0.4,
+   "sinir": 1.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.4 <= sınır %1",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-11: 0.4 × 100/100 = 0.4"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "34",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "34 | Benzil alkol ( 7) | Benzyl Alcohol | 100-51-6 | 202-859-9 |  | % 1,0 |  | ",
+    "konum": "Ek V, referans numarası 34",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-50",
+   "inci": "CHLORPHENESIN",
+   "C_min": 0.3,
+   "C_max": 0.3,
+   "sinir": 0.3,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.3 <= sınır %0.3",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-12: 0.3 × 100/100 = 0.3"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "50",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "50 | 3-(p-Klorofenoksi)-propan-1,2 diol | Chlorphenesin | 104-29-0 | 203-192-6 |  | % 0,3 |  | ",
+    "konum": "Ek V, referans numarası 50",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  }
+ ],
+ "etiket_yukumlulukleri": [
+  {
+   "yetki_alani": "AB",
+   "inci": "BENZYL ALCOHOL",
+   "C": 0.4,
+   "esik": 0.01,
+   "tur": "alerjen",
+   "metin": "Bileşen listesinde belirtilmeli",
+   "gerekce": "AB Ek III s.45",
+   "kural_id": "EU-III-45",
+   "grup_adi": null,
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "BENZYL ALCOHOL",
+   "C": 0.4,
+   "esik": 0.01,
+   "tur": "alerjen",
+   "metin": "Bileşen listesinde belirtilmeli",
+   "gerekce": "TR Ek III s.45",
+   "kural_id": "TR-III-45",
+   "grup_adi": null,
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  }
+ ],
+ "uyarilar": [
+  "INPUT-ARZ-TARIHI: Piyasaya arz edildi ama ilk arz tarihi boş",
+  "[AB] EU-III-45 (BENZYL ALCOHOL) uygulanmadı: koruyucu amaçla kullanıldığından Ek V hükmü uygulanır",
+  "[TR] TR-III-45 (BENZYL ALCOHOL) uygulanmadı: koruyucu amaçla kullanıldığından Ek V hükmü uygulanır"
+ ],
+ "cakismalar": [
+  {
+   "yetki_alani": "TR",
+   "tur": "veri_eksik",
+   "aciklama": "HM-13 (Lemon Essential Oil): CITRUS LIMON (LEMON) PEEL OIL için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "veri_eksik",
+   "aciklama": "HM-13 (Lemon Essential Oil): CITRUS LIMON (LEMON) PEEL OIL için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  }
+ ],
+ "eksik_veriler": [
+  "[AB] HM-13: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli",
+  "[TR] HM-13: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "bath_shower_products",
+   "body_products",
+   "rinse_off_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": true,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "AQUA",
+   "cas": [],
+   "C_min": 41.65,
+   "C_max": 41.65,
+   "C_alerjen_max": 41.65,
+   "hesap_adimlari": [
+    "HM-01: 41.65 × 100/100 = 41.65"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "HECTORITE",
+   "cas": [],
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-02: 1 × 100/100 = 1"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "COCO-GLUCOSIDE",
+   "cas": [],
+   "C_min": 8.0,
+   "C_max": 8.0,
+   "C_alerjen_max": 8.0,
+   "hesap_adimlari": [
+    "HM-03: 8 × 100/100 = 8"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "DECYL GLUCOSIDE",
+   "cas": [],
+   "C_min": 10.0,
+   "C_max": 10.0,
+   "C_alerjen_max": 10.0,
+   "hesap_adimlari": [
+    "HM-04: 10 × 100/100 = 10"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM LAUROYL GLUTAMATE",
+   "cas": [],
+   "C_min": 5.0,
+   "C_max": 5.0,
+   "C_alerjen_max": 5.0,
+   "hesap_adimlari": [
+    "HM-05: 5 × 100/100 = 5"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERIN",
+   "cas": [],
+   "C_min": 12.0,
+   "C_max": 12.0,
+   "C_alerjen_max": 12.0,
+   "hesap_adimlari": [
+    "HM-06: 8 × 100/100 = 8",
+    "HM-08: 4 × 100/100 = 4",
+    "Toplam C(GLYCERIN) = 12"
+   ],
+   "ham_maddeler": [
+    "HM-06",
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "HELIANTHUS ANNUUS (SUNFLOWER) SEED OIL",
+   "cas": [],
+   "C_min": 20.0,
+   "C_max": 20.0,
+   "C_alerjen_max": 20.0,
+   "hesap_adimlari": [
+    "HM-07: 20 × 100/100 = 20"
+   ],
+   "ham_maddeler": [
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CYAMOPSIS TETRAGONOLOBA (GUAR) GUM",
+   "cas": [],
+   "C_min": 0.3,
+   "C_max": 0.3,
+   "C_alerjen_max": 0.3,
+   "hesap_adimlari": [
+    "HM-09: 0.3 × 100/100 = 0.3"
+   ],
+   "ham_maddeler": [
+    "HM-09"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "XANTHAN GUM",
+   "cas": [],
+   "C_min": 0.6,
+   "C_max": 0.6,
+   "C_alerjen_max": 0.6,
+   "hesap_adimlari": [
+    "HM-10: 0.6 × 100/100 = 0.6"
+   ],
+   "ham_maddeler": [
+    "HM-10"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "BENZYL ALCOHOL",
+   "cas": [],
+   "C_min": 0.4,
+   "C_max": 0.4,
+   "C_alerjen_max": 0.4,
+   "hesap_adimlari": [
+    "HM-11: 0.4 × 100/100 = 0.4"
+   ],
+   "ham_maddeler": [
+    "HM-11"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "inci",
+     "kurallar": [
+      "TR-III-45",
+      "TR-V-34"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "inci",
+     "kurallar": [
+      "EU-III-45",
+      "EU-V-34"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CHLORPHENESIN",
+   "cas": [],
+   "C_min": 0.3,
+   "C_max": 0.3,
+   "C_alerjen_max": 0.3,
+   "hesap_adimlari": [
+    "HM-12: 0.3 × 100/100 = 0.3"
+   ],
+   "ham_maddeler": [
+    "HM-12"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "inci",
+     "kurallar": [
+      "TR-V-50"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "inci",
+     "kurallar": [
+      "EU-V-50"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CITRUS LIMON (LEMON) PEEL OIL",
+   "cas": [],
+   "C_min": 0.75,
+   "C_max": 0.75,
+   "C_alerjen_max": 0.75,
+   "hesap_adimlari": [
+    "HM-13: 0.75 × 100/100 = 0.75"
+   ],
+   "ham_maddeler": [
+    "HM-13"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-adc52fe9d666c4f2",
+  "degerlendirme_tarihi": "2026-12-07"
+ }
+}

@@ -1,0 +1,382 @@
+{
+ "vaka_kodu": "GF-096",
+ "karar": "uygun",
+ "yetki_alani_sonuclari": {
+  "TR": "uygun",
+  "AB": "uygun"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+  ],
+  "AB": [
+   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-III-100",
+   "inci": "TRICLOCARBAN",
+   "C_min": 0.8,
+   "C_max": 0.8,
+   "sinir": 1.5,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.8 <= sınır %1.5 [None) Rinse-off products]",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-20: 0.8 × 100/100 = 0.8"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "III",
+    "sira": "100",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "100 | 1-(4-Chlorophenyl)-3-(3,4-dichlorophenyl)urea ( 12 ) | Triclocarban | 101-20-2 | 202-924-1 | Rinse-off products | 1,5 % | Purity criteria: 3,3',4,4'-Tetrachloroazobenzene ≤ 1 ppm 3,3',4,4'-Tetrachloroazoxybenzene ≤ 1 ppm For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product | ",
+    "konum": "Annex III, reference number 100",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-III-100",
+   "inci": "TRICLOCARBAN",
+   "C_min": 0.8,
+   "C_max": 0.8,
+   "sinir": 1.5,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.8 <= sınır %1.5 [None) Durulanan ürünler]",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-20: 0.8 × 100/100 = 0.8"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "III",
+    "sira": "100",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "100 | 1-(4-Klorofenil)- 3- (3,4-diklorofenil)üre (12) | Triclocarban | 101-20-2 | 202-924- 1 | Durulanan ürünler | %1,5 | Saflık Kriterleri: 3,3',4,4'- Tetrakloroazobenzen ≤ 1 ppm 3,3',4,4'- Tetrakloroazoksi benzen ≤ 1 ppm Üründe mikroorganizma gelişimini önlemek dışındaki amaçlarla kullanılmalıdır. Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır. | ",
+    "konum": "Ek III, referans numarası 100",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  }
+ ],
+ "etiket_yukumlulukleri": [],
+ "uyarilar": [
+  "[AB] EU-III-100 (TRICLOCARBAN): amaç ürün sunumundan anlaşılmalı — This purpose has to be apparent from the presentation of the product",
+  "[AB] EU-III-100 (TRICLOCARBAN): ham madde belgesiyle doğrulanmalı — 3,3',4,4'-Tetrachloroazobenzene ≤ 1 ppm",
+  "[AB] EU-III-100 (TRICLOCARBAN): ham madde belgesiyle doğrulanmalı — 3,3',4,4'-Tetrachloroazoxybenzene ≤ 1 ppm",
+  "[AB] EU-V-23 (TRICLOCARBAN) uygulanmadı: koruyucu dışı amaçla beyan edildi (Aktif bilesen); EU-III-100 uygulanır",
+  "[TR] TR-III-100 (TRICLOCARBAN): amaç ürün sunumundan anlaşılmalı — Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır",
+  "[TR] TR-III-100 (TRICLOCARBAN): ham madde belgesiyle doğrulanmalı — 3,3',4,4'- Tetrakloroazobenzen ≤ 1 ppm",
+  "[TR] TR-III-100 (TRICLOCARBAN): ham madde belgesiyle doğrulanmalı — 3,3',4,4'- Tetrakloroazoksi benzen ≤ 1 ppm",
+  "[TR] TR-V-23 (TRICLOCARBAN) uygulanmadı: koruyucu dışı amaçla beyan edildi (Aktif bilesen); TR-III-100 uygulanır"
+ ],
+ "cakismalar": [],
+ "eksik_veriler": [],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "bath_shower_products",
+   "body_products",
+   "rinse_off_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": true,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "AQUA",
+   "cas": [
+    "7732-18-5"
+   ],
+   "C_min": 81.8,
+   "C_max": 81.8,
+   "C_alerjen_max": 81.8,
+   "hesap_adimlari": [
+    "HM-01: 81.8 × 100/100 = 81.8"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERIN",
+   "cas": [
+    "56-81-5"
+   ],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-02: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "XANTHAN GUM",
+   "cas": [
+    "11138-66-2"
+   ],
+   "C_min": 0.3,
+   "C_max": 0.3,
+   "C_alerjen_max": 0.3,
+   "hesap_adimlari": [
+    "HM-03: 0.3 × 100/100 = 0.3"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CAPRYLIC/CAPRIC TRIGLYCERIDE",
+   "cas": [
+    "65381-09-1"
+   ],
+   "C_min": 8.0,
+   "C_max": 8.0,
+   "C_alerjen_max": 8.0,
+   "hesap_adimlari": [
+    "HM-04: 8 × 100/100 = 8"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERYL STEARATE CITRATE",
+   "cas": [],
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-05: 2 × 100/100 = 2"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CETEARYL ALCOHOL",
+   "cas": [
+    "67762-27-0"
+   ],
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-06: 2 × 100/100 = 2"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SUCROSE STEARATE",
+   "cas": [
+    "25168-73-4"
+   ],
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-07: 2 × 100/100 = 2"
+   ],
+   "ham_maddeler": [
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "DISODIUM EDTA",
+   "cas": [
+    "139-33-3"
+   ],
+   "C_min": 0.1,
+   "C_max": 0.1,
+   "C_alerjen_max": 0.1,
+   "hesap_adimlari": [
+    "HM-08: 0.1 × 100/100 = 0.1"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "TRICLOCARBAN",
+   "cas": [
+    "101-20-2"
+   ],
+   "C_min": 0.8,
+   "C_max": 0.8,
+   "C_alerjen_max": 0.8,
+   "hesap_adimlari": [
+    "HM-20: 0.8 × 100/100 = 0.8"
+   ],
+   "ham_maddeler": [
+    "HM-20"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-III-100",
+      "TR-V-23"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-III-100",
+      "EU-V-23"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-8ab59599cde295c1",
+  "degerlendirme_tarihi": "2026-12-10"
+ }
+}

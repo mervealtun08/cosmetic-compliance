@@ -1,0 +1,25 @@
+services:
+  web:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      # Varsayılan YEREL model (Ollama). Erişilemezse uygulama şablon açıklamaya düşer.
+      KOZMETIK_LLM: ${KOZMETIK_LLM:-ollama}
+      KOZMETIK_LLM_URL: ${KOZMETIK_LLM_URL:-http://ollama:11434}
+      KOZMETIK_LLM_MODEL: ${KOZMETIK_LLM_MODEL:-llama3.1:8b}
+    volumes:
+      - ./rules:/app/rules:ro
+      - ./definitions:/app/definitions:ro
+    restart: unless-stopped
+
+  # İsteğe bağlı yerel LLM: `docker compose --profile llm up`, ardından
+  # `docker compose exec ollama ollama pull llama3.1:8b`
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["llm"]
+    volumes:
+      - ollama:/root/.ollama
+
+volumes:
+  ollama:

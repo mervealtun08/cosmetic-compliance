@@ -1,0 +1,201 @@
+{
+ "vaka_kodu": "GF-117",
+ "karar": "uygun_degil",
+ "yetki_alani_sonuclari": {
+  "TR": "uzman_incelemesi_gerekli",
+  "AB": "uygun_degil"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "INPUT-KIMYASAL-REAKSIYON: Üretimde kimyasal reaksiyon beyan edilmiş; bitmiş ürün bileşimi girdiden farklıdır"
+  ],
+  "AB": [
+   "EU-II-1397 (SODIUM PERBORATE): Ek II yasaklı madde formülde bulunuyor (C = %0.08–%0.08)"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-II-1397",
+   "inci": "SODIUM PERBORATE",
+   "C_min": 0.08,
+   "C_max": 0.08,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun_degil",
+   "ham_sonuc": "uygun_degil",
+   "kategori": "yasak",
+   "rol": "birincil",
+   "gerekce": "Ek II yasaklı madde formülde bulunuyor (C = %0.08–%0.08)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-04: 0.08 × 100/100 = 0.08"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "II",
+    "sira": "1397",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "1397 | Perboric acid (H3BO2(O2)), monosodium salt trihydrate [1] Perboric acid, sodium salt, tetrahydrate [2] Perboric acid (HBO(O2)), sodium salt, tetrahydrate [3] Sodium peroxoborate, hexahydrate [4] Sodium perborate [5] Sodium peroxometaborate; sodium peroxoborate [6] Perboric acid, sodium salt [7] Perboric acid, sodium salt, monohydrate [8] Perboric acid (HBO(O2)), sodium salt, monohydrate [9] Trimethyl borate | 13517-20-9 [1] 37244-98-7 [2] 10486-00-7 [3] — [4] 15120-21-5 [5] 7632-04-4/ 10332-33-9/ 10486-00-7 [6] 11138-47-9 [7] 12040-72-1 [8] 10332-33-9 [9] 121-43-7 [10] | 239-172-9 [1] 2",
+    "konum": "Annex II, reference number 1397 (PDF s. 110)",
+    "getiren_degisiklik": "Commission Regulation (EU) 2026/78 (M53)"
+   },
+   "yururluk_tarihi": "2026-05-01",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  }
+ ],
+ "etiket_yukumlulukleri": [],
+ "uyarilar": [],
+ "cakismalar": [
+  {
+   "tur": "yetki_alani_ayrismasi",
+   "engelleyici": false,
+   "aciklama": "AB ve TR sonuçları farklı: TR=uzman_incelemesi_gerekli, AB=uygun_degil"
+  }
+ ],
+ "eksik_veriler": [
+  "INPUT-KIMYASAL-REAKSIYON: Üretimde kimyasal reaksiyon beyan edilmiş; bitmiş ürün bileşimi girdiden farklıdır"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "oral_products",
+   "rinse_off_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": 18.0,
+  "durulanan": true,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "PVP",
+   "cas": [
+    "9003-39-8"
+   ],
+   "C_min": 45.0,
+   "C_max": 45.0,
+   "C_alerjen_max": 45.0,
+   "hesap_adimlari": [
+    "HM-01: 45 × 100/100 = 45"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERIN",
+   "cas": [
+    "56-81-5"
+   ],
+   "C_min": 35.0,
+   "C_max": 35.0,
+   "C_alerjen_max": 35.0,
+   "hesap_adimlari": [
+    "HM-02: 35 × 100/100 = 35"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "AQUA",
+   "cas": [
+    "7732-18-5"
+   ],
+   "C_min": 19.92,
+   "C_max": 19.92,
+   "C_alerjen_max": 19.92,
+   "hesap_adimlari": [
+    "HM-03: 19.92 × 100/100 = 19.92"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM PERBORATE",
+   "cas": [
+    "7632-04-4"
+   ],
+   "C_min": 0.08,
+   "C_max": 0.08,
+   "C_alerjen_max": 0.08,
+   "hesap_adimlari": [
+    "HM-04: 0.08 × 100/100 = 0.08"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-II-1397"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-77959018f20a53bb",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

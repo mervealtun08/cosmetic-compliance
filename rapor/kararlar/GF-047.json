@@ -1,0 +1,379 @@
+{
+ "vaka_kodu": "GF-047",
+ "karar": "uzman_incelemesi_gerekli",
+ "yetki_alani_sonuclari": {
+  "TR": "uzman_incelemesi_gerekli",
+  "AB": "uzman_incelemesi_gerekli"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "INPUT-QS: HM-09 (Preservatives, Fragrances etc.) 'Koruyucu' işleviyle q.s. verildi ama formülde pay kalmıyor (q.s. dışı toplam %100); miktarı bilinmiyor",
+   "veri_eksik: girdi_belirsiz: 'PRESERVATIVE UNSPECIFIED' jenerik/belirsiz bir ad; INCI eşleştirmesi yapılmadı"
+  ],
+  "AB": [
+   "INPUT-QS: HM-09 (Preservatives, Fragrances etc.) 'Koruyucu' işleviyle q.s. verildi ama formülde pay kalmıyor (q.s. dışı toplam %100); miktarı bilinmiyor",
+   "veri_eksik: girdi_belirsiz: 'PRESERVATIVE UNSPECIFIED' jenerik/belirsiz bir ad; INCI eşleştirmesi yapılmadı"
+  ]
+ },
+ "tetiklenen_kurallar": [],
+ "etiket_yukumlulukleri": [],
+ "uyarilar": [
+  "INPUT-QS: Birden çok q.s. ham maddesi: HM-08 (Citric Acid), HM-09 (Preservatives, Fragrances etc.); her biri [0, %0] aralığında (en kötü durum) hesaplandı"
+ ],
+ "cakismalar": [
+  {
+   "yetki_alani": "TR",
+   "tur": "veri_eksik",
+   "aciklama": "girdi_belirsiz: 'PRESERVATIVE UNSPECIFIED' jenerik/belirsiz bir ad; INCI eşleştirmesi yapılmadı",
+   "engelleyici": true,
+   "inci": "PRESERVATIVE UNSPECIFIED"
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "islev_belirsiz",
+   "aciklama": "HM-09 'Koruyucu' işleviyle beyan edildi ama içindeki hiçbir bileşen TR Ek V pozitif listesinde bulunamadı",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "veri_eksik",
+   "aciklama": "girdi_belirsiz: 'PRESERVATIVE UNSPECIFIED' jenerik/belirsiz bir ad; INCI eşleştirmesi yapılmadı",
+   "engelleyici": true,
+   "inci": "PRESERVATIVE UNSPECIFIED"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "islev_belirsiz",
+   "aciklama": "HM-09 'Koruyucu' işleviyle beyan edildi ama içindeki hiçbir bileşen AB Ek V pozitif listesinde bulunamadı",
+   "engelleyici": false
+  }
+ ],
+ "eksik_veriler": [
+  "HM-05 (POLYFIX ZRC 25 GP): bileşim durumu 'beyan_edilmemis'; 'PROPANEDIOL' payı için TDS/bileşim belgesi gerekli",
+  "HM-05 (POLYFIX ZRC 25 GP): bileşim durumu 'beyan_edilmemis'; 'TETRASODIUM GLUTAMATE DIACETATE' payı için TDS/bileşim belgesi gerekli",
+  "HM-05 (POLYFIX ZRC 25 GP): bileşim durumu 'beyan_edilmemis'; 'ZINC RICINOLEATE' payı için TDS/bileşim belgesi gerekli",
+  "HM-08 (Citric Acid): bileşim durumu 'tam'; 'CITRIC ACID' payı için TDS/bileşim belgesi gerekli",
+  "HM-09 (Preservatives, Fragrances etc.): bileşim durumu 'beyan_edilmemis'; 'PRESERVATIVE UNSPECIFIED' payı için TDS/bileşim belgesi gerekli",
+  "INPUT-QS: HM-09 (Preservatives, Fragrances etc.) 'Koruyucu' işleviyle q.s. verildi ama formülde pay kalmıyor (q.s. dışı toplam %100); miktarı bilinmiyor"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "body_products",
+   "rinse_off_products",
+   "soap"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": true,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "AQUA",
+   "cas": [
+    "7732-18-5"
+   ],
+   "C_min": 88.83,
+   "C_max": 88.83,
+   "C_alerjen_max": 88.83,
+   "hesap_adimlari": [
+    "HM-01: 74 × 100/100 = 74",
+    "HM-03: 5 × 70/100 = 3.5",
+    "HM-04: 15 × 72/100 = 10.8",
+    "HM-06: 1 × 53/100 = 0.53",
+    "Toplam C(AQUA) = 88.83"
+   ],
+   "ham_maddeler": [
+    "HM-01",
+    "HM-03",
+    "HM-04",
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "XANTHAN GUM",
+   "cas": [
+    "11138-66-2"
+   ],
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-02: 1 × 100/100 = 1"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM LAUROYL SARCOSINATE",
+   "cas": [
+    "137-16-6"
+   ],
+   "C_min": 1.5,
+   "C_max": 1.5,
+   "C_alerjen_max": 1.5,
+   "hesap_adimlari": [
+    "HM-03: 5 × 30/100 = 1.5"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM LAURETH SULFATE",
+   "cas": [
+    "68891-38-3"
+   ],
+   "C_min": 4.2,
+   "C_max": 4.2,
+   "C_alerjen_max": 4.2,
+   "hesap_adimlari": [
+    "HM-04: 15 × 28/100 = 4.2"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "ZINC RICINOLEATE",
+   "cas": [
+    "13040-19-2"
+   ],
+   "C_min": 0.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-05: 2 × [0–100]/100 = [0–2] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "TETRASODIUM GLUTAMATE DIACETATE",
+   "cas": [
+    "51981-21-6"
+   ],
+   "C_min": 0.47,
+   "C_max": 2.47,
+   "C_alerjen_max": 2.47,
+   "hesap_adimlari": [
+    "HM-05: 2 × [0–100]/100 = [0–2] (en kötü durum)",
+    "HM-06: 1 × 47/100 = 0.47",
+    "Toplam C(TETRASODIUM GLUTAMATE DIACETATE) = [0.47–2.47]"
+   ],
+   "ham_maddeler": [
+    "HM-05",
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PROPANEDIOL",
+   "cas": [
+    "504-63-2"
+   ],
+   "C_min": 0.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-05: 2 × [0–100]/100 = [0–2] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERIN",
+   "cas": [
+    "56-81-5"
+   ],
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-07: 2 × 100/100 = 2"
+   ],
+   "ham_maddeler": [
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CITRIC ACID",
+   "cas": [
+    "77-92-9"
+   ],
+   "C_min": 0.0,
+   "C_max": 0.0,
+   "C_alerjen_max": 0.0,
+   "hesap_adimlari": [
+    "HM-08: 0 × 100/100 = 0"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PRESERVATIVE UNSPECIFIED",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 0.0,
+   "C_alerjen_max": 0.0,
+   "hesap_adimlari": [
+    "HM-09: 0 × 100/100 = 0"
+   ],
+   "ham_maddeler": [
+    "HM-09"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "belirsiz",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": "'PRESERVATIVE UNSPECIFIED' jenerik/belirsiz bir ad; INCI eşleştirmesi yapılmadı"
+    },
+    "AB": {
+     "yol": "belirsiz",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": "'PRESERVATIVE UNSPECIFIED' jenerik/belirsiz bir ad; INCI eşleştirmesi yapılmadı"
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-811231e430092017",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

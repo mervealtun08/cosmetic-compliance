@@ -13,6 +13,7 @@
     "matching": "manual_review"
   },
   "scope": {
+    "covers_salts": true,
     "product_types": [
       "oxidative_hair_dye_products"
     ],
@@ -143,5 +144,18 @@
       ],
       "effect": "applied"
     }
-  ]
+  ],
+  "verification": {
+    "status": "otomatik_dogrulandi",
+    "checks": [
+      "sema",
+      "kaynak",
+      "kisit_tipi",
+      "kapsam",
+      "ab_tr_tutarlilik"
+    ],
+    "failed_checks": [],
+    "date": "2026-12-11",
+    "by": null
+  }
 }

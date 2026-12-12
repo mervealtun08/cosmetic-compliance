@@ -1,0 +1,365 @@
+{
+ "vaka_kodu": "GF-072",
+ "karar": "uygun",
+ "yetki_alani_sonuclari": {
+  "TR": "uygun",
+  "AB": "uygun"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+  ],
+  "AB": [
+   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+  ]
+ },
+ "tetiklenen_kurallar": [],
+ "etiket_yukumlulukleri": [],
+ "uyarilar": [],
+ "cakismalar": [
+  {
+   "yetki_alani": "TR",
+   "tur": "islev_belirsiz",
+   "aciklama": "HM-04 'Koruyucu' işleviyle beyan edildi ama içindeki hiçbir bileşen TR Ek V pozitif listesinde bulunamadı",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "veri_eksik",
+   "aciklama": "HM-07 (Sweet Escape 233206-A): PARFUM için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "islev_belirsiz",
+   "aciklama": "HM-04 'Koruyucu' işleviyle beyan edildi ama içindeki hiçbir bileşen AB Ek V pozitif listesinde bulunamadı",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "veri_eksik",
+   "aciklama": "HM-07 (Sweet Escape 233206-A): PARFUM için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  }
+ ],
+ "eksik_veriler": [
+  "HM-03 (Bentone Hydroclay 700): bileşim durumu 'beyan_edilmemis'; 'HECTORITE' payı için TDS/bileşim belgesi gerekli",
+  "HM-03 (Bentone Hydroclay 700): bileşim durumu 'beyan_edilmemis'; 'XANTHAN GUM' payı için TDS/bileşim belgesi gerekli",
+  "HM-04 (Sensiva SC80): bileşim durumu 'beyan_edilmemis'; 'CAPRYLHYDROXAMIC ACID' payı için TDS/bileşim belgesi gerekli",
+  "HM-04 (Sensiva SC80): bileşim durumu 'beyan_edilmemis'; 'CAPRYLYL GLYCOL' payı için TDS/bileşim belgesi gerekli",
+  "HM-04 (Sensiva SC80): bileşim durumu 'beyan_edilmemis'; 'PROPANEDIOL' payı için TDS/bileşim belgesi gerekli",
+  "HM-07 (Sweet Escape 233206-A): bileşim durumu 'beyan_edilmemis'; 'PARFUM' payı için TDS/bileşim belgesi gerekli",
+  "[AB] HM-07: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli",
+  "[TR] HM-07: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "face_cream",
+   "face_products",
+   "leave_on_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": false,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "AQUA",
+   "cas": [
+    "7732-18-5"
+   ],
+   "C_min": 31.5,
+   "C_max": 31.5,
+   "C_alerjen_max": 31.5,
+   "hesap_adimlari": [
+    "HM-01: 31.5 × 100/100 = 31.5"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERIN",
+   "cas": [
+    "56-81-5"
+   ],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-02: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "HECTORITE",
+   "cas": [
+    "12173-47-6"
+   ],
+   "C_min": 0.0,
+   "C_max": 1.5,
+   "C_alerjen_max": 1.5,
+   "hesap_adimlari": [
+    "HM-03: 1.5 × [0–100]/100 = [0–1.5] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "XANTHAN GUM",
+   "cas": [
+    "11138-66-2"
+   ],
+   "C_min": 0.0,
+   "C_max": 1.5,
+   "C_alerjen_max": 1.5,
+   "hesap_adimlari": [
+    "HM-03: 1.5 × [0–100]/100 = [0–1.5] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PROPANEDIOL",
+   "cas": [
+    "504-63-2"
+   ],
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-04: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CAPRYLYL GLYCOL",
+   "cas": [
+    "1117-86-8"
+   ],
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-04: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CAPRYLHYDROXAMIC ACID",
+   "cas": [
+    "7377-03-9"
+   ],
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-04: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CAPRYLIC/CAPRIC TRIGLYCERIDE",
+   "cas": [
+    "73398-61-5"
+   ],
+   "C_min": 59.7,
+   "C_max": 59.7,
+   "C_alerjen_max": 59.7,
+   "hesap_adimlari": [
+    "HM-05: 59.7 × 100/100 = 59.7"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SUCROSE STEARATE",
+   "cas": [
+    "25168-73-4"
+   ],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-06: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PARFUM",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 0.3,
+   "C_alerjen_max": 0.3,
+   "hesap_adimlari": [
+    "HM-07: 0.3 × [0–100]/100 = [0–0.3] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-61a3daf5a11e2c59",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

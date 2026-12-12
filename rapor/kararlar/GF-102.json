@@ -1,0 +1,413 @@
+{
+ "vaka_kodu": "GF-102",
+ "karar": "uzman_incelemesi_gerekli",
+ "yetki_alani_sonuclari": {
+  "TR": "uzman_incelemesi_gerekli",
+  "AB": "uzman_incelemesi_gerekli"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "TR-III-157 (ALPHA-DAMASCONE): güvenilirlik kapısı: doğrulama durumu: taslak (ab_tr_tutarlilik: AB–TR CAS farkı (['23696-85-7', '23726-91-2', '23726-92-3', '23726-94-5', '24720-09-0', '43052-87-5', '57378-68-4', '71048-82-3'] / ['23696-85-7', '23726-91-2', '23726-92-2', '23726-94-5', '24720-09-0', '43052-87-5', '57378-68-4', '71048-82-3']))",
+   "kural_dogrulanmamis: TR-III-157: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)"
+  ],
+  "AB": [
+   "EU-III-157 (ALPHA-DAMASCONE): güvenilirlik kapısı: doğrulama durumu: taslak (ab_tr_tutarlilik: AB–TR CAS farkı (['23696-85-7', '23726-91-2', '23726-92-3', '23726-94-5', '24720-09-0', '43052-87-5', '57378-68-4', '71048-82-3'] / ['23696-85-7', '23726-91-2', '23726-92-2', '23726-94-5', '24720-09-0', '43052-87-5', '57378-68-4', '71048-82-3']))",
+   "kural_dogrulanmamis: EU-III-157: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-III-157",
+   "inci": "ALPHA-DAMASCONE",
+   "C_min": 0.015,
+   "C_max": 0.015,
+   "sinir": 0.02,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.015 <= sınır %0.02 [b) Other products]",
+   "kapi_notu": "güvenilirlik kapısı: doğrulama durumu: taslak (ab_tr_tutarlilik: AB–TR CAS farkı (['23696-85-7', '23726-91-2', '23726-92-3', '23726-94-5', '24720-09-0', '43052-87-5', '57378-68-4', '71048-82-3'] / ['23696-85-7', '23726-91-2', '23726-92-2', '23726-94-5', '24720-09-0', '43052-87-5', '57378-68-4', '71048-82-3']))",
+   "hesap_adimlari": [
+    "HM-20: 0.015 × 100/100 = 0.015"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "III",
+    "sira": "157",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "157 | 1-(2,6,6-trimethyl-2- cyclohexen-1-yl)-2-buten-1-one ( 16 ) ( 38 ) 1-(2,6,6-Trimethyl cyclohexa-1,3-dien-1-yl)-2-buten-1-one ( 16 ) ( 38 ) 1-(2,6,6-Trimethyl- 3-cyclohexen-1-yl)-2-buten-1- one ( 16 ) ( 38 ) (Z)-1-(2,6,6- trimethyl-1-cyclo hexen-1-yl)-2-buten-1-one ( 16 ) ( 38 ) (E)-1-(2,6,6- Trimethyl-1-cyclo hexen-1-yl)-2-buten-1-one ( 16 ) ( 38 ) | Alpha-Damascone; cis-Rose ketone 1 trans-Rose ketone 1 Rose ketone 4 (Damascenone) Rose ketone 3 (delta-Damascone) trans-Rose ketone 3 cis-Rose ketone 2 (cis-beta-Damascone) trans-Rose ketone 2 (trans-beta-Damascone) | 43052-87-5/ 23726-94-5",
+    "konum": "Annex III, reference number 157",
+    "getiren_degisiklik": "Commission Regulation (EU) 2023/1545 (M49), düzeltme C13 (OJ L 90876, 11.11.2025, p. 1)"
+   },
+   "yururluk_tarihi": "2023-08-16",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-III-157",
+   "inci": "ALPHA-DAMASCONE",
+   "C_min": 0.015,
+   "C_max": 0.015,
+   "sinir": 0.02,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.015 <= sınır %0.02 [b) Diğer ürünler]",
+   "kapi_notu": "güvenilirlik kapısı: doğrulama durumu: taslak (ab_tr_tutarlilik: AB–TR CAS farkı (['23696-85-7', '23726-91-2', '23726-92-3', '23726-94-5', '24720-09-0', '43052-87-5', '57378-68-4', '71048-82-3'] / ['23696-85-7', '23726-91-2', '23726-92-2', '23726-94-5', '24720-09-0', '43052-87-5', '57378-68-4', '71048-82-3']))",
+   "hesap_adimlari": [
+    "HM-20: 0.015 × 100/100 = 0.015"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "III",
+    "sira": "157",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "157 (Değişik satır:RG-5/3/2024-32480) | 1-(2,6,6-trimetil-2-siklohekzen-1-il)-2-buten-1-on (38) 1-(2,6,6-Trimetilsiklohekza-1,3-dien-1-il)-2-buten-1-on(16) (38) 1-(2,6,6-Trimetil-3-siklohekzen-1-il)-2-buten-1-on(16) (38) (Z)-1-(2,6,6-trimetil-1-siklohekzen-1-il)-2-buten-1-on (16) (38) (E)-1-(2,6,6-Trimetil-1-siklohekzen-1-il)-2-buten-1-on(16) (38) | Alpha-Damascone; cis-Rose ketone 1 trans-Rose ketone 1 Rose ketone 4 (Damascone) Rose ketone 3 (delta-Damascone) trans-Rose ketone 3 cis-Rose ketone 2 (cis-beta-Damascone) trans-Rose ketone 2 (trans-beta-Damascone) | 43052-87-5/23726-94-5 24720-09-",
+    "konum": "Ek III, referans numarası 157",
+    "getiren_degisiklik": "RG 05.03.2024/32480 (Değişik satır)"
+   },
+   "yururluk_tarihi": "2024-03-05",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  }
+ ],
+ "etiket_yukumlulukleri": [
+  {
+   "yetki_alani": "AB",
+   "inci": "ALPHA-DAMASCONE",
+   "C": 0.015,
+   "esik": 0.001,
+   "tur": "alerjen_grup",
+   "metin": "Bileşen listesinde 'Rose Ketones' grup adı yazılmalı",
+   "gerekce": "AB Ek III s.157 (grup adı: h sütunu)",
+   "kural_id": "EU-III-157",
+   "grup_adi": "Rose Ketones",
+   "dogrulama_durumu": "taslak"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "ALPHA-DAMASCONE",
+   "C": 0.015,
+   "esik": 0.001,
+   "tur": "alerjen_grup",
+   "metin": "Bileşen listesinde 'Rose Ketones' grup adı yazılmalı",
+   "gerekce": "TR Ek III s.157 (grup adı: h sütunu)",
+   "kural_id": "TR-III-157",
+   "grup_adi": "Rose Ketones",
+   "dogrulama_durumu": "taslak"
+  }
+ ],
+ "uyarilar": [],
+ "cakismalar": [
+  {
+   "yetki_alani": "TR",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "TR-III-157: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "ALPHA-DAMASCONE"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "EU-III-157: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "ALPHA-DAMASCONE"
+  }
+ ],
+ "eksik_veriler": [],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "face_cream",
+   "face_products",
+   "leave_on_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": false,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "AQUA",
+   "cas": [
+    "7732-18-5"
+   ],
+   "C_min": 82.585,
+   "C_max": 82.585,
+   "C_alerjen_max": 82.585,
+   "hesap_adimlari": [
+    "HM-01: 82.585 × 100/100 = 82.585"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERIN",
+   "cas": [
+    "56-81-5"
+   ],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-02: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "XANTHAN GUM",
+   "cas": [
+    "11138-66-2"
+   ],
+   "C_min": 0.3,
+   "C_max": 0.3,
+   "C_alerjen_max": 0.3,
+   "hesap_adimlari": [
+    "HM-03: 0.3 × 100/100 = 0.3"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CAPRYLIC/CAPRIC TRIGLYCERIDE",
+   "cas": [
+    "65381-09-1"
+   ],
+   "C_min": 8.0,
+   "C_max": 8.0,
+   "C_alerjen_max": 8.0,
+   "hesap_adimlari": [
+    "HM-04: 8 × 100/100 = 8"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERYL STEARATE CITRATE",
+   "cas": [],
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-05: 2 × 100/100 = 2"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CETEARYL ALCOHOL",
+   "cas": [
+    "67762-27-0"
+   ],
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-06: 2 × 100/100 = 2"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SUCROSE STEARATE",
+   "cas": [
+    "25168-73-4"
+   ],
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-07: 2 × 100/100 = 2"
+   ],
+   "ham_maddeler": [
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "DISODIUM EDTA",
+   "cas": [
+    "139-33-3"
+   ],
+   "C_min": 0.1,
+   "C_max": 0.1,
+   "C_alerjen_max": 0.1,
+   "hesap_adimlari": [
+    "HM-08: 0.1 × 100/100 = 0.1"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "ALPHA-DAMASCONE",
+   "cas": [
+    "43052-87-5"
+   ],
+   "C_min": 0.015,
+   "C_max": 0.015,
+   "C_alerjen_max": 0.015,
+   "hesap_adimlari": [
+    "HM-20: 0.015 × 100/100 = 0.015"
+   ],
+   "ham_maddeler": [
+    "HM-20"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-III-157"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-III-157"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-ffc3500909cd228a",
+  "degerlendirme_tarihi": "2026-12-10"
+ }
+}

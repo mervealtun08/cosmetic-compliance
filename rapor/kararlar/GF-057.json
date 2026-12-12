@@ -1,0 +1,138 @@
+{
+ "vaka_kodu": "GF-057",
+ "karar": "uzman_incelemesi_gerekli",
+ "yetki_alani_sonuclari": {
+  "AB": "uzman_incelemesi_gerekli"
+ },
+ "karar_gerekcesi": {
+  "AB": [
+   "kapsam_disi_mevzuat: CYCLOPENTASILOXANE: Tüzük (AT) No 1907/2006 (REACH) Ek XVII — D4/D5/D6 kısıtlaması kapsamında (Commission Regulation (EU) 2018/35, Commission Regulation (EU) 2024/1328); bu mevzuat kozmetik kural kütüphanesinin dışında, koşulları kütüphanede yok — uzman incelemesi"
+  ]
+ },
+ "tetiklenen_kurallar": [],
+ "etiket_yukumlulukleri": [],
+ "uyarilar": [],
+ "cakismalar": [
+  {
+   "yetki_alani": "AB",
+   "tur": "kapsam_disi_mevzuat",
+   "aciklama": "CYCLOPENTASILOXANE: Tüzük (AT) No 1907/2006 (REACH) Ek XVII — D4/D5/D6 kısıtlaması kapsamında (Commission Regulation (EU) 2018/35, Commission Regulation (EU) 2024/1328); bu mevzuat kozmetik kural kütüphanesinin dışında, koşulları kütüphanede yok — uzman incelemesi",
+   "engelleyici": true,
+   "inci": "CYCLOPENTASILOXANE"
+  }
+ ],
+ "eksik_veriler": [],
+ "kapsam_disi": true,
+ "urun_profili": {
+  "tipler": [
+   "face_products",
+   "leave_on_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": false,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "CYCLOPENTASILOXANE",
+   "cas": [
+    "541-02-6"
+   ],
+   "C_min": 15.0,
+   "C_max": 15.0,
+   "C_alerjen_max": 15.0,
+   "hesap_adimlari": [
+    "HM-01: 15 × 100/100 = 15"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "DIMETHICONE",
+   "cas": [
+    "9006-65-9"
+   ],
+   "C_min": 69.5,
+   "C_max": 69.5,
+   "C_alerjen_max": 69.5,
+   "hesap_adimlari": [
+    "HM-02: 69.5 × 100/100 = 69.5"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "DIMETHICONOL",
+   "cas": [
+    "70131-67-8"
+   ],
+   "C_min": 15.0,
+   "C_max": 15.0,
+   "C_alerjen_max": 15.0,
+   "hesap_adimlari": [
+    "HM-03: 15 × 100/100 = 15"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "TOCOPHERYL ACETATE",
+   "cas": [
+    "7695-91-2"
+   ],
+   "C_min": 0.5,
+   "C_max": 0.5,
+   "C_alerjen_max": 0.5,
+   "hesap_adimlari": [
+    "HM-04: 0.5 × 100/100 = 0.5"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-ca2dbc9d666e13a0",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

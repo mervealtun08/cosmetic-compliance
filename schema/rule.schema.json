@@ -88,8 +88,8 @@
           "additionalProperties": { "$ref": "#/$defs/product_form" }
         },
         "covers_salts": {
-          "description": "v1.3: kural maddenin tuzlarini da kapsar (dipnot effect=scope_extension; or. Ek III dipnot 17). Yoksa false. Ek II onceligi kayitta degil, definitions/precedence.json'da (genel kural).",
-          "type": "boolean", "default": false
+          "description": "v1.3: kural maddenin tuzlarini da kapsar (dipnot effect=scope_extension; or. Ek III dipnot 17). Yoksa false. Ek II onceligi kayitta degil, definitions/precedence.json'da (genel kural). v2.0: baslik metninden cikarim (src/kozmetik/kurallar/tuzlar.py): 'and its salts / ve tuzlari' -> true, yalniz asit ya da belirli tuzlar -> false, metinden cikarilamiyorsa null (kayit verification.status=taslak kalir).",
+          "type": ["boolean", "null"], "default": false
         },
         "covers_free_base": {
           "description": "v1.3: kural maddenin serbest bazini da kapsar (dipnot effect=scope_extension; or. Ek III dipnot 17). Yoksa false.",
@@ -394,6 +394,27 @@
     },
 
     "status": { "enum": ["draft", "auto_checked", "human_verified"] },
+    "verification": {
+      "description": "v2.0 dogrulama statusu (basvuru formu s.11-12: DSL'de 'dogrulama statusu' alani; dogrulamasi tamamlanmayan kurallar otomatik kesin uygunluk kararinda kullanilmaz). taslak = otomatik olcutlerden en az biri saglanmiyor (failed_checks'te); otomatik_dogrulandi = bes otomatik olcutun hepsi saglandi (checks); uzman_onayli = bir insan kurali kaynak metinle karsilastirdi (yalniz insan verir, by doludur). Olcutler: src/kozmetik/kurallar/statu.py. Uygunluk motoru otomatik_dogrulandi ve uzman_onayli kurallari kesin kararda kullanir.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "checks", "failed_checks", "date", "by"],
+      "properties": {
+        "status": { "enum": ["taslak", "otomatik_dogrulandi", "uzman_onayli"] },
+        "checks": { "type": "array", "items": { "type": "string" } },
+        "failed_checks": { "type": "array", "items": { "type": "string" } },
+        "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "by": { "type": ["string", "null"] }
+      },
+      "allOf": [
+        { "if": { "properties": { "status": { "const": "uzman_onayli" } } },
+          "then": { "properties": { "by": { "type": "string", "minLength": 1 } } },
+          "else": { "properties": { "by": { "type": "null" } } } },
+        { "if": { "properties": { "status": { "const": "taslak" } } },
+          "then": { "properties": { "failed_checks": { "minItems": 1 } } },
+          "else": { "properties": { "failed_checks": { "maxItems": 0 } } } }
+      ]
+    },
     "verified_by": { "type": ["string", "null"] },
     "verified_date": { "$ref": "#/$defs/date_or_null" },
     "eu_counterpart": { "type": "string", "pattern": "^EU-(II|III|IV|V|VI)-[0-9]+[a-z]?$" },

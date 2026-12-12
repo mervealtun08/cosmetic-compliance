@@ -81,5 +81,19 @@
   "verified_by": null,
   "verified_date": null,
   "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
-  "eu_counterpart": "EU-V-7"
+  "eu_counterpart": "EU-V-7",
+  "verification": {
+    "status": "taslak",
+    "checks": [
+      "sema",
+      "kaynak",
+      "kisit_tipi",
+      "kapsam"
+    ],
+    "failed_checks": [
+      "ab_tr_tutarlilik: AB–TR CAS farkı (['132-27-4', '90-43-7'] / ['90-43-7'])"
+    ],
+    "date": "2026-12-11",
+    "by": null
+  }
 }

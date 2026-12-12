@@ -1,0 +1,1494 @@
+{
+ "vaka_kodu": "GF-122",
+ "karar": "uzman_incelemesi_gerekli",
+ "yetki_alani_sonuclari": {
+  "TR": "uzman_incelemesi_gerekli",
+  "AB": "uzman_incelemesi_gerekli"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "TR-III-321 (TITANIUM DIOXIDE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.limits=partial; structuring.other_conditions=partial; structuring.unparsed (2 metin)); koşul serbest metin olarak kaldı (structuring.limits=partial); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "TR-IV-143 (TITANIUM DIOXIDE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=partial; structuring.unparsed (1 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "TR-VI-27 (TITANIUM DIOXIDE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=none; structuring.unparsed (4 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=none)",
+   "TR-V-46 (DIAZOLIDINYL UREA): belirsizlik aralığı sınırı kesiyor: C %0–%45.05, sınır %0.5; TDS/bileşim belgesi gerekli",
+   "TR-V-12 (METHYLPARABEN): belirsizlik aralığı sınırı kesiyor: C %0–%40.895866, sınır %0.4; TDS/bileşim belgesi gerekli (asit eşdeğeri (4-hydroxybenzoic acid) × 0.907788)",
+   "TR-V-12a (PROPYLPARABEN): belirsizlik aralığı sınırı kesiyor: C %0–%34.53, sınır %0.14; TDS/bileşim belgesi gerekli (asit eşdeğeri (4-hydroxybenzoic acid) × 0.766482)",
+   "TR-V-12a (METHYLPARABEN, PROPYLPARABEN): grup toplamı % [0–75.425866] (METHYLPARABEN, PROPYLPARABEN) / sınır 0.8: Tek başına konsantrasyonları toplamı için % 0, 14 (asit olarak). Butil ve propilparabenin ve tuzlarının tek tek konsantrasyonları nın toplamı % 0,14’ü geçmeyecek şekilde, 12 ve 12a numaralı satırlarda belirtilen madde karışımları için % 0,8 (asit olarak)",
+   "kural_dogrulanmamis: TR-III-321: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "kural_dogrulanmamis: TR-IV-143: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "kural_dogrulanmamis: TR-VI-27: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)"
+  ],
+  "AB": [
+   "EU-III-321 (TITANIUM DIOXIDE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.limits=partial; structuring.other_conditions=partial; structuring.unparsed (2 metin)); koşul serbest metin olarak kaldı (structuring.limits=partial); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "EU-IV-143 (TITANIUM DIOXIDE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=partial; structuring.unparsed (1 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "EU-VI-27 (TITANIUM DIOXIDE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=none; structuring.unparsed (4 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=none)",
+   "EU-V-46 (DIAZOLIDINYL UREA): belirsizlik aralığı sınırı kesiyor: C %0–%45.05, sınır %0.5; TDS/bileşim belgesi gerekli",
+   "EU-V-12 (METHYLPARABEN): belirsizlik aralığı sınırı kesiyor: C %0–%40.895866, sınır %0.4; TDS/bileşim belgesi gerekli (asit eşdeğeri (4-hydroxybenzoic acid) × 0.907788)",
+   "EU-V-12a (PROPYLPARABEN): belirsizlik aralığı sınırı kesiyor: C %0–%34.53, sınır %0.14; TDS/bileşim belgesi gerekli (asit eşdeğeri (4-hydroxybenzoic acid) × 0.766482)",
+   "EU-V-12a (METHYLPARABEN, PROPYLPARABEN): grup toplamı % [0–75.425866] (METHYLPARABEN, PROPYLPARABEN) / sınır 0.8: 0,14 % (as acid) for the sum of the individual concentrations 0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0,14 %",
+   "kural_dogrulanmamis: EU-III-321: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "kural_dogrulanmamis: EU-IV-143: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "kural_dogrulanmamis: EU-VI-27: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "kapsam_disi_mevzuat: CYCLOPENTASILOXANE: Tüzük (AT) No 1907/2006 (REACH) Ek XVII — D4/D5/D6 kısıtlaması kapsamında (Commission Regulation (EU) 2018/35, Commission Regulation (EU) 2024/1328); bu mevzuat kozmetik kural kütüphanesinin dışında, koşulları kütüphanede yok — uzman incelemesi"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-III-321",
+   "inci": "TITANIUM DIOXIDE",
+   "C_min": 11.0,
+   "C_max": 11.0,
+   "sinir": 25.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %11 <= sınır %25 [a) face products in loose powder form]",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.limits=partial; structuring.other_conditions=partial; structuring.unparsed (2 metin)); koşul serbest metin olarak kaldı (structuring.limits=partial); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "hesap_adimlari": [
+    "HM-06: 11 × 100/100 = 11"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "III",
+    "sira": "321",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "321 | Titanium dioxide in powder form containing 1 % or more of particles with aerodynamic diameter ≤ 10 μm | Titanium Dioxide | 13463-67-7/1317-70-0/1317-80-2 | 236-675-5/215-280-1/215-282-2 | (a) face products in loose powder form (b) hair aerosol spray products (c) other products | (a) 25 %; (b) 1,4 % for general consumers, and 1.1 % for professional use. | (a) (b) Only in the pigmentary form (c) Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation | ",
+    "konum": "Annex III, reference number 321",
+    "getiren_degisiklik": "Commission Regulation (EU) 2021/850 (M40)"
+   },
+   "yururluk_tarihi": "2021-10-01",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-IV-135",
+   "inci": "IRON OXIDES",
+   "C_min": 1.82,
+   "C_max": 1.82,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-07: 1.14 × 100/100 = 1.14",
+    "HM-08: 0.44 × 100/100 = 0.44",
+    "HM-09: 0.24 × 100/100 = 0.24",
+    "Toplam C(IRON OXIDES) = 1.82"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "IV",
+    "sira": "135",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "135 | Iron Oxide Red | 77491 |  | 215-168-2 | Red |  |  | Purity criteria as set out in Commission Directive 95/45/EC (E 172) | ",
+    "konum": "Annex IV, reference number 135",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-IV-136",
+   "inci": "IRON OXIDES",
+   "C_min": 1.82,
+   "C_max": 1.82,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-07: 1.14 × 100/100 = 1.14",
+    "HM-08: 0.44 × 100/100 = 0.44",
+    "HM-09: 0.24 × 100/100 = 0.24",
+    "Toplam C(IRON OXIDES) = 1.82"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "IV",
+    "sira": "136",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "136 | Iron Oxide Yellow | 77492 | 51274-00-1 | 257-098-5 | Yellow |  |  | Purity criteria as set out in Commission Directive 95/45/EC (E 172) | ",
+    "konum": "Annex IV, reference number 136",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-IV-137",
+   "inci": "IRON OXIDES",
+   "C_min": 1.82,
+   "C_max": 1.82,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-07: 1.14 × 100/100 = 1.14",
+    "HM-08: 0.44 × 100/100 = 0.44",
+    "HM-09: 0.24 × 100/100 = 0.24",
+    "Toplam C(IRON OXIDES) = 1.82"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "IV",
+    "sira": "137",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "137 | Iron Oxide Black | 77499 |  | 235-442-5 | Black |  |  | Purity criteria as set out in Commission Directive 95/45/EC (E 172) | ",
+    "konum": "Annex IV, reference number 137",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-IV-143",
+   "inci": "TITANIUM DIOXIDE",
+   "C_min": 11.0,
+   "C_max": 11.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=partial; structuring.unparsed (1 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "hesap_adimlari": [
+    "HM-06: 11 × 100/100 = 11"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "IV",
+    "sira": "143",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "143 | Titanium dioxide ( 1 ) | 77891 |  | 236-675-5 | White |  |  | — Purity criteria as set out in Commission Directive 95/45/E (E 171) — Titanium dioxide in powder form containing 1 % or more of particles with aerodynamic diameter ≤ 10 μm, to be used in compliance with Annex III, No 321 | ",
+    "konum": "Annex IV, reference number 143",
+    "getiren_degisiklik": "Commission Regulation (EU) 2021/850 (M40)"
+   },
+   "yururluk_tarihi": "2021-10-01",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-12",
+   "inci": "METHYLPARABEN",
+   "C_min": 0.0,
+   "C_max": 40.895866,
+   "sinir": 0.4,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "asit eşdeğeri (4-hydroxybenzoic acid) × 0.907788",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "belirsizlik aralığı sınırı kesiyor: C %0–%40.895866, sınır %0.4; TDS/bileşim belgesi gerekli (asit eşdeğeri (4-hydroxybenzoic acid) × 0.907788)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-20: [0–45.05] (q.s.) × [0–100]/100 = [0–45.05] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "12",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "0,4 % (as acid) for single ester; 0,8 % (as acid) for mixtures of esters",
+    "konum": "Annex V, reference number 12",
+    "getiren_degisiklik": "M8"
+   },
+   "yururluk_tarihi": "2015-04-16",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-12a",
+   "inci": "METHYLPARABEN, PROPYLPARABEN",
+   "C_min": 0.0,
+   "C_max": 75.425866,
+   "sinir": 0.8,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "grup_toplami",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "grup toplamı % [0–75.425866] (METHYLPARABEN, PROPYLPARABEN) / sınır 0.8: 0,14 % (as acid) for the sum of the individual concentrations 0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0,14 %",
+   "kapi_notu": null,
+   "hesap_adimlari": [],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "12a",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "12a | Butyl 4-hydroxybenzoate and its salts Propyl 4-hydroxybenzoate and its salts | Butylparaben propylparaben sodium propylparaben sodium butylparaben potassium butylparaben potassium propylparaben | 94-26-8 94-13-3 35285-69-9 36457-20-2 38566-94-8 84930-16-5 | 202-318-7 202-307-7 252-488-1 253-049-7 254-009-1 284-597-5 |  | 0,14 % (as acid) for the sum of the individual concentrations 0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0,14 % | Not to be used in l",
+    "konum": "Annex V, reference number 12a",
+    "getiren_degisiklik": "Commission Regulation (EU) No 1004/2014 (M8)"
+   },
+   "yururluk_tarihi": "2015-04-16",
+   "yururluk_durumu": null,
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-12a",
+   "inci": "PROPYLPARABEN",
+   "C_min": 0.0,
+   "C_max": 34.53,
+   "sinir": 0.14,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "asit eşdeğeri (4-hydroxybenzoic acid) × 0.766482",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "belirsizlik aralığı sınırı kesiyor: C %0–%34.53, sınır %0.14; TDS/bileşim belgesi gerekli (asit eşdeğeri (4-hydroxybenzoic acid) × 0.766482)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-20: [0–45.05] (q.s.) × [0–100]/100 = [0–45.05] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "12a",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "12a | Butyl 4-hydroxybenzoate and its salts Propyl 4-hydroxybenzoate and its salts | Butylparaben propylparaben sodium propylparaben sodium butylparaben potassium butylparaben potassium propylparaben | 94-26-8 94-13-3 35285-69-9 36457-20-2 38566-94-8 84930-16-5 | 202-318-7 202-307-7 252-488-1 253-049-7 254-009-1 284-597-5 |  | 0,14 % (as acid) for the sum of the individual concentrations 0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0,14 % | Not to be used in l",
+    "konum": "Annex V, reference number 12a",
+    "getiren_degisiklik": "Commission Regulation (EU) No 1004/2014 (M8)"
+   },
+   "yururluk_tarihi": "2015-04-16",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-46",
+   "inci": "DIAZOLIDINYL UREA",
+   "C_min": 0.0,
+   "C_max": 45.05,
+   "sinir": 0.5,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "belirsizlik aralığı sınırı kesiyor: C %0–%45.05, sınır %0.5; TDS/bileşim belgesi gerekli",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-20: [0–45.05] (q.s.) × [0–100]/100 = [0–45.05] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "46",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "46 | N-(Hydroxymethyl)-N-(dihydroxymethyl-1,3-dioxo-2,5-imidazolidinyl-4)-N'-(hydroxymethyl) urea | Diazolidinyl Urea | 78491-02-8 | 278-928-2 |  | 0,5 % |  | ",
+    "konum": "Annex V, reference number 46",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-VI-27",
+   "inci": "TITANIUM DIOXIDE",
+   "C_min": 11.0,
+   "C_max": 11.0,
+   "sinir": 25.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "ikincil",
+   "gerekce": "C %11 <= sınır %25",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=none; structuring.unparsed (4 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=none)",
+   "hesap_adimlari": [
+    "HM-06: 11 × 100/100 = 11"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "VI",
+    "sira": "27",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "27 | Titanium dioxide ( 2 ) | Titanium Dioxide | 13463-67-7/1317-70-0/1317-80-2 | 236-675-5/215-280-1/215-282-2 |  | 25 % ( 4 ) | Titanium dioxide in powder form containing 1 % or more of particles with aerodynamic diameter ≤ 10 μm, to be used in compliance with Annex III, No 321. For the product types under letter (c) of column (f) in Annex III, No 321, the maximum concentration in ready for use preparation provided in column (g) of this entry applies. | ",
+    "konum": "Annex VI, reference number 27",
+    "getiren_degisiklik": "Commission Regulation (EU) 2021/850 (M40)"
+   },
+   "yururluk_tarihi": "2021-10-01",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-III-321",
+   "inci": "TITANIUM DIOXIDE",
+   "C_min": 11.0,
+   "C_max": 11.0,
+   "sinir": 25.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %11 <= sınır %25 [a) gevşek toz formunda yüz ürünleri]",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.limits=partial; structuring.other_conditions=partial; structuring.unparsed (2 metin)); koşul serbest metin olarak kaldı (structuring.limits=partial); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "hesap_adimlari": [
+    "HM-06: 11 × 100/100 = 11"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "III",
+    "sira": "321",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "321 | Aerodinamik çapı ≤ 10 µm olan, %1 veya daha fazla partikül içeren toz halinde titanyum dioksit | Titanium Dioxide | 13463- 67- 7/1317- 70- 0/1317- 80-2 | 236-675- 5/215- 280- 1/215- 282-2 | (a) gevşek toz formunda yüz ürünleri (b) saç aerosol sprey ürünleri (c) Diğer ürünler | (a) %25; (b) Genel tüketiciler için %1,4 ve profesyonel kullanım için % 1,1 | (a) (b)Sadece pigment formunda (c) Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır. | ",
+    "konum": "Ek III, referans numarası 321",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-IV-135",
+   "inci": "IRON OXIDES",
+   "C_min": 1.82,
+   "C_max": 1.82,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-07: 1.14 × 100/100 = 1.14",
+    "HM-08: 0.44 × 100/100 = 0.44",
+    "HM-09: 0.24 × 100/100 = 0.24",
+    "Toplam C(IRON OXIDES) = 1.82"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "IV",
+    "sira": "135",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "135 | Demir oksit kırmızısı | 77491 |  | 215-168-2 | Kırmızı |  |  | E 172(*) | ",
+    "konum": "Ek IV, referans numarası 135",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-IV-136",
+   "inci": "IRON OXIDES",
+   "C_min": 1.82,
+   "C_max": 1.82,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-07: 1.14 × 100/100 = 1.14",
+    "HM-08: 0.44 × 100/100 = 0.44",
+    "HM-09: 0.24 × 100/100 = 0.24",
+    "Toplam C(IRON OXIDES) = 1.82"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "IV",
+    "sira": "136",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "136 | Demir oksit sarısı | 77492 | 51274-00-1 | 257-098-5 | Sarı |  |  | E 172(*) | ",
+    "konum": "Ek IV, referans numarası 136",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-IV-137",
+   "inci": "IRON OXIDES",
+   "C_min": 1.82,
+   "C_max": 1.82,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-07: 1.14 × 100/100 = 1.14",
+    "HM-08: 0.44 × 100/100 = 0.44",
+    "HM-09: 0.24 × 100/100 = 0.24",
+    "Toplam C(IRON OXIDES) = 1.82"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "IV",
+    "sira": "137",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "137 | Demir oksit siyahı | 77499 |  | 235-442-5 | Siyah |  |  | E 172(*) | ",
+    "konum": "Ek IV, referans numarası 137",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-IV-143",
+   "inci": "TITANIUM DIOXIDE",
+   "C_min": 11.0,
+   "C_max": 11.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=partial; structuring.unparsed (1 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "hesap_adimlari": [
+    "HM-06: 11 × 100/100 = 11"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "IV",
+    "sira": "143",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "143 | Titanyum dioksit (1) | 77891 |  | 236-675-5 | Beyaz |  |  | E 171(*) -Ek III, No 321'e uygun olarak kullanılacak, aerodinamik çapı ≤ 10 µm olan partiküllerin %1 veya daha fazlasını içeren toz halinde titanyum dioksit | ",
+    "konum": "Ek IV, referans numarası 143",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-12",
+   "inci": "METHYLPARABEN",
+   "C_min": 0.0,
+   "C_max": 40.895866,
+   "sinir": 0.4,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "asit eşdeğeri (4-hydroxybenzoic acid) × 0.907788",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "belirsizlik aralığı sınırı kesiyor: C %0–%40.895866, sınır %0.4; TDS/bileşim belgesi gerekli (asit eşdeğeri (4-hydroxybenzoic acid) × 0.907788)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-20: [0–45.05] (q.s.) × [0–100]/100 = [0–45.05] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "12",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "Tek ester için % 0,4 (asit olarak) Ester karışımları için % 0,8 (asit olarak)",
+    "konum": "Ek V, referans numarası 12",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-12a",
+   "inci": "METHYLPARABEN, PROPYLPARABEN",
+   "C_min": 0.0,
+   "C_max": 75.425866,
+   "sinir": 0.8,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "grup_toplami",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "grup toplamı % [0–75.425866] (METHYLPARABEN, PROPYLPARABEN) / sınır 0.8: Tek başına konsantrasyonları toplamı için % 0, 14 (asit olarak). Butil ve propilparabenin ve tuzlarının tek tek konsantrasyonları nın toplamı % 0,14’ü geçmeyecek şekilde, 12 ve 12a numaralı satırlarda belirtilen madde karışımları için % 0,8 (asit olarak)",
+   "kapi_notu": null,
+   "hesap_adimlari": [],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "12a",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "12a | Butil 4-hidroksi benzoat ve tuzları Propil 4-hidroksi benzoat ve tuzları | Butylparaben Propylparaben Sodium propylparaben Sodium butylparaben Potassium butylparaben Potassium propylparaben | 94-26-8 94-13-3 35285-69-9 36457-20-2 38566-94-8 84930-16-5 | 202-318-7 202-307-7 252-488-1 253-049-7 254-009-1 284-597-5 |  | Tek başına konsantrasyonları toplamı için % 0, 14 (asit olarak). Butil ve propilparabenin ve tuzlarının tek tek konsantrasyonları nın toplamı % 0,14’ü geçmeyecek şekilde, 12 ve 12a numaralı satırlarda belirtilen madde karışımları için % 0,8 (asit olarak) | Üç yaşın altındaki",
+    "konum": "Ek V, referans numarası 12a",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": null,
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-12a",
+   "inci": "PROPYLPARABEN",
+   "C_min": 0.0,
+   "C_max": 34.53,
+   "sinir": 0.14,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "asit eşdeğeri (4-hydroxybenzoic acid) × 0.766482",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "belirsizlik aralığı sınırı kesiyor: C %0–%34.53, sınır %0.14; TDS/bileşim belgesi gerekli (asit eşdeğeri (4-hydroxybenzoic acid) × 0.766482)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-20: [0–45.05] (q.s.) × [0–100]/100 = [0–45.05] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "12a",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "12a | Butil 4-hidroksi benzoat ve tuzları Propil 4-hidroksi benzoat ve tuzları | Butylparaben Propylparaben Sodium propylparaben Sodium butylparaben Potassium butylparaben Potassium propylparaben | 94-26-8 94-13-3 35285-69-9 36457-20-2 38566-94-8 84930-16-5 | 202-318-7 202-307-7 252-488-1 253-049-7 254-009-1 284-597-5 |  | Tek başına konsantrasyonları toplamı için % 0, 14 (asit olarak). Butil ve propilparabenin ve tuzlarının tek tek konsantrasyonları nın toplamı % 0,14’ü geçmeyecek şekilde, 12 ve 12a numaralı satırlarda belirtilen madde karışımları için % 0,8 (asit olarak) | Üç yaşın altındaki",
+    "konum": "Ek V, referans numarası 12a",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-46",
+   "inci": "DIAZOLIDINYL UREA",
+   "C_min": 0.0,
+   "C_max": 45.05,
+   "sinir": 0.5,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "belirsizlik aralığı sınırı kesiyor: C %0–%45.05, sınır %0.5; TDS/bileşim belgesi gerekli",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-20: [0–45.05] (q.s.) × [0–100]/100 = [0–45.05] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "46",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "46 | N-(Hidroksimetil)- N- (dihidroksimetil- 1,3-diokso- 2,5-imid azolidinil-4)-N'- (hidroksimetil) üre | Diazolidinyl Urea | 78491-02-8 | 278-928-2 |  | % 0,5 |  | ",
+    "konum": "Ek V, referans numarası 46",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-VI-27",
+   "inci": "TITANIUM DIOXIDE",
+   "C_min": 11.0,
+   "C_max": 11.0,
+   "sinir": 25.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "ikincil",
+   "gerekce": "C %11 <= sınır %25",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=none; structuring.unparsed (4 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=none)",
+   "hesap_adimlari": [
+    "HM-06: 11 × 100/100 = 11"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "VI",
+    "sira": "27",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "27 | Titanyum dioksit (2) | Titanium Dioxide | 13463-67-7/ 1317-70-0/ 1317-80-2 | 236-675-5/ 215-280-1/ 215-282-2 |  | % 25 (4) | Ek III, No 321'e uygun olarak kullanılacak, aerodinamik çapı ≤ 10 µm olan, %1 veya daha fazla partikül içeren toz halinde titanyum dioksit. Ek III, No 321'deki (f) sütununun (c) harfi altındaki ürün türleri için, bu girdinin (g) sütununda verilen kullanıma hazır müstahzardaki maksimum konsantrasyon geçerlidir. | ",
+    "konum": "Ek VI, referans numarası 27",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  }
+ ],
+ "etiket_yukumlulukleri": [
+  {
+   "yetki_alani": "AB",
+   "inci": "PROPYLPARABEN",
+   "C": 45.05,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Do not use on the nappy area",
+   "gerekce": "AB Ek V s.12a",
+   "kural_id": "EU-V-12a",
+   "grup_adi": null,
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  },
+  {
+   "yetki_alani": "AB",
+   "inci": "TALC",
+   "C": 3.0,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Keep powder away from children's nose and mouth",
+   "gerekce": "AB Ek III s.59",
+   "kural_id": "EU-III-59",
+   "grup_adi": null,
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "PROPYLPARABEN",
+   "C": 45.05,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Bebek bezi bölgesinde kullanılmamalıdır.",
+   "gerekce": "TR Ek V s.12a",
+   "kural_id": "TR-V-12a",
+   "grup_adi": null,
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "TALC",
+   "C": 3.0,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Tozu çocukların burun ve ağızlarından uzak tutunuz.",
+   "gerekce": "TR Ek III s.59",
+   "kural_id": "TR-III-59",
+   "grup_adi": null,
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  }
+ ],
+ "uyarilar": [
+  "INPUT-ARZ-TARIHI: Piyasaya arz edildi ama ilk arz tarihi boş",
+  "INPUT-QS: Birden çok q.s. ham maddesi: HM-01 (Deionized Water), HM-20 (Germaben II-E); her biri [0, %45.05] aralığında (en kötü durum) hesaplandı",
+  "[AB] EU-IV-135 (IRON OXIDES): ham madde belgesiyle doğrulanmalı — Purity criteria as set out in Commission Directive 95/45/EC (E 172)",
+  "[AB] EU-IV-136 (IRON OXIDES): ham madde belgesiyle doğrulanmalı — Purity criteria as set out in Commission Directive 95/45/EC (E 172)",
+  "[AB] EU-IV-137 (IRON OXIDES): ham madde belgesiyle doğrulanmalı — Purity criteria as set out in Commission Directive 95/45/EC (E 172)",
+  "[AB] EU-IV-143 (TITANIUM DIOXIDE): ham madde belgesiyle doğrulanmalı — Purity criteria as set out in Commission Directive 95/45/E (E 171)",
+  "[TR] TR-IV-135 (IRON OXIDES): ham madde belgesiyle doğrulanmalı — E 172(*)",
+  "[TR] TR-IV-136 (IRON OXIDES): ham madde belgesiyle doğrulanmalı — E 172(*)",
+  "[TR] TR-IV-137 (IRON OXIDES): ham madde belgesiyle doğrulanmalı — E 172(*)",
+  "[TR] TR-IV-143 (TITANIUM DIOXIDE): ham madde belgesiyle doğrulanmalı — E 171(*)"
+ ],
+ "cakismalar": [
+  {
+   "yetki_alani": "TR",
+   "tur": "ek_capismasi",
+   "inci": "TITANIUM DIOXIDE",
+   "engelleyici": false,
+   "aciklama": "TITANIUM DIOXIDE: beyan edilen işlev Ek IV; Madde 17 gereği TR-VI-27 (Ek VI) koşulları da kontrol edildi"
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "TR-III-321: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "TITANIUM DIOXIDE"
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "TR-IV-143: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "TITANIUM DIOXIDE"
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "TR-VI-27: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "TITANIUM DIOXIDE"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "ek_capismasi",
+   "inci": "TITANIUM DIOXIDE",
+   "engelleyici": false,
+   "aciklama": "TITANIUM DIOXIDE: beyan edilen işlev Ek IV; Madde 17 gereği EU-VI-27 (Ek VI) koşulları da kontrol edildi"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "EU-III-321: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "TITANIUM DIOXIDE"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "EU-IV-143: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "TITANIUM DIOXIDE"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "EU-VI-27: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "TITANIUM DIOXIDE"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "kapsam_disi_mevzuat",
+   "aciklama": "CYCLOPENTASILOXANE: Tüzük (AT) No 1907/2006 (REACH) Ek XVII — D4/D5/D6 kısıtlaması kapsamında (Commission Regulation (EU) 2018/35, Commission Regulation (EU) 2024/1328); bu mevzuat kozmetik kural kütüphanesinin dışında, koşulları kütüphanede yok — uzman incelemesi",
+   "engelleyici": true,
+   "inci": "CYCLOPENTASILOXANE"
+  }
+ ],
+ "eksik_veriler": [
+  "HM-01 (Deionized Water): bileşim durumu 'tam'; 'AQUA' payı için TDS/bileşim belgesi gerekli",
+  "HM-11 (Floraesters IPJ): bileşim durumu 'beyan_edilmemis'; 'ISOPROPYL JOJOBATE' payı için TDS/bileşim belgesi gerekli",
+  "HM-11 (Floraesters IPJ): bileşim durumu 'beyan_edilmemis'; 'JOJOBA ALCOHOL' payı için TDS/bileşim belgesi gerekli",
+  "HM-11 (Floraesters IPJ): bileşim durumu 'beyan_edilmemis'; 'JOJOBA ESTERS' payı için TDS/bileşim belgesi gerekli",
+  "HM-15 (Lexemul 561): bileşim durumu 'beyan_edilmemis'; 'GLYCERYL STEARATE' payı için TDS/bileşim belgesi gerekli",
+  "HM-15 (Lexemul 561): bileşim durumu 'beyan_edilmemis'; 'PEG-100 STEARATE' payı için TDS/bileşim belgesi gerekli",
+  "HM-19 (Floraesters K-20W Jojoba): bileşim durumu 'beyan_edilmemis'; 'AQUA' payı için TDS/bileşim belgesi gerekli",
+  "HM-19 (Floraesters K-20W Jojoba): bileşim durumu 'beyan_edilmemis'; 'HYDROLYZED JOJOBA ESTERS' payı için TDS/bileşim belgesi gerekli",
+  "HM-20 (Germaben II-E): bileşim durumu 'beyan_edilmemis'; 'DIAZOLIDINYL UREA' payı için TDS/bileşim belgesi gerekli",
+  "HM-20 (Germaben II-E): bileşim durumu 'beyan_edilmemis'; 'METHYLPARABEN' payı için TDS/bileşim belgesi gerekli",
+  "HM-20 (Germaben II-E): bileşim durumu 'beyan_edilmemis'; 'PROPYLENE GLYCOL' payı için TDS/bileşim belgesi gerekli",
+  "HM-20 (Germaben II-E): bileşim durumu 'beyan_edilmemis'; 'PROPYLPARABEN' payı için TDS/bileşim belgesi gerekli"
+ ],
+ "kapsam_disi": true,
+ "urun_profili": {
+  "tipler": [
+   "face_products",
+   "leave_on_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": false,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "AQUA",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 55.05,
+   "C_alerjen_max": 55.05,
+   "hesap_adimlari": [
+    "HM-01: [0–45.05] (q.s.) × [100–100]/100 = [0–45.05] (en kötü durum)",
+    "HM-19: 10 × [0–100]/100 = [0–10] (en kötü durum)",
+    "Toplam C(AQUA) = [0–55.05]"
+   ],
+   "ham_maddeler": [
+    "HM-01",
+    "HM-19"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CELLULOSE GUM",
+   "cas": [],
+   "C_min": 0.3,
+   "C_max": 0.3,
+   "C_alerjen_max": 0.3,
+   "hesap_adimlari": [
+    "HM-02: 0.3 × 100/100 = 0.3"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "MAGNESIUM ALUMINUM SILICATE",
+   "cas": [],
+   "C_min": 0.8,
+   "C_max": 0.8,
+   "C_alerjen_max": 0.8,
+   "hesap_adimlari": [
+    "HM-03: 0.8 × 100/100 = 0.8"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PROPYLENE GLYCOL",
+   "cas": [],
+   "C_min": 10.0,
+   "C_max": 55.05,
+   "C_alerjen_max": 55.05,
+   "hesap_adimlari": [
+    "HM-04: 5 × 100/100 = 5",
+    "HM-18: 5 × 100/100 = 5",
+    "HM-20: [0–45.05] (q.s.) × [0–100]/100 = [0–45.05] (en kötü durum)",
+    "Toplam C(PROPYLENE GLYCOL) = [10–55.05]"
+   ],
+   "ham_maddeler": [
+    "HM-04",
+    "HM-18",
+    "HM-20"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "TALC",
+   "cas": [],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-05: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "inci",
+     "kurallar": [
+      "TR-III-59"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "inci",
+     "kurallar": [
+      "EU-III-59"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "TITANIUM DIOXIDE",
+   "cas": [],
+   "C_min": 11.0,
+   "C_max": 11.0,
+   "C_alerjen_max": 11.0,
+   "hesap_adimlari": [
+    "HM-06: 11 × 100/100 = 11"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "inci",
+     "kurallar": [
+      "TR-III-321",
+      "TR-VI-27",
+      "TR-IV-143",
+      "TR-VI-27a"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "inci",
+     "kurallar": [
+      "EU-III-321",
+      "EU-IV-143",
+      "EU-VI-27",
+      "EU-VI-27a"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "IRON OXIDES",
+   "cas": [],
+   "C_min": 1.82,
+   "C_max": 1.82,
+   "C_alerjen_max": 1.82,
+   "hesap_adimlari": [
+    "HM-07: 1.14 × 100/100 = 1.14",
+    "HM-08: 0.44 × 100/100 = 0.44",
+    "HM-09: 0.24 × 100/100 = 0.24",
+    "Toplam C(IRON OXIDES) = 1.82"
+   ],
+   "ham_maddeler": [
+    "HM-07",
+    "HM-08",
+    "HM-09"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "esanlam",
+     "kurallar": [
+      "TR-IV-135",
+      "TR-IV-136",
+      "TR-IV-137"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "esanlam",
+     "kurallar": [
+      "EU-IV-135",
+      "EU-IV-136",
+      "EU-IV-137"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "DISODIUM OLEAMIDO PEG-2 SULFOSUCCINATE",
+   "cas": [],
+   "C_min": 0.13,
+   "C_max": 0.13,
+   "C_alerjen_max": 0.13,
+   "hesap_adimlari": [
+    "HM-10: 0.13 × 100/100 = 0.13"
+   ],
+   "ham_maddeler": [
+    "HM-10"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "ISOPROPYL JOJOBATE",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 11.0,
+   "C_alerjen_max": 11.0,
+   "hesap_adimlari": [
+    "HM-11: 11 × [0–100]/100 = [0–11] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-11"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "JOJOBA ALCOHOL",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 11.0,
+   "C_alerjen_max": 11.0,
+   "hesap_adimlari": [
+    "HM-11: 11 × [0–100]/100 = [0–11] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-11"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "JOJOBA ESTERS",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 11.0,
+   "C_alerjen_max": 11.0,
+   "hesap_adimlari": [
+    "HM-11: 11 × [0–100]/100 = [0–11] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-11"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "TOCOPHERYL ACETATE",
+   "cas": [],
+   "C_min": 0.2,
+   "C_max": 0.2,
+   "C_alerjen_max": 0.2,
+   "hesap_adimlari": [
+    "HM-12: 0.2 × 100/100 = 0.2"
+   ],
+   "ham_maddeler": [
+    "HM-12"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CETYL ALCOHOL",
+   "cas": [],
+   "C_min": 0.5,
+   "C_max": 0.5,
+   "C_alerjen_max": 0.5,
+   "hesap_adimlari": [
+    "HM-13: 0.5 × 100/100 = 0.5"
+   ],
+   "ham_maddeler": [
+    "HM-13"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "STEARIC ACID",
+   "cas": [],
+   "C_min": 2.4,
+   "C_max": 2.4,
+   "C_alerjen_max": 2.4,
+   "hesap_adimlari": [
+    "HM-14: 2.4 × 100/100 = 2.4"
+   ],
+   "ham_maddeler": [
+    "HM-14"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERYL STEARATE",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 0.6,
+   "C_alerjen_max": 0.6,
+   "hesap_adimlari": [
+    "HM-15: 0.6 × [0–100]/100 = [0–0.6] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-15"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PEG-100 STEARATE",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 0.6,
+   "C_alerjen_max": 0.6,
+   "hesap_adimlari": [
+    "HM-15: 0.6 × [0–100]/100 = [0–0.6] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-15"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "DIMETHICONE",
+   "cas": [],
+   "C_min": 0.2,
+   "C_max": 0.2,
+   "C_alerjen_max": 0.2,
+   "hesap_adimlari": [
+    "HM-16: 0.2 × 100/100 = 0.2"
+   ],
+   "ham_maddeler": [
+    "HM-16"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CYCLOPENTASILOXANE",
+   "cas": [],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-17: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-17"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "HYDROLYZED JOJOBA ESTERS",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 10.0,
+   "C_alerjen_max": 10.0,
+   "hesap_adimlari": [
+    "HM-19: 10 × [0–100]/100 = [0–10] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-19"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "DIAZOLIDINYL UREA",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 45.05,
+   "C_alerjen_max": 45.05,
+   "hesap_adimlari": [
+    "HM-20: [0–45.05] (q.s.) × [0–100]/100 = [0–45.05] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-20"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "inci",
+     "kurallar": [
+      "TR-V-46"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "inci",
+     "kurallar": [
+      "EU-V-46"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "METHYLPARABEN",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 45.05,
+   "C_alerjen_max": 45.05,
+   "hesap_adimlari": [
+    "HM-20: [0–45.05] (q.s.) × [0–100]/100 = [0–45.05] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-20"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "inci",
+     "kurallar": [
+      "TR-V-12"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "inci",
+     "kurallar": [
+      "EU-V-12"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PROPYLPARABEN",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 45.05,
+   "C_alerjen_max": 45.05,
+   "hesap_adimlari": [
+    "HM-20: [0–45.05] (q.s.) × [0–100]/100 = [0–45.05] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-20"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "inci",
+     "kurallar": [
+      "TR-V-12a"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "inci",
+     "kurallar": [
+      "EU-V-12a"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-b28d54f52c27c410",
+  "degerlendirme_tarihi": "2026-12-07"
+ }
+}

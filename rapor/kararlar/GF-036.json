@@ -1,0 +1,512 @@
+{
+ "vaka_kodu": "GF-036",
+ "karar": "uygun",
+ "yetki_alani_sonuclari": {
+  "TR": "uygun",
+  "AB": "uygun"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+  ],
+  "AB": [
+   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-1",
+   "inci": "SODIUM BENZOATE",
+   "C_min": 0.127111,
+   "C_max": 0.127111,
+   "sinir": 2.5,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "asit eşdeğeri (benzoic acid) × 0.847408",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.127111 <= sınır %2.5 [None) Rinse-off products, except oral products] (asit eşdeğeri (benzoic acid) × 0.847408)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-07: 1 × 15/100 = 0.15"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "1",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "1 | Benzoic acid and its sodium salt | Benzoic acid Sodium Benzoate | 65-85-0 532-32-1 | 200-618-2 208-534-8 | Rinse-off products, except oral products: 2,5 % (acid) | Oral products: 1,7 % (acid) | Leave-on products: 0,5 % (acid) | 2,5 % (acid) | 1,7 % (acid) | 0,5 % (acid) |  | ",
+    "konum": "Annex V, reference number 1",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-4",
+   "inci": "POTASSIUM SORBATE",
+   "C_min": 0.074644,
+   "C_max": 0.074644,
+   "sinir": 0.6,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "asit eşdeğeri (sorbic acid) × 0.746435",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.074644 <= sınır %0.6 (asit eşdeğeri (sorbic acid) × 0.746435)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-07: 1 × 10/100 = 0.1"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "4",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "4 | Hexa-2,4-dienoic acid and its salts | Sorbic acid, calcium sorbate, sodium sorbate, potassium sorbate | 110-44-1, 7492-55-9, 7757-81-5, 24634-61-5 | 203-768-7, 231-321-6, 231-819-3, 246-376-1 |  | 0,6 % (acid) |  | ",
+    "konum": "Annex V, reference number 4",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-1",
+   "inci": "SODIUM BENZOATE",
+   "C_min": 0.127111,
+   "C_max": 0.127111,
+   "sinir": 2.5,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "asit eşdeğeri (benzoic acid) × 0.847408",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.127111 <= sınır %2.5 [None) Ağız bakım ürünleri hariç durulanan ürünler] (asit eşdeğeri (benzoic acid) × 0.847408)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-07: 1 × 15/100 = 0.15"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "1",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "1 | Benzoik asit ve onun sodyum tuzu | Benzoic acid Sodium Benzoate | 65-85-0 532-32-1 | 200-618-2 208-534-8 | Ağız bakım ürünleri hariç durulanan ürünler Ağız bakım ürünleri Durulanmayan ürünler | % 2,5 (asit) % 1,7 (asit) % 0,5 (asit) |  | ",
+    "konum": "Ek V, referans numarası 1",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-4",
+   "inci": "POTASSIUM SORBATE",
+   "C_min": 0.074644,
+   "C_max": 0.074644,
+   "sinir": 0.6,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "asit eşdeğeri (sorbic acid) × 0.746435",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.074644 <= sınır %0.6 (asit eşdeğeri (sorbic acid) × 0.746435)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-07: 1 × 10/100 = 0.1"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "4",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "4 | Hekza-2,4-dienoik asit ve tuzları | Sorbic acid, calcium sorbate, sodium sorbate, potassium sorbate | 110-44-1, 7492-55-9, 7757-81-5, 24634-61-5 | 203-768-7, 231-321-6, 231-819-3, 246-376-1 |  | % 0,6 (asit) |  | ",
+    "konum": "Ek V, referans numarası 4",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  }
+ ],
+ "etiket_yukumlulukleri": [
+  {
+   "yetki_alani": "AB",
+   "inci": "LAVANDULA ANGUSTIFOLIA OIL",
+   "C": 0.013,
+   "esik": 0.01,
+   "tur": "alerjen_grup",
+   "metin": "Bileşen listesinde 'Lavandula Oil/ Extract' grup adı yazılmalı",
+   "gerekce": "AB Ek III s.360 (grup adı: h sütunu)",
+   "kural_id": "EU-III-360",
+   "grup_adi": "Lavandula Oil/ Extract",
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "LAVANDULA ANGUSTIFOLIA OIL",
+   "C": 0.013,
+   "esik": 0.01,
+   "tur": "alerjen_grup",
+   "metin": "Bileşen listesinde 'Lavandula Oil/ Extract' grup adı yazılmalı",
+   "gerekce": "TR Ek III s.360 (grup adı: h sütunu)",
+   "kural_id": "TR-III-360",
+   "grup_adi": "Lavandula Oil/ Extract",
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  }
+ ],
+ "uyarilar": [],
+ "cakismalar": [],
+ "eksik_veriler": [
+  "HM-08 (Lavandula oil/extract): bileşim durumu 'kismi'; 'LAVANDULA ANGUSTIFOLIA OIL' payı için TDS/bileşim belgesi gerekli"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "bath_shower_products",
+   "body_products",
+   "rinse_off_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": true,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "AQUA",
+   "cas": [
+    "7732-18-5"
+   ],
+   "C_min": 73.697,
+   "C_max": 73.697,
+   "C_alerjen_max": 73.697,
+   "hesap_adimlari": [
+    "HM-01: 23.487 × 100/100 = 23.487",
+    "HM-02: 26.7 × 65/100 = 17.355",
+    "HM-03: 32.75 × 72/100 = 23.58",
+    "HM-04: 13.75 × 62/100 = 8.525",
+    "HM-07: 1 × 75/100 = 0.75",
+    "Toplam C(AQUA) = 73.697"
+   ],
+   "ham_maddeler": [
+    "HM-01",
+    "HM-02",
+    "HM-03",
+    "HM-04",
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "DISODIUM COCOYL GLUTAMATE",
+   "cas": [
+    "68187-32-6"
+   ],
+   "C_min": 9.345,
+   "C_max": 9.345,
+   "C_alerjen_max": 9.345,
+   "hesap_adimlari": [
+    "HM-02: 26.7 × 35/100 = 9.345"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM LAURETH SULFATE",
+   "cas": [
+    "9004-82-4"
+   ],
+   "C_min": 9.17,
+   "C_max": 9.17,
+   "C_alerjen_max": 9.17,
+   "hesap_adimlari": [
+    "HM-03: 32.75 × 28/100 = 9.17"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "COCAMIDOPROPYL BETAINE",
+   "cas": [
+    "61789-40-0"
+   ],
+   "C_min": 5.225,
+   "C_max": 5.225,
+   "C_alerjen_max": 5.225,
+   "hesap_adimlari": [
+    "HM-04: 13.75 × 38/100 = 5.225"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM CHLORIDE",
+   "cas": [
+    "7647-14-5"
+   ],
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-05: 2 × 100/100 = 2"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CITRIC ACID",
+   "cas": [
+    "77-92-9"
+   ],
+   "C_min": 0.3,
+   "C_max": 0.3,
+   "C_alerjen_max": 0.3,
+   "hesap_adimlari": [
+    "HM-06: 0.3 × 100/100 = 0.3"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM BENZOATE",
+   "cas": [
+    "532-32-1"
+   ],
+   "C_min": 0.15,
+   "C_max": 0.15,
+   "C_alerjen_max": 0.15,
+   "hesap_adimlari": [
+    "HM-07: 1 × 15/100 = 0.15"
+   ],
+   "ham_maddeler": [
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-V-1"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-V-1"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "POTASSIUM SORBATE",
+   "cas": [
+    "24634-61-5"
+   ],
+   "C_min": 0.1,
+   "C_max": 0.1,
+   "C_alerjen_max": 0.1,
+   "hesap_adimlari": [
+    "HM-07: 1 × 10/100 = 0.1"
+   ],
+   "ham_maddeler": [
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-V-4"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-V-4"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "LAVANDULA ANGUSTIFOLIA OIL",
+   "cas": [
+    "8000-28-0"
+   ],
+   "C_min": 0.00715,
+   "C_max": 0.013,
+   "C_alerjen_max": 0.013,
+   "hesap_adimlari": [
+    "HM-08: 0.013 × [55–100]/100 = [0.00715–0.013] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-III-360"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-III-360"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "LINALOOL",
+   "cas": [
+    "78-70-6"
+   ],
+   "C_min": 0.0,
+   "C_max": 0.0,
+   "C_alerjen_max": 0.00585,
+   "hesap_adimlari": [],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-III-84"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-III-84"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-64c27d4aef627675",
+  "degerlendirme_tarihi": "2026-12-10"
+ }
+}

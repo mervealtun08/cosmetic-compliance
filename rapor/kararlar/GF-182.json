@@ -1,0 +1,392 @@
+{
+ "vaka_kodu": "GF-182",
+ "karar": "uygun",
+ "yetki_alani_sonuclari": {
+  "TR": "uygun",
+  "AB": "uygun"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+  ],
+  "AB": [
+   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+  ]
+ },
+ "tetiklenen_kurallar": [],
+ "etiket_yukumlulukleri": [],
+ "uyarilar": [],
+ "cakismalar": [
+  {
+   "yetki_alani": "TR",
+   "tur": "veri_eksik",
+   "aciklama": "HM-06 (Fragrances Perfect Day): PARFUM için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "veri_eksik",
+   "aciklama": "HM-06 (Fragrances Perfect Day): PARFUM için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  }
+ ],
+ "eksik_veriler": [
+  "HM-02 (Sucraclear HC-31): bileşim durumu 'beyan_edilmemis'; 'CARRAGEENAN' payı için TDS/bileşim belgesi gerekli",
+  "HM-02 (Sucraclear HC-31): bileşim durumu 'beyan_edilmemis'; 'CELLULOSE GUM' payı için TDS/bileşim belgesi gerekli",
+  "HM-02 (Sucraclear HC-31): bileşim durumu 'beyan_edilmemis'; 'CERATONIA SILIQUA GUM' payı için TDS/bileşim belgesi gerekli",
+  "HM-02 (Sucraclear HC-31): bileşim durumu 'beyan_edilmemis'; 'SUCROSE' payı için TDS/bileşim belgesi gerekli",
+  "HM-04 (Probiophyte Fresh): bileşim durumu 'beyan_edilmemis'; 'AQUA' payı için TDS/bileşim belgesi gerekli",
+  "HM-04 (Probiophyte Fresh): bileşim durumu 'beyan_edilmemis'; 'LACTOCOCCUS LACTIS LYSATE' payı için TDS/bileşim belgesi gerekli",
+  "HM-04 (Probiophyte Fresh): bileşim durumu 'beyan_edilmemis'; 'PROPANEDIOL' payı için TDS/bileşim belgesi gerekli",
+  "HM-05 (POLYFIX ZRC 25 GP): bileşim durumu 'beyan_edilmemis'; 'PROPANEDIOL' payı için TDS/bileşim belgesi gerekli",
+  "HM-05 (POLYFIX ZRC 25 GP): bileşim durumu 'beyan_edilmemis'; 'TETRASODIUM GLUTAMATE DIACETATE' payı için TDS/bileşim belgesi gerekli",
+  "HM-05 (POLYFIX ZRC 25 GP): bileşim durumu 'beyan_edilmemis'; 'ZINC RICINOLEATE' payı için TDS/bileşim belgesi gerekli",
+  "HM-06 (Fragrances Perfect Day): bileşim durumu 'beyan_edilmemis'; 'PARFUM' payı için TDS/bileşim belgesi gerekli",
+  "[AB] HM-06: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli",
+  "[TR] HM-06: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "deodorants_antiperspirants",
+   "leave_on_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": false,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "AQUA",
+   "cas": [
+    "7732-18-5"
+   ],
+   "C_min": 90.7,
+   "C_max": 92.7,
+   "C_alerjen_max": 92.7,
+   "hesap_adimlari": [
+    "HM-01: 90.7 × 100/100 = 90.7",
+    "HM-04: 2 × [0–100]/100 = [0–2] (en kötü durum)",
+    "Toplam C(AQUA) = [90.7–92.7]"
+   ],
+   "ham_maddeler": [
+    "HM-01",
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CELLULOSE GUM",
+   "cas": [
+    "9004-32-4"
+   ],
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-02: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CARRAGEENAN",
+   "cas": [
+    "9000-07-1"
+   ],
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-02: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CERATONIA SILIQUA GUM",
+   "cas": [
+    "9000-40-2"
+   ],
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-02: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SUCROSE",
+   "cas": [
+    "57-50-1"
+   ],
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-02: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PROPANEDIOL",
+   "cas": [
+    "504-63-2"
+   ],
+   "C_min": 1.0,
+   "C_max": 8.0,
+   "C_alerjen_max": 8.0,
+   "hesap_adimlari": [
+    "HM-03: 1 × 100/100 = 1",
+    "HM-04: 2 × [0–100]/100 = [0–2] (en kötü durum)",
+    "HM-05: 5 × [0–100]/100 = [0–5] (en kötü durum)",
+    "Toplam C(PROPANEDIOL) = [1–8]"
+   ],
+   "ham_maddeler": [
+    "HM-03",
+    "HM-04",
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "LACTOCOCCUS LACTIS LYSATE",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-04: 2 × [0–100]/100 = [0–2] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "ZINC RICINOLEATE",
+   "cas": [
+    "13040-19-2"
+   ],
+   "C_min": 0.0,
+   "C_max": 5.0,
+   "C_alerjen_max": 5.0,
+   "hesap_adimlari": [
+    "HM-05: 5 × [0–100]/100 = [0–5] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "TETRASODIUM GLUTAMATE DIACETATE",
+   "cas": [
+    "51981-21-6"
+   ],
+   "C_min": 0.0,
+   "C_max": 5.0,
+   "C_alerjen_max": 5.0,
+   "hesap_adimlari": [
+    "HM-05: 5 × [0–100]/100 = [0–5] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PARFUM",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 0.3,
+   "C_alerjen_max": 0.3,
+   "hesap_adimlari": [
+    "HM-06: 0.3 × [0–100]/100 = [0–0.3] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CITRIC ACID",
+   "cas": [
+    "77-92-9"
+   ],
+   "C_min": 0.0,
+   "C_max": 0.0,
+   "C_alerjen_max": 0.0,
+   "hesap_adimlari": [
+    "HM-07: 0 × 100/100 = 0"
+   ],
+   "ham_maddeler": [
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-6a428ace2407fb77",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

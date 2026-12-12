@@ -1,0 +1,730 @@
+{
+ "vaka_kodu": "GF-113",
+ "karar": "uygun",
+ "yetki_alani_sonuclari": {
+  "TR": "uygun",
+  "AB": "uygun"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+  ],
+  "AB": [
+   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-IV-144",
+   "inci": "ZINC OXIDE",
+   "C_min": 13.0,
+   "C_max": 13.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "ikincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-05: 13 × 100/100 = 13"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "IV",
+    "sira": "144",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "144 | Zinc oxide ( 2 ) | 77947 | 1314-13-2 | 215-222-5 | White |  |  | Not to be used in applications that may lead to exposure of the end-user's lungs by inhalation. | ",
+    "konum": "Annex IV, reference number 144",
+    "getiren_degisiklik": "Commission Regulation (EU) 2017/1413 (M24)"
+   },
+   "yururluk_tarihi": "2017-08-24",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-29",
+   "inci": "PHENOXYETHANOL",
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "sinir": 1.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %1 <= sınır %1",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-17: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "29",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "29 | 2-Phenoxyethanol | Phenoxyethanol | 122-99-6 | 204-589-7 |  | 1,0 % |  | ",
+    "konum": "Annex V, reference number 29",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-VI-30",
+   "inci": "ZINC OXIDE",
+   "C_min": 13.0,
+   "C_max": 13.0,
+   "sinir": 25.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %13 <= sınır %25",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-05: 13 × 100/100 = 13"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "VI",
+    "sira": "30",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "30 | Zinc oxide | Zinc Oxide | 1314-13-2 | 215-222-5 |  | 25 % ( 3 ) | Not to be used in applications that may lead to exposure of the end-user's lungs by inhalation. | ",
+    "konum": "Annex VI, reference number 30",
+    "getiren_degisiklik": "Commission Regulation (EU) 2016/621 (M12)"
+   },
+   "yururluk_tarihi": "2016-05-12",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-IV-144",
+   "inci": "ZINC OXIDE",
+   "C_min": 13.0,
+   "C_max": 13.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "ikincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-05: 13 × 100/100 = 13"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "IV",
+    "sira": "144",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "144 | Çinko oksit (2) | 77947 | 1314-13-2 | 215-222-5 | Beyaz |  |  | Nihai kullanıcının akciğerlerinin solunum yoluyla maruziyetine yol açabilecek uygulamalarda kullanılmamalıdır. | ",
+    "konum": "Ek IV, referans numarası 144",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-29",
+   "inci": "PHENOXYETHANOL",
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "sinir": 1.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %1 <= sınır %1",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-17: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "29",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "29 | 2-Fenoksietanol | Phenoxyethanol | 122-99-6 | 204-589-7 |  | % 1,0 |  | ",
+    "konum": "Ek V, referans numarası 29",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-VI-30",
+   "inci": "ZINC OXIDE",
+   "C_min": 13.0,
+   "C_max": 13.0,
+   "sinir": 25.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %13 <= sınır %25",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-05: 13 × 100/100 = 13"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "VI",
+    "sira": "30",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "30 | Çinko oksit | Zinc Oxide | 1314-13-2 | 215-222-5 |  | % 25 (3) | Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır. | ",
+    "konum": "Ek VI, referans numarası 30",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  }
+ ],
+ "etiket_yukumlulukleri": [],
+ "uyarilar": [
+  "INPUT-ARZ-TARIHI: Piyasaya arz edildi ama ilk arz tarihi boş"
+ ],
+ "cakismalar": [
+  {
+   "yetki_alani": "TR",
+   "tur": "ek_capismasi",
+   "inci": "ZINC OXIDE",
+   "engelleyici": false,
+   "aciklama": "ZINC OXIDE: beyan edilen işlev Ek VI; Madde 17 gereği TR-IV-144 (Ek IV) koşulları da kontrol edildi"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "ek_capismasi",
+   "inci": "ZINC OXIDE",
+   "engelleyici": false,
+   "aciklama": "ZINC OXIDE: beyan edilen işlev Ek VI; Madde 17 gereği EU-IV-144 (Ek IV) koşulları da kontrol edildi"
+  }
+ ],
+ "eksik_veriler": [
+  "HM-17 (euxyl PE 9010): bileşim durumu 'beyan_edilmemis'; 'ETHYLHEXYLGLYCERIN' payı için TDS/bileşim belgesi gerekli",
+  "HM-17 (euxyl PE 9010): bileşim durumu 'beyan_edilmemis'; 'PHENOXYETHANOL' payı için TDS/bileşim belgesi gerekli"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "face_products",
+   "leave_on_products",
+   "sunscreen_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": false,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "AQUA",
+   "cas": [],
+   "C_min": 55.8,
+   "C_max": 55.8,
+   "C_alerjen_max": 55.8,
+   "hesap_adimlari": [
+    "HM-01: 48.8 × 100/100 = 48.8",
+    "HM-06: 7 × 100/100 = 7",
+    "Toplam C(AQUA) = 55.8"
+   ],
+   "ham_maddeler": [
+    "HM-01",
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "TETRASODIUM GLUTAMATE DIACETATE",
+   "cas": [],
+   "C_min": 0.1,
+   "C_max": 0.1,
+   "C_alerjen_max": 0.1,
+   "hesap_adimlari": [
+    "HM-02: 0.1 × 100/100 = 0.1"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SCLEROTIUM GUM",
+   "cas": [],
+   "C_min": 0.4,
+   "C_max": 0.4,
+   "C_alerjen_max": 0.4,
+   "hesap_adimlari": [
+    "HM-03: 0.4 × 100/100 = 0.4"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERIN",
+   "cas": [],
+   "C_min": 7.0,
+   "C_max": 7.0,
+   "C_alerjen_max": 7.0,
+   "hesap_adimlari": [
+    "HM-04: 7 × 100/100 = 7"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "ZINC OXIDE",
+   "cas": [],
+   "C_min": 13.0,
+   "C_max": 13.0,
+   "C_alerjen_max": 13.0,
+   "hesap_adimlari": [
+    "HM-05: 13 × 100/100 = 13"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "inci",
+     "kurallar": [
+      "TR-VI-30",
+      "TR-IV-144",
+      "TR-VI-30a"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "inci",
+     "kurallar": [
+      "EU-IV-144",
+      "EU-VI-30",
+      "EU-VI-30a"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "HYDROGENATED COCOA BUTTER ETHYL ESTERS",
+   "cas": [],
+   "C_min": 6.0,
+   "C_max": 6.0,
+   "C_alerjen_max": 6.0,
+   "hesap_adimlari": [
+    "HM-07: 6 × 100/100 = 6"
+   ],
+   "ham_maddeler": [
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "ISONONYL ISONONANOATE",
+   "cas": [],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-08: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "JOJOBA ESTERS",
+   "cas": [],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-09: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-09"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "HELIANTHUS ANNUUS (SUNFLOWER) SEED OIL",
+   "cas": [],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-10: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-10"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "MACADAMIA INTEGRIFOLIA SEED OIL",
+   "cas": [],
+   "C_min": 1.5,
+   "C_max": 1.5,
+   "C_alerjen_max": 1.5,
+   "hesap_adimlari": [
+    "HM-11: 1.5 × 100/100 = 1.5"
+   ],
+   "ham_maddeler": [
+    "HM-11"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "TOCOPHERYL ACETATE",
+   "cas": [],
+   "C_min": 0.2,
+   "C_max": 0.2,
+   "C_alerjen_max": 0.2,
+   "hesap_adimlari": [
+    "HM-12: 0.2 × 100/100 = 0.2"
+   ],
+   "ham_maddeler": [
+    "HM-12"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "POLYGLYCERYL-3 STEARATE",
+   "cas": [],
+   "C_min": 3.5,
+   "C_max": 3.5,
+   "C_alerjen_max": 3.5,
+   "hesap_adimlari": [
+    "HM-13: 3.5 × 100/100 = 3.5"
+   ],
+   "ham_maddeler": [
+    "HM-13"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM STEAROYL LACTYLATE",
+   "cas": [],
+   "C_min": 0.5,
+   "C_max": 0.5,
+   "C_alerjen_max": 0.5,
+   "hesap_adimlari": [
+    "HM-14: 0.5 × 100/100 = 0.5"
+   ],
+   "ham_maddeler": [
+    "HM-14"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERYL STEARATE SE",
+   "cas": [],
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-15: 1 × 100/100 = 1"
+   ],
+   "ham_maddeler": [
+    "HM-15"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CETEARYL ALCOHOL",
+   "cas": [],
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-16: 1 × 100/100 = 1"
+   ],
+   "ham_maddeler": [
+    "HM-16"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PHENOXYETHANOL",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-17: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-17"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "inci",
+     "kurallar": [
+      "TR-V-29"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "inci",
+     "kurallar": [
+      "EU-V-29"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "ETHYLHEXYLGLYCERIN",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-17: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-17"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-8bfb2f460a3675ac",
+  "degerlendirme_tarihi": "2026-12-07"
+ }
+}

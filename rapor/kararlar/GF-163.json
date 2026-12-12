@@ -1,0 +1,232 @@
+{
+ "vaka_kodu": "GF-163",
+ "karar": "uygun_degil",
+ "yetki_alani_sonuclari": {
+  "TR": "uygun_degil"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "TR-II-1577 (FORMALDEHYDE): Ek II yasaklı madde formülde bulunuyor (C = %0.15–%0.15)"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-II-1577",
+   "inci": "FORMALDEHYDE",
+   "C_min": 0.15,
+   "C_max": 0.15,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun_degil",
+   "ham_sonuc": "uygun_degil",
+   "kategori": "yasak",
+   "rol": "birincil",
+   "gerekce": "Ek II yasaklı madde formülde bulunuyor (C = %0.15–%0.15)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-05: 0.15 × 100/100 = 0.15"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "II",
+    "sira": "1577",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "1577 | Formaldehit | 50-00-0 | 200-001-8",
+    "konum": "Ek II, referans numarası 1577",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-II-904",
+   "inci": "PETROLATUM",
+   "C_min": 7.0,
+   "C_max": 7.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "belirsizlik",
+   "rol": "birincil",
+   "gerekce": "Ek II yasağı koşula bağlı (tüm rafine edilme geçmişi bilinen ve ürünün üretildiği maddelerin karsinojen olmadığının gösterildiği durumlar hariç); koşulu doğrulayan veri yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-03: 7 × 100/100 = 7"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "II",
+    "sira": "904",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "904 | Petrolatum, tüm rafine edilme geçmişi bilinen ve ürünün üretildiği maddelerin karsinojen olmadığının gösterildiği durumlar hariç | 8009-03-8 | 232-373-2",
+    "konum": "Ek II, referans numarası 904",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  }
+ ],
+ "etiket_yukumlulukleri": [],
+ "uyarilar": [],
+ "cakismalar": [
+  {
+   "yetki_alani": "TR",
+   "tur": "islev_belirsiz",
+   "aciklama": "HM-05 'Koruyucu' işleviyle beyan edildi ama içindeki hiçbir bileşen TR Ek V pozitif listesinde bulunamadı",
+   "engelleyici": false
+  }
+ ],
+ "eksik_veriler": [
+  "[TR] PETROLATUM: TR-II-904 koşulu için analiz/sertifika"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "body_lotion",
+   "body_products",
+   "leave_on_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": false,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "AQUA",
+   "cas": [
+    "7732-18-5"
+   ],
+   "C_min": 79.85,
+   "C_max": 79.85,
+   "C_alerjen_max": 79.85,
+   "hesap_adimlari": [
+    "HM-01: 79.85 × 100/100 = 79.85"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "UREA",
+   "cas": [
+    "57-13-6"
+   ],
+   "C_min": 10.0,
+   "C_max": 10.0,
+   "C_alerjen_max": 10.0,
+   "hesap_adimlari": [
+    "HM-02: 10 × 100/100 = 10"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PETROLATUM",
+   "cas": [
+    "8009-03-8"
+   ],
+   "C_min": 7.0,
+   "C_max": 7.0,
+   "C_alerjen_max": 7.0,
+   "hesap_adimlari": [
+    "HM-03: 7 × 100/100 = 7"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-II-904"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CETEARYL ALCOHOL",
+   "cas": [
+    "67762-27-0"
+   ],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-04: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "FORMALDEHYDE",
+   "cas": [
+    "50-00-0"
+   ],
+   "C_min": 0.15,
+   "C_max": 0.15,
+   "C_alerjen_max": 0.15,
+   "hesap_adimlari": [
+    "HM-05: 0.15 × 100/100 = 0.15"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-II-1577"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-afb72bd290dad4de",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

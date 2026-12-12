@@ -83,5 +83,19 @@
       "kind": "transitional_dates",
       "effect": "dates"
     }
-  ]
+  ],
+  "verification": {
+    "status": "taslak",
+    "checks": [
+      "sema",
+      "kaynak",
+      "kisit_tipi",
+      "ab_tr_tutarlilik"
+    ],
+    "failed_checks": [
+      "kapsam: structuring.other_conditions=none; structuring.unparsed (1 metin)"
+    ],
+    "date": "2026-12-11",
+    "by": null
+  }
 }

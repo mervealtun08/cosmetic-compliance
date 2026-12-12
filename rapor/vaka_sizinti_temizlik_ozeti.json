@@ -1,0 +1,2682 @@
+{
+ "dosya_sayisi": 100,
+ "satir_sayisi": 292,
+ "hucre_sayisi": 425,
+ "onek_bazinda_satir": {
+  "KAYNAK:": 100,
+  "NOT:": 86,
+  "TEST KATEGORISI:": 53,
+  "BEKLENEN KARAR:": 53
+ },
+ "dosyalar": {
+  "GF-001": [
+   {
+    "satir": 46,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A46",
+     "B46"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-002": [
+   {
+    "satir": 26,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A26",
+     "B26"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 27,
+    "onek": "NOT:",
+    "hucreler": [
+     "A27",
+     "B27"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 28,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A28",
+     "B28"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 29,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A29"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-004": [
+   {
+    "satir": 26,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A26",
+     "B26"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 27,
+    "onek": "NOT:",
+    "hucreler": [
+     "A27"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 28,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A28"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 29,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A29"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-006": [
+   {
+    "satir": 69,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A69",
+     "B69"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-007": [
+   {
+    "satir": 29,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A29",
+     "B29"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 30,
+    "onek": "NOT:",
+    "hucreler": [
+     "A30"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 31,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A31"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 32,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A32"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-008": [
+   {
+    "satir": 39,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A39",
+     "B39"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 40,
+    "onek": "NOT:",
+    "hucreler": [
+     "A40"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-010": [
+   {
+    "satir": 22,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A22",
+     "B22"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 23,
+    "onek": "NOT:",
+    "hucreler": [
+     "A23"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 24,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A24",
+     "B24"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 25,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A25"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-011": [
+   {
+    "satir": 59,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A59",
+     "B59"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 60,
+    "onek": "NOT:",
+    "hucreler": [
+     "A60"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 61,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A61"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 62,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A62"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-013": [
+   {
+    "satir": 24,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A24"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 25,
+    "onek": "NOT:",
+    "hucreler": [
+     "A25"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 26,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A26"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 27,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A27"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-015": [
+   {
+    "satir": 26,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A26"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 27,
+    "onek": "NOT:",
+    "hucreler": [
+     "A27"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 28,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A28"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 29,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A29"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-016": [
+   {
+    "satir": 51,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A51",
+     "B51"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-018": [
+   {
+    "satir": 27,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A27",
+     "B27"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 28,
+    "onek": "NOT:",
+    "hucreler": [
+     "A28"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 29,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A29",
+     "B29"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 30,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A30"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-022": [
+   {
+    "satir": 37,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A37",
+     "B37"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 38,
+    "onek": "NOT:",
+    "hucreler": [
+     "A38"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 39,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A39",
+     "B39"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 40,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A40"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-024": [
+   {
+    "satir": 38,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A38",
+     "B38"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 39,
+    "onek": "NOT:",
+    "hucreler": [
+     "A39"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 40,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A40"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 41,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A41"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-027": [
+   {
+    "satir": 24,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A24",
+     "B24"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 25,
+    "onek": "NOT:",
+    "hucreler": [
+     "A25"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 26,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A26"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 27,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A27"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-028": [
+   {
+    "satir": 26,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A26",
+     "B26"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 27,
+    "onek": "NOT:",
+    "hucreler": [
+     "A27",
+     "B27"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 28,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A28",
+     "B28"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 29,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A29"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-029": [
+   {
+    "satir": 33,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A33",
+     "B33"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 34,
+    "onek": "NOT:",
+    "hucreler": [
+     "A34",
+     "B34"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-031": [
+   {
+    "satir": 25,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A25",
+     "B25"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 26,
+    "onek": "NOT:",
+    "hucreler": [
+     "A26"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 27,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A27"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 28,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A28"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-034": [
+   {
+    "satir": 42,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A42",
+     "B42"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 43,
+    "onek": "NOT:",
+    "hucreler": [
+     "A43",
+     "B43"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-035": [
+   {
+    "satir": 22,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A22",
+     "B22"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 23,
+    "onek": "NOT:",
+    "hucreler": [
+     "A23"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 24,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A24",
+     "B24"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 25,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A25"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-037": [
+   {
+    "satir": 49,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A49",
+     "B49"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 50,
+    "onek": "NOT:",
+    "hucreler": [
+     "A50",
+     "B50"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-038": [
+   {
+    "satir": 39,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A39",
+     "B39"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 40,
+    "onek": "NOT:",
+    "hucreler": [
+     "A40"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-039": [
+   {
+    "satir": 26,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A26"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 27,
+    "onek": "NOT:",
+    "hucreler": [
+     "A27"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 28,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A28"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 29,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A29"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-045": [
+   {
+    "satir": 23,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A23",
+     "B23"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 24,
+    "onek": "NOT:",
+    "hucreler": [
+     "A24"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 25,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A25"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 26,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A26"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-047": [
+   {
+    "satir": 37,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A37",
+     "B37"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 38,
+    "onek": "NOT:",
+    "hucreler": [
+     "A38",
+     "B38"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 39,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A39"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 40,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A40"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-048": [
+   {
+    "satir": 70,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A70",
+     "B70"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 71,
+    "onek": "NOT:",
+    "hucreler": [
+     "A71",
+     "B71"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-049": [
+   {
+    "satir": 48,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A48",
+     "B48"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 49,
+    "onek": "NOT:",
+    "hucreler": [
+     "A49"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-052": [
+   {
+    "satir": 26,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A26",
+     "B26"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 27,
+    "onek": "NOT:",
+    "hucreler": [
+     "A27"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 28,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A28",
+     "B28"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 29,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A29"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-054": [
+   {
+    "satir": 41,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A41",
+     "B41"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 42,
+    "onek": "NOT:",
+    "hucreler": [
+     "A42"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-057": [
+   {
+    "satir": 22,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A22"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 23,
+    "onek": "NOT:",
+    "hucreler": [
+     "A23"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 24,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A24",
+     "B24"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 25,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A25"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-058": [
+   {
+    "satir": 35,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A35",
+     "B35"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 36,
+    "onek": "NOT:",
+    "hucreler": [
+     "A36"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-062": [
+   {
+    "satir": 26,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A26",
+     "B26"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 27,
+    "onek": "NOT:",
+    "hucreler": [
+     "A27"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 28,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A28",
+     "B28"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 29,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A29"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-063": [
+   {
+    "satir": 57,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A57",
+     "B57"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-065": [
+   {
+    "satir": 32,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A32",
+     "B32"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 33,
+    "onek": "NOT:",
+    "hucreler": [
+     "A33"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-066": [
+   {
+    "satir": 33,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A33",
+     "B33"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 34,
+    "onek": "NOT:",
+    "hucreler": [
+     "A34"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-067": [
+   {
+    "satir": 25,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A25"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 26,
+    "onek": "NOT:",
+    "hucreler": [
+     "A26"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 27,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A27"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 28,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A28"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-068": [
+   {
+    "satir": 55,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A55",
+     "B55"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 56,
+    "onek": "NOT:",
+    "hucreler": [
+     "A56",
+     "B56"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-069": [
+   {
+    "satir": 40,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A40",
+     "B40"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-072": [
+   {
+    "satir": 31,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A31",
+     "B31"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 32,
+    "onek": "NOT:",
+    "hucreler": [
+     "A32"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 33,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A33"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 34,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A34"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-073": [
+   {
+    "satir": 67,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A67",
+     "B67"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-074": [
+   {
+    "satir": 35,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A35",
+     "B35"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 36,
+    "onek": "NOT:",
+    "hucreler": [
+     "A36",
+     "B36"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 37,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A37",
+     "B37"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 38,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A38"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-076": [
+   {
+    "satir": 27,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A27",
+     "B27"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 28,
+    "onek": "NOT:",
+    "hucreler": [
+     "A28"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 29,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A29"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 30,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A30"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-077": [
+   {
+    "satir": 52,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A52",
+     "B52"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 53,
+    "onek": "NOT:",
+    "hucreler": [
+     "A53"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 54,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A54",
+     "B54"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 55,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A55"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-078": [
+   {
+    "satir": 65,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A65",
+     "B65"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 66,
+    "onek": "NOT:",
+    "hucreler": [
+     "A66"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-081": [
+   {
+    "satir": 55,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A55",
+     "B55"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 56,
+    "onek": "NOT:",
+    "hucreler": [
+     "A56"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 57,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A57"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 58,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A58"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-082": [
+   {
+    "satir": 26,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A26",
+     "B26"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 27,
+    "onek": "NOT:",
+    "hucreler": [
+     "A27"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 28,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A28"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 29,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A29"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-086": [
+   {
+    "satir": 46,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A46",
+     "B46"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 47,
+    "onek": "NOT:",
+    "hucreler": [
+     "A47"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-088": [
+   {
+    "satir": 53,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A53",
+     "B53"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-089": [
+   {
+    "satir": 40,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A40",
+     "B40"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 41,
+    "onek": "NOT:",
+    "hucreler": [
+     "A41"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-091": [
+   {
+    "satir": 26,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A26",
+     "B26"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 27,
+    "onek": "NOT:",
+    "hucreler": [
+     "A27",
+     "B27"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 28,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A28",
+     "B28"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 29,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A29"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-093": [
+   {
+    "satir": 57,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A57",
+     "B57"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 58,
+    "onek": "NOT:",
+    "hucreler": [
+     "A58",
+     "B58"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-097": [
+   {
+    "satir": 41,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A41",
+     "B41"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 42,
+    "onek": "NOT:",
+    "hucreler": [
+     "A42"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 43,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A43"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 44,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A44"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-099": [
+   {
+    "satir": 46,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A46",
+     "B46"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 47,
+    "onek": "NOT:",
+    "hucreler": [
+     "A47"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 48,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A48"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 49,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A49"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-106": [
+   {
+    "satir": 41,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A41",
+     "B41"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 42,
+    "onek": "NOT:",
+    "hucreler": [
+     "A42"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-107": [
+   {
+    "satir": 34,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A34",
+     "B34"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 35,
+    "onek": "NOT:",
+    "hucreler": [
+     "A35",
+     "B35"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-110": [
+   {
+    "satir": 46,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A46",
+     "B46"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 47,
+    "onek": "NOT:",
+    "hucreler": [
+     "A47",
+     "B47"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-113": [
+   {
+    "satir": 49,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A49",
+     "B49"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-115": [
+   {
+    "satir": 31,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A31",
+     "B31"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 32,
+    "onek": "NOT:",
+    "hucreler": [
+     "A32"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 33,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A33"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 34,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A34"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-117": [
+   {
+    "satir": 22,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A22",
+     "B22"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 23,
+    "onek": "NOT:",
+    "hucreler": [
+     "A23"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 24,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A24",
+     "B24"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 25,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A25"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-118": [
+   {
+    "satir": 22,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A22",
+     "B22"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 23,
+    "onek": "NOT:",
+    "hucreler": [
+     "A23"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 24,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A24"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 25,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A25"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-119": [
+   {
+    "satir": 42,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A42",
+     "B42"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-120": [
+   {
+    "satir": 32,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A32",
+     "B32"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 33,
+    "onek": "NOT:",
+    "hucreler": [
+     "A33"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 34,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A34"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 35,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A35"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-121": [
+   {
+    "satir": 39,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A39",
+     "B39"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 40,
+    "onek": "NOT:",
+    "hucreler": [
+     "A40"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-122": [
+   {
+    "satir": 61,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A61",
+     "B61"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-124": [
+   {
+    "satir": 40,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A40",
+     "B40"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 41,
+    "onek": "NOT:",
+    "hucreler": [
+     "A41",
+     "B41"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-125": [
+   {
+    "satir": 34,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A34",
+     "B34"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 35,
+    "onek": "NOT:",
+    "hucreler": [
+     "A35",
+     "B35"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 36,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A36"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 37,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A37"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-132": [
+   {
+    "satir": 28,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A28",
+     "B28"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 29,
+    "onek": "NOT:",
+    "hucreler": [
+     "A29",
+     "B29"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-133": [
+   {
+    "satir": 63,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A63",
+     "B63"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 64,
+    "onek": "NOT:",
+    "hucreler": [
+     "A64"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-135": [
+   {
+    "satir": 45,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A45",
+     "B45"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 46,
+    "onek": "NOT:",
+    "hucreler": [
+     "A46"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-137": [
+   {
+    "satir": 26,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A26"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 27,
+    "onek": "NOT:",
+    "hucreler": [
+     "A27"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 28,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A28",
+     "B28"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 29,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A29"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-139": [
+   {
+    "satir": 57,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A57",
+     "B57"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-142": [
+   {
+    "satir": 29,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A29",
+     "B29"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 30,
+    "onek": "NOT:",
+    "hucreler": [
+     "A30"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-143": [
+   {
+    "satir": 36,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A36",
+     "B36"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 37,
+    "onek": "NOT:",
+    "hucreler": [
+     "A37"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 38,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A38",
+     "B38"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 39,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A39"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-145": [
+   {
+    "satir": 54,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A54",
+     "B54"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 55,
+    "onek": "NOT:",
+    "hucreler": [
+     "A55"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 56,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A56"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 57,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A57"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-147": [
+   {
+    "satir": 26,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A26"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 27,
+    "onek": "NOT:",
+    "hucreler": [
+     "A27"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 28,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A28"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 29,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A29"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-148": [
+   {
+    "satir": 32,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A32",
+     "B32"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 33,
+    "onek": "NOT:",
+    "hucreler": [
+     "A33"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 34,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A34",
+     "B34"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 35,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A35"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-151": [
+   {
+    "satir": 48,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A48",
+     "B48"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 49,
+    "onek": "NOT:",
+    "hucreler": [
+     "A49"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-152": [
+   {
+    "satir": 41,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A41",
+     "B41"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 42,
+    "onek": "NOT:",
+    "hucreler": [
+     "A42"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 43,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A43"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 44,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A44"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-155": [
+   {
+    "satir": 24,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A24"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 25,
+    "onek": "NOT:",
+    "hucreler": [
+     "A25"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 26,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A26"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 27,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A27"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-156": [
+   {
+    "satir": 34,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A34",
+     "B34"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 35,
+    "onek": "NOT:",
+    "hucreler": [
+     "A35"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-161": [
+   {
+    "satir": 36,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A36",
+     "B36"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 37,
+    "onek": "NOT:",
+    "hucreler": [
+     "A37"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 38,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A38"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 39,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A39"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-162": [
+   {
+    "satir": 59,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A59",
+     "B59"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-163": [
+   {
+    "satir": 24,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A24"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 25,
+    "onek": "NOT:",
+    "hucreler": [
+     "A25"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 26,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A26"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 27,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A27"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-167": [
+   {
+    "satir": 49,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A49",
+     "B49"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 50,
+    "onek": "NOT:",
+    "hucreler": [
+     "A50",
+     "B50"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-168": [
+   {
+    "satir": 23,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A23",
+     "B23"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 24,
+    "onek": "NOT:",
+    "hucreler": [
+     "A24",
+     "B24"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 25,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A25",
+     "B25"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 26,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A26"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-170": [
+   {
+    "satir": 26,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A26"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 27,
+    "onek": "NOT:",
+    "hucreler": [
+     "A27"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 28,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A28"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 29,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A29"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-172": [
+   {
+    "satir": 26,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A26",
+     "B26"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 27,
+    "onek": "NOT:",
+    "hucreler": [
+     "A27",
+     "B27"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 28,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A28",
+     "B28"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 29,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A29"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-173": [
+   {
+    "satir": 60,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A60",
+     "B60"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 61,
+    "onek": "NOT:",
+    "hucreler": [
+     "A61"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-174": [
+   {
+    "satir": 43,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A43",
+     "B43"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-178": [
+   {
+    "satir": 62,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A62",
+     "B62"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-181": [
+   {
+    "satir": 23,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A23",
+     "B23"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 24,
+    "onek": "NOT:",
+    "hucreler": [
+     "A24",
+     "B24"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 25,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A25",
+     "B25"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 26,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A26"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-182": [
+   {
+    "satir": 35,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A35",
+     "B35"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 36,
+    "onek": "NOT:",
+    "hucreler": [
+     "A36"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 37,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A37"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 38,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A38"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-186": [
+   {
+    "satir": 42,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A42",
+     "B42"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 43,
+    "onek": "NOT:",
+    "hucreler": [
+     "A43"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-191": [
+   {
+    "satir": 36,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A36",
+     "B36"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 37,
+    "onek": "NOT:",
+    "hucreler": [
+     "A37"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 38,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A38",
+     "B38"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 39,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A39"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-192": [
+   {
+    "satir": 26,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A26"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 27,
+    "onek": "NOT:",
+    "hucreler": [
+     "A27"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 28,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A28",
+     "B28"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 29,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A29"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-193": [
+   {
+    "satir": 51,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A51",
+     "B51"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 52,
+    "onek": "NOT:",
+    "hucreler": [
+     "A52",
+     "B52"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-194": [
+   {
+    "satir": 35,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A35",
+     "B35"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 36,
+    "onek": "NOT:",
+    "hucreler": [
+     "A36"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-196": [
+   {
+    "satir": 41,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A41",
+     "B41"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 42,
+    "onek": "NOT:",
+    "hucreler": [
+     "A42"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-197": [
+   {
+    "satir": 27,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A27",
+     "B27"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 28,
+    "onek": "NOT:",
+    "hucreler": [
+     "A28",
+     "B28"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 29,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A29",
+     "B29"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 30,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A30",
+     "B30"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ],
+  "GF-199": [
+   {
+    "satir": 26,
+    "onek": "KAYNAK:",
+    "hucreler": [
+     "A26"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 27,
+    "onek": "NOT:",
+    "hucreler": [
+     "A27"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 28,
+    "onek": "TEST KATEGORISI:",
+    "hucreler": [
+     "A28"
+    ],
+    "sayfa": "Formulasyon"
+   },
+   {
+    "satir": 29,
+    "onek": "BEKLENEN KARAR:",
+    "hucreler": [
+     "A29"
+    ],
+    "sayfa": "Formulasyon"
+   }
+  ]
+ }
+}

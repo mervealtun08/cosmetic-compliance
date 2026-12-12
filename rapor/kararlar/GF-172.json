@@ -1,0 +1,380 @@
+{
+ "vaka_kodu": "GF-172",
+ "karar": "uygun_degil",
+ "yetki_alani_sonuclari": {
+  "TR": "uygun_degil",
+  "AB": "uygun_degil"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "TR-II-343 (1,4-DIOXANE): Ek II yasaklı madde formülde bulunuyor (C = %0–%12)"
+  ],
+  "AB": [
+   "EU-II-343 (1,4-DIOXANE): Ek II yasaklı madde formülde bulunuyor (C = %0–%12)"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-II-343",
+   "inci": "1,4-DIOXANE",
+   "C_min": 0.0,
+   "C_max": 12.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun_degil",
+   "ham_sonuc": "uygun_degil",
+   "kategori": "yasak",
+   "rol": "birincil",
+   "gerekce": "Ek II yasaklı madde formülde bulunuyor (C = %0–%12)",
+   "kapi_notu": null,
+   "hesap_adimlari": [],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "II",
+    "sira": "343",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "343 | Dioxane | 123-91-1 | 204-661-8",
+    "konum": "Annex II, reference number 343 (PDF s. 48)",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-29",
+   "inci": "PHENOXYETHANOL",
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "sinir": 1.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %1 <= sınır %1",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-05: 1 × 100/100 = 1"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "29",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "29 | 2-Phenoxyethanol | Phenoxyethanol | 122-99-6 | 204-589-7 |  | 1,0 % |  | ",
+    "konum": "Annex V, reference number 29",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-II-343",
+   "inci": "1,4-DIOXANE",
+   "C_min": 0.0,
+   "C_max": 12.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun_degil",
+   "ham_sonuc": "uygun_degil",
+   "kategori": "yasak",
+   "rol": "birincil",
+   "gerekce": "Ek II yasaklı madde formülde bulunuyor (C = %0–%12)",
+   "kapi_notu": null,
+   "hesap_adimlari": [],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "II",
+    "sira": "343",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "343 | Dioksan | 123-91-1 | 204-661-8",
+    "konum": "Ek II, referans numarası 343",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-29",
+   "inci": "PHENOXYETHANOL",
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "sinir": 1.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %1 <= sınır %1",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-05: 1 × 100/100 = 1"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "29",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "29 | 2-Fenoksietanol | Phenoxyethanol | 122-99-6 | 204-589-7 |  | % 1,0 |  | ",
+    "konum": "Ek V, referans numarası 29",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  }
+ ],
+ "etiket_yukumlulukleri": [],
+ "uyarilar": [],
+ "cakismalar": [],
+ "eksik_veriler": [
+  "HM-02: alerjen beyanında '1,4-DIOXANE' yüzdesi yok",
+  "HM-03: alerjen beyanında 'NITROSAMINES' yüzdesi yok",
+  "INPUT-ENUM: HM-02 satır 20: geçersiz kaynak tipi 'safsizlik_eser'",
+  "INPUT-ENUM: HM-02 satır 20: geçersiz satır tipi 'safsizlik'",
+  "INPUT-ENUM: HM-03 satır 22: geçersiz kaynak tipi 'safsizlik_eser'",
+  "INPUT-ENUM: HM-03 satır 22: geçersiz satır tipi 'safsizlik'"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "bath_shower_products",
+   "body_products",
+   "rinse_off_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": true,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "AQUA",
+   "cas": [
+    "7732-18-5"
+   ],
+   "C_min": 82.0,
+   "C_max": 82.0,
+   "C_alerjen_max": 82.0,
+   "hesap_adimlari": [
+    "HM-01: 82 × 100/100 = 82"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM LAURETH SULFATE",
+   "cas": [
+    "68891-38-3"
+   ],
+   "C_min": 12.0,
+   "C_max": 12.0,
+   "C_alerjen_max": 12.0,
+   "hesap_adimlari": [
+    "HM-02: 12 × 100/100 = 12"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "1,4-DIOXANE",
+   "cas": [
+    "123-91-1"
+   ],
+   "C_min": 0.0,
+   "C_max": 0.0,
+   "C_alerjen_max": 12.0,
+   "hesap_adimlari": [],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-II-343"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-II-343"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "COCAMIDE DEA",
+   "cas": [
+    "68603-42-9"
+   ],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-03: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "NITROSAMINES",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 0.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERIN",
+   "cas": [
+    "56-81-5"
+   ],
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-04: 2 × 100/100 = 2"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PHENOXYETHANOL",
+   "cas": [
+    "122-99-6"
+   ],
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-05: 1 × 100/100 = 1"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-V-29"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-V-29"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-c3adb087c05e927d",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

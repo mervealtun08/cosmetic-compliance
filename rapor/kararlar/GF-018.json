@@ -1,0 +1,324 @@
+{
+ "vaka_kodu": "GF-018",
+ "karar": "uzman_incelemesi_gerekli",
+ "yetki_alani_sonuclari": {
+  "TR": "uzman_incelemesi_gerekli",
+  "AB": "uzman_incelemesi_gerekli"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "INPUT-QS: HM-06 (Preservatives, Fragrances etc.) 'Koruyucu' işleviyle q.s. verildi ama formülde pay kalmıyor (q.s. dışı toplam %100); miktarı bilinmiyor",
+   "veri_eksik: girdi_belirsiz: 'PRESERVATIVE UNSPECIFIED' jenerik/belirsiz bir ad; INCI eşleştirmesi yapılmadı"
+  ],
+  "AB": [
+   "INPUT-QS: HM-06 (Preservatives, Fragrances etc.) 'Koruyucu' işleviyle q.s. verildi ama formülde pay kalmıyor (q.s. dışı toplam %100); miktarı bilinmiyor",
+   "veri_eksik: girdi_belirsiz: 'PRESERVATIVE UNSPECIFIED' jenerik/belirsiz bir ad; INCI eşleştirmesi yapılmadı"
+  ]
+ },
+ "tetiklenen_kurallar": [],
+ "etiket_yukumlulukleri": [
+  {
+   "yetki_alani": "AB",
+   "inci": "ROSA DAMASCENA FLOWER WATER",
+   "C": 97.7,
+   "esik": 0.001,
+   "tur": "alerjen_grup",
+   "metin": "Bileşen listesinde 'Rose Flower Oil/Extract' grup adı yazılmalı",
+   "gerekce": "AB Ek III s.366 (grup adı: h sütunu)",
+   "kural_id": "EU-III-366",
+   "grup_adi": "Rose Flower Oil/Extract",
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "ROSA DAMASCENA FLOWER WATER",
+   "C": 97.7,
+   "esik": 0.001,
+   "tur": "alerjen_grup",
+   "metin": "Bileşen listesinde 'Rose Flower Oil/Extract' grup adı yazılmalı",
+   "gerekce": "TR Ek III s.366 (grup adı: h sütunu)",
+   "kural_id": "TR-III-366",
+   "grup_adi": "Rose Flower Oil/Extract",
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  }
+ ],
+ "uyarilar": [
+  "INPUT-QS: Birden çok q.s. ham maddesi: HM-05 (Citric Acid), HM-06 (Preservatives, Fragrances etc.); her biri [0, %0] aralığında (en kötü durum) hesaplandı"
+ ],
+ "cakismalar": [
+  {
+   "yetki_alani": "TR",
+   "tur": "veri_eksik",
+   "aciklama": "girdi_belirsiz: 'PRESERVATIVE UNSPECIFIED' jenerik/belirsiz bir ad; INCI eşleştirmesi yapılmadı",
+   "engelleyici": true,
+   "inci": "PRESERVATIVE UNSPECIFIED"
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "islev_belirsiz",
+   "aciklama": "HM-06 'Koruyucu' işleviyle beyan edildi ama içindeki hiçbir bileşen TR Ek V pozitif listesinde bulunamadı",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "veri_eksik",
+   "aciklama": "HM-01 (Rosa Damascena Flower Water): ROSA DAMASCENA FLOWER WATER için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "veri_eksik",
+   "aciklama": "girdi_belirsiz: 'PRESERVATIVE UNSPECIFIED' jenerik/belirsiz bir ad; INCI eşleştirmesi yapılmadı",
+   "engelleyici": true,
+   "inci": "PRESERVATIVE UNSPECIFIED"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "islev_belirsiz",
+   "aciklama": "HM-06 'Koruyucu' işleviyle beyan edildi ama içindeki hiçbir bileşen AB Ek V pozitif listesinde bulunamadı",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "veri_eksik",
+   "aciklama": "HM-01 (Rosa Damascena Flower Water): ROSA DAMASCENA FLOWER WATER için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  }
+ ],
+ "eksik_veriler": [
+  "HM-01 (Rosa Damascena Flower Water): bileşim durumu 'beyan_edilmemis'; 'ROSA DAMASCENA FLOWER WATER' payı için TDS/bileşim belgesi gerekli",
+  "HM-05 (Citric Acid): bileşim durumu 'tam'; 'CITRIC ACID' payı için TDS/bileşim belgesi gerekli",
+  "HM-06 (Preservatives, Fragrances etc.): bileşim durumu 'beyan_edilmemis'; 'PRESERVATIVE UNSPECIFIED' payı için TDS/bileşim belgesi gerekli",
+  "INPUT-QS: HM-06 (Preservatives, Fragrances etc.) 'Koruyucu' işleviyle q.s. verildi ama formülde pay kalmıyor (q.s. dışı toplam %100); miktarı bilinmiyor",
+  "[AB] HM-01: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli",
+  "[TR] HM-01: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "eye_products",
+   "face_cream",
+   "face_products",
+   "leave_on_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": false,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "ROSA DAMASCENA FLOWER WATER",
+   "cas": [
+    "90106-38-0"
+   ],
+   "C_min": 0.0,
+   "C_max": 97.7,
+   "C_alerjen_max": 97.7,
+   "hesap_adimlari": [
+    "HM-01: 97.7 × [0–100]/100 = [0–97.7] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-III-366"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-III-366"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERIN",
+   "cas": [
+    "56-81-5"
+   ],
+   "C_min": 0.2,
+   "C_max": 0.2,
+   "C_alerjen_max": 0.2,
+   "hesap_adimlari": [
+    "HM-02: 0.2 × 100/100 = 0.2"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM COCOYL GLUTAMATE",
+   "cas": [
+    "68187-32-6"
+   ],
+   "C_min": 0.5,
+   "C_max": 0.5,
+   "C_alerjen_max": 0.5,
+   "hesap_adimlari": [
+    "HM-03: 2 × 25/100 = 0.5"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "AQUA",
+   "cas": [
+    "7732-18-5"
+   ],
+   "C_min": 1.5,
+   "C_max": 1.5,
+   "C_alerjen_max": 1.5,
+   "hesap_adimlari": [
+    "HM-03: 2 × 75/100 = 1.5"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM HYALURONATE",
+   "cas": [
+    "9067-32-7"
+   ],
+   "C_min": 0.1,
+   "C_max": 0.1,
+   "C_alerjen_max": 0.1,
+   "hesap_adimlari": [
+    "HM-04: 0.1 × 100/100 = 0.1"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CITRIC ACID",
+   "cas": [
+    "77-92-9"
+   ],
+   "C_min": 0.0,
+   "C_max": 0.0,
+   "C_alerjen_max": 0.0,
+   "hesap_adimlari": [
+    "HM-05: 0 × 100/100 = 0"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PRESERVATIVE UNSPECIFIED",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 0.0,
+   "C_alerjen_max": 0.0,
+   "hesap_adimlari": [
+    "HM-06: 0 × 100/100 = 0"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "belirsiz",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": "'PRESERVATIVE UNSPECIFIED' jenerik/belirsiz bir ad; INCI eşleştirmesi yapılmadı"
+    },
+    "AB": {
+     "yol": "belirsiz",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": "'PRESERVATIVE UNSPECIFIED' jenerik/belirsiz bir ad; INCI eşleştirmesi yapılmadı"
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-8c4e8774df9986b0",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

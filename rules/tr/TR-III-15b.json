@@ -112,5 +112,19 @@
       ],
       "effect": "unstructured"
     }
-  ]
+  ],
+  "verification": {
+    "status": "taslak",
+    "checks": [
+      "sema",
+      "kaynak",
+      "kisit_tipi",
+      "ab_tr_tutarlilik"
+    ],
+    "failed_checks": [
+      "kapsam: structuring.limits=none; structuring.footnotes=none; structuring.unparsed (2 metin)"
+    ],
+    "date": "2026-12-11",
+    "by": null
+  }
 }

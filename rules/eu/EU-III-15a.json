@@ -38,8 +38,7 @@
   },
   "scope": {
     "product_types": [
-      "nail_products",
-      "hair_products"
+      "all"
     ],
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
@@ -50,6 +49,38 @@
     "other": "General use Professional use (c) pH < 12,7 (d) pH < 11",
     "label_warnings": "(a) Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children For professional use only Avoid contact with eyes Can cause blindness (c) Keep out of reach of children Avoid contact with eyes"
   },
+  "limits": [
+    {
+      "applies_to": "nail_products",
+      "max_percent": 5.0,
+      "basis": "as_equivalent",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Nail cuticle solvent",
+      "source_text": "5 % ( 4 )",
+      "equivalent_to": "sodium hydroxide"
+    },
+    {
+      "applies_to": "hair_products",
+      "max_percent": 2.0,
+      "basis": "as_equivalent",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b(i)",
+      "product_text": "Hair straightener",
+      "source_text": "2 % ( 4 )",
+      "equivalent_to": "sodium hydroxide"
+    },
+    {
+      "applies_to": "hair_products",
+      "max_percent": 4.5,
+      "basis": "as_equivalent",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b(ii)",
+      "product_text": "Hair straightener",
+      "source_text": "4,5 % ( 4 )",
+      "equivalent_to": "sodium hydroxide"
+    }
+  ],
   "requirements": [
     {
       "type": "professional_use_only",
@@ -99,12 +130,11 @@
     }
   ],
   "structuring": {
-    "limits": "none",
+    "limits": "complete",
     "other_conditions": "complete",
     "label_warnings": "complete",
     "footnotes": "partial",
     "unparsed": [
-      "g: (a) 5 % ( 4 ) 2 % ( 4 ) 4,5 % ( 4 )",
       "dipnot (4): The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g."
     ]
   },
@@ -147,5 +177,19 @@
       ],
       "effect": "informative"
     }
-  ]
+  ],
+  "verification": {
+    "status": "taslak",
+    "checks": [
+      "sema",
+      "kaynak",
+      "kisit_tipi",
+      "ab_tr_tutarlilik"
+    ],
+    "failed_checks": [
+      "kapsam: structuring.footnotes=partial; structuring.unparsed (1 metin)"
+    ],
+    "date": "2026-12-11",
+    "by": null
+  }
 }

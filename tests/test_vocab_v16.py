@@ -47,8 +47,10 @@ class Intersection(unittest.TestCase):
     def test_library_uses_all_of_only(self):
         # 21 kesişim sınırı (EU/TR-III-21, 286, 2a, 51, 98; EU-III-381, 70) + v1.7'de kip silindikten sonra eşlenen 3
         # (EU-III-75 (e), EU/TR-III-324 (d) "Leave-on hair products (spray/aerosol)") applies_to_all_of'ta
+        # + 2026-12-11 düzeltme turu (ADIMLAR 2b): EU/TR-III-99 (c) "Self-tanning products for the face"
+        #   unmapped_scope -> applies_to_all_of [self_tanning_products, face_products] (2 sınır daha)
         lims = [l for r in all_rules() for l in r.get("limits", []) if "applies_to_all_of" in l]
-        self.assertEqual(len(lims), 24)
+        self.assertEqual(len(lims), 26)
         self.assertFalse([l for l in lims if "applies_to" in l])
         q = [l for l in load("TR-III-286")["limits"] if l.get("subpart") == "a"][0]  # "Durulanan saç ürünleri" %2,5
         self.assertEqual((q["applies_to_all_of"], q["max_percent"]), (["rinse_off_products", "hair_products"], 2.5))

@@ -1,0 +1,928 @@
+{
+ "vaka_kodu": "GF-078",
+ "karar": "uygun",
+ "yetki_alani_sonuclari": {
+  "TR": "uygun",
+  "AB": "uygun"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+  ],
+  "AB": [
+   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-29",
+   "inci": "PHENOXYETHANOL",
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "sinir": 1.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %1 <= sınır %1",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-17: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "29",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "29 | 2-Phenoxyethanol | Phenoxyethanol | 122-99-6 | 204-589-7 |  | 1,0 % |  | ",
+    "konum": "Annex V, reference number 29",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-29",
+   "inci": "PHENOXYETHANOL",
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "sinir": 1.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %1 <= sınır %1",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-17: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "29",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "29 | 2-Fenoksietanol | Phenoxyethanol | 122-99-6 | 204-589-7 |  | % 1,0 |  | ",
+    "konum": "Ek V, referans numarası 29",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  }
+ ],
+ "etiket_yukumlulukleri": [],
+ "uyarilar": [
+  "INPUT-ARZ-TARIHI: Piyasaya arz edildi ama ilk arz tarihi boş"
+ ],
+ "cakismalar": [
+  {
+   "yetki_alani": "TR",
+   "tur": "veri_eksik",
+   "aciklama": "HM-15 (Fragile Green 260906-A): PARFUM için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "veri_eksik",
+   "aciklama": "HM-15 (Fragile Green 260906-A): PARFUM için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  }
+ ],
+ "eksik_veriler": [
+  "HM-04 (Snow Algae Powder): bileşim durumu 'beyan_edilmemis'; 'AQUA' payı için TDS/bileşim belgesi gerekli",
+  "HM-04 (Snow Algae Powder): bileşim durumu 'beyan_edilmemis'; 'COENOCHLORIS SIGNIENSIS EXTRACT' payı için TDS/bileşim belgesi gerekli",
+  "HM-04 (Snow Algae Powder): bileşim durumu 'beyan_edilmemis'; 'LECITHIN' payı için TDS/bileşim belgesi gerekli",
+  "HM-04 (Snow Algae Powder): bileşim durumu 'beyan_edilmemis'; 'MALTODEXTRIN' payı için TDS/bileşim belgesi gerekli",
+  "HM-05 (Glycoin Natural): bileşim durumu 'beyan_edilmemis'; 'AQUA' payı için TDS/bileşim belgesi gerekli",
+  "HM-05 (Glycoin Natural): bileşim durumu 'beyan_edilmemis'; 'GLYCERYL GLUCOSIDE' payı için TDS/bileşim belgesi gerekli",
+  "HM-08 (Arlacel 1690): bileşim durumu 'beyan_edilmemis'; 'POLYGLYCERYL-3 POLYRICINOLEATE' payı için TDS/bileşim belgesi gerekli",
+  "HM-08 (Arlacel 1690): bileşim durumu 'beyan_edilmemis'; 'SORBITAN ISOSTEARATE' payı için TDS/bileşim belgesi gerekli",
+  "HM-10 (Arnica Oil CLR): bileşim durumu 'beyan_edilmemis'; 'ARNICA MONTANA FLOWER EXTRACT' payı için TDS/bileşim belgesi gerekli",
+  "HM-10 (Arnica Oil CLR): bileşim durumu 'beyan_edilmemis'; 'GLYCINE SOJA (SOYBEAN) OIL' payı için TDS/bileşim belgesi gerekli",
+  "HM-10 (Arnica Oil CLR): bileşim durumu 'beyan_edilmemis'; 'TOCOPHEROL' payı için TDS/bileşim belgesi gerekli",
+  "HM-11 (Probarrier CLR): bileşim durumu 'beyan_edilmemis'; 'AQUA' payı için TDS/bileşim belgesi gerekli",
+  "HM-11 (Probarrier CLR): bileşim durumu 'beyan_edilmemis'; 'CAPRYLIC/CAPRIC TRIGLYCERIDE' payı için TDS/bileşim belgesi gerekli",
+  "HM-11 (Probarrier CLR): bileşim durumu 'beyan_edilmemis'; 'COPERNICIA CERIFERA (CARNAUBA) WAX' payı için TDS/bileşim belgesi gerekli",
+  "HM-11 (Probarrier CLR): bileşim durumu 'beyan_edilmemis'; 'DECYL GLUCOSIDE' payı için TDS/bileşim belgesi gerekli",
+  "HM-11 (Probarrier CLR): bileşim durumu 'beyan_edilmemis'; 'PENTYLENE GLYCOL' payı için TDS/bileşim belgesi gerekli",
+  "HM-13 (Dermofeel Toco 70 non GMO): bileşim durumu 'beyan_edilmemis'; 'HELIANTHUS ANNUUS (SUNFLOWER) SEED OIL' payı için TDS/bileşim belgesi gerekli",
+  "HM-13 (Dermofeel Toco 70 non GMO): bileşim durumu 'beyan_edilmemis'; 'TOCOPHEROL' payı için TDS/bileşim belgesi gerekli",
+  "HM-14 (Vegetable Alternative to Lanolin): bileşim durumu 'beyan_edilmemis'; 'BUTYROSPERMUM PARKII (SHEA) BUTTER' payı için TDS/bileşim belgesi gerekli",
+  "HM-14 (Vegetable Alternative to Lanolin): bileşim durumu 'beyan_edilmemis'; 'GLYCERYL ROSINATE' payı için TDS/bileşim belgesi gerekli",
+  "HM-14 (Vegetable Alternative to Lanolin): bileşim durumu 'beyan_edilmemis'; 'OLEA EUROPAEA (OLIVE) OIL UNSAPONIFIABLES' payı için TDS/bileşim belgesi gerekli",
+  "HM-16 (Borealine Protect): bileşim durumu 'beyan_edilmemis'; 'GLYCERIN' payı için TDS/bileşim belgesi gerekli",
+  "HM-16 (Borealine Protect): bileşim durumu 'beyan_edilmemis'; 'PICEA MARIANA BARK EXTRACT' payı için TDS/bileşim belgesi gerekli",
+  "HM-17 (Euxyl K830): bileşim durumu 'beyan_edilmemis'; 'ETHYLHEXYLGLYCERIN' payı için TDS/bileşim belgesi gerekli",
+  "HM-17 (Euxyl K830): bileşim durumu 'beyan_edilmemis'; 'OCTENIDINE HCL' payı için TDS/bileşim belgesi gerekli",
+  "HM-17 (Euxyl K830): bileşim durumu 'beyan_edilmemis'; 'PHENOXYETHANOL' payı için TDS/bileşim belgesi gerekli",
+  "[AB] HM-15: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli",
+  "[TR] HM-15: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "face_cream",
+   "face_products",
+   "leave_on_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": false,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "AQUA",
+   "cas": [],
+   "C_min": 62.4,
+   "C_max": 68.4,
+   "C_alerjen_max": 68.4,
+   "hesap_adimlari": [
+    "HM-01: 62.4 × 100/100 = 62.4",
+    "HM-04: 2 × [0–100]/100 = [0–2] (en kötü durum)",
+    "HM-05: 1 × [0–100]/100 = [0–1] (en kötü durum)",
+    "HM-11: 3 × [0–100]/100 = [0–3] (en kötü durum)",
+    "Toplam C(AQUA) = [62.4–68.4]"
+   ],
+   "ham_maddeler": [
+    "HM-01",
+    "HM-04",
+    "HM-05",
+    "HM-11"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "MAGNESIUM SULFATE HEPTAHYDRATE",
+   "cas": [],
+   "C_min": 0.7,
+   "C_max": 0.7,
+   "C_alerjen_max": 0.7,
+   "hesap_adimlari": [
+    "HM-02: 0.7 × 100/100 = 0.7"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERIN",
+   "cas": [],
+   "C_min": 3.0,
+   "C_max": 3.1,
+   "C_alerjen_max": 3.1,
+   "hesap_adimlari": [
+    "HM-03: 3 × 100/100 = 3",
+    "HM-16: 0.1 × [0–100]/100 = [0–0.1] (en kötü durum)",
+    "Toplam C(GLYCERIN) = [3–3.1]"
+   ],
+   "ham_maddeler": [
+    "HM-03",
+    "HM-16"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "COENOCHLORIS SIGNIENSIS EXTRACT",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-04: 2 × [0–100]/100 = [0–2] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "MALTODEXTRIN",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-04: 2 × [0–100]/100 = [0–2] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "LECITHIN",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-04: 2 × [0–100]/100 = [0–2] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERYL GLUCOSIDE",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-05: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SUCROSE POLYSTEARATE",
+   "cas": [],
+   "C_min": 1.5,
+   "C_max": 1.5,
+   "C_alerjen_max": 1.5,
+   "hesap_adimlari": [
+    "HM-06: 1.5 × 100/100 = 1.5"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SUCROSE TETRASTEARATE TRIACETATE",
+   "cas": [],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-07: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SORBITAN ISOSTEARATE",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-08: 3 × [0–100]/100 = [0–3] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "POLYGLYCERYL-3 POLYRICINOLEATE",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-08: 3 × [0–100]/100 = [0–3] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SQUALANE",
+   "cas": [],
+   "C_min": 7.0,
+   "C_max": 7.0,
+   "C_alerjen_max": 7.0,
+   "hesap_adimlari": [
+    "HM-09: 7 × 100/100 = 7"
+   ],
+   "ham_maddeler": [
+    "HM-09"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCINE SOJA (SOYBEAN) OIL",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 5.0,
+   "C_alerjen_max": 5.0,
+   "hesap_adimlari": [
+    "HM-10: 5 × [0–100]/100 = [0–5] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-10"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "ARNICA MONTANA FLOWER EXTRACT",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 5.0,
+   "C_alerjen_max": 5.0,
+   "hesap_adimlari": [
+    "HM-10: 5 × [0–100]/100 = [0–5] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-10"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "TOCOPHEROL",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 5.5,
+   "C_alerjen_max": 5.5,
+   "hesap_adimlari": [
+    "HM-10: 5 × [0–100]/100 = [0–5] (en kötü durum)",
+    "HM-13: 0.5 × [0–100]/100 = [0–0.5] (en kötü durum)",
+    "Toplam C(TOCOPHEROL) = [0–5.5]"
+   ],
+   "ham_maddeler": [
+    "HM-10",
+    "HM-13"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CAPRYLIC/CAPRIC TRIGLYCERIDE",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-11: 3 × [0–100]/100 = [0–3] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-11"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "COPERNICIA CERIFERA (CARNAUBA) WAX",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-11: 3 × [0–100]/100 = [0–3] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-11"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "DECYL GLUCOSIDE",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-11: 3 × [0–100]/100 = [0–3] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-11"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PENTYLENE GLYCOL",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-11: 3 × [0–100]/100 = [0–3] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-11"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "OLEA EUROPAEA (OLIVE) OIL UNSAPONIFIABLES",
+   "cas": [],
+   "C_min": 3.0,
+   "C_max": 6.5,
+   "C_alerjen_max": 6.5,
+   "hesap_adimlari": [
+    "HM-12: 3 × 100/100 = 3",
+    "HM-14: 3.5 × [0–100]/100 = [0–3.5] (en kötü durum)",
+    "Toplam C(OLEA EUROPAEA (OLIVE) OIL UNSAPONIFIABLES) = [3–6.5]"
+   ],
+   "ham_maddeler": [
+    "HM-12",
+    "HM-14"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "HELIANTHUS ANNUUS (SUNFLOWER) SEED OIL",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 0.5,
+   "C_alerjen_max": 0.5,
+   "hesap_adimlari": [
+    "HM-13: 0.5 × [0–100]/100 = [0–0.5] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-13"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "BUTYROSPERMUM PARKII (SHEA) BUTTER",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 3.5,
+   "C_alerjen_max": 3.5,
+   "hesap_adimlari": [
+    "HM-14: 3.5 × [0–100]/100 = [0–3.5] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-14"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERYL ROSINATE",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 3.5,
+   "C_alerjen_max": 3.5,
+   "hesap_adimlari": [
+    "HM-14: 3.5 × [0–100]/100 = [0–3.5] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-14"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PARFUM",
+   "cas": [],
+   "C_min": 0.3,
+   "C_max": 0.3,
+   "C_alerjen_max": 0.3,
+   "hesap_adimlari": [
+    "HM-15: 0.3 × 100/100 = 0.3"
+   ],
+   "ham_maddeler": [
+    "HM-15"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PICEA MARIANA BARK EXTRACT",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 0.1,
+   "C_alerjen_max": 0.1,
+   "hesap_adimlari": [
+    "HM-16: 0.1 × [0–100]/100 = [0–0.1] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-16"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PHENOXYETHANOL",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-17: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-17"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "inci",
+     "kurallar": [
+      "TR-V-29"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "inci",
+     "kurallar": [
+      "EU-V-29"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "ETHYLHEXYLGLYCERIN",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-17: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-17"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "OCTENIDINE HCL",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-17: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-17"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-04bf70e24227d14c",
+  "degerlendirme_tarihi": "2026-12-07"
+ }
+}

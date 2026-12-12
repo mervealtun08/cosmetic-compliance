@@ -18,6 +18,7 @@
     "is_group": true
   },
   "scope": {
+    "covers_salts": null,
     "product_types": [
       "hair_products"
     ],
@@ -72,5 +73,19 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta."
+  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "verification": {
+    "status": "taslak",
+    "checks": [
+      "sema",
+      "kaynak",
+      "kisit_tipi",
+      "ab_tr_tutarlilik"
+    ],
+    "failed_checks": [
+      "kapsam: scope.covers_salts belirlenemedi (null)"
+    ],
+    "date": "2026-12-11",
+    "by": null
+  }
 }

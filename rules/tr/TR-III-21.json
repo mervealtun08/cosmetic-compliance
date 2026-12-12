@@ -18,6 +18,7 @@
     "is_group": true
   },
   "scope": {
+    "covers_salts": true,
     "product_types": [
       "rinse_off_products",
       "leave_on_products",
@@ -72,5 +73,19 @@
   "verified_by": null,
   "verified_date": null,
   "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f).",
-  "eu_counterpart": "EU-III-21"
+  "eu_counterpart": "EU-III-21",
+  "verification": {
+    "status": "taslak",
+    "checks": [
+      "sema",
+      "kaynak",
+      "kisit_tipi"
+    ],
+    "failed_checks": [
+      "kapsam: structuring.limits=partial; structuring.unparsed (1 metin)",
+      "ab_tr_tutarlilik: AB–TR yapılandırma asimetrisi (limits; tr_kaynak_kusuru: TR Word hucresi '(b) %0,2 (kinin' ile bitiyor; esas ifadesi eksik.)"
+    ],
+    "date": "2026-12-11",
+    "by": null
+  }
 }

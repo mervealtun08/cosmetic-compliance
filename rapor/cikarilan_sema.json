@@ -1,0 +1,650 @@
+{
+ "type": "object",
+ "properties": {
+  "annex": {
+   "type": "string"
+  },
+  "conditions": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "applies_to_substances": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "exception_product_types": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "excluded_product_types": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "excluded_user_groups": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    },
+    "required": [
+     "applies_to_substances",
+     "excluded_user_groups"
+    ]
+   }
+  },
+  "dates": {
+   "type": "object",
+   "properties": {
+    "applies_from": {
+     "type": "string"
+    },
+    "availability_prohibited_from": {
+     "type": [
+      "null",
+      "string"
+     ]
+    },
+    "placing_prohibited_from": {
+     "type": [
+      "null",
+      "string"
+     ]
+    }
+   },
+   "required": [
+    "applies_from",
+    "availability_prohibited_from",
+    "placing_prohibited_from"
+   ]
+  },
+  "entry": {
+   "type": "string"
+  },
+  "eu_counterpart": {
+   "type": "string"
+  },
+  "footnotes": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "column": {
+      "type": "string"
+     },
+     "effect": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string"
+     },
+     "no": {
+      "type": "string"
+     },
+     "related_entries": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "text": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "column",
+     "effect",
+     "kind",
+     "no",
+     "text"
+    ]
+   }
+  },
+  "jurisdiction": {
+   "type": "string"
+  },
+  "label_requirement": {
+   "type": "object",
+   "properties": {
+    "legal_reference": {
+     "type": "string"
+    },
+    "thresholds": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "above_percent": {
+        "type": "number"
+       },
+       "product_class": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "above_percent",
+       "product_class"
+      ]
+     }
+    },
+    "where": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "legal_reference",
+    "thresholds",
+    "where"
+   ]
+  },
+  "limits": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "applies_to": {
+      "type": "string"
+     },
+     "applies_to_all_of": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "basis": {
+      "type": "string"
+     },
+     "concentration_in": {
+      "type": "string"
+     },
+     "equivalent_to": {
+      "type": "string"
+     },
+     "except_product_types": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "max_percent": {
+      "type": [
+       "integer",
+       "number"
+      ]
+     },
+     "original_value": {
+      "type": "string"
+     },
+     "product_form": {
+      "type": "string"
+     },
+     "product_text": {
+      "type": "string"
+     },
+     "source_text": {
+      "type": "string"
+     },
+     "subpart": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "concentration_in",
+     "max_percent"
+    ]
+   }
+  },
+  "notes": {
+   "type": "string"
+  },
+  "raw_columns": {
+   "type": "object",
+   "properties": {
+    "label_warnings": {
+     "type": "string"
+    },
+    "max_concentration": {
+     "type": "string"
+    },
+    "other": {
+     "type": "string"
+    },
+    "product_type_body_parts": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "label_warnings",
+    "max_concentration",
+    "other",
+    "product_type_body_parts"
+   ]
+  },
+  "related_rules": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "relation": {
+      "type": "string"
+     },
+     "rule_id": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "relation",
+     "rule_id"
+    ]
+   }
+  },
+  "requirements": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "above_percent": {
+      "type": "number"
+     },
+     "applies_to_raw_materials": {
+      "type": "boolean"
+     },
+     "basis": {
+      "type": "string"
+     },
+     "body_area": {
+      "type": "string"
+     },
+     "children_relation": {
+      "type": "string"
+     },
+     "children_under_age": {
+      "type": "number"
+     },
+     "concentration_range": {
+      "type": "object",
+      "properties": {
+       "equivalent_to": {
+        "type": "string"
+       },
+       "max_percent": {
+        "type": "number"
+       },
+       "min_percent": {
+        "type": "number"
+       },
+       "of": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "equivalent_to",
+       "max_percent",
+       "min_percent",
+       "of"
+      ]
+     },
+     "condition": {
+      "type": "string"
+     },
+     "declared_as": {
+      "type": "string"
+     },
+     "denominator": {
+      "type": "string"
+     },
+     "effective_from": {
+      "type": "string"
+     },
+     "equivalent_to": {
+      "type": "string"
+     },
+     "except_product_types": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "exempt_if": {
+      "type": "object",
+      "properties": {
+       "max_percent": {
+        "type": "number"
+       },
+       "purpose": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "max_percent",
+       "purpose"
+      ]
+     },
+     "exempt_if_labelled_as": {
+      "type": "string"
+     },
+     "footnote_ref": {
+      "type": "string"
+     },
+     "inclusive": {
+      "type": "boolean"
+     },
+     "leave_on_above_percent": {
+      "type": "number"
+     },
+     "numerator": {
+      "type": "string"
+     },
+     "operator": {
+      "type": "string"
+     },
+     "operator_source": {
+      "type": "string"
+     },
+     "product_types": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "product_types_all_of": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "related_entries": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "rinse_off_above_percent": {
+      "type": "number"
+     },
+     "source_text": {
+      "type": "string"
+     },
+     "subparts": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "text": {
+      "type": "string"
+     },
+     "type": {
+      "type": "string"
+     },
+     "unit": {
+      "type": "string"
+     },
+     "value": {
+      "type": "number"
+     },
+     "value_max": {
+      "type": "number"
+     }
+    },
+    "required": [
+     "source_text",
+     "type"
+    ]
+   }
+  },
+  "rule_id": {
+   "type": "string"
+  },
+  "rule_type": {
+   "type": "string"
+  },
+  "scope": {
+   "type": "object",
+   "properties": {
+    "covers_free_base": {
+     "type": "boolean"
+    },
+    "covers_salts": {
+     "type": "boolean"
+    },
+    "excluded_product_types": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "nanomaterial_basis": {
+     "type": "string"
+    },
+    "nanomaterial_covered": {
+     "type": "boolean"
+    },
+    "product_form": {
+     "type": "string"
+    },
+    "product_type_forms": {
+     "type": "object",
+     "properties": {
+      "deodorants_antiperspirants": {
+       "type": "string"
+      }
+     },
+     "required": [
+      "deodorants_antiperspirants"
+     ]
+    },
+    "product_types": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   },
+   "required": [
+    "nanomaterial_basis",
+    "nanomaterial_covered",
+    "product_types"
+   ]
+  },
+  "source": {
+   "type": "object",
+   "properties": {
+    "file": {
+     "type": "string"
+    },
+    "identifier": {
+     "type": "string"
+    },
+    "introduced_by": {
+     "type": "string"
+    },
+    "location": {
+     "type": "string"
+    },
+    "verbatim": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "file",
+    "identifier",
+    "introduced_by",
+    "location",
+    "verbatim"
+   ]
+  },
+  "status": {
+   "type": "string"
+  },
+  "structuring": {
+   "type": "object",
+   "properties": {
+    "footnotes": {
+     "type": "string"
+    },
+    "label_warnings": {
+     "type": "string"
+    },
+    "limits": {
+     "type": "string"
+    },
+    "other_conditions": {
+     "type": "string"
+    },
+    "unparsed": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   },
+   "required": [
+    "footnotes",
+    "label_warnings",
+    "limits",
+    "other_conditions"
+   ]
+  },
+  "substance": {
+   "type": "object",
+   "properties": {
+    "cas": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "cas_ec_pairing": {
+     "type": "string"
+    },
+    "colour": {
+     "type": "string"
+    },
+    "colour_index": {
+     "type": "string"
+    },
+    "components": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "cas": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "ec": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "inci": {
+        "type": "string"
+       },
+       "name": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "cas",
+       "ec"
+      ]
+     }
+    },
+    "ec": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "form": {
+     "type": "string"
+    },
+    "inci": {
+     "type": [
+      "array",
+      "null"
+     ],
+     "items": {
+      "type": "string"
+     }
+    },
+    "is_group": {
+     "type": "boolean"
+    },
+    "matching": {
+     "type": "string"
+    },
+    "name": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "cas",
+    "ec",
+    "inci",
+    "name"
+   ]
+  },
+  "tr_counterpart": {
+   "type": "null"
+  },
+  "unrepresentable_conditions": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "verified_by": {
+   "type": "null"
+  },
+  "verified_date": {
+   "type": "null"
+  },
+  "warnings": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "required_when": {
+      "type": "string"
+     },
+     "text": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "required_when",
+     "text"
+    ]
+   }
+  }
+ },
+ "required": [
+  "annex",
+  "dates",
+  "entry",
+  "jurisdiction",
+  "notes",
+  "rule_id",
+  "rule_type",
+  "scope",
+  "source",
+  "status",
+  "substance",
+  "verified_by",
+  "verified_date"
+ ],
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Gerçek kural dosyalarından çıkarılmış şema (yalnız karşılaştırma için)"
+}

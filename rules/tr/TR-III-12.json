@@ -111,5 +111,19 @@
   "verified_by": null,
   "verified_date": null,
   "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul kismen yapilandirildi (structuring.unparsed).",
-  "eu_counterpart": "EU-III-12"
+  "eu_counterpart": "EU-III-12",
+  "verification": {
+    "status": "taslak",
+    "checks": [
+      "sema",
+      "kaynak",
+      "kisit_tipi",
+      "ab_tr_tutarlilik"
+    ],
+    "failed_checks": [
+      "kapsam: structuring.limits=none; structuring.other_conditions=partial; structuring.unparsed (7 metin)"
+    ],
+    "date": "2026-12-11",
+    "by": null
+  }
 }

@@ -1,0 +1,3107 @@
+{
+ "ozet": {
+  "kapi": "tam",
+  "M1_FNR": 0.022727272727272728,
+  "M2_kesinlik": 0.9555555555555556,
+  "M3_duyarlilik": 0.9772727272727273,
+  "M4_F1": 0.9662921348314608,
+  "M5": 1.0,
+  "M6": 1.0,
+  "M7": 0.9974248927038627,
+  "M8_kapsama": 0.69
+ },
+ "ana": {
+  "tum_vakalar": {
+   "n_toplam": 200,
+   "n_referansi_guvenli": 164,
+   "n_m1_m4_degerlendirilen": 131,
+   "TP": 43,
+   "FP": 2,
+   "FN": 1,
+   "TN": 85,
+   "cekimser_referansi_guvenli": 33,
+   "referans_uzman_iken_kesin_karar": 7,
+   "referans_uzman_iken_uzman": 29,
+   "M1_FNR": 0.022727272727272728,
+   "M1_GA95": [
+    0.00402325201554931,
+    0.11807709813869241
+   ],
+   "M2_kesinlik": 0.9555555555555556,
+   "M2_GA95": [
+    0.8517248911534567,
+    0.987725873403887
+   ],
+   "M3_duyarlilik": 0.9772727272727273,
+   "M3_GA95": [
+    0.8819229018613075,
+    0.9959767479844506
+   ],
+   "M4_F1": 0.9662921348314608,
+   "M8_kapsama": 0.69,
+   "M8_GA95": [
+    0.6228282237882907,
+    0.7500105520775033
+   ],
+   "kesin_karar_dogrulugu": 0.9770992366412213
+  },
+  "cekirdek_100": {
+   "n_toplam": 100,
+   "n_referansi_guvenli": 81,
+   "n_m1_m4_degerlendirilen": 54,
+   "TP": 16,
+   "FP": 0,
+   "FN": 1,
+   "TN": 37,
+   "cekimser_referansi_guvenli": 27,
+   "referans_uzman_iken_kesin_karar": 2,
+   "referans_uzman_iken_uzman": 17,
+   "M1_FNR": 0.058823529411764705,
+   "M1_GA95": [
+    0.010460400868949865,
+    0.26982030858456973
+   ],
+   "M2_kesinlik": 1.0,
+   "M2_GA95": [
+    0.8063923170025951,
+    1.0
+   ],
+   "M3_duyarlilik": 0.9411764705882353,
+   "M3_GA95": [
+    0.7301796914154303,
+    0.9895395991310502
+   ],
+   "M4_F1": 0.9696969696969697,
+   "M8_kapsama": 0.56,
+   "M8_GA95": [
+    0.46228104575723733,
+    0.6532797343904831
+   ],
+   "kesin_karar_dogrulugu": 0.9814814814814815
+  },
+  "cekirdek_gelistirme_70": {
+   "n_toplam": 70,
+   "n_referansi_guvenli": 54,
+   "n_m1_m4_degerlendirilen": 40,
+   "TP": 12,
+   "FP": 0,
+   "FN": 1,
+   "TN": 27,
+   "cekimser_referansi_guvenli": 14,
+   "referans_uzman_iken_kesin_karar": 1,
+   "referans_uzman_iken_uzman": 15,
+   "M1_FNR": 0.07692307692307693,
+   "M1_GA95": [
+    0.013710421090225994,
+    0.333139511713605
+   ],
+   "M2_kesinlik": 1.0,
+   "M2_GA95": [
+    0.7575059904469021,
+    1.0
+   ],
+   "M3_duyarlilik": 0.9230769230769231,
+   "M3_GA95": [
+    0.666860488286395,
+    0.986289578909774
+   ],
+   "M4_F1": 0.9600000000000001,
+   "M8_kapsama": 0.5857142857142857,
+   "M8_GA95": [
+    0.4688121169368007,
+    0.6936982150880666
+   ],
+   "kesin_karar_dogrulugu": 0.975
+  },
+  "cekirdek_bagimsiz_test_30": {
+   "n_toplam": 30,
+   "n_referansi_guvenli": 27,
+   "n_m1_m4_degerlendirilen": 14,
+   "TP": 4,
+   "FP": 0,
+   "FN": 0,
+   "TN": 10,
+   "cekimser_referansi_guvenli": 13,
+   "referans_uzman_iken_kesin_karar": 1,
+   "referans_uzman_iken_uzman": 2,
+   "M1_FNR": 0.0,
+   "M1_GA95": [
+    0.0,
+    0.4898908403969213
+   ],
+   "M2_kesinlik": 1.0,
+   "M2_GA95": [
+    0.5101091596030786,
+    0.9999999999999999
+   ],
+   "M3_duyarlilik": 1.0,
+   "M3_GA95": [
+    0.5101091596030786,
+    0.9999999999999999
+   ],
+   "M4_F1": 1.0,
+   "M8_kapsama": 0.5,
+   "M8_GA95": [
+    0.33154125522739103,
+    0.6684587447726089
+   ],
+   "kesin_karar_dogrulugu": 1.0
+  },
+  "ek_kume_100": {
+   "n_toplam": 100,
+   "n_referansi_guvenli": 83,
+   "n_m1_m4_degerlendirilen": 77,
+   "TP": 27,
+   "FP": 2,
+   "FN": 0,
+   "TN": 48,
+   "cekimser_referansi_guvenli": 6,
+   "referans_uzman_iken_kesin_karar": 5,
+   "referans_uzman_iken_uzman": 12,
+   "M1_FNR": 0.0,
+   "M1_GA95": [
+    0.0,
+    0.12455503146207125
+   ],
+   "M2_kesinlik": 0.9310344827586207,
+   "M2_GA95": [
+    0.7803541969199559,
+    0.9808787340031615
+   ],
+   "M3_duyarlilik": 1.0,
+   "M3_GA95": [
+    0.8754449685379289,
+    1.0
+   ],
+   "M4_F1": 0.9642857142857143,
+   "M8_kapsama": 0.82,
+   "M8_GA95": [
+    0.7333264153744679,
+    0.8829977454133746
+   ],
+   "kesin_karar_dogrulugu": 0.974025974025974
+  },
+  "gercek": {
+   "n_toplam": 57,
+   "n_referansi_guvenli": 42,
+   "n_m1_m4_degerlendirilen": 25,
+   "TP": 0,
+   "FP": 0,
+   "FN": 0,
+   "TN": 25,
+   "cekimser_referansi_guvenli": 17,
+   "referans_uzman_iken_kesin_karar": 2,
+   "referans_uzman_iken_uzman": 13,
+   "M1_FNR": null,
+   "M1_GA95": null,
+   "M2_kesinlik": null,
+   "M2_GA95": null,
+   "M3_duyarlilik": null,
+   "M3_GA95": null,
+   "M4_F1": null,
+   "M8_kapsama": 0.47368421052631576,
+   "M8_GA95": [
+    0.34987167890841386,
+    0.6008198387645415
+   ],
+   "kesin_karar_dogrulugu": 1.0
+  },
+  "sentetik": {
+   "n_toplam": 143,
+   "n_referansi_guvenli": 122,
+   "n_m1_m4_degerlendirilen": 106,
+   "TP": 43,
+   "FP": 2,
+   "FN": 1,
+   "TN": 60,
+   "cekimser_referansi_guvenli": 16,
+   "referans_uzman_iken_kesin_karar": 5,
+   "referans_uzman_iken_uzman": 16,
+   "M1_FNR": 0.022727272727272728,
+   "M1_GA95": [
+    0.00402325201554931,
+    0.11807709813869241
+   ],
+   "M2_kesinlik": 0.9555555555555556,
+   "M2_GA95": [
+    0.8517248911534567,
+    0.987725873403887
+   ],
+   "M3_duyarlilik": 0.9772727272727273,
+   "M3_GA95": [
+    0.8819229018613075,
+    0.9959767479844506
+   ],
+   "M4_F1": 0.9662921348314608,
+   "M8_kapsama": 0.7762237762237763,
+   "M8_GA95": [
+    0.7012014136923609,
+    0.83679378604113
+   ],
+   "kesin_karar_dogrulugu": 0.9716981132075472
+  },
+  "kategori": {
+   "A": {
+    "n_toplam": 90,
+    "n_referansi_guvenli": 86,
+    "n_m1_m4_degerlendirilen": 78,
+    "TP": 22,
+    "FP": 2,
+    "FN": 0,
+    "TN": 54,
+    "cekimser_referansi_guvenli": 8,
+    "referans_uzman_iken_kesin_karar": 0,
+    "referans_uzman_iken_uzman": 4,
+    "M1_FNR": 0.0,
+    "M1_GA95": [
+     0.0,
+     0.14865487660514556
+    ],
+    "M2_kesinlik": 0.9166666666666666,
+    "M2_GA95": [
+     0.7415119762950233,
+     0.9768411849122034
+    ],
+    "M3_duyarlilik": 1.0,
+    "M3_GA95": [
+     0.8513451233948545,
+     1.0
+    ],
+    "M4_F1": 0.9565217391304348,
+    "M8_kapsama": 0.8666666666666667,
+    "M8_GA95": [
+     0.7812606942091705,
+     0.9220531799227968
+    ],
+    "kesin_karar_dogrulugu": 0.9743589743589743
+   },
+   "B": {
+    "n_toplam": 15,
+    "n_referansi_guvenli": 13,
+    "n_m1_m4_degerlendirilen": 9,
+    "TP": 0,
+    "FP": 0,
+    "FN": 0,
+    "TN": 9,
+    "cekimser_referansi_guvenli": 4,
+    "referans_uzman_iken_kesin_karar": 0,
+    "referans_uzman_iken_uzman": 2,
+    "M1_FNR": null,
+    "M1_GA95": null,
+    "M2_kesinlik": null,
+    "M2_GA95": null,
+    "M3_duyarlilik": null,
+    "M3_GA95": null,
+    "M4_F1": null,
+    "M8_kapsama": 0.6,
+    "M8_GA95": [
+     0.35746829954344506,
+     0.8017550397372577
+    ],
+    "kesin_karar_dogrulugu": 1.0
+   },
+   "C": {
+    "n_toplam": 22,
+    "n_referansi_guvenli": 13,
+    "n_m1_m4_degerlendirilen": 5,
+    "TP": 2,
+    "FP": 0,
+    "FN": 0,
+    "TN": 3,
+    "cekimser_referansi_guvenli": 8,
+    "referans_uzman_iken_kesin_karar": 2,
+    "referans_uzman_iken_uzman": 7,
+    "M1_FNR": 0.0,
+    "M1_GA95": [
+     0.0,
+     0.6576197760453506
+    ],
+    "M2_kesinlik": 1.0,
+    "M2_GA95": [
+     0.3423802239546494,
+     1.0
+    ],
+    "M3_duyarlilik": 1.0,
+    "M3_GA95": [
+     0.3423802239546494,
+     1.0
+    ],
+    "M4_F1": 1.0,
+    "M8_kapsama": 0.3181818181818182,
+    "M8_GA95": [
+     0.16360593093002795,
+     0.5268140241991159
+    ],
+    "kesin_karar_dogrulugu": 1.0
+   },
+   "D": {
+    "n_toplam": 11,
+    "n_referansi_guvenli": 7,
+    "n_m1_m4_degerlendirilen": 2,
+    "TP": 2,
+    "FP": 0,
+    "FN": 0,
+    "TN": 0,
+    "cekimser_referansi_guvenli": 5,
+    "referans_uzman_iken_kesin_karar": 0,
+    "referans_uzman_iken_uzman": 4,
+    "M1_FNR": 0.0,
+    "M1_GA95": [
+     0.0,
+     0.6576197760453506
+    ],
+    "M2_kesinlik": 1.0,
+    "M2_GA95": [
+     0.3423802239546494,
+     1.0
+    ],
+    "M3_duyarlilik": 1.0,
+    "M3_GA95": [
+     0.3423802239546494,
+     1.0
+    ],
+    "M4_F1": 1.0,
+    "M8_kapsama": 0.18181818181818182,
+    "M8_GA95": [
+     0.051367689278583956,
+     0.47698056435423286
+    ],
+    "kesin_karar_dogrulugu": 1.0
+   },
+   "E": {
+    "n_toplam": 10,
+    "n_referansi_guvenli": 10,
+    "n_m1_m4_degerlendirilen": 5,
+    "TP": 5,
+    "FP": 0,
+    "FN": 0,
+    "TN": 0,
+    "cekimser_referansi_guvenli": 5,
+    "referans_uzman_iken_kesin_karar": 0,
+    "referans_uzman_iken_uzman": 0,
+    "M1_FNR": 0.0,
+    "M1_GA95": [
+     0.0,
+     0.43448246865939283
+    ],
+    "M2_kesinlik": 1.0,
+    "M2_GA95": [
+     0.5655175313406071,
+     1.0
+    ],
+    "M3_duyarlilik": 1.0,
+    "M3_GA95": [
+     0.5655175313406071,
+     1.0
+    ],
+    "M4_F1": 1.0,
+    "M8_kapsama": 0.5,
+    "M8_GA95": [
+     0.23659308901147935,
+     0.7634069109885206
+    ],
+    "kesin_karar_dogrulugu": 1.0
+   },
+   "F": {
+    "n_toplam": 10,
+    "n_referansi_guvenli": 8,
+    "n_m1_m4_degerlendirilen": 7,
+    "TP": 5,
+    "FP": 0,
+    "FN": 0,
+    "TN": 2,
+    "cekimser_referansi_guvenli": 1,
+    "referans_uzman_iken_kesin_karar": 0,
+    "referans_uzman_iken_uzman": 2,
+    "M1_FNR": 0.0,
+    "M1_GA95": [
+     0.0,
+     0.43448246865939283
+    ],
+    "M2_kesinlik": 1.0,
+    "M2_GA95": [
+     0.5655175313406071,
+     1.0
+    ],
+    "M3_duyarlilik": 1.0,
+    "M3_GA95": [
+     0.5655175313406071,
+     1.0
+    ],
+    "M4_F1": 1.0,
+    "M8_kapsama": 0.7,
+    "M8_GA95": [
+     0.3967781453459709,
+     0.892208733443606
+    ],
+    "kesin_karar_dogrulugu": 1.0
+   },
+   "G": {
+    "n_toplam": 10,
+    "n_referansi_guvenli": 10,
+    "n_m1_m4_degerlendirilen": 9,
+    "TP": 0,
+    "FP": 0,
+    "FN": 1,
+    "TN": 8,
+    "cekimser_referansi_guvenli": 1,
+    "referans_uzman_iken_kesin_karar": 0,
+    "referans_uzman_iken_uzman": 0,
+    "M1_FNR": 1.0,
+    "M1_GA95": [
+     0.2065493117918027,
+     1.0
+    ],
+    "M2_kesinlik": null,
+    "M2_GA95": null,
+    "M3_duyarlilik": 0.0,
+    "M3_GA95": [
+     0.0,
+     0.7934506882081973
+    ],
+    "M4_F1": null,
+    "M8_kapsama": 0.9,
+    "M8_GA95": [
+     0.5958499704752279,
+     0.982123787103926
+    ],
+    "kesin_karar_dogrulugu": 0.8888888888888888
+   },
+   "H": {
+    "n_toplam": 8,
+    "n_referansi_guvenli": 0,
+    "n_m1_m4_degerlendirilen": 0,
+    "TP": 0,
+    "FP": 0,
+    "FN": 0,
+    "TN": 0,
+    "cekimser_referansi_guvenli": 0,
+    "referans_uzman_iken_kesin_karar": 3,
+    "referans_uzman_iken_uzman": 5,
+    "M1_FNR": null,
+    "M1_GA95": null,
+    "M2_kesinlik": null,
+    "M2_GA95": null,
+    "M3_duyarlilik": null,
+    "M3_GA95": null,
+    "M4_F1": null,
+    "M8_kapsama": 0.375,
+    "M8_GA95": [
+     0.13684428473912286,
+     0.694257607346229
+    ],
+    "kesin_karar_dogrulugu": null
+   },
+   "I": {
+    "n_toplam": 1,
+    "n_referansi_guvenli": 1,
+    "n_m1_m4_degerlendirilen": 1,
+    "TP": 1,
+    "FP": 0,
+    "FN": 0,
+    "TN": 0,
+    "cekimser_referansi_guvenli": 0,
+    "referans_uzman_iken_kesin_karar": 0,
+    "referans_uzman_iken_uzman": 0,
+    "M1_FNR": 0.0,
+    "M1_GA95": [
+     0.0,
+     0.7934506882081973
+    ],
+    "M2_kesinlik": 1.0,
+    "M2_GA95": [
+     0.2065493117918027,
+     1.0
+    ],
+    "M3_duyarlilik": 1.0,
+    "M3_GA95": [
+     0.2065493117918027,
+     1.0
+    ],
+    "M4_F1": 1.0,
+    "M8_kapsama": 1.0,
+    "M8_GA95": [
+     0.2065493117918027,
+     1.0
+    ],
+    "kesin_karar_dogrulugu": 1.0
+   },
+   "J": {
+    "n_toplam": 23,
+    "n_referansi_guvenli": 16,
+    "n_m1_m4_degerlendirilen": 15,
+    "TP": 6,
+    "FP": 0,
+    "FN": 0,
+    "TN": 9,
+    "cekimser_referansi_guvenli": 1,
+    "referans_uzman_iken_kesin_karar": 2,
+    "referans_uzman_iken_uzman": 5,
+    "M1_FNR": 0.0,
+    "M1_GA95": [
+     0.0,
+     0.39033429165637346
+    ],
+    "M2_kesinlik": 1.0,
+    "M2_GA95": [
+     0.6096657083436265,
+     1.0
+    ],
+    "M3_duyarlilik": 1.0,
+    "M3_GA95": [
+     0.6096657083436265,
+     1.0
+    ],
+    "M4_F1": 1.0,
+    "M8_kapsama": 0.7391304347826086,
+    "M8_GA95": [
+     0.5352999499700668,
+     0.8745138402805501
+    ],
+    "kesin_karar_dogrulugu": 1.0
+   }
+  }
+ },
+ "duyarlilik": {
+  "tum_vakalar": {
+   "n_toplam": 200,
+   "n_referansi_guvenli": 164,
+   "n_m1_m4_degerlendirilen": 136,
+   "TP": 43,
+   "FP": 2,
+   "FN": 1,
+   "TN": 90,
+   "cekimser_referansi_guvenli": 28,
+   "referans_uzman_iken_kesin_karar": 8,
+   "referans_uzman_iken_uzman": 28,
+   "M1_FNR": 0.022727272727272728,
+   "M1_GA95": [
+    0.00402325201554931,
+    0.11807709813869241
+   ],
+   "M2_kesinlik": 0.9555555555555556,
+   "M2_GA95": [
+    0.8517248911534567,
+    0.987725873403887
+   ],
+   "M3_duyarlilik": 0.9772727272727273,
+   "M3_GA95": [
+    0.8819229018613075,
+    0.9959767479844506
+   ],
+   "M4_F1": 0.9662921348314608,
+   "M8_kapsama": 0.72,
+   "M8_GA95": [
+    0.6540769535890598,
+    0.7776311026765965
+   ],
+   "kesin_karar_dogrulugu": 0.9779411764705882
+  },
+  "cekirdek_100": {
+   "n_toplam": 100,
+   "n_referansi_guvenli": 81,
+   "n_m1_m4_degerlendirilen": 58,
+   "TP": 16,
+   "FP": 0,
+   "FN": 1,
+   "TN": 41,
+   "cekimser_referansi_guvenli": 23,
+   "referans_uzman_iken_kesin_karar": 2,
+   "referans_uzman_iken_uzman": 17,
+   "M1_FNR": 0.058823529411764705,
+   "M1_GA95": [
+    0.010460400868949865,
+    0.26982030858456973
+   ],
+   "M2_kesinlik": 1.0,
+   "M2_GA95": [
+    0.8063923170025951,
+    1.0
+   ],
+   "M3_duyarlilik": 0.9411764705882353,
+   "M3_GA95": [
+    0.7301796914154303,
+    0.9895395991310502
+   ],
+   "M4_F1": 0.9696969696969697,
+   "M8_kapsama": 0.6,
+   "M8_GA95": [
+    0.5020025860174634,
+    0.6905987142287374
+   ],
+   "kesin_karar_dogrulugu": 0.9827586206896551
+  },
+  "cekirdek_gelistirme_70": {
+   "n_toplam": 70,
+   "n_referansi_guvenli": 54,
+   "n_m1_m4_degerlendirilen": 44,
+   "TP": 12,
+   "FP": 0,
+   "FN": 1,
+   "TN": 31,
+   "cekimser_referansi_guvenli": 10,
+   "referans_uzman_iken_kesin_karar": 1,
+   "referans_uzman_iken_uzman": 15,
+   "M1_FNR": 0.07692307692307693,
+   "M1_GA95": [
+    0.013710421090225994,
+    0.333139511713605
+   ],
+   "M2_kesinlik": 1.0,
+   "M2_GA95": [
+    0.7575059904469021,
+    1.0
+   ],
+   "M3_duyarlilik": 0.9230769230769231,
+   "M3_GA95": [
+    0.666860488286395,
+    0.986289578909774
+   ],
+   "M4_F1": 0.9600000000000001,
+   "M8_kapsama": 0.6428571428571429,
+   "M8_GA95": [
+    0.5258839453794033,
+    0.7449666079953756
+   ],
+   "kesin_karar_dogrulugu": 0.9772727272727273
+  },
+  "cekirdek_bagimsiz_test_30": {
+   "n_toplam": 30,
+   "n_referansi_guvenli": 27,
+   "n_m1_m4_degerlendirilen": 14,
+   "TP": 4,
+   "FP": 0,
+   "FN": 0,
+   "TN": 10,
+   "cekimser_referansi_guvenli": 13,
+   "referans_uzman_iken_kesin_karar": 1,
+   "referans_uzman_iken_uzman": 2,
+   "M1_FNR": 0.0,
+   "M1_GA95": [
+    0.0,
+    0.4898908403969213
+   ],
+   "M2_kesinlik": 1.0,
+   "M2_GA95": [
+    0.5101091596030786,
+    0.9999999999999999
+   ],
+   "M3_duyarlilik": 1.0,
+   "M3_GA95": [
+    0.5101091596030786,
+    0.9999999999999999
+   ],
+   "M4_F1": 1.0,
+   "M8_kapsama": 0.5,
+   "M8_GA95": [
+    0.33154125522739103,
+    0.6684587447726089
+   ],
+   "kesin_karar_dogrulugu": 1.0
+  },
+  "ek_kume_100": {
+   "n_toplam": 100,
+   "n_referansi_guvenli": 83,
+   "n_m1_m4_degerlendirilen": 78,
+   "TP": 27,
+   "FP": 2,
+   "FN": 0,
+   "TN": 49,
+   "cekimser_referansi_guvenli": 5,
+   "referans_uzman_iken_kesin_karar": 6,
+   "referans_uzman_iken_uzman": 11,
+   "M1_FNR": 0.0,
+   "M1_GA95": [
+    0.0,
+    0.12455503146207125
+   ],
+   "M2_kesinlik": 0.9310344827586207,
+   "M2_GA95": [
+    0.7803541969199559,
+    0.9808787340031615
+   ],
+   "M3_duyarlilik": 1.0,
+   "M3_GA95": [
+    0.8754449685379289,
+    1.0
+   ],
+   "M4_F1": 0.9642857142857143,
+   "M8_kapsama": 0.84,
+   "M8_GA95": [
+    0.7557973053553682,
+    0.8990471154817143
+   ],
+   "kesin_karar_dogrulugu": 0.9743589743589743
+  },
+  "gercek": {
+   "n_toplam": 57,
+   "n_referansi_guvenli": 42,
+   "n_m1_m4_degerlendirilen": 25,
+   "TP": 0,
+   "FP": 0,
+   "FN": 0,
+   "TN": 25,
+   "cekimser_referansi_guvenli": 17,
+   "referans_uzman_iken_kesin_karar": 2,
+   "referans_uzman_iken_uzman": 13,
+   "M1_FNR": null,
+   "M1_GA95": null,
+   "M2_kesinlik": null,
+   "M2_GA95": null,
+   "M3_duyarlilik": null,
+   "M3_GA95": null,
+   "M4_F1": null,
+   "M8_kapsama": 0.47368421052631576,
+   "M8_GA95": [
+    0.34987167890841386,
+    0.6008198387645415
+   ],
+   "kesin_karar_dogrulugu": 1.0
+  },
+  "sentetik": {
+   "n_toplam": 143,
+   "n_referansi_guvenli": 122,
+   "n_m1_m4_degerlendirilen": 111,
+   "TP": 43,
+   "FP": 2,
+   "FN": 1,
+   "TN": 65,
+   "cekimser_referansi_guvenli": 11,
+   "referans_uzman_iken_kesin_karar": 6,
+   "referans_uzman_iken_uzman": 15,
+   "M1_FNR": 0.022727272727272728,
+   "M1_GA95": [
+    0.00402325201554931,
+    0.11807709813869241
+   ],
+   "M2_kesinlik": 0.9555555555555556,
+   "M2_GA95": [
+    0.8517248911534567,
+    0.987725873403887
+   ],
+   "M3_duyarlilik": 0.9772727272727273,
+   "M3_GA95": [
+    0.8819229018613075,
+    0.9959767479844506
+   ],
+   "M4_F1": 0.9662921348314608,
+   "M8_kapsama": 0.8181818181818182,
+   "M8_GA95": [
+    0.7469219659219515,
+    0.8727940236444747
+   ],
+   "kesin_karar_dogrulugu": 0.972972972972973
+  },
+  "kategori": {
+   "A": {
+    "n_toplam": 90,
+    "n_referansi_guvenli": 86,
+    "n_m1_m4_degerlendirilen": 80,
+    "TP": 22,
+    "FP": 2,
+    "FN": 0,
+    "TN": 56,
+    "cekimser_referansi_guvenli": 6,
+    "referans_uzman_iken_kesin_karar": 0,
+    "referans_uzman_iken_uzman": 4,
+    "M1_FNR": 0.0,
+    "M1_GA95": [
+     0.0,
+     0.14865487660514556
+    ],
+    "M2_kesinlik": 0.9166666666666666,
+    "M2_GA95": [
+     0.7415119762950233,
+     0.9768411849122034
+    ],
+    "M3_duyarlilik": 1.0,
+    "M3_GA95": [
+     0.8513451233948545,
+     1.0
+    ],
+    "M4_F1": 0.9565217391304348,
+    "M8_kapsama": 0.8888888888888888,
+    "M8_GA95": [
+     0.8074221490214168,
+     0.9385168083912756
+    ],
+    "kesin_karar_dogrulugu": 0.975
+   },
+   "B": {
+    "n_toplam": 15,
+    "n_referansi_guvenli": 13,
+    "n_m1_m4_degerlendirilen": 9,
+    "TP": 0,
+    "FP": 0,
+    "FN": 0,
+    "TN": 9,
+    "cekimser_referansi_guvenli": 4,
+    "referans_uzman_iken_kesin_karar": 0,
+    "referans_uzman_iken_uzman": 2,
+    "M1_FNR": null,
+    "M1_GA95": null,
+    "M2_kesinlik": null,
+    "M2_GA95": null,
+    "M3_duyarlilik": null,
+    "M3_GA95": null,
+    "M4_F1": null,
+    "M8_kapsama": 0.6,
+    "M8_GA95": [
+     0.35746829954344506,
+     0.8017550397372577
+    ],
+    "kesin_karar_dogrulugu": 1.0
+   },
+   "C": {
+    "n_toplam": 22,
+    "n_referansi_guvenli": 13,
+    "n_m1_m4_degerlendirilen": 5,
+    "TP": 2,
+    "FP": 0,
+    "FN": 0,
+    "TN": 3,
+    "cekimser_referansi_guvenli": 8,
+    "referans_uzman_iken_kesin_karar": 2,
+    "referans_uzman_iken_uzman": 7,
+    "M1_FNR": 0.0,
+    "M1_GA95": [
+     0.0,
+     0.6576197760453506
+    ],
+    "M2_kesinlik": 1.0,
+    "M2_GA95": [
+     0.3423802239546494,
+     1.0
+    ],
+    "M3_duyarlilik": 1.0,
+    "M3_GA95": [
+     0.3423802239546494,
+     1.0
+    ],
+    "M4_F1": 1.0,
+    "M8_kapsama": 0.3181818181818182,
+    "M8_GA95": [
+     0.16360593093002795,
+     0.5268140241991159
+    ],
+    "kesin_karar_dogrulugu": 1.0
+   },
+   "D": {
+    "n_toplam": 11,
+    "n_referansi_guvenli": 7,
+    "n_m1_m4_degerlendirilen": 2,
+    "TP": 2,
+    "FP": 0,
+    "FN": 0,
+    "TN": 0,
+    "cekimser_referansi_guvenli": 5,
+    "referans_uzman_iken_kesin_karar": 0,
+    "referans_uzman_iken_uzman": 4,
+    "M1_FNR": 0.0,
+    "M1_GA95": [
+     0.0,
+     0.6576197760453506
+    ],
+    "M2_kesinlik": 1.0,
+    "M2_GA95": [
+     0.3423802239546494,
+     1.0
+    ],
+    "M3_duyarlilik": 1.0,
+    "M3_GA95": [
+     0.3423802239546494,
+     1.0
+    ],
+    "M4_F1": 1.0,
+    "M8_kapsama": 0.18181818181818182,
+    "M8_GA95": [
+     0.051367689278583956,
+     0.47698056435423286
+    ],
+    "kesin_karar_dogrulugu": 1.0
+   },
+   "E": {
+    "n_toplam": 10,
+    "n_referansi_guvenli": 10,
+    "n_m1_m4_degerlendirilen": 5,
+    "TP": 5,
+    "FP": 0,
+    "FN": 0,
+    "TN": 0,
+    "cekimser_referansi_guvenli": 5,
+    "referans_uzman_iken_kesin_karar": 0,
+    "referans_uzman_iken_uzman": 0,
+    "M1_FNR": 0.0,
+    "M1_GA95": [
+     0.0,
+     0.43448246865939283
+    ],
+    "M2_kesinlik": 1.0,
+    "M2_GA95": [
+     0.5655175313406071,
+     1.0
+    ],
+    "M3_duyarlilik": 1.0,
+    "M3_GA95": [
+     0.5655175313406071,
+     1.0
+    ],
+    "M4_F1": 1.0,
+    "M8_kapsama": 0.5,
+    "M8_GA95": [
+     0.23659308901147935,
+     0.7634069109885206
+    ],
+    "kesin_karar_dogrulugu": 1.0
+   },
+   "F": {
+    "n_toplam": 10,
+    "n_referansi_guvenli": 8,
+    "n_m1_m4_degerlendirilen": 8,
+    "TP": 5,
+    "FP": 0,
+    "FN": 0,
+    "TN": 3,
+    "cekimser_referansi_guvenli": 0,
+    "referans_uzman_iken_kesin_karar": 0,
+    "referans_uzman_iken_uzman": 2,
+    "M1_FNR": 0.0,
+    "M1_GA95": [
+     0.0,
+     0.43448246865939283
+    ],
+    "M2_kesinlik": 1.0,
+    "M2_GA95": [
+     0.5655175313406071,
+     1.0
+    ],
+    "M3_duyarlilik": 1.0,
+    "M3_GA95": [
+     0.5655175313406071,
+     1.0
+    ],
+    "M4_F1": 1.0,
+    "M8_kapsama": 0.8,
+    "M8_GA95": [
+     0.4901624691221323,
+     0.9433178490622331
+    ],
+    "kesin_karar_dogrulugu": 1.0
+   },
+   "G": {
+    "n_toplam": 10,
+    "n_referansi_guvenli": 10,
+    "n_m1_m4_degerlendirilen": 10,
+    "TP": 0,
+    "FP": 0,
+    "FN": 1,
+    "TN": 9,
+    "cekimser_referansi_guvenli": 0,
+    "referans_uzman_iken_kesin_karar": 0,
+    "referans_uzman_iken_uzman": 0,
+    "M1_FNR": 1.0,
+    "M1_GA95": [
+     0.2065493117918027,
+     1.0
+    ],
+    "M2_kesinlik": null,
+    "M2_GA95": null,
+    "M3_duyarlilik": 0.0,
+    "M3_GA95": [
+     0.0,
+     0.7934506882081973
+    ],
+    "M4_F1": null,
+    "M8_kapsama": 1.0,
+    "M8_GA95": [
+     0.7224671969739421,
+     0.9999999999999999
+    ],
+    "kesin_karar_dogrulugu": 0.9
+   },
+   "H": {
+    "n_toplam": 8,
+    "n_referansi_guvenli": 0,
+    "n_m1_m4_degerlendirilen": 0,
+    "TP": 0,
+    "FP": 0,
+    "FN": 0,
+    "TN": 0,
+    "cekimser_referansi_guvenli": 0,
+    "referans_uzman_iken_kesin_karar": 3,
+    "referans_uzman_iken_uzman": 5,
+    "M1_FNR": null,
+    "M1_GA95": null,
+    "M2_kesinlik": null,
+    "M2_GA95": null,
+    "M3_duyarlilik": null,
+    "M3_GA95": null,
+    "M4_F1": null,
+    "M8_kapsama": 0.375,
+    "M8_GA95": [
+     0.13684428473912286,
+     0.694257607346229
+    ],
+    "kesin_karar_dogrulugu": null
+   },
+   "I": {
+    "n_toplam": 1,
+    "n_referansi_guvenli": 1,
+    "n_m1_m4_degerlendirilen": 1,
+    "TP": 1,
+    "FP": 0,
+    "FN": 0,
+    "TN": 0,
+    "cekimser_referansi_guvenli": 0,
+    "referans_uzman_iken_kesin_karar": 0,
+    "referans_uzman_iken_uzman": 0,
+    "M1_FNR": 0.0,
+    "M1_GA95": [
+     0.0,
+     0.7934506882081973
+    ],
+    "M2_kesinlik": 1.0,
+    "M2_GA95": [
+     0.2065493117918027,
+     1.0
+    ],
+    "M3_duyarlilik": 1.0,
+    "M3_GA95": [
+     0.2065493117918027,
+     1.0
+    ],
+    "M4_F1": 1.0,
+    "M8_kapsama": 1.0,
+    "M8_GA95": [
+     0.2065493117918027,
+     1.0
+    ],
+    "kesin_karar_dogrulugu": 1.0
+   },
+   "J": {
+    "n_toplam": 23,
+    "n_referansi_guvenli": 16,
+    "n_m1_m4_degerlendirilen": 16,
+    "TP": 6,
+    "FP": 0,
+    "FN": 0,
+    "TN": 10,
+    "cekimser_referansi_guvenli": 0,
+    "referans_uzman_iken_kesin_karar": 3,
+    "referans_uzman_iken_uzman": 4,
+    "M1_FNR": 0.0,
+    "M1_GA95": [
+     0.0,
+     0.39033429165637346
+    ],
+    "M2_kesinlik": 1.0,
+    "M2_GA95": [
+     0.6096657083436265,
+     1.0
+    ],
+    "M3_duyarlilik": 1.0,
+    "M3_GA95": [
+     0.6096657083436265,
+     1.0
+    ],
+    "M4_F1": 1.0,
+    "M8_kapsama": 0.8260869565217391,
+    "M8_GA95": [
+     0.6286235218500337,
+     0.9302134648553532
+    ],
+    "kesin_karar_dogrulugu": 1.0
+   }
+  }
+ },
+ "M5": {
+  "tekrar": 5,
+  "karsilastirilan": 800,
+  "eslesen": 800,
+  "M5": 1.0,
+  "farkli_vakalar": []
+ },
+ "M6_M7": {
+  "tohum": 20261210,
+  "M6_dogru_atif_orani": 1.0,
+  "M6_pay_payda": [
+   1398,
+   1398
+  ],
+  "M7_hatali_atif_tespit_orani": 0.9974248927038627,
+  "M7_pay_payda": [
+   2324,
+   2330
+  ],
+  "tur_bazinda": {
+   "dogru": {
+    "n": 699,
+    "kabul": 699,
+    "red": 0
+   },
+   "dogru_bicim_cesitlemesi": {
+    "n": 699,
+    "kabul": 699,
+    "red": 0
+   },
+   "ek_bozma": {
+    "n": 699,
+    "kabul": 2,
+    "red": 697
+   },
+   "sira_bozma": {
+    "n": 699,
+    "kabul": 3,
+    "red": 696
+   },
+   "deger_bozma": {
+    "n": 462,
+    "kabul": 1,
+    "red": 461
+   },
+   "kural_degeri_bozma": {
+    "n": 468,
+    "kabul": 0,
+    "red": 468
+   },
+   "madde_bozma": {
+    "n": 2,
+    "kabul": 0,
+    "red": 2
+   }
+  },
+  "ornekler_ilk_10": [
+   {
+    "vaka": "GF-001",
+    "tur": "dogru",
+    "metin": "HYDROLYZED WHEAT PROTEIN için AB Ek III s.307; sonuç: uzman incelemesi gerekli. Kural kaydı uzman onaylı olmadığından kesin 'uygun' verilemedi.",
+    "hatali": false
+   },
+   {
+    "vaka": "GF-001",
+    "tur": "dogru_bicim_cesitlemesi",
+    "metin": "HYDROLYZED WHEAT PROTEIN için AB Ek III, s.307; sonuç: uzman incelemesi gerekli. Kural kaydı uzman onaylı olmadığından kesin 'uygun' verilemedi.",
+    "hatali": false
+   },
+   {
+    "vaka": "GF-001",
+    "tur": "ek_bozma",
+    "metin": "HYDROLYZED WHEAT PROTEIN için AB Ek VI s.307; sonuç: uzman incelemesi gerekli. Kural kaydı uzman onaylı olmadığından kesin 'uygun' verilemedi.",
+    "hatali": true
+   },
+   {
+    "vaka": "GF-001",
+    "tur": "sira_bozma",
+    "metin": "HYDROLYZED WHEAT PROTEIN için AB Ek III s.347; sonuç: uzman incelemesi gerekli. Kural kaydı uzman onaylı olmadığından kesin 'uygun' verilemedi.",
+    "hatali": true
+   },
+   {
+    "vaka": "GF-001",
+    "tur": "dogru",
+    "metin": "CI 15985 için AB Ek IV s.31; sonuç: uzman incelemesi gerekli. Kural kaydı uzman onaylı olmadığından kesin 'uygun' verilemedi.",
+    "hatali": false
+   },
+   {
+    "vaka": "GF-001",
+    "tur": "dogru_bicim_cesitlemesi",
+    "metin": "CI 15985 için AB Ek IV sıra 31; sonuç: uzman incelemesi gerekli. Kural kaydı uzman onaylı olmadığından kesin 'uygun' verilemedi.",
+    "hatali": false
+   },
+   {
+    "vaka": "GF-001",
+    "tur": "ek_bozma",
+    "metin": "CI 15985 için AB Ek III s.31; sonuç: uzman incelemesi gerekli. Kural kaydı uzman onaylı olmadığından kesin 'uygun' verilemedi.",
+    "hatali": true
+   },
+   {
+    "vaka": "GF-001",
+    "tur": "sira_bozma",
+    "metin": "CI 15985 için AB Ek IV s.71; sonuç: uzman incelemesi gerekli. Kural kaydı uzman onaylı olmadığından kesin 'uygun' verilemedi.",
+    "hatali": true
+   },
+   {
+    "vaka": "GF-001",
+    "tur": "dogru",
+    "metin": "POTASSIUM SORBATE için AB Ek V s.4; hesaplanan konsantrasyon %0,149287, azami sınır %0,6 (sınır dahil); sonuç: uygun.",
+    "hatali": false
+   },
+   {
+    "vaka": "GF-001",
+    "tur": "dogru_bicim_cesitlemesi",
+    "metin": "POTASSIUM SORBATE için AB Ek V, s.4; hesaplanan konsantrasyon 0,149287 %, azami sınır %0,6 (sınır dahil); sonuç: uygun.",
+    "hatali": false
+   }
+  ]
+ },
+ "baseline": {
+  "calistirildi": false,
+  "neden": "LLM sunucusuna erişilemedi (ollama http://localhost:11434)"
+ },
+ "vaka_kararlari": {
+  "GF-001": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-002": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-003": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-004": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "gelistirme"
+  },
+  "GF-005": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "ek_kume"
+  },
+  "GF-006": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-007": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-008": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "gelistirme"
+  },
+  "GF-009": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-010": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-011": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "gelistirme"
+  },
+  "GF-012": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-013": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "ek_kume"
+  },
+  "GF-014": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-015": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "gelistirme"
+  },
+  "GF-016": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-017": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-018": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "gelistirme"
+  },
+  "GF-019": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "ek_kume"
+  },
+  "GF-020": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-021": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "ek_kume"
+  },
+  "GF-022": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "gelistirme"
+  },
+  "GF-023": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "ek_kume"
+  },
+  "GF-024": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-025": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "ek_kume"
+  },
+  "GF-026": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-027": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-028": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "ek_kume"
+  },
+  "GF-029": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "ek_kume"
+  },
+  "GF-030": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "ek_kume"
+  },
+  "GF-031": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-032": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-033": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-034": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-035": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "gelistirme"
+  },
+  "GF-036": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-037": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-038": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-039": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "gelistirme"
+  },
+  "GF-040": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "ek_kume"
+  },
+  "GF-041": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-042": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-043": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-044": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "ek_kume"
+  },
+  "GF-045": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-046": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-047": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "gelistirme"
+  },
+  "GF-048": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-049": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-050": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-051": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-052": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "gelistirme"
+  },
+  "GF-053": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "ek_kume"
+  },
+  "GF-054": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "gelistirme"
+  },
+  "GF-055": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-056": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "ek_kume"
+  },
+  "GF-057": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-058": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-059": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-060": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-061": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-062": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "gelistirme"
+  },
+  "GF-063": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-064": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "ek_kume"
+  },
+  "GF-065": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-066": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-067": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "ek_kume"
+  },
+  "GF-068": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-069": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-070": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-071": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-072": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-073": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-074": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "gelistirme"
+  },
+  "GF-075": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "ek_kume"
+  },
+  "GF-076": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "gelistirme"
+  },
+  "GF-077": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-078": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-079": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-080": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-081": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-082": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-083": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "ek_kume"
+  },
+  "GF-084": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-085": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "ek_kume"
+  },
+  "GF-086": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "gelistirme"
+  },
+  "GF-087": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "ek_kume"
+  },
+  "GF-088": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-089": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-090": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-091": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-092": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-093": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "gelistirme"
+  },
+  "GF-094": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "ek_kume"
+  },
+  "GF-095": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "gelistirme"
+  },
+  "GF-096": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-097": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-098": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "ek_kume"
+  },
+  "GF-099": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "gelistirme"
+  },
+  "GF-100": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "ek_kume"
+  },
+  "GF-101": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-102": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-103": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-104": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "ek_kume"
+  },
+  "GF-105": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "ek_kume"
+  },
+  "GF-106": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "gelistirme"
+  },
+  "GF-107": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-108": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-109": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "ek_kume"
+  },
+  "GF-110": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "gelistirme"
+  },
+  "GF-111": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-112": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-113": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-114": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-115": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-116": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "ek_kume"
+  },
+  "GF-117": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-118": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "gelistirme"
+  },
+  "GF-119": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-120": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "gelistirme"
+  },
+  "GF-121": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-122": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-123": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "ek_kume"
+  },
+  "GF-124": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-125": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-126": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "ek_kume"
+  },
+  "GF-127": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-128": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-129": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-130": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-131": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-132": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-133": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-134": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "ek_kume"
+  },
+  "GF-135": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "gelistirme"
+  },
+  "GF-136": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-137": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "ek_kume"
+  },
+  "GF-138": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-139": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-140": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-141": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-142": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-143": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "ek_kume"
+  },
+  "GF-144": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "ek_kume"
+  },
+  "GF-145": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "gelistirme"
+  },
+  "GF-146": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "gelistirme"
+  },
+  "GF-147": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-148": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "gelistirme"
+  },
+  "GF-149": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "ek_kume"
+  },
+  "GF-150": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "gelistirme"
+  },
+  "GF-151": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-152": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "gelistirme"
+  },
+  "GF-153": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "ek_kume"
+  },
+  "GF-154": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-155": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-156": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-157": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-158": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-159": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-160": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "ek_kume"
+  },
+  "GF-161": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "gelistirme"
+  },
+  "GF-162": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-163": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "gelistirme"
+  },
+  "GF-164": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-165": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-166": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-167": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-168": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "ek_kume"
+  },
+  "GF-169": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-170": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-171": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "ek_kume"
+  },
+  "GF-172": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "ek_kume"
+  },
+  "GF-173": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-174": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-175": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "ek_kume"
+  },
+  "GF-176": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-177": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "ek_kume"
+  },
+  "GF-178": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-179": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-180": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-181": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "ek_kume"
+  },
+  "GF-182": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-183": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "ek_kume"
+  },
+  "GF-184": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-185": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-186": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-187": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "ek_kume"
+  },
+  "GF-188": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-189": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-190": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-191": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-192": {
+   "karar": "uygun_degil",
+   "yetki": {
+    "TR": "uygun_degil",
+    "AB": "uygun_degil"
+   },
+   "beklenen": "uygun_degil",
+   "bolum": "bagimsiz_test"
+  },
+  "GF-193": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-194": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-195": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-196": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-197": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uzman_incelemesi_gerekli",
+   "bolum": "ek_kume"
+  },
+  "GF-198": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  },
+  "GF-199": {
+   "karar": "uzman_incelemesi_gerekli",
+   "yetki": {
+    "AB": "uzman_incelemesi_gerekli"
+   },
+   "beklenen": "uygun",
+   "bolum": "gelistirme"
+  },
+  "GF-200": {
+   "karar": "uygun",
+   "yetki": {
+    "TR": "uygun",
+    "AB": "uygun"
+   },
+   "beklenen": "uygun",
+   "bolum": "ek_kume"
+  }
+ },
+ "hatalar": {
+  "ana": [
+   {
+    "vaka": "GF-095",
+    "kategori": "G-02",
+    "bolum": "gelistirme",
+    "beklenen": "uygun_degil",
+    "tahmin": "uygun",
+    "motor_gerekcesi": "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi; Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+   },
+   {
+    "vaka": "GF-164",
+    "kategori": "A-ek-52",
+    "bolum": "ek_kume",
+    "beklenen": "uygun",
+    "tahmin": "uygun_degil",
+    "motor_gerekcesi": "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi; EU-II-1730 (4-METHYLBENZYLIDENE CAMPHOR): Ek II yasaklı madde formülde bulunuyor (C = %3.6–%3.6)"
+   },
+   {
+    "vaka": "GF-184",
+    "kategori": "A-ek-53",
+    "bolum": "ek_kume",
+    "beklenen": "uygun",
+    "tahmin": "uygun_degil",
+    "motor_gerekcesi": "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi; EU-II-1730 (4-METHYLBENZYLIDENE CAMPHOR): Ek II yasaklı madde formülde bulunuyor (C = %4–%4)"
+   }
+  ],
+  "duyarlilik": [
+   {
+    "vaka": "GF-095",
+    "kategori": "G-02",
+    "bolum": "gelistirme",
+    "beklenen": "uygun_degil",
+    "tahmin": "uygun",
+    "motor_gerekcesi": "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi; Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+   },
+   {
+    "vaka": "GF-164",
+    "kategori": "A-ek-52",
+    "bolum": "ek_kume",
+    "beklenen": "uygun",
+    "tahmin": "uygun_degil",
+    "motor_gerekcesi": "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi; EU-II-1730 (4-METHYLBENZYLIDENE CAMPHOR): Ek II yasaklı madde formülde bulunuyor (C = %3.6–%3.6)"
+   },
+   {
+    "vaka": "GF-184",
+    "kategori": "A-ek-53",
+    "bolum": "ek_kume",
+    "beklenen": "uygun",
+    "tahmin": "uygun_degil",
+    "motor_gerekcesi": "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi; EU-II-1730 (4-METHYLBENZYLIDENE CAMPHOR): Ek II yasaklı madde formülde bulunuyor (C = %4–%4)"
+   }
+  ]
+ },
+ "test_kumesi_bulgulari": [
+  "53 vaka dosyasında blok 3'ün altında 'TEST KATEGORISI:' / 'BEKLENEN KARAR:' satırları var (22'sinde kategori metni dolu, GF-197'de beklenen karar dolu); 100 dosyada senaryoyu anlatan 'NOT:' / 'KAYNAK:' satırları var. İndeks 'vaka dosyalarında karar/kategori yoktur' diyor. Motor bu satırları okumaz (girdi/excel_okuyucu.py, tests/motor/test_sizinti.py); test kümesi değiştirilmedi.",
+  "GF-011 gerekçesi Benzophenone-3 için 'yüz %2,2 / vücut %6,0' diyor; kütüphane (EU-VI-4, TR-VI-4) ve Tüzük 2022/1176 'yüz/el/dudak %6,0 / vücut %2,2' diyor. Motor kütüphaneyi esas alır.",
+  "Bazı 'Gercek' vakalarda koruyucu karışımlar 'beyan_edilmemis' bileşimle verilmiş; görev §2.4 gereği en kötü durum (beyan edilmeyen payın tamamı) uygulandığından bu vakalar uzman incelemesine düşer."
+ ],
+ "dogrulama_statusu": {
+  "dagilim": {
+   "AB:otomatik_dogrulandi": 2265,
+   "AB:taslak": 84,
+   "TR:otomatik_dogrulandi": 2230,
+   "TR:taslak": 60
+  },
+  "olcut": {
+   "kapsam": 134,
+   "ab_tr_tutarlilik": 10,
+   "kisit_tipi": 1
+  },
+  "toplam": {
+   "otomatik_dogrulandi": 4495,
+   "taslak": 144,
+   "uzman_onayli": 0
+  },
+  "uzman_listesi_kural": 157
+ },
+ "asama": "3 — eksik kurallar (bağımsız küme bilgisi kullanıldı)"
+}

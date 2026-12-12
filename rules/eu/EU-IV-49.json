@@ -42,5 +42,18 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Ek IV'te kimlik CI numarası. Aynı madde Ek II 1352'de saç boyasında yasak."
+  "notes": "Ek IV'te kimlik CI numarası. Aynı madde Ek II 1352'de saç boyasında yasak.",
+  "verification": {
+    "status": "otomatik_dogrulandi",
+    "checks": [
+      "sema",
+      "kaynak",
+      "kisit_tipi",
+      "kapsam",
+      "ab_tr_tutarlilik"
+    ],
+    "failed_checks": [],
+    "date": "2026-12-11",
+    "by": null
+  }
 }

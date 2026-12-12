@@ -3,11 +3,10 @@
 Üreten: `scripts/check_symmetry.py` (`enrich_conditions.py`'den sonra). Aynı numaralı AB ve TR kuralının `structuring` durumları karşılaştırılır; bir dilde tam, ötekinde yok/kısmi olması çoğu zaman ayrıştırıcının bir kalıbı tanımadığını gösterir.
 
 - Karşılaştırılan çift: **2286**
-- Asimetrik çift: **9** (açıklanmamış: **0**)
+- Asimetrik çift: **8** (açıklanmamış: **0**)
 
 | No | Alan: AB / TR | Tür | Gerekçe |
 |---|---|---|---|
-| III-15a | limits: none / complete | elle | Ic ice (b)(i)/(ii) bentleri; AB g metninde (b)(i)/(ii) etiketleri kayip. Iki dilde de elle yapilandirilmali. |
 | III-21 | limits: complete / partial | tr_kaynak_kusuru | TR Word hucresi '(b) %0,2 (kinin' ile bitiyor; esas ifadesi eksik. |
 | III-70 | limits: partial / not_applicable | gercek_fark | AB 2023/1545 urun tipine gore sinirlar ekledi; TR metninde g sutunu bos (docs/eu-tr-differences.md). |
 | III-75 | limits: partial / not_applicable | gercek_fark | AB 2023/1545 urun tipine gore sinirlar ekledi; TR metninde g sutunu bos (docs/eu-tr-differences.md). |
@@ -19,4 +18,5 @@
 
 ## Artık asimetrik olmayan bilinen kayıtlar (KNOWN'dan silinebilir)
 
+- III-15a
 - III-2a

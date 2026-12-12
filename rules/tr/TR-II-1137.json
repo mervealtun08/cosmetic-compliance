@@ -36,5 +36,19 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2)."
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2).",
+  "verification": {
+    "status": "taslak",
+    "checks": [
+      "sema",
+      "kaynak",
+      "kisit_tipi",
+      "kapsam"
+    ],
+    "failed_checks": [
+      "ab_tr_tutarlilik: AB–TR CAS farkı (['542-56-2'] / ['542-56-3'])"
+    ],
+    "date": "2026-12-11",
+    "by": null
+  }
 }
