@@ -50,5 +50,19 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Nano özellik koşulları formülasyondan kontrol edilemez, motor bu kural için çekimser kalmalı. Kaplama kombinasyonlarının konsantrasyonları (silika %16/setil fosfat %6 vb.) unrepresentable_conditions içinde özetlendi, tam liste kaynaktan eklenecek. Dipnot (2) ve (4) içeriği kontrol edilecek. applies_from: 2019/1857 uygulama tarihi kontrol edilecek."
+  "notes": "Nano özellik koşulları formülasyondan kontrol edilemez, motor bu kural için çekimser kalmalı. Kaplama kombinasyonlarının konsantrasyonları (silika %16/setil fosfat %6 vb.) unrepresentable_conditions içinde özetlendi, tam liste kaynaktan eklenecek. Dipnot (2) ve (4) içeriği kontrol edilecek. applies_from: 2019/1857 uygulama tarihi kontrol edilecek.",
+  "verification": {
+    "status": "taslak",
+    "checks": [
+      "sema",
+      "kaynak",
+      "kisit_tipi",
+      "ab_tr_tutarlilik"
+    ],
+    "failed_checks": [
+      "kapsam: unrepresentable_conditions dolu"
+    ],
+    "date": "2026-12-11",
+    "by": null
+  }
 }

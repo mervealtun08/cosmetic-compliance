@@ -9,3 +9,7 @@ secrets/
 __pycache__/
 *.pyc
 .venv/
+# Kural kütüphanesi yazma öncesi yedekleri (scripts/kutuphane_yaz.py)
+rules_yedek_*/
+# Test kümesi sızıntı temizliği öncesi yedek (cevap satırlarını içerir)
+vakalar_yedek_*/

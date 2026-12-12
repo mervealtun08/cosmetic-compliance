@@ -1,0 +1,847 @@
+{
+ "vaka_kodu": "GF-081",
+ "karar": "uzman_incelemesi_gerekli",
+ "yetki_alani_sonuclari": {
+  "AB": "uzman_incelemesi_gerekli"
+ },
+ "karar_gerekcesi": {
+  "AB": [
+   "EU-V-46 (DIAZOLIDINYL UREA): belirsizlik aralığı sınırı kesiyor: C %0–%1, sınır %0.5; TDS/bileşim belgesi gerekli",
+   "EU-V-12 (METHYLPARABEN): belirsizlik aralığı sınırı kesiyor: C %0–%0.907788, sınır %0.4; TDS/bileşim belgesi gerekli (asit eşdeğeri (4-hydroxybenzoic acid) × 0.907788)",
+   "EU-V-12a (PROPYLPARABEN): belirsizlik aralığı sınırı kesiyor: C %0–%0.766482, sınır %0.14; TDS/bileşim belgesi gerekli (asit eşdeğeri (4-hydroxybenzoic acid) × 0.766482)",
+   "EU-IV-44 (CI 19140): güvenilirlik kapısı: doğrulama durumu: taslak (kapsam: scope.covers_salts belirlenemedi (null))",
+   "EU-V-12a (METHYLPARABEN, PROPYLPARABEN): grup toplamı % [0–1.67427] (METHYLPARABEN, PROPYLPARABEN) / sınır 0.8: 0,14 % (as acid) for the sum of the individual concentrations 0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0,14 %",
+   "INPUT-VALIDATION-RAW-MATERIAL-SUM: HM-17: 'tam' bileşim toplamı %100 değil (alt %0.1, üst %0.1)",
+   "INPUT-VALIDATION-RAW-MATERIAL-SUM: HM-18: 'tam' bileşim toplamı %100 değil (alt %0.1, üst %0.1)",
+   "eslesme_celiskisi: CI 14700: CAS/EC ile eşleşen kurallar ['EU-II-1341'] ile INCI adıyla eşleşen kurallar ['EU-IV-18'] örtüşmüyor",
+   "kural_dogrulanmamis: EU-IV-44: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-III-376",
+   "inci": "RETINYL PALMITATE",
+   "C_min": 0.027288,
+   "C_max": 0.027288,
+   "sinir": 0.3,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "retinol eşdeğeri × 0.545765",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.027288 <= sınır %0.3 (retinol eşdeğeri × 0.545765)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-14: 0.05 × 100/100 = 0.05"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "III",
+    "sira": "376",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "(a) Body lotion: 0,05 % Retinol Equivalent (RE); (b) other leave-on and rinse-off products: 0,3 % RE | For any cosmetic product containing Retinol, Retinyl Acetate or Retinyl Palmitate the following labelling is obligatory: 'Contains Vitamin A. Consider your daily intake before use'. | (45) From 1 November 2025 ... shall not be placed on the Union market. From 1 May 2027 ...",
+    "konum": "Annex III, reference number 376, footnote (45)",
+    "getiren_degisiklik": "Commission Regulation (EU) 2024/996 (M51)"
+   },
+   "yururluk_tarihi": "2024-04-24",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-IV-18",
+   "inci": "CI 14700",
+   "C_min": 0.0004,
+   "C_max": 0.0004,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-17: 0.4 × 0.1/100 = 0.0004"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "IV",
+    "sira": "18",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "18 | Disodium 3-[(2,4-dimethyl-5-sulphonatophenyl)azo]-4-hydroxynaphthalene-1-sulphonate | 14700 |  |  | Red |  |  |  | ",
+    "konum": "Annex IV, reference number 18",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-IV-44",
+   "inci": "CI 19140",
+   "C_min": 0.0002,
+   "C_max": 0.0002,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": "güvenilirlik kapısı: doğrulama durumu: taslak (kapsam: scope.covers_salts belirlenemedi (null))",
+   "hesap_adimlari": [
+    "HM-18: 0.2 × 0.1/100 = 0.0002"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "IV",
+    "sira": "44",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "44 | Trisodium 5-hydroxy-1-(4-sulphophenyl)-4-((4-sulphophenyl)azo)pyrazole-3-carboxylate and its insoluble barium, strontium and zirconium lakes, salts and pigments | 19140 |  | 217-699-5 | Yellow |  |  | Purity criteria as set out in Commission Directive 95/45/EC (E 102) | ",
+    "konum": "Annex IV, reference number 44",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-12",
+   "inci": "METHYLPARABEN",
+   "C_min": 0.0,
+   "C_max": 0.907788,
+   "sinir": 0.4,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "asit eşdeğeri (4-hydroxybenzoic acid) × 0.907788",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "belirsizlik aralığı sınırı kesiyor: C %0–%0.907788, sınır %0.4; TDS/bileşim belgesi gerekli (asit eşdeğeri (4-hydroxybenzoic acid) × 0.907788)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-12: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "12",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "0,4 % (as acid) for single ester; 0,8 % (as acid) for mixtures of esters",
+    "konum": "Annex V, reference number 12",
+    "getiren_degisiklik": "M8"
+   },
+   "yururluk_tarihi": "2015-04-16",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-12a",
+   "inci": "METHYLPARABEN, PROPYLPARABEN",
+   "C_min": 0.0,
+   "C_max": 1.67427,
+   "sinir": 0.8,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "grup_toplami",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "grup toplamı % [0–1.67427] (METHYLPARABEN, PROPYLPARABEN) / sınır 0.8: 0,14 % (as acid) for the sum of the individual concentrations 0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0,14 %",
+   "kapi_notu": null,
+   "hesap_adimlari": [],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "12a",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "12a | Butyl 4-hydroxybenzoate and its salts Propyl 4-hydroxybenzoate and its salts | Butylparaben propylparaben sodium propylparaben sodium butylparaben potassium butylparaben potassium propylparaben | 94-26-8 94-13-3 35285-69-9 36457-20-2 38566-94-8 84930-16-5 | 202-318-7 202-307-7 252-488-1 253-049-7 254-009-1 284-597-5 |  | 0,14 % (as acid) for the sum of the individual concentrations 0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0,14 % | Not to be used in l",
+    "konum": "Annex V, reference number 12a",
+    "getiren_degisiklik": "Commission Regulation (EU) No 1004/2014 (M8)"
+   },
+   "yururluk_tarihi": "2015-04-16",
+   "yururluk_durumu": null,
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-12a",
+   "inci": "PROPYLPARABEN",
+   "C_min": 0.0,
+   "C_max": 0.766482,
+   "sinir": 0.14,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "asit eşdeğeri (4-hydroxybenzoic acid) × 0.766482",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "belirsizlik aralığı sınırı kesiyor: C %0–%0.766482, sınır %0.14; TDS/bileşim belgesi gerekli (asit eşdeğeri (4-hydroxybenzoic acid) × 0.766482)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-12: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "12a",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "12a | Butyl 4-hydroxybenzoate and its salts Propyl 4-hydroxybenzoate and its salts | Butylparaben propylparaben sodium propylparaben sodium butylparaben potassium butylparaben potassium propylparaben | 94-26-8 94-13-3 35285-69-9 36457-20-2 38566-94-8 84930-16-5 | 202-318-7 202-307-7 252-488-1 253-049-7 254-009-1 284-597-5 |  | 0,14 % (as acid) for the sum of the individual concentrations 0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0,14 % | Not to be used in l",
+    "konum": "Annex V, reference number 12a",
+    "getiren_degisiklik": "Commission Regulation (EU) No 1004/2014 (M8)"
+   },
+   "yururluk_tarihi": "2015-04-16",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-46",
+   "inci": "DIAZOLIDINYL UREA",
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "sinir": 0.5,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "belirsizlik aralığı sınırı kesiyor: C %0–%1, sınır %0.5; TDS/bileşim belgesi gerekli",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-12: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "46",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "46 | N-(Hydroxymethyl)-N-(dihydroxymethyl-1,3-dioxo-2,5-imidazolidinyl-4)-N'-(hydroxymethyl) urea | Diazolidinyl Urea | 78491-02-8 | 278-928-2 |  | 0,5 % |  | ",
+    "konum": "Annex V, reference number 46",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  }
+ ],
+ "etiket_yukumlulukleri": [
+  {
+   "yetki_alani": "AB",
+   "inci": "PROPYLPARABEN",
+   "C": 1.0,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Do not use on the nappy area",
+   "gerekce": "AB Ek V s.12a",
+   "kural_id": "EU-V-12a",
+   "grup_adi": null,
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  }
+ ],
+ "uyarilar": [
+  "[AB] EU-III-189 (CI 19140) bu ürün tipine uygulanmaz (ürün tipi kapsam dışı (kapsam: non_oxidative_hair_dye_products)); madde EU-IV-44 kapsamında değerlendirildi",
+  "[AB] EU-IV-44 (CI 19140): ham madde belgesiyle doğrulanmalı — Purity criteria as set out in Commission Directive 95/45/EC (E 102)"
+ ],
+ "cakismalar": [
+  {
+   "yetki_alani": "AB",
+   "tur": "eslesme_celiskisi",
+   "aciklama": "CI 14700: CAS/EC ile eşleşen kurallar ['EU-II-1341'] ile INCI adıyla eşleşen kurallar ['EU-IV-18'] örtüşmüyor",
+   "engelleyici": true,
+   "inci": "CI 14700"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "EU-IV-44: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "CI 19140"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "veri_eksik",
+   "aciklama": "HM-15 (Ginseng Extract): PANAX GINSENG ROOT EXTRACT için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "veri_eksik",
+   "aciklama": "HM-16 (Fragrance): PARFUM için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  }
+ ],
+ "eksik_veriler": [
+  "HM-03 (Arlacel 165): bileşim durumu 'beyan_edilmemis'; 'GLYCERYL STEARATE' payı için TDS/bileşim belgesi gerekli",
+  "HM-03 (Arlacel 165): bileşim durumu 'beyan_edilmemis'; 'PEG-100 STEARATE' payı için TDS/bileşim belgesi gerekli",
+  "HM-12 (Germaben II): bileşim durumu 'beyan_edilmemis'; 'DIAZOLIDINYL UREA' payı için TDS/bileşim belgesi gerekli",
+  "HM-12 (Germaben II): bileşim durumu 'beyan_edilmemis'; 'METHYLPARABEN' payı için TDS/bileşim belgesi gerekli",
+  "HM-12 (Germaben II): bileşim durumu 'beyan_edilmemis'; 'PROPYLENE GLYCOL' payı için TDS/bileşim belgesi gerekli",
+  "HM-12 (Germaben II): bileşim durumu 'beyan_edilmemis'; 'PROPYLPARABEN' payı için TDS/bileşim belgesi gerekli",
+  "HM-15 (Ginseng Extract): bileşim durumu 'beyan_edilmemis'; 'PANAX GINSENG ROOT EXTRACT' payı için TDS/bileşim belgesi gerekli",
+  "HM-16 (Fragrance): bileşim durumu 'beyan_edilmemis'; 'PARFUM' payı için TDS/bileşim belgesi gerekli",
+  "INPUT-VALIDATION-RAW-MATERIAL-SUM: HM-17: 'tam' bileşim toplamı %100 değil (alt %0.1, üst %0.1)",
+  "INPUT-VALIDATION-RAW-MATERIAL-SUM: HM-18: 'tam' bileşim toplamı %100 değil (alt %0.1, üst %0.1)",
+  "[AB] HM-15: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli",
+  "[AB] HM-16: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "face_cream",
+   "face_products",
+   "leave_on_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": false,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "DIISOSTEARYL DIMER DILINOLEATE",
+   "cas": [
+    "103213-20-3"
+   ],
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-01: 2 × 100/100 = 2"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CETEARYL ETHYLHEXANOATE",
+   "cas": [
+    "90411-68-0"
+   ],
+   "C_min": 12.0,
+   "C_max": 12.0,
+   "C_alerjen_max": 12.0,
+   "hesap_adimlari": [
+    "HM-02: 12 × 100/100 = 12"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERYL STEARATE",
+   "cas": [
+    "31566-31-1"
+   ],
+   "C_min": 0.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-03: 2 × [0–100]/100 = [0–2] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PEG-100 STEARATE",
+   "cas": [
+    "9004-99-3"
+   ],
+   "C_min": 0.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-03: 2 × [0–100]/100 = [0–2] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "STEARYL ALCOHOL",
+   "cas": [
+    "112-92-5"
+   ],
+   "C_min": 0.6,
+   "C_max": 0.6,
+   "C_alerjen_max": 0.6,
+   "hesap_adimlari": [
+    "HM-04: 0.6 × 100/100 = 0.6"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CETYL ALCOHOL",
+   "cas": [
+    "36653-82-4"
+   ],
+   "C_min": 0.6,
+   "C_max": 0.6,
+   "C_alerjen_max": 0.6,
+   "hesap_adimlari": [
+    "HM-05: 0.6 × 100/100 = 0.6"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "STEARIC ACID",
+   "cas": [
+    "57-11-4"
+   ],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-06: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "DIMETHICONE",
+   "cas": [
+    "9006-65-9"
+   ],
+   "C_min": 0.2,
+   "C_max": 0.2,
+   "C_alerjen_max": 0.2,
+   "hesap_adimlari": [
+    "HM-07: 0.2 × 100/100 = 0.2"
+   ],
+   "ham_maddeler": [
+    "HM-07"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "TRIETHANOLAMINE",
+   "cas": [
+    "102-71-6"
+   ],
+   "C_min": 1.2,
+   "C_max": 1.2,
+   "C_alerjen_max": 1.2,
+   "hesap_adimlari": [
+    "HM-08: 1.2 × 100/100 = 1.2"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "AQUA",
+   "cas": [
+    "7732-18-5"
+   ],
+   "C_min": 67.3,
+   "C_max": 67.3,
+   "C_alerjen_max": 67.3,
+   "hesap_adimlari": [
+    "HM-09: 57.5 × 100/100 = 57.5",
+    "HM-10: 10 × 98/100 = 9.8",
+    "Toplam C(AQUA) = 67.3"
+   ],
+   "ham_maddeler": [
+    "HM-09",
+    "HM-10"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CARBOMER",
+   "cas": [
+    "9003-01-4"
+   ],
+   "C_min": 0.2,
+   "C_max": 0.2,
+   "C_alerjen_max": 0.2,
+   "hesap_adimlari": [
+    "HM-10: 10 × 2/100 = 0.2"
+   ],
+   "ham_maddeler": [
+    "HM-10"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERIN",
+   "cas": [
+    "56-81-5"
+   ],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-11: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-11"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PROPYLENE GLYCOL",
+   "cas": [
+    "57-55-6"
+   ],
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-12: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-12"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "DIAZOLIDINYL UREA",
+   "cas": [
+    "78491-02-8"
+   ],
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-12: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-12"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-V-46"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "METHYLPARABEN",
+   "cas": [
+    "99-76-3"
+   ],
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-12: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-12"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-V-12"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PROPYLPARABEN",
+   "cas": [
+    "94-13-3"
+   ],
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-12: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-12"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-V-12a"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "TOCOPHERYL ACETATE",
+   "cas": [
+    "7695-91-2"
+   ],
+   "C_min": 0.05,
+   "C_max": 0.05,
+   "C_alerjen_max": 0.05,
+   "hesap_adimlari": [
+    "HM-13: 0.05 × 100/100 = 0.05"
+   ],
+   "ham_maddeler": [
+    "HM-13"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "RETINYL PALMITATE",
+   "cas": [
+    "79-81-2"
+   ],
+   "C_min": 0.05,
+   "C_max": 0.05,
+   "C_alerjen_max": 0.05,
+   "hesap_adimlari": [
+    "HM-14: 0.05 × 100/100 = 0.05"
+   ],
+   "ham_maddeler": [
+    "HM-14"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-III-376"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PANAX GINSENG ROOT EXTRACT",
+   "cas": [
+    "84650-12-4"
+   ],
+   "C_min": 0.0,
+   "C_max": 6.0,
+   "C_alerjen_max": 6.0,
+   "hesap_adimlari": [
+    "HM-15: 6 × [0–100]/100 = [0–6] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-15"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PARFUM",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 0.2,
+   "C_alerjen_max": 0.2,
+   "hesap_adimlari": [
+    "HM-16: 0.2 × [0–100]/100 = [0–0.2] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-16"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CI 14700",
+   "cas": [
+    "4548-53-2"
+   ],
+   "C_min": 0.0004,
+   "C_max": 0.0004,
+   "C_alerjen_max": 0.0004,
+   "hesap_adimlari": [
+    "HM-17: 0.4 × 0.1/100 = 0.0004"
+   ],
+   "ham_maddeler": [
+    "HM-17"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-II-1341",
+      "EU-IV-18"
+     ],
+     "celiski": "CAS/EC ile eşleşen kurallar ['EU-II-1341'] ile INCI adıyla eşleşen kurallar ['EU-IV-18'] örtüşmüyor",
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CI 19140",
+   "cas": [
+    "1934-21-0"
+   ],
+   "C_min": 0.0002,
+   "C_max": 0.0002,
+   "C_alerjen_max": 0.0002,
+   "hesap_adimlari": [
+    "HM-18: 0.2 × 0.1/100 = 0.0002"
+   ],
+   "ham_maddeler": [
+    "HM-18"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-III-189",
+      "EU-IV-44"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-8d1985bc5064d46b",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

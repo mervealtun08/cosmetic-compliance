@@ -115,5 +115,19 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). Tarihler: M14 (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed)."
+  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). Tarihler: M14 (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "verification": {
+    "status": "taslak",
+    "checks": [
+      "sema",
+      "kaynak",
+      "kisit_tipi",
+      "ab_tr_tutarlilik"
+    ],
+    "failed_checks": [
+      "kapsam: structuring.other_conditions=partial; structuring.unparsed (2 metin)"
+    ],
+    "date": "2026-12-11",
+    "by": null
+  }
 }

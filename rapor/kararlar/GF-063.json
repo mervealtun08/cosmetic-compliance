@@ -1,0 +1,1198 @@
+{
+ "vaka_kodu": "GF-063",
+ "karar": "uzman_incelemesi_gerekli",
+ "yetki_alani_sonuclari": {
+  "TR": "uzman_incelemesi_gerekli",
+  "AB": "uzman_incelemesi_gerekli"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "TR-III-321 (TITANIUM DIOXIDE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.limits=partial; structuring.other_conditions=partial; structuring.unparsed (2 metin)); koşul serbest metin olarak kaldı (structuring.limits=partial); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "TR-IV-143 (TITANIUM DIOXIDE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=partial; structuring.unparsed (1 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "TR-VI-27 (TITANIUM DIOXIDE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=none; structuring.unparsed (4 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=none)",
+   "TR-IV-79 (CI 45410): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=none; structuring.unparsed (1 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=none)",
+   "kural_dogrulanmamis: TR-III-321: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "kural_dogrulanmamis: TR-IV-143: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "kural_dogrulanmamis: TR-VI-27: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "kural_dogrulanmamis: TR-IV-79: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)"
+  ],
+  "AB": [
+   "EU-IV-44 (CI 19140): güvenilirlik kapısı: doğrulama durumu: taslak (kapsam: scope.covers_salts belirlenemedi (null))",
+   "EU-III-321 (TITANIUM DIOXIDE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.limits=partial; structuring.other_conditions=partial; structuring.unparsed (2 metin)); koşul serbest metin olarak kaldı (structuring.limits=partial); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "EU-IV-143 (TITANIUM DIOXIDE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=partial; structuring.unparsed (1 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "EU-VI-27 (TITANIUM DIOXIDE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=none; structuring.unparsed (4 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=none)",
+   "EU-IV-27 (CI 15850): güvenilirlik kapısı: doğrulama durumu: taslak (kapsam: scope.covers_salts belirlenemedi (null))",
+   "EU-IV-79 (CI 45410): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=none; structuring.unparsed (1 metin); scope.covers_salts belirlenemedi (null)); koşul serbest metin olarak kaldı (structuring.other_conditions=none)",
+   "kural_dogrulanmamis: EU-IV-44: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "kural_dogrulanmamis: EU-III-321: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "kural_dogrulanmamis: EU-IV-143: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "kural_dogrulanmamis: EU-VI-27: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "kural_dogrulanmamis: EU-IV-27: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "kural_dogrulanmamis: EU-IV-79: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-III-321",
+   "inci": "TITANIUM DIOXIDE",
+   "C_min": 0.0,
+   "C_max": 2.5,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.limits=partial; structuring.other_conditions=partial; structuring.unparsed (2 metin)); koşul serbest metin olarak kaldı (structuring.limits=partial); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "hesap_adimlari": [
+    "HM-11: 2.5 × [0–100]/100 = [0–2.5] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "III",
+    "sira": "321",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "321 | Titanium dioxide in powder form containing 1 % or more of particles with aerodynamic diameter ≤ 10 μm | Titanium Dioxide | 13463-67-7/1317-70-0/1317-80-2 | 236-675-5/215-280-1/215-282-2 | (a) face products in loose powder form (b) hair aerosol spray products (c) other products | (a) 25 %; (b) 1,4 % for general consumers, and 1.1 % for professional use. | (a) (b) Only in the pigmentary form (c) Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation | ",
+    "konum": "Annex III, reference number 321",
+    "getiren_degisiklik": "Commission Regulation (EU) 2021/850 (M40)"
+   },
+   "yururluk_tarihi": "2021-10-01",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-IV-135",
+   "inci": "IRON OXIDES (CI 77491)",
+   "C_min": 0.0,
+   "C_max": 7.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-08: 7 × [0–100]/100 = [0–7] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "IV",
+    "sira": "135",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "135 | Iron Oxide Red | 77491 |  | 215-168-2 | Red |  |  | Purity criteria as set out in Commission Directive 95/45/EC (E 172) | ",
+    "konum": "Annex IV, reference number 135",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-IV-143",
+   "inci": "TITANIUM DIOXIDE",
+   "C_min": 0.0,
+   "C_max": 2.5,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=partial; structuring.unparsed (1 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "hesap_adimlari": [
+    "HM-11: 2.5 × [0–100]/100 = [0–2.5] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "IV",
+    "sira": "143",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "143 | Titanium dioxide ( 1 ) | 77891 |  | 236-675-5 | White |  |  | — Purity criteria as set out in Commission Directive 95/45/E (E 171) — Titanium dioxide in powder form containing 1 % or more of particles with aerodynamic diameter ≤ 10 μm, to be used in compliance with Annex III, No 321 | ",
+    "konum": "Annex IV, reference number 143",
+    "getiren_degisiklik": "Commission Regulation (EU) 2021/850 (M40)"
+   },
+   "yururluk_tarihi": "2021-10-01",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-IV-27",
+   "inci": "CI 15850",
+   "C_min": 0.0,
+   "C_max": 3.3,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": "güvenilirlik kapısı: doğrulama durumu: taslak (kapsam: scope.covers_salts belirlenemedi (null))",
+   "hesap_adimlari": [
+    "HM-12: 2.3 × [0–100]/100 = [0–2.3] (en kötü durum)",
+    "HM-14: 1 × [0–100]/100 = [0–1] (en kötü durum)",
+    "Toplam C(CI 15850) = [0–3.3]"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "IV",
+    "sira": "27",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "27 | Disodium 3-hydroxy-4-[(4-methyl-2-sulphonatophenyl)azo]-2-naphthoate and its insoluble barium, strontium and zirconium lakes, salts and pigments | 15850 |  | 226-109-5 | Red |  |  | Purity criteria as set out in Commission Directive 95/45/EC (E 180) | ",
+    "konum": "Annex IV, reference number 27",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-IV-44",
+   "inci": "CI 19140",
+   "C_min": 0.0,
+   "C_max": 3.5,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": "güvenilirlik kapısı: doğrulama durumu: taslak (kapsam: scope.covers_salts belirlenemedi (null))",
+   "hesap_adimlari": [
+    "HM-09: 3.5 × [0–100]/100 = [0–3.5] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "IV",
+    "sira": "44",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "44 | Trisodium 5-hydroxy-1-(4-sulphophenyl)-4-((4-sulphophenyl)azo)pyrazole-3-carboxylate and its insoluble barium, strontium and zirconium lakes, salts and pigments | 19140 |  | 217-699-5 | Yellow |  |  | Purity criteria as set out in Commission Directive 95/45/EC (E 102) | ",
+    "konum": "Annex IV, reference number 44",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-IV-63",
+   "inci": "CI 42090",
+   "C_min": 0.0,
+   "C_max": 0.6,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-15: 0.6 × [0–100]/100 = [0–0.6] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "IV",
+    "sira": "63",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "63 | Benzene-methanaminium, N-ethyl-N-(4-((4-(ethyl((3-sulfophenyl)methyl)amino) phenyl)(2-sulfophenyl)methylene)-2,5-cyclohexadien-1-ylidene)-3-sulfo-, hydroxide, inner salt, disodium salt | 42090 |  | 223-339-8 | Blue |  |  | Purity criteria as set out in Commission Directive 95/45/EC (E 133) | ",
+    "konum": "Annex IV, reference number 63",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-IV-79",
+   "inci": "CI 45410",
+   "C_min": 0.0,
+   "C_max": 2.2,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=none; structuring.unparsed (1 metin); scope.covers_salts belirlenemedi (null)); koşul serbest metin olarak kaldı (structuring.other_conditions=none)",
+   "hesap_adimlari": [
+    "HM-13: 2.2 × [0–100]/100 = [0–2.2] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "IV",
+    "sira": "79",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "79 | 3,4,5,6-Tetrachloro-2-(1,4,5,8-tetrabromo-6-hydroxy-3-oxoxanthen-9-yl)benzoic acid and its insoluble barium, strontium and zirconium lakes, salts and pigments | 45410 |  |  | Red |  |  | Not more than 1 % 2-(6-hydroxy-3-oxo-3Η xanthen-9-yl) benzoic acid and 2 % 2-(bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl) benzoic acid | ",
+    "konum": "Annex IV, reference number 79",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-VI-27",
+   "inci": "TITANIUM DIOXIDE",
+   "C_min": 0.0,
+   "C_max": 2.5,
+   "sinir": 25.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "ikincil",
+   "gerekce": "C %2.5 <= sınır %25",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=none; structuring.unparsed (4 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=none)",
+   "hesap_adimlari": [
+    "HM-11: 2.5 × [0–100]/100 = [0–2.5] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "VI",
+    "sira": "27",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "27 | Titanium dioxide ( 2 ) | Titanium Dioxide | 13463-67-7/1317-70-0/1317-80-2 | 236-675-5/215-280-1/215-282-2 |  | 25 % ( 4 ) | Titanium dioxide in powder form containing 1 % or more of particles with aerodynamic diameter ≤ 10 μm, to be used in compliance with Annex III, No 321. For the product types under letter (c) of column (f) in Annex III, No 321, the maximum concentration in ready for use preparation provided in column (g) of this entry applies. | ",
+    "konum": "Annex VI, reference number 27",
+    "getiren_degisiklik": "Commission Regulation (EU) 2021/850 (M40)"
+   },
+   "yururluk_tarihi": "2021-10-01",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-III-321",
+   "inci": "TITANIUM DIOXIDE",
+   "C_min": 0.0,
+   "C_max": 2.5,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.limits=partial; structuring.other_conditions=partial; structuring.unparsed (2 metin)); koşul serbest metin olarak kaldı (structuring.limits=partial); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "hesap_adimlari": [
+    "HM-11: 2.5 × [0–100]/100 = [0–2.5] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "III",
+    "sira": "321",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "321 | Aerodinamik çapı ≤ 10 µm olan, %1 veya daha fazla partikül içeren toz halinde titanyum dioksit | Titanium Dioxide | 13463- 67- 7/1317- 70- 0/1317- 80-2 | 236-675- 5/215- 280- 1/215- 282-2 | (a) gevşek toz formunda yüz ürünleri (b) saç aerosol sprey ürünleri (c) Diğer ürünler | (a) %25; (b) Genel tüketiciler için %1,4 ve profesyonel kullanım için % 1,1 | (a) (b)Sadece pigment formunda (c) Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır. | ",
+    "konum": "Ek III, referans numarası 321",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-IV-135",
+   "inci": "IRON OXIDES (CI 77491)",
+   "C_min": 0.0,
+   "C_max": 7.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-08: 7 × [0–100]/100 = [0–7] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "IV",
+    "sira": "135",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "135 | Demir oksit kırmızısı | 77491 |  | 215-168-2 | Kırmızı |  |  | E 172(*) | ",
+    "konum": "Ek IV, referans numarası 135",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-IV-143",
+   "inci": "TITANIUM DIOXIDE",
+   "C_min": 0.0,
+   "C_max": 2.5,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=partial; structuring.unparsed (1 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "hesap_adimlari": [
+    "HM-11: 2.5 × [0–100]/100 = [0–2.5] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "IV",
+    "sira": "143",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "143 | Titanyum dioksit (1) | 77891 |  | 236-675-5 | Beyaz |  |  | E 171(*) -Ek III, No 321'e uygun olarak kullanılacak, aerodinamik çapı ≤ 10 µm olan partiküllerin %1 veya daha fazlasını içeren toz halinde titanyum dioksit | ",
+    "konum": "Ek IV, referans numarası 143",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-IV-27",
+   "inci": "CI 15850",
+   "C_min": 0.0,
+   "C_max": 3.3,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-12: 2.3 × [0–100]/100 = [0–2.3] (en kötü durum)",
+    "HM-14: 1 × [0–100]/100 = [0–1] (en kötü durum)",
+    "Toplam C(CI 15850) = [0–3.3]"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "IV",
+    "sira": "27",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "27 | Disodyum 3-hidroksi-4-[(4- metil-2-sülfonatofenil)azo]-2- naftoat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri | 15850 |  | 226-109-5 | Kırmızı |  |  | E 180(*) | ",
+    "konum": "Ek IV, referans numarası 27",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-IV-44",
+   "inci": "CI 19140",
+   "C_min": 0.0,
+   "C_max": 3.5,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-09: 3.5 × [0–100]/100 = [0–3.5] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "IV",
+    "sira": "44",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "44 | Trisodyum 5-hidroksi-1-(4- sülfofenil)-4-((4- sülfofenil)azo)pirazole-3- karboksilate ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri | 19140 |  | 217-699-5 | Sarı |  |  | E 102(*) | ",
+    "konum": "Ek IV, referans numarası 44",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-IV-63",
+   "inci": "CI 42090",
+   "C_min": 0.0,
+   "C_max": 0.6,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-15: 0.6 × [0–100]/100 = [0–0.6] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "IV",
+    "sira": "63",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "63 | Benzen-metanaminyum, N- etil- N-(4-((4-(etil((3- sülfofenil)metil)amino) fenil)(2-sülfofenil)metilen)-2,5- sikloheksadien-1-iliden)-3-sülfo-, hidroksit, iç tuzu, disodyum tuzu | 42090 |  | 223-339-8 | Mavi |  |  | E 133(*) | ",
+    "konum": "Ek IV, referans numarası 63",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-IV-79",
+   "inci": "CI 45410",
+   "C_min": 0.0,
+   "C_max": 2.2,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=none; structuring.unparsed (1 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=none)",
+   "hesap_adimlari": [
+    "HM-13: 2.2 × [0–100]/100 = [0–2.2] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "IV",
+    "sira": "79",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "79 | 3,4,5,6-Tetrakloro-2-(1,4,5,8- tetrabromo-6-hidroksi-3- oksoksanthen-9-il)benzoik asit ve onun çözünmeyen baryum, strontium ve zirconium lakeleri, tuzları ve pigments | 45410 |  |  | Kırmızı |  |  | %1’den fazla 2- (6- hidroksi-3- okso-3Η ksanten- 9-il) benzoik asit ve %2 2-(bromo- 6-hidroksi-3- okso- 3H- ksanten-9-il) benzoik asit olmamalıdır. | ",
+    "konum": "Ek IV, referans numarası 79",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-VI-27",
+   "inci": "TITANIUM DIOXIDE",
+   "C_min": 0.0,
+   "C_max": 2.5,
+   "sinir": 25.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "ikincil",
+   "gerekce": "C %2.5 <= sınır %25",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=none; structuring.unparsed (4 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=none)",
+   "hesap_adimlari": [
+    "HM-11: 2.5 × [0–100]/100 = [0–2.5] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "VI",
+    "sira": "27",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "27 | Titanyum dioksit (2) | Titanium Dioxide | 13463-67-7/ 1317-70-0/ 1317-80-2 | 236-675-5/ 215-280-1/ 215-282-2 |  | % 25 (4) | Ek III, No 321'e uygun olarak kullanılacak, aerodinamik çapı ≤ 10 µm olan, %1 veya daha fazla partikül içeren toz halinde titanyum dioksit. Ek III, No 321'deki (f) sütununun (c) harfi altındaki ürün türleri için, bu girdinin (g) sütununda verilen kullanıma hazır müstahzardaki maksimum konsantrasyon geçerlidir. | ",
+    "konum": "Ek VI, referans numarası 27",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  }
+ ],
+ "etiket_yukumlulukleri": [],
+ "uyarilar": [
+  "INPUT-ARZ-TARIHI: Piyasaya arz edildi ama ilk arz tarihi boş",
+  "[AB] EU-III-321 (TITANIUM DIOXIDE): ürün sayısal sınırı olmayan bent(ler)e (c) girebilir; o bentlerin koşulları uygulandı",
+  "[AB] EU-IV-135 (IRON OXIDES (CI 77491)): ham madde belgesiyle doğrulanmalı — Purity criteria as set out in Commission Directive 95/45/EC (E 172)",
+  "[AB] EU-IV-143 (TITANIUM DIOXIDE): ham madde belgesiyle doğrulanmalı — Purity criteria as set out in Commission Directive 95/45/E (E 171)",
+  "[AB] EU-IV-27 (CI 15850): ham madde belgesiyle doğrulanmalı — Purity criteria as set out in Commission Directive 95/45/EC (E 180)",
+  "[AB] EU-IV-44 (CI 19140): ham madde belgesiyle doğrulanmalı — Purity criteria as set out in Commission Directive 95/45/EC (E 102)",
+  "[AB] EU-IV-63 (CI 42090): ham madde belgesiyle doğrulanmalı — Purity criteria as set out in Commission Directive 95/45/EC (E 133)",
+  "[TR] TR-III-321 (TITANIUM DIOXIDE): ürün sayısal sınırı olmayan bent(ler)e (c) girebilir; o bentlerin koşulları uygulandı",
+  "[TR] TR-IV-135 (IRON OXIDES (CI 77491)): ham madde belgesiyle doğrulanmalı — E 172(*)",
+  "[TR] TR-IV-143 (TITANIUM DIOXIDE): ham madde belgesiyle doğrulanmalı — E 171(*)",
+  "[TR] TR-IV-27 (CI 15850): ham madde belgesiyle doğrulanmalı — E 180(*)",
+  "[TR] TR-IV-44 (CI 19140): ham madde belgesiyle doğrulanmalı — E 102(*)",
+  "[TR] TR-IV-63 (CI 42090): ham madde belgesiyle doğrulanmalı — E 133(*)"
+ ],
+ "cakismalar": [
+  {
+   "yetki_alani": "TR",
+   "tur": "ek_capismasi",
+   "inci": "TITANIUM DIOXIDE",
+   "engelleyici": false,
+   "aciklama": "TITANIUM DIOXIDE: beyan edilen işlev Ek IV; Madde 17 gereği TR-VI-27 (Ek VI) koşulları da kontrol edildi"
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "TR-III-321: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "TITANIUM DIOXIDE"
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "TR-IV-143: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "TITANIUM DIOXIDE"
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "TR-VI-27: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "TITANIUM DIOXIDE"
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "TR-IV-79: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "CI 45410"
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "islev_belirsiz",
+   "aciklama": "HM-16 'Koruyucu' işleviyle beyan edildi ama içindeki hiçbir bileşen TR Ek V pozitif listesinde bulunamadı",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "islev_belirsiz",
+   "aciklama": "HM-17 'Koruyucu' işleviyle beyan edildi ama içindeki hiçbir bileşen TR Ek V pozitif listesinde bulunamadı",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "EU-IV-44: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "CI 19140"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "ek_capismasi",
+   "inci": "TITANIUM DIOXIDE",
+   "engelleyici": false,
+   "aciklama": "TITANIUM DIOXIDE: beyan edilen işlev Ek IV; Madde 17 gereği EU-VI-27 (Ek VI) koşulları da kontrol edildi"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "EU-III-321: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "TITANIUM DIOXIDE"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "EU-IV-143: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "TITANIUM DIOXIDE"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "EU-VI-27: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "TITANIUM DIOXIDE"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "EU-IV-27: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "CI 15850"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "EU-IV-79: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "CI 45410"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "islev_belirsiz",
+   "aciklama": "HM-16 'Koruyucu' işleviyle beyan edildi ama içindeki hiçbir bileşen AB Ek V pozitif listesinde bulunamadı",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "islev_belirsiz",
+   "aciklama": "HM-17 'Koruyucu' işleviyle beyan edildi ama içindeki hiçbir bileşen AB Ek V pozitif listesinde bulunamadı",
+   "engelleyici": false
+  }
+ ],
+ "eksik_veriler": [
+  "HM-08 (Red Oxide Castor Blend): bileşim durumu 'beyan_edilmemis'; 'IRON OXIDES (CI 77491)' payı için TDS/bileşim belgesi gerekli",
+  "HM-08 (Red Oxide Castor Blend): bileşim durumu 'beyan_edilmemis'; 'RICINUS COMMUNIS (CASTOR) SEED OIL' payı için TDS/bileşim belgesi gerekli",
+  "HM-09 (Yellow #5 Castor Blend): bileşim durumu 'beyan_edilmemis'; 'CI 19140' payı için TDS/bileşim belgesi gerekli",
+  "HM-09 (Yellow #5 Castor Blend): bileşim durumu 'beyan_edilmemis'; 'RICINUS COMMUNIS (CASTOR) SEED OIL' payı için TDS/bileşim belgesi gerekli",
+  "HM-11 (Titanium Dioxide Castor Blend): bileşim durumu 'beyan_edilmemis'; 'RICINUS COMMUNIS (CASTOR) SEED OIL' payı için TDS/bileşim belgesi gerekli",
+  "HM-11 (Titanium Dioxide Castor Blend): bileşim durumu 'beyan_edilmemis'; 'TITANIUM DIOXIDE' payı için TDS/bileşim belgesi gerekli",
+  "HM-12 (Red #6 Castor Blend): bileşim durumu 'beyan_edilmemis'; 'CI 15850' payı için TDS/bileşim belgesi gerekli",
+  "HM-12 (Red #6 Castor Blend): bileşim durumu 'beyan_edilmemis'; 'RICINUS COMMUNIS (CASTOR) SEED OIL' payı için TDS/bileşim belgesi gerekli",
+  "HM-13 (Red #28 Castor Blend): bileşim durumu 'beyan_edilmemis'; 'CI 45410' payı için TDS/bileşim belgesi gerekli",
+  "HM-13 (Red #28 Castor Blend): bileşim durumu 'beyan_edilmemis'; 'RICINUS COMMUNIS (CASTOR) SEED OIL' payı için TDS/bileşim belgesi gerekli",
+  "HM-14 (Red #7 Castor Blend): bileşim durumu 'beyan_edilmemis'; 'CI 15850' payı için TDS/bileşim belgesi gerekli",
+  "HM-14 (Red #7 Castor Blend): bileşim durumu 'beyan_edilmemis'; 'RICINUS COMMUNIS (CASTOR) SEED OIL' payı için TDS/bileşim belgesi gerekli",
+  "HM-15 (Blue #1 Castor Blend): bileşim durumu 'beyan_edilmemis'; 'CI 42090' payı için TDS/bileşim belgesi gerekli",
+  "HM-15 (Blue #1 Castor Blend): bileşim durumu 'beyan_edilmemis'; 'RICINUS COMMUNIS (CASTOR) SEED OIL' payı için TDS/bileşim belgesi gerekli"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "leave_on_products",
+   "lip_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": false,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "RICINUS COMMUNIS (CASTOR) SEED OIL",
+   "cas": [],
+   "C_min": 49.35,
+   "C_max": 68.45,
+   "C_alerjen_max": 68.45,
+   "hesap_adimlari": [
+    "HM-01: 49.35 × 100/100 = 49.35",
+    "HM-08: 7 × [0–100]/100 = [0–7] (en kötü durum)",
+    "HM-09: 3.5 × [0–100]/100 = [0–3.5] (en kötü durum)",
+    "HM-11: 2.5 × [0–100]/100 = [0–2.5] (en kötü durum)",
+    "HM-12: 2.3 × [0–100]/100 = [0–2.3] (en kötü durum)",
+    "HM-13: 2.2 × [0–100]/100 = [0–2.2] (en kötü durum)",
+    "HM-14: 1 × [0–100]/100 = [0–1] (en kötü durum)",
+    "HM-15: 0.6 × [0–100]/100 = [0–0.6] (en kötü durum)",
+    "Toplam C(RICINUS COMMUNIS (CASTOR) SEED OIL) = [49.35–68.45]"
+   ],
+   "ham_maddeler": [
+    "HM-01",
+    "HM-08",
+    "HM-09",
+    "HM-11",
+    "HM-12",
+    "HM-13",
+    "HM-14",
+    "HM-15"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "JOJOBA ESTERS",
+   "cas": [],
+   "C_min": 16.0,
+   "C_max": 16.0,
+   "C_alerjen_max": 16.0,
+   "hesap_adimlari": [
+    "HM-02: 15 × 100/100 = 15",
+    "HM-03: 1 × 100/100 = 1",
+    "Toplam C(JOJOBA ESTERS) = 16"
+   ],
+   "ham_maddeler": [
+    "HM-02",
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "EUPHORBIA CERIFERA (CANDELILLA) WAX",
+   "cas": [],
+   "C_min": 4.0,
+   "C_max": 4.0,
+   "C_alerjen_max": 4.0,
+   "hesap_adimlari": [
+    "HM-04: 4 × 100/100 = 4"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "BEESWAX (CERA ALBA)",
+   "cas": [],
+   "C_min": 3.5,
+   "C_max": 3.5,
+   "C_alerjen_max": 3.5,
+   "hesap_adimlari": [
+    "HM-05: 3.5 × 100/100 = 3.5"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "MICROCRYSTALLINE WAX",
+   "cas": [],
+   "C_min": 4.0,
+   "C_max": 4.0,
+   "C_alerjen_max": 4.0,
+   "hesap_adimlari": [
+    "HM-06: 4 × 100/100 = 4"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "POLYHYDROXYSTEARIC ACID",
+   "cas": [],
+   "C_min": 0.5,
+   "C_max": 0.5,
+   "C_alerjen_max": 0.5,
+   "hesap_adimlari": [
+    "HM-07: 0.5 × 100/100 = 0.5"
+   ],
+   "ham_maddeler": [
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "IRON OXIDES (CI 77491)",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 7.0,
+   "C_alerjen_max": 7.0,
+   "hesap_adimlari": [
+    "HM-08: 7 × [0–100]/100 = [0–7] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "ci",
+     "kurallar": [
+      "TR-IV-135"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "ci",
+     "kurallar": [
+      "EU-IV-135"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CI 19140",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 3.5,
+   "C_alerjen_max": 3.5,
+   "hesap_adimlari": [
+    "HM-09: 3.5 × [0–100]/100 = [0–3.5] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-09"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "ci",
+     "kurallar": [
+      "TR-IV-44"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "ci",
+     "kurallar": [
+      "EU-IV-44"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "COPERNICIA CERIFERA (CARNAUBA) WAX",
+   "cas": [],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-10: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-10"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "TITANIUM DIOXIDE",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 2.5,
+   "C_alerjen_max": 2.5,
+   "hesap_adimlari": [
+    "HM-11: 2.5 × [0–100]/100 = [0–2.5] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-11"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "inci",
+     "kurallar": [
+      "TR-III-321",
+      "TR-VI-27",
+      "TR-IV-143",
+      "TR-VI-27a"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "inci",
+     "kurallar": [
+      "EU-III-321",
+      "EU-IV-143",
+      "EU-VI-27",
+      "EU-VI-27a"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CI 15850",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 3.3,
+   "C_alerjen_max": 3.3,
+   "hesap_adimlari": [
+    "HM-12: 2.3 × [0–100]/100 = [0–2.3] (en kötü durum)",
+    "HM-14: 1 × [0–100]/100 = [0–1] (en kötü durum)",
+    "Toplam C(CI 15850) = [0–3.3]"
+   ],
+   "ham_maddeler": [
+    "HM-12",
+    "HM-14"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "ci",
+     "kurallar": [
+      "TR-IV-27"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "ci",
+     "kurallar": [
+      "EU-IV-27"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CI 45410",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 2.2,
+   "C_alerjen_max": 2.2,
+   "hesap_adimlari": [
+    "HM-13: 2.2 × [0–100]/100 = [0–2.2] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-13"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "ci",
+     "kurallar": [
+      "TR-IV-79"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "ci",
+     "kurallar": [
+      "EU-IV-79"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CI 42090",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 0.6,
+   "C_alerjen_max": 0.6,
+   "hesap_adimlari": [
+    "HM-15: 0.6 × [0–100]/100 = [0–0.6] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-15"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "ci",
+     "kurallar": [
+      "TR-IV-63"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "ci",
+     "kurallar": [
+      "EU-IV-63"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "ETHYLHEXYLGLYCERIN",
+   "cas": [],
+   "C_min": 0.3,
+   "C_max": 0.3,
+   "C_alerjen_max": 0.3,
+   "hesap_adimlari": [
+    "HM-16: 0.3 × 100/100 = 0.3"
+   ],
+   "ham_maddeler": [
+    "HM-16"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CAPRYLYL GLYCOL",
+   "cas": [],
+   "C_min": 0.2,
+   "C_max": 0.2,
+   "C_alerjen_max": 0.2,
+   "hesap_adimlari": [
+    "HM-17: 0.2 × 100/100 = 0.2"
+   ],
+   "ham_maddeler": [
+    "HM-17"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "TOCOPHEROL",
+   "cas": [],
+   "C_min": 0.05,
+   "C_max": 0.05,
+   "C_alerjen_max": 0.05,
+   "hesap_adimlari": [
+    "HM-18: 0.05 × 100/100 = 0.05"
+   ],
+   "ham_maddeler": [
+    "HM-18"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-529e58f002f92367",
+  "degerlendirme_tarihi": "2026-12-07"
+ }
+}

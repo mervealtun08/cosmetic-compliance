@@ -1,0 +1,412 @@
+{
+ "vaka_kodu": "GF-038",
+ "karar": "uygun",
+ "yetki_alani_sonuclari": {
+  "TR": "uygun",
+  "AB": "uygun"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+  ],
+  "AB": [
+   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+  ]
+ },
+ "tetiklenen_kurallar": [],
+ "etiket_yukumlulukleri": [],
+ "uyarilar": [],
+ "cakismalar": [
+  {
+   "yetki_alani": "TR",
+   "tur": "veri_eksik",
+   "aciklama": "HM-08 (St. Johns Worth Oil): HYPERICUM PERFORATUM FLOWER/LEAF/STEM EXTRACT için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "veri_eksik",
+   "aciklama": "HM-10 (Vanacco (351830-F)): PARFUM için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "veri_eksik",
+   "aciklama": "HM-08 (St. Johns Worth Oil): HYPERICUM PERFORATUM FLOWER/LEAF/STEM EXTRACT için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "veri_eksik",
+   "aciklama": "HM-10 (Vanacco (351830-F)): PARFUM için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  }
+ ],
+ "eksik_veriler": [
+  "HM-05 (Kahlwax 6720): bileşim durumu 'beyan_edilmemis'; 'HELIANTHUS ANNUUS (SUNFLOWER) SEED OIL' payı için TDS/bileşim belgesi gerekli",
+  "HM-05 (Kahlwax 6720): bileşim durumu 'beyan_edilmemis'; 'SHOREA ROBUSTA RESIN' payı için TDS/bileşim belgesi gerekli",
+  "HM-05 (Kahlwax 6720): bileşim durumu 'beyan_edilmemis'; 'TOCOPHEROL' payı için TDS/bileşim belgesi gerekli",
+  "HM-07 (Dermofeel Toco 70 non-GMO): bileşim durumu 'beyan_edilmemis'; 'HELIANTHUS ANNUUS (SUNFLOWER) SEED OIL' payı için TDS/bileşim belgesi gerekli",
+  "HM-07 (Dermofeel Toco 70 non-GMO): bileşim durumu 'beyan_edilmemis'; 'TOCOPHEROL' payı için TDS/bileşim belgesi gerekli",
+  "HM-08 (St. Johns Worth Oil): bileşim durumu 'beyan_edilmemis'; 'HYPERICUM PERFORATUM FLOWER/LEAF/STEM EXTRACT' payı için TDS/bileşim belgesi gerekli",
+  "HM-08 (St. Johns Worth Oil): bileşim durumu 'beyan_edilmemis'; 'OLEA EUROPAEA (OLIVE) FRUIT OIL' payı için TDS/bileşim belgesi gerekli",
+  "HM-08 (St. Johns Worth Oil): bileşim durumu 'beyan_edilmemis'; 'TOCOPHEROL' payı için TDS/bileşim belgesi gerekli",
+  "[AB] HM-08: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli",
+  "[AB] HM-10: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli",
+  "[TR] HM-08: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli",
+  "[TR] HM-10: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "hair_products",
+   "leave_on_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": false,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "THEOBROMA GRANDIFLORUM SEED BUTTER",
+   "cas": [],
+   "C_min": 14.0,
+   "C_max": 14.0,
+   "C_alerjen_max": 14.0,
+   "hesap_adimlari": [
+    "HM-01: 14 × 100/100 = 14"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "RICINUS COMMUNIS (CASTOR) SEED OIL",
+   "cas": [],
+   "C_min": 45.7,
+   "C_max": 45.7,
+   "C_alerjen_max": 45.7,
+   "hesap_adimlari": [
+    "HM-02: 45.7 × 100/100 = 45.7"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SUCROSE TETRASTEARATE TRIACETATE",
+   "cas": [],
+   "C_min": 5.0,
+   "C_max": 5.0,
+   "C_alerjen_max": 5.0,
+   "hesap_adimlari": [
+    "HM-03: 5 × 100/100 = 5"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CERA ALBA",
+   "cas": [],
+   "C_min": 8.0,
+   "C_max": 8.0,
+   "C_alerjen_max": 8.0,
+   "hesap_adimlari": [
+    "HM-04: 8 × 100/100 = 8"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SHOREA ROBUSTA RESIN",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 15.0,
+   "C_alerjen_max": 15.0,
+   "hesap_adimlari": [
+    "HM-05: 15 × [0–100]/100 = [0–15] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "HELIANTHUS ANNUUS (SUNFLOWER) SEED OIL",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 15.5,
+   "C_alerjen_max": 15.5,
+   "hesap_adimlari": [
+    "HM-05: 15 × [0–100]/100 = [0–15] (en kötü durum)",
+    "HM-07: 0.5 × [0–100]/100 = [0–0.5] (en kötü durum)",
+    "Toplam C(HELIANTHUS ANNUUS (SUNFLOWER) SEED OIL) = [0–15.5]"
+   ],
+   "ham_maddeler": [
+    "HM-05",
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "TOCOPHEROL",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 20.5,
+   "C_alerjen_max": 20.5,
+   "hesap_adimlari": [
+    "HM-05: 15 × [0–100]/100 = [0–15] (en kötü durum)",
+    "HM-07: 0.5 × [0–100]/100 = [0–0.5] (en kötü durum)",
+    "HM-08: 5 × [0–100]/100 = [0–5] (en kötü durum)",
+    "Toplam C(TOCOPHEROL) = [0–20.5]"
+   ],
+   "ham_maddeler": [
+    "HM-05",
+    "HM-07",
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "OCTYLDODECANOL",
+   "cas": [],
+   "C_min": 5.0,
+   "C_max": 5.0,
+   "C_alerjen_max": 5.0,
+   "hesap_adimlari": [
+    "HM-06: 5 × 100/100 = 5"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "OLEA EUROPAEA (OLIVE) FRUIT OIL",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 5.0,
+   "C_alerjen_max": 5.0,
+   "hesap_adimlari": [
+    "HM-08: 5 × [0–100]/100 = [0–5] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "HYPERICUM PERFORATUM FLOWER/LEAF/STEM EXTRACT",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 5.0,
+   "C_alerjen_max": 5.0,
+   "hesap_adimlari": [
+    "HM-08: 5 × [0–100]/100 = [0–5] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PHYTOSTERYL/OCTYLDODECYL LAUROYL GLUTAMATE",
+   "cas": [],
+   "C_min": 0.3,
+   "C_max": 0.3,
+   "C_alerjen_max": 0.3,
+   "hesap_adimlari": [
+    "HM-09: 0.3 × 100/100 = 0.3"
+   ],
+   "ham_maddeler": [
+    "HM-09"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PARFUM",
+   "cas": [],
+   "C_min": 1.5,
+   "C_max": 1.5,
+   "C_alerjen_max": 1.5,
+   "hesap_adimlari": [
+    "HM-10: 1.5 × 100/100 = 1.5"
+   ],
+   "ham_maddeler": [
+    "HM-10"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-01b8362de205033c",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

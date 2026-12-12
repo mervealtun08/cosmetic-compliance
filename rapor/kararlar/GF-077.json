@@ -1,0 +1,1141 @@
+{
+ "vaka_kodu": "GF-077",
+ "karar": "uzman_incelemesi_gerekli",
+ "yetki_alani_sonuclari": {
+  "TR": "uzman_incelemesi_gerekli",
+  "AB": "uzman_incelemesi_gerekli"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "TR-VI-4 (BENZOPHENONE-3): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=none; structuring.unparsed (3 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=none)",
+   "TR-III-15a (SODIUM HYDROXIDE): ürün verisinden doğrulanamayan koşul: pH < 12,7; ürün verisinden doğrulanamayan koşul: pH < 11",
+   "kural_dogrulanmamis: TR-VI-4: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)"
+  ],
+  "AB": [
+   "EU-VI-4 (BENZOPHENONE-3): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=none; structuring.unparsed (3 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=none)",
+   "EU-III-15a (SODIUM HYDROXIDE): ürün verisinden doğrulanamayan koşul: pH < 12,7; ürün verisinden doğrulanamayan koşul: pH < 11",
+   "kural_dogrulanmamis: EU-VI-4: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-III-15a",
+   "inci": "SODIUM HYDROXIDE",
+   "C_min": 0.12,
+   "C_max": 0.12,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "belirsizlik",
+   "rol": "birincil",
+   "gerekce": "ürün verisinden doğrulanamayan koşul: pH < 12,7; ürün verisinden doğrulanamayan koşul: pH < 11",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-16: 1.2 × 10/100 = 0.12"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "III",
+    "sira": "15a",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "15a | Potassium or sodium hydroxide ( 20 ) | Potassium hydroxide/sodium hydroxide | 1310-58-3/1310-73-2 | 215-181-3/215-185-5 | (a) Nail cuticle solvent (b) Hair straightener (c) pH adjuster for depilatories (d) Other uses as pH adjuster | (a) 5 % ( 4 ) 2 % ( 4 ) 4,5 % ( 4 ) | General use Professional use (c) pH < 12,7 (d) pH < 11 | (a) Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children For professional use only Avoid contact with eyes Can cause blindness (c) Keep ou",
+    "konum": "Annex III, reference number 15a",
+    "getiren_degisiklik": "Commission Regulation (EU) 2016/622 (M13)"
+   },
+   "yururluk_tarihi": "2016-05-12",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-12",
+   "inci": "METHYLPARABEN",
+   "C_min": 0.136168,
+   "C_max": 0.136168,
+   "sinir": 0.4,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "asit eşdeğeri (4-hydroxybenzoic acid) × 0.907788",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.136168 <= sınır %0.4 (asit eşdeğeri (4-hydroxybenzoic acid) × 0.907788)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-11: 0.15 × 100/100 = 0.15"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "12",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "0,4 % (as acid) for single ester; 0,8 % (as acid) for mixtures of esters",
+    "konum": "Annex V, reference number 12",
+    "getiren_degisiklik": "M8"
+   },
+   "yururluk_tarihi": "2015-04-16",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-12a",
+   "inci": "METHYLPARABEN, PROPYLPARABEN",
+   "C_min": 0.174492,
+   "C_max": 0.174492,
+   "sinir": 0.8,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "grup_toplami",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "grup toplamı % [0.174492–0.174492] (METHYLPARABEN, PROPYLPARABEN) / sınır 0.8: 0,14 % (as acid) for the sum of the individual concentrations 0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0,14 %",
+   "kapi_notu": null,
+   "hesap_adimlari": [],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "12a",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "12a | Butyl 4-hydroxybenzoate and its salts Propyl 4-hydroxybenzoate and its salts | Butylparaben propylparaben sodium propylparaben sodium butylparaben potassium butylparaben potassium propylparaben | 94-26-8 94-13-3 35285-69-9 36457-20-2 38566-94-8 84930-16-5 | 202-318-7 202-307-7 252-488-1 253-049-7 254-009-1 284-597-5 |  | 0,14 % (as acid) for the sum of the individual concentrations 0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0,14 % | Not to be used in l",
+    "konum": "Annex V, reference number 12a",
+    "getiren_degisiklik": "Commission Regulation (EU) No 1004/2014 (M8)"
+   },
+   "yururluk_tarihi": "2015-04-16",
+   "yururluk_durumu": null,
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-12a",
+   "inci": "PROPYLPARABEN",
+   "C_min": 0.038324,
+   "C_max": 0.038324,
+   "sinir": 0.14,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "asit eşdeğeri (4-hydroxybenzoic acid) × 0.766482",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.038324 <= sınır %0.14 (asit eşdeğeri (4-hydroxybenzoic acid) × 0.766482)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-09: 0.05 × 100/100 = 0.05"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "12a",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "12a | Butyl 4-hydroxybenzoate and its salts Propyl 4-hydroxybenzoate and its salts | Butylparaben propylparaben sodium propylparaben sodium butylparaben potassium butylparaben potassium propylparaben | 94-26-8 94-13-3 35285-69-9 36457-20-2 38566-94-8 84930-16-5 | 202-318-7 202-307-7 252-488-1 253-049-7 254-009-1 284-597-5 |  | 0,14 % (as acid) for the sum of the individual concentrations 0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0,14 % | Not to be used in l",
+    "konum": "Annex V, reference number 12a",
+    "getiren_degisiklik": "Commission Regulation (EU) No 1004/2014 (M8)"
+   },
+   "yururluk_tarihi": "2015-04-16",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-27",
+   "inci": "IMIDAZOLIDINYL UREA",
+   "C_min": 0.2,
+   "C_max": 0.2,
+   "sinir": 0.6,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.2 <= sınır %0.6",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-13: 0.2 × 100/100 = 0.2"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "27",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "27 | N,N″-methylenebis[N′-[3-(hydroxymethyl)-2,5-dioxoimidazolidin-4-yl]urea] | Imidazolidinyl urea | 39236-46-9 | 254-372-6 |  | 0,6 % |  | ",
+    "konum": "Annex V, reference number 27",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-VI-14",
+   "inci": "ISOAMYL P-METHOXYCINNAMATE",
+   "C_min": 2.5,
+   "C_max": 2.5,
+   "sinir": 10.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %2.5 <= sınır %10",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-04: 2.5 × 100/100 = 2.5"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "VI",
+    "sira": "14",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "14 | Isopentyl-4-methoxycinnamate/Amiloxate | Isoamyl p-Methoxycinnamate | 71617-10-2 | 275-702-5 |  | 10 % |  | ",
+    "konum": "Annex VI, reference number 14",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-VI-4",
+   "inci": "BENZOPHENONE-3",
+   "C_min": 0.7,
+   "C_max": 0.7,
+   "sinir": 6.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.7 <= sınır %6 [a) Face products, hand products, and lip products, excluding propellant and pump spray products]",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=none; structuring.unparsed (3 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=none)",
+   "hesap_adimlari": [
+    "HM-05: 0.7 × 100/100 = 0.7"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "VI",
+    "sira": "4",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "4 | 2-Hydroxy-4-methoxy-benzophenone/Oxybenzone ( 6 ) | Benzophenone-3 | 131-57-7 | 205-031-5 | a) Face products, hand products, and lip products, excluding propellant and pump spray products b) Body products, including propellant and pump spray products c) Other products | a) 6 % b) 2,2 % c) 0,5 % | For a) and b) Not more than 0,5 % to protect product formulation a) If used at 0,5 % to protect product formulation, the levels used as UV filter must not exceed 5,5 %. b) If used at 0,5 % to protect product formulation, the levels used as UV filter must not exceed 1,7 %. | For a) and b): Contains",
+    "konum": "Annex VI, reference number 4",
+    "getiren_degisiklik": "Commission Regulation (EU) 2022/1176 (M44)"
+   },
+   "yururluk_tarihi": "2022-07-28",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-III-15a",
+   "inci": "SODIUM HYDROXIDE",
+   "C_min": 0.12,
+   "C_max": 0.12,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "belirsizlik",
+   "rol": "birincil",
+   "gerekce": "ürün verisinden doğrulanamayan koşul: pH < 12,7; ürün verisinden doğrulanamayan koşul: pH < 11",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-16: 1.2 × 10/100 = 0.12"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "III",
+    "sira": "15a",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "15a | Potasyum veya sodyum hidroksit (20) | Potassium hydroxide/ sodium hydroxide | 1310-58- 3/ 1310- 73-2 | 215-181- 3/ 215- 185-5 | (a) Tırnak eti temizleyicisi (b) Saç düzleştirici (c) Tüy dökücüler için pH ayarlayıcı (d) Diğer pH ayarlayıcısı olarak kullanımlar | (a) % 5 ( 4) (b) (i) % 2 ( 4) (b) (ii) % 4,5 ( 4) | (b) (i) Genel Kullanım (b) (ii) Profesyonel Kullanım (c) pH < 12,7 (d) pH < 11 | (a) Alkali içerir. Göz ile temasından kaçınınız. Körlüğe neden olabilir. Çocukların erişebileceği yerlerden uzak tutunuz. (b) (i) Alkali içerir. Göz ile temasından kaçınınız. Körlüğe neden olabilir. ",
+    "konum": "Ek III, referans numarası 15a",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-12",
+   "inci": "METHYLPARABEN",
+   "C_min": 0.136168,
+   "C_max": 0.136168,
+   "sinir": 0.4,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "asit eşdeğeri (4-hydroxybenzoic acid) × 0.907788",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.136168 <= sınır %0.4 (asit eşdeğeri (4-hydroxybenzoic acid) × 0.907788)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-11: 0.15 × 100/100 = 0.15"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "12",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "Tek ester için % 0,4 (asit olarak) Ester karışımları için % 0,8 (asit olarak)",
+    "konum": "Ek V, referans numarası 12",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-12a",
+   "inci": "METHYLPARABEN, PROPYLPARABEN",
+   "C_min": 0.174492,
+   "C_max": 0.174492,
+   "sinir": 0.8,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "grup_toplami",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "grup toplamı % [0.174492–0.174492] (METHYLPARABEN, PROPYLPARABEN) / sınır 0.8: Tek başına konsantrasyonları toplamı için % 0, 14 (asit olarak). Butil ve propilparabenin ve tuzlarının tek tek konsantrasyonları nın toplamı % 0,14’ü geçmeyecek şekilde, 12 ve 12a numaralı satırlarda belirtilen madde karışımları için % 0,8 (asit olarak)",
+   "kapi_notu": null,
+   "hesap_adimlari": [],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "12a",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "12a | Butil 4-hidroksi benzoat ve tuzları Propil 4-hidroksi benzoat ve tuzları | Butylparaben Propylparaben Sodium propylparaben Sodium butylparaben Potassium butylparaben Potassium propylparaben | 94-26-8 94-13-3 35285-69-9 36457-20-2 38566-94-8 84930-16-5 | 202-318-7 202-307-7 252-488-1 253-049-7 254-009-1 284-597-5 |  | Tek başına konsantrasyonları toplamı için % 0, 14 (asit olarak). Butil ve propilparabenin ve tuzlarının tek tek konsantrasyonları nın toplamı % 0,14’ü geçmeyecek şekilde, 12 ve 12a numaralı satırlarda belirtilen madde karışımları için % 0,8 (asit olarak) | Üç yaşın altındaki",
+    "konum": "Ek V, referans numarası 12a",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": null,
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-12a",
+   "inci": "PROPYLPARABEN",
+   "C_min": 0.038324,
+   "C_max": 0.038324,
+   "sinir": 0.14,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "asit eşdeğeri (4-hydroxybenzoic acid) × 0.766482",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.038324 <= sınır %0.14 (asit eşdeğeri (4-hydroxybenzoic acid) × 0.766482)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-09: 0.05 × 100/100 = 0.05"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "12a",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "12a | Butil 4-hidroksi benzoat ve tuzları Propil 4-hidroksi benzoat ve tuzları | Butylparaben Propylparaben Sodium propylparaben Sodium butylparaben Potassium butylparaben Potassium propylparaben | 94-26-8 94-13-3 35285-69-9 36457-20-2 38566-94-8 84930-16-5 | 202-318-7 202-307-7 252-488-1 253-049-7 254-009-1 284-597-5 |  | Tek başına konsantrasyonları toplamı için % 0, 14 (asit olarak). Butil ve propilparabenin ve tuzlarının tek tek konsantrasyonları nın toplamı % 0,14’ü geçmeyecek şekilde, 12 ve 12a numaralı satırlarda belirtilen madde karışımları için % 0,8 (asit olarak) | Üç yaşın altındaki",
+    "konum": "Ek V, referans numarası 12a",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-27",
+   "inci": "IMIDAZOLIDINYL UREA",
+   "C_min": 0.2,
+   "C_max": 0.2,
+   "sinir": 0.6,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.2 <= sınır %0.6",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-13: 0.2 × 100/100 = 0.2"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "27",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "27 | N,N″-metilen bis[N′-[3- (hidroksi metil)-2,5-dioksoi midazolidin-4-il]üre] | Imidazolidinyl urea | 39236-46-9 | 254-372-6 |  | % 0,6 |  | ",
+    "konum": "Ek V, referans numarası 27",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-VI-14",
+   "inci": "ISOAMYL P-METHOXYCINNAMATE",
+   "C_min": 2.5,
+   "C_max": 2.5,
+   "sinir": 10.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %2.5 <= sınır %10",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-04: 2.5 × 100/100 = 2.5"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "VI",
+    "sira": "14",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "14 | İzopentil-4- metoksisinnamat/Amiloksat | Isoamyl p- Methoxycin namate | 71617-10- 2 | 275-702-5 |  | %10 |  | ",
+    "konum": "Ek VI, referans numarası 14",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-VI-4",
+   "inci": "BENZOPHENONE-3",
+   "C_min": 0.7,
+   "C_max": 0.7,
+   "sinir": 6.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.7 <= sınır %6 [a) İtici ve pompalı sprey ürünler hariç yüz, el ve dudak ürünleri]",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=none; structuring.unparsed (3 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=none)",
+   "hesap_adimlari": [
+    "HM-05: 0.7 × 100/100 = 0.7"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "VI",
+    "sira": "4",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "4 | 2-Hidroksi-4- metoksibenzofenon/ Oksibenzon (6) | Benzophenone-3 | 131-57-7 | 205-031-5 | (a)İtici ve pompalı sprey ürünler hariç yüz, el ve dudak ürünleri (b) İtici ve pompalı spreyler dahil vücut ürünleri (c) Diğer ürünler | (a)% 6 (b) % 2,2 (c) % 0,5 | (a) ve (b) için; Ürün formülasyonunu korumak amacıyla kullanıldığında %0,5’ten fazla olmamalıdır. (a) Eğer ürün formülasyonunu korumak için % 0,5 oranında kullanılırsa UV filtresi seviyesi %5,5’i geçmemelidir. b) Eğer ürün formülasyonunu korumak için % 0,5 oranında kullanılırsa, UV filtresi seviyesi %1,7’ yi geçmemelidir. | (a) ve (b) içi",
+    "konum": "Ek VI, referans numarası 4",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  }
+ ],
+ "etiket_yukumlulukleri": [
+  {
+   "yetki_alani": "AB",
+   "inci": "BENZOPHENONE-3",
+   "C": 0.7,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Contains Benzophenone-3",
+   "gerekce": "AB Ek VI s.4",
+   "kural_id": "EU-VI-4",
+   "grup_adi": null,
+   "dogrulama_durumu": "taslak"
+  },
+  {
+   "yetki_alani": "AB",
+   "inci": "PROPYLPARABEN",
+   "C": 0.05,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Do not use on the nappy area",
+   "gerekce": "AB Ek V s.12a",
+   "kural_id": "EU-V-12a",
+   "grup_adi": null,
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  },
+  {
+   "yetki_alani": "AB",
+   "inci": "SODIUM HYDROXIDE",
+   "C": 0.12,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Keep out of reach of children Avoid contact with eyes",
+   "gerekce": "AB Ek III s.15a",
+   "kural_id": "EU-III-15a",
+   "grup_adi": null,
+   "dogrulama_durumu": "taslak"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "BENZOPHENONE-3",
+   "C": 0.7,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Benzofenon-3 içerir.(1)",
+   "gerekce": "TR Ek VI s.4",
+   "kural_id": "TR-VI-4",
+   "grup_adi": null,
+   "dogrulama_durumu": "taslak"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "PROPYLPARABEN",
+   "C": 0.05,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Bebek bezi bölgesinde kullanılmamalıdır.",
+   "gerekce": "TR Ek V s.12a",
+   "kural_id": "TR-V-12a",
+   "grup_adi": null,
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "SODIUM HYDROXIDE",
+   "C": 0.12,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Çocukların erişebileceği yerlerden uzak tutunuz. Göz ile temasından kaçınınız.",
+   "gerekce": "TR Ek III s.15a",
+   "kural_id": "TR-III-15a",
+   "grup_adi": null,
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  }
+ ],
+ "uyarilar": [
+  "[AB] EU-III-15a (SODIUM HYDROXIDE): yalnız profesyonel kullanım — Professional use",
+  "[AB] EU-III-15a (SODIUM HYDROXIDE): ürün sayısal sınırı olmayan bent(ler)e (c, d) girebilir; o bentlerin koşulları uygulandı",
+  "[TR] TR-III-15a (SODIUM HYDROXIDE): ürün sayısal sınırı olmayan bent(ler)e (c, d) girebilir; o bentlerin koşulları uygulandı"
+ ],
+ "cakismalar": [
+  {
+   "yetki_alani": "TR",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "TR-VI-4: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "BENZOPHENONE-3"
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "veri_eksik",
+   "aciklama": "HM-17 (Perfume Oil): PARFUM için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "veri_eksik",
+   "aciklama": "HM-18 (Cremogen Camomile forte): CHAMOMILLA RECUTITA EXTRACT için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "EU-VI-4: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "BENZOPHENONE-3"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "veri_eksik",
+   "aciklama": "HM-17 (Perfume Oil): PARFUM için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "veri_eksik",
+   "aciklama": "HM-18 (Cremogen Camomile forte): CHAMOMILLA RECUTITA EXTRACT için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  }
+ ],
+ "eksik_veriler": [
+  "HM-17 (Perfume Oil): bileşim durumu 'beyan_edilmemis'; 'PARFUM' payı için TDS/bileşim belgesi gerekli",
+  "HM-18 (Cremogen Camomile forte): bileşim durumu 'beyan_edilmemis'; 'CHAMOMILLA RECUTITA EXTRACT' payı için TDS/bileşim belgesi gerekli",
+  "[AB] HM-17: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli",
+  "[AB] HM-18: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli",
+  "[AB] SODIUM HYDROXIDE: EU-III-15a — pH < 11",
+  "[AB] SODIUM HYDROXIDE: EU-III-15a — pH < 12,7",
+  "[TR] HM-17: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli",
+  "[TR] HM-18: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli",
+  "[TR] SODIUM HYDROXIDE: TR-III-15a — pH < 11",
+  "[TR] SODIUM HYDROXIDE: TR-III-15a — pH < 12,7"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "face_cream",
+   "face_products",
+   "leave_on_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": false,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "PEG-5 GLYCERYL STEARATE",
+   "cas": [
+    "51158-08-8"
+   ],
+   "C_min": 1.2,
+   "C_max": 1.2,
+   "C_alerjen_max": 1.2,
+   "hesap_adimlari": [
+    "HM-01: 1.2 × 100/100 = 1.2"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "STEARETH-10",
+   "cas": [
+    "9005-00-9"
+   ],
+   "C_min": 1.2,
+   "C_max": 1.2,
+   "C_alerjen_max": 1.2,
+   "hesap_adimlari": [
+    "HM-02: 1.2 × 100/100 = 1.2"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERYL STEARATE",
+   "cas": [
+    "31566-31-1"
+   ],
+   "C_min": 4.0,
+   "C_max": 4.0,
+   "C_alerjen_max": 4.0,
+   "hesap_adimlari": [
+    "HM-03: 4 × 100/100 = 4"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "ISOAMYL P-METHOXYCINNAMATE",
+   "cas": [
+    "71617-10-2"
+   ],
+   "C_min": 2.5,
+   "C_max": 2.5,
+   "C_alerjen_max": 2.5,
+   "hesap_adimlari": [
+    "HM-04: 2.5 × 100/100 = 2.5"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-VI-14"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-VI-14"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "BENZOPHENONE-3",
+   "cas": [
+    "131-57-7"
+   ],
+   "C_min": 0.7,
+   "C_max": 0.7,
+   "C_alerjen_max": 0.7,
+   "hesap_adimlari": [
+    "HM-05: 0.7 × 100/100 = 0.7"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-VI-4"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-VI-4"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "ISOPROPYL MYRISTATE",
+   "cas": [
+    "110-27-0"
+   ],
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-06: 2 × 100/100 = 2"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "DIMETHICONE",
+   "cas": [
+    "9006-65-9"
+   ],
+   "C_min": 0.8,
+   "C_max": 0.8,
+   "C_alerjen_max": 0.8,
+   "hesap_adimlari": [
+    "HM-07: 0.8 × 100/100 = 0.8"
+   ],
+   "ham_maddeler": [
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "C12-15 ALKYL BENZOATE",
+   "cas": [
+    "68411-27-8"
+   ],
+   "C_min": 6.0,
+   "C_max": 6.0,
+   "C_alerjen_max": 6.0,
+   "hesap_adimlari": [
+    "HM-08: 6 × 100/100 = 6"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PROPYLPARABEN",
+   "cas": [
+    "94-13-3"
+   ],
+   "C_min": 0.05,
+   "C_max": 0.05,
+   "C_alerjen_max": 0.05,
+   "hesap_adimlari": [
+    "HM-09: 0.05 × 100/100 = 0.05"
+   ],
+   "ham_maddeler": [
+    "HM-09"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-V-12a"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-V-12a"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "AQUA",
+   "cas": [
+    "7732-18-5"
+   ],
+   "C_min": 75.04,
+   "C_max": 75.04,
+   "C_alerjen_max": 75.04,
+   "hesap_adimlari": [
+    "HM-10: 48.4 × 100/100 = 48.4",
+    "HM-12: 4 × 14/100 = 0.56",
+    "HM-14: 25 × 100/100 = 25",
+    "HM-16: 1.2 × 90/100 = 1.08",
+    "Toplam C(AQUA) = 75.04"
+   ],
+   "ham_maddeler": [
+    "HM-10",
+    "HM-12",
+    "HM-14",
+    "HM-16"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "METHYLPARABEN",
+   "cas": [
+    "99-76-3"
+   ],
+   "C_min": 0.15,
+   "C_max": 0.15,
+   "C_alerjen_max": 0.15,
+   "hesap_adimlari": [
+    "HM-11: 0.15 × 100/100 = 0.15"
+   ],
+   "ham_maddeler": [
+    "HM-11"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-V-12"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-V-12"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERIN",
+   "cas": [
+    "56-81-5"
+   ],
+   "C_min": 3.44,
+   "C_max": 3.44,
+   "C_alerjen_max": 3.44,
+   "hesap_adimlari": [
+    "HM-12: 4 × 86/100 = 3.44"
+   ],
+   "ham_maddeler": [
+    "HM-12"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "IMIDAZOLIDINYL UREA",
+   "cas": [
+    "39236-46-9"
+   ],
+   "C_min": 0.2,
+   "C_max": 0.2,
+   "C_alerjen_max": 0.2,
+   "hesap_adimlari": [
+    "HM-13: 0.2 × 100/100 = 0.2"
+   ],
+   "ham_maddeler": [
+    "HM-13"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-V-27"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-V-27"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CARBOMER",
+   "cas": [
+    "9003-01-4"
+   ],
+   "C_min": 0.4,
+   "C_max": 0.4,
+   "C_alerjen_max": 0.4,
+   "hesap_adimlari": [
+    "HM-15: 0.4 × 100/100 = 0.4"
+   ],
+   "ham_maddeler": [
+    "HM-15"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM HYDROXIDE",
+   "cas": [
+    "1310-73-2"
+   ],
+   "C_min": 0.12,
+   "C_max": 0.12,
+   "C_alerjen_max": 0.12,
+   "hesap_adimlari": [
+    "HM-16: 1.2 × 10/100 = 0.12"
+   ],
+   "ham_maddeler": [
+    "HM-16"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-III-15a"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-III-15a"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PARFUM",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 0.2,
+   "C_alerjen_max": 0.2,
+   "hesap_adimlari": [
+    "HM-17: 0.2 × [0–100]/100 = [0–0.2] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-17"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CHAMOMILLA RECUTITA EXTRACT",
+   "cas": [
+    "84082-60-0"
+   ],
+   "C_min": 0.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-18: 2 × [0–100]/100 = [0–2] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-18"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-2f9ce08dbe1dbb93",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

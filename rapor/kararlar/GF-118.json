@@ -1,0 +1,414 @@
+{
+ "vaka_kodu": "GF-118",
+ "karar": "uzman_incelemesi_gerekli",
+ "yetki_alani_sonuclari": {
+  "TR": "uzman_incelemesi_gerekli"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "TR-III-321 (TITANIUM DIOXIDE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.limits=partial; structuring.other_conditions=partial; structuring.unparsed (2 metin)); koşul serbest metin olarak kaldı (structuring.limits=partial); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "TR-IV-143 (TITANIUM DIOXIDE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=partial; structuring.unparsed (1 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "TR-VI-27 (TITANIUM DIOXIDE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=none; structuring.unparsed (4 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=none)",
+   "INPUT-KIMYASAL-REAKSIYON: Üretimde kimyasal reaksiyon beyan edilmiş; bitmiş ürün bileşimi girdiden farklıdır",
+   "kural_dogrulanmamis: TR-III-321: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "kural_dogrulanmamis: TR-IV-143: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "kural_dogrulanmamis: TR-VI-27: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-III-311",
+   "inci": "TRIMETHYLBENZOYL DIPHENYLPHOSPHINE OXIDE",
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "sinir": 5.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %3 <= sınır %5 [None) Yapay tırnak sistemleri]",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-03: 3 × 100/100 = 3"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "III",
+    "sira": "311",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "311 | Difenil(2,4,6- trimetilbenzoil)fosfin e oksit | Trimethyl- benzoyl diphenylphosphin e oxide | 75980- 60-8 | 278-355- 8 | Yapay tırnak sistemleri | % 5,0 | Profesyonel kullanım | Sadece profesyonel kullanım içindir. Cilt ile temasından kaçınınız. Kullanma talimatını dikkatle okuyunuz.",
+    "konum": "Ek III, referans numarası 311",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-III-313",
+   "inci": "HEMA",
+   "C_min": 20.0,
+   "C_max": 20.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-02: 20 × 100/100 = 20"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "III",
+    "sira": "313",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "313 | 2-Hydroksietil Metakrilat | HEMA | 868-77-9 | 212-782- 2 | Tırnak ürünleri |  | Yalnızca profesyonel kullanım | Yalnızca profesyonel kullanım için Alerjik reaksiyona sebep olabilir.",
+    "konum": "Ek III, referans numarası 313",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-III-314",
+   "inci": "DI-HEMA TRIMETHYLHEXYL DICARBAMATE",
+   "C_min": 75.0,
+   "C_max": 75.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-01: 75 × 100/100 = 75"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "III",
+    "sira": "314",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "314 | 11,14-Dioksa-2,9- diazaheptadek-16- enoik Asit,4,4,6,16- tetrametil-10,15- diokso, 2-[(2-metil- 1-okso-2-propenil) oksi]etil ester | DI-HEMATRI METHYLHEXY L DICARBAMATE | 41137- 60- 4/72869- 86-4 | 255-239- 5/276- 957-5 | Tırnak ürünleri |  | Yalnızca profesyonel kullanım | Yalnızca profesyonel kullanım için Alerjik reaksiyona sebep olabilir",
+    "konum": "Ek III, referans numarası 314",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-III-321",
+   "inci": "TITANIUM DIOXIDE",
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.limits=partial; structuring.other_conditions=partial; structuring.unparsed (2 metin)); koşul serbest metin olarak kaldı (structuring.limits=partial); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "hesap_adimlari": [
+    "HM-04: 2 × 100/100 = 2"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "III",
+    "sira": "321",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "321 | Aerodinamik çapı ≤ 10 µm olan, %1 veya daha fazla partikül içeren toz halinde titanyum dioksit | Titanium Dioxide | 13463- 67- 7/1317- 70- 0/1317- 80-2 | 236-675- 5/215- 280- 1/215- 282-2 | (a) gevşek toz formunda yüz ürünleri (b) saç aerosol sprey ürünleri (c) Diğer ürünler | (a) %25; (b) Genel tüketiciler için %1,4 ve profesyonel kullanım için % 1,1 | (a) (b)Sadece pigment formunda (c) Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır. | ",
+    "konum": "Ek III, referans numarası 321",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-IV-143",
+   "inci": "TITANIUM DIOXIDE",
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=partial; structuring.unparsed (1 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "hesap_adimlari": [
+    "HM-04: 2 × 100/100 = 2"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "IV",
+    "sira": "143",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "143 | Titanyum dioksit (1) | 77891 |  | 236-675-5 | Beyaz |  |  | E 171(*) -Ek III, No 321'e uygun olarak kullanılacak, aerodinamik çapı ≤ 10 µm olan partiküllerin %1 veya daha fazlasını içeren toz halinde titanyum dioksit | ",
+    "konum": "Ek IV, referans numarası 143",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-VI-27",
+   "inci": "TITANIUM DIOXIDE",
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "sinir": 25.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "ikincil",
+   "gerekce": "C %2 <= sınır %25",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=none; structuring.unparsed (4 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=none)",
+   "hesap_adimlari": [
+    "HM-04: 2 × 100/100 = 2"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "VI",
+    "sira": "27",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "27 | Titanyum dioksit (2) | Titanium Dioxide | 13463-67-7/ 1317-70-0/ 1317-80-2 | 236-675-5/ 215-280-1/ 215-282-2 |  | % 25 (4) | Ek III, No 321'e uygun olarak kullanılacak, aerodinamik çapı ≤ 10 µm olan, %1 veya daha fazla partikül içeren toz halinde titanyum dioksit. Ek III, No 321'deki (f) sütununun (c) harfi altındaki ürün türleri için, bu girdinin (g) sütununda verilen kullanıma hazır müstahzardaki maksimum konsantrasyon geçerlidir. | ",
+    "konum": "Ek VI, referans numarası 27",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  }
+ ],
+ "etiket_yukumlulukleri": [
+  {
+   "yetki_alani": "TR",
+   "inci": "DI-HEMA TRIMETHYLHEXYL DICARBAMATE",
+   "C": 75.0,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Yalnızca profesyonel kullanım için Alerjik reaksiyona sebep olabilir",
+   "gerekce": "TR Ek III s.314",
+   "kural_id": "TR-III-314",
+   "grup_adi": null,
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "HEMA",
+   "C": 20.0,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Yalnızca profesyonel kullanım için Alerjik reaksiyona sebep olabilir.",
+   "gerekce": "TR Ek III s.313",
+   "kural_id": "TR-III-313",
+   "grup_adi": null,
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "TRIMETHYLBENZOYL DIPHENYLPHOSPHINE OXIDE",
+   "C": 3.0,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Sadece profesyonel kullanım içindir. Cilt ile temasından kaçınınız. Kullanma talimatını dikkatle okuyunuz.",
+   "gerekce": "TR Ek III s.311",
+   "kural_id": "TR-III-311",
+   "grup_adi": null,
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  }
+ ],
+ "uyarilar": [
+  "[TR] TR-III-311 (TRIMETHYLBENZOYL DIPHENYLPHOSPHINE OXIDE): yalnız profesyonel kullanım — Profesyonel kullanım",
+  "[TR] TR-III-313 (HEMA): yalnız profesyonel kullanım — Yalnızca profesyonel kullanım",
+  "[TR] TR-III-314 (DI-HEMA TRIMETHYLHEXYL DICARBAMATE): yalnız profesyonel kullanım — Yalnızca profesyonel kullanım",
+  "[TR] TR-III-321 (TITANIUM DIOXIDE): ürün sayısal sınırı olmayan bent(ler)e (c) girebilir; o bentlerin koşulları uygulandı",
+  "[TR] TR-IV-143 (TITANIUM DIOXIDE): ham madde belgesiyle doğrulanmalı — E 171(*)"
+ ],
+ "cakismalar": [
+  {
+   "yetki_alani": "TR",
+   "tur": "ek_capismasi",
+   "inci": "TITANIUM DIOXIDE",
+   "engelleyici": false,
+   "aciklama": "TITANIUM DIOXIDE: beyan edilen işlev Ek IV; Madde 17 gereği TR-VI-27 (Ek VI) koşulları da kontrol edildi"
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "TR-III-321: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "TITANIUM DIOXIDE"
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "TR-IV-143: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "TITANIUM DIOXIDE"
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "TR-VI-27: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "TITANIUM DIOXIDE"
+  }
+ ],
+ "eksik_veriler": [
+  "INPUT-KIMYASAL-REAKSIYON: Üretimde kimyasal reaksiyon beyan edilmiş; bitmiş ürün bileşimi girdiden farklıdır"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "leave_on_products",
+   "nail_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": false,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "DI-HEMA TRIMETHYLHEXYL DICARBAMATE",
+   "cas": [
+    "72869-86-4"
+   ],
+   "C_min": 75.0,
+   "C_max": 75.0,
+   "C_alerjen_max": 75.0,
+   "hesap_adimlari": [
+    "HM-01: 75 × 100/100 = 75"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-III-314"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "HEMA",
+   "cas": [
+    "868-77-9"
+   ],
+   "C_min": 20.0,
+   "C_max": 20.0,
+   "C_alerjen_max": 20.0,
+   "hesap_adimlari": [
+    "HM-02: 20 × 100/100 = 20"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-III-313"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "TRIMETHYLBENZOYL DIPHENYLPHOSPHINE OXIDE",
+   "cas": [
+    "75980-60-8"
+   ],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-03: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-III-311"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "TITANIUM DIOXIDE",
+   "cas": [
+    "13463-67-7"
+   ],
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-04: 2 × 100/100 = 2"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-III-321",
+      "TR-VI-27",
+      "TR-VI-27a",
+      "TR-IV-143"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-03648b090a3820ba",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

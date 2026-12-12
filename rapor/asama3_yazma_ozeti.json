@@ -1,0 +1,11 @@
+{
+ "notlar": [
+  "EU-III-15a: scope.product_types ['nail_products', 'hair_products'] -> ['all'] (f sütunu (d): 'Other uses as pH adjuster')",
+  "EU-III-15a: limits (a) %5, (b)(i) %2, (b)(ii) %4,5 (NaOH olarak) g sütunundan eklendi; structuring.limits none -> complete; unparsed'tan 'g: ...' notu kaldırıldı (dipnot (4) notu kaldı)",
+  "TR-III-15a: scope.product_types ['nail_products', 'hair_products'] -> ['all'] (f sütunu (d): 'Diğer pH ayarlayıcısı olarak kullanımlar')"
+ ],
+ "statusu_degisen": [
+  "EU-III-15a",
+  "TR-III-15a"
+ ]
+}

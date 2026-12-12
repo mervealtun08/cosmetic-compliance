@@ -1,0 +1,565 @@
+{
+ "vaka_kodu": "GF-024",
+ "karar": "uygun",
+ "yetki_alani_sonuclari": {
+  "TR": "uygun",
+  "AB": "uygun"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+  ],
+  "AB": [
+   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-VI-12",
+   "inci": "ETHYLHEXYL METHOXYCINNAMATE",
+   "C_min": 4.0,
+   "C_max": 4.0,
+   "sinir": 10.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %4 <= sınır %10",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-02: 4 × 100/100 = 4"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "VI",
+    "sira": "12",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "12 | 2-Ethylhexyl 4-methoxycinnamate/Octinoxate | Ethylhexyl Methoxycinnamate | 5466-77-3 | 226-775-7 |  | 10 % |  | ",
+    "konum": "Annex VI, reference number 12",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-VI-22",
+   "inci": "BENZOPHENONE-4",
+   "C_min": 1.5,
+   "C_max": 1.5,
+   "sinir": 5.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %1.5 <= sınır %5",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-08: 1.5 × 100/100 = 1.5"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "VI",
+    "sira": "22",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "22 | 2-Hydroxy-4-methoxybenzophenone-5-sulfonic acid and its sodium salt/Sulisobenzone | Benzophenone-4, Benzophenone-5 | 4065-45-6/6628-37-1 | 223-772-2 / - |  | 5 % (as acid) |  | ",
+    "konum": "Annex VI, reference number 22",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-VI-12",
+   "inci": "ETHYLHEXYL METHOXYCINNAMATE",
+   "C_min": 4.0,
+   "C_max": 4.0,
+   "sinir": 10.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %4 <= sınır %10",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-02: 4 × 100/100 = 4"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "VI",
+    "sira": "12",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "12 | 2-Etilhekzil 4- metoksisinnamat/ Oktinoksat | Ethylhexyl Methoxycin namate | 5466-77-3 | 226-775-7 |  | %10 |  | ",
+    "konum": "Ek VI, referans numarası 12",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-VI-22",
+   "inci": "BENZOPHENONE-4",
+   "C_min": 1.5,
+   "C_max": 1.5,
+   "sinir": 5.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %1.5 <= sınır %5",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-08: 1.5 × 100/100 = 1.5"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "VI",
+    "sira": "22",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "22 | 2-Hidroksi-4-metoksi benzofenon-5- sülfonik asit ve onun sodyum tuzu/Sulizobenzon | Benzophenone-4, Benzophenone-5 | 4065-45-6/ 6628-37-1 | 223-772-2 / - |  | % 5 (asit olarak) |  | ",
+    "konum": "Ek VI, referans numarası 22",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  }
+ ],
+ "etiket_yukumlulukleri": [],
+ "uyarilar": [],
+ "cakismalar": [],
+ "eksik_veriler": [
+  "HM-01 (ABIL WE-09): bileşim durumu 'beyan_edilmemis'; 'CETYL PEG/PPG-10/1 DIMETHICONE' payı için TDS/bileşim belgesi gerekli",
+  "HM-01 (ABIL WE-09): bileşim durumu 'beyan_edilmemis'; 'HEXYL LAURATE' payı için TDS/bileşim belgesi gerekli",
+  "HM-01 (ABIL WE-09): bileşim durumu 'beyan_edilmemis'; 'POLYGLYCERYL-4 ISOSTEARATE' payı için TDS/bileşim belgesi gerekli"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "body_products",
+   "leave_on_products",
+   "sunscreen_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": false,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "CETYL PEG/PPG-10/1 DIMETHICONE",
+   "cas": [
+    "144243-53-8"
+   ],
+   "C_min": 0.0,
+   "C_max": 5.0,
+   "C_alerjen_max": 5.0,
+   "hesap_adimlari": [
+    "HM-01: 5 × [0–100]/100 = [0–5] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "POLYGLYCERYL-4 ISOSTEARATE",
+   "cas": [
+    "91824-88-3"
+   ],
+   "C_min": 0.0,
+   "C_max": 5.0,
+   "C_alerjen_max": 5.0,
+   "hesap_adimlari": [
+    "HM-01: 5 × [0–100]/100 = [0–5] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "HEXYL LAURATE",
+   "cas": [
+    "34316-64-8"
+   ],
+   "C_min": 0.0,
+   "C_max": 5.0,
+   "C_alerjen_max": 5.0,
+   "hesap_adimlari": [
+    "HM-01: 5 × [0–100]/100 = [0–5] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "ETHYLHEXYL METHOXYCINNAMATE",
+   "cas": [
+    "5466-77-3"
+   ],
+   "C_min": 4.0,
+   "C_max": 4.0,
+   "C_alerjen_max": 4.0,
+   "hesap_adimlari": [
+    "HM-02: 4 × 100/100 = 4"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-VI-12"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-VI-12"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "DIMETHICONE",
+   "cas": [
+    "9006-65-9"
+   ],
+   "C_min": 5.0,
+   "C_max": 5.0,
+   "C_alerjen_max": 5.0,
+   "hesap_adimlari": [
+    "HM-03: 5 × 100/100 = 5"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "STEARYL DIMETHICONE",
+   "cas": [
+    "67762-83-8"
+   ],
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-04: 1 × 100/100 = 1"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PARAFFINUM LIQUIDUM",
+   "cas": [
+    "8012-95-1"
+   ],
+   "C_min": 4.0,
+   "C_max": 4.0,
+   "C_alerjen_max": 4.0,
+   "hesap_adimlari": [
+    "HM-05: 4 × 100/100 = 4"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CAPRYLIC/CAPRIC TRIGLYCERIDE",
+   "cas": [
+    "73398-61-5"
+   ],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-06: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "AQUA",
+   "cas": [
+    "7732-18-5"
+   ],
+   "C_min": 75.8,
+   "C_max": 75.8,
+   "C_alerjen_max": 75.8,
+   "hesap_adimlari": [
+    "HM-07: 75.8 × 100/100 = 75.8"
+   ],
+   "ham_maddeler": [
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "BENZOPHENONE-4",
+   "cas": [
+    "4065-45-6"
+   ],
+   "C_min": 1.5,
+   "C_max": 1.5,
+   "C_alerjen_max": 1.5,
+   "hesap_adimlari": [
+    "HM-08: 1.5 × 100/100 = 1.5"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-VI-22"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-VI-22"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM CHLORIDE",
+   "cas": [
+    "7647-14-5"
+   ],
+   "C_min": 0.4,
+   "C_max": 0.4,
+   "C_alerjen_max": 0.4,
+   "hesap_adimlari": [
+    "HM-09: 0.4 × 100/100 = 0.4"
+   ],
+   "ham_maddeler": [
+    "HM-09"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "DISODIUM PHOSPHITE",
+   "cas": [
+    "13702-35-7"
+   ],
+   "C_min": 0.3,
+   "C_max": 0.3,
+   "C_alerjen_max": 0.3,
+   "hesap_adimlari": [
+    "HM-10: 0.3 × 100/100 = 0.3"
+   ],
+   "ham_maddeler": [
+    "HM-10"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM HYDROXIDE",
+   "cas": [
+    "1310-73-2"
+   ],
+   "C_min": 0.0,
+   "C_max": 0.0,
+   "C_alerjen_max": 0.0,
+   "hesap_adimlari": [
+    "HM-11: 0 × 100/100 = 0"
+   ],
+   "ham_maddeler": [
+    "HM-11"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-III-15a"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-III-15a"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-a7176c2798c9d32b",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

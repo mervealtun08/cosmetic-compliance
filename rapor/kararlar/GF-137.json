@@ -1,0 +1,610 @@
+{
+ "vaka_kodu": "GF-137",
+ "karar": "uygun_degil",
+ "yetki_alani_sonuclari": {
+  "TR": "uygun_degil",
+  "AB": "uygun_degil"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "TR-V-39 (None): TR-V-39 ile TR-V-57 aynı üründe birlikte kullanılamaz: Metilizotiyazolinon aynı zamanda 57 numaralı satırda da düzenlenmiştir. Metilkloroizotiyazolinon ve Metilizotiyazolinon karışımının aynı üründe tek başına Metilizotiyazolinon ile birlikte kullanımı uygun değildir.",
+   "TR-V-39 (None): TR-V-39 ile TR-V-57 aynı üründe birlikte kullanılamaz: Metilizotiyazolinon aynı zamanda 57 numaralı satırda da düzenlenmiştir. Metilkloroizotiyazolinon ve Metilizotiyazolinon karışımının aynı üründe tek başına Metilizotiyazolinon ile birlikte kullanımı uygun değildir.",
+   "TR-V-57 (None): TR-V-57 ile TR-V-39 aynı üründe birlikte kullanılamaz: Metilizotiyazolinonun Metilkloroizotiyazolinon ile olan karışımı Ek V’in 39 numaralı satırında düzenlenmiştir. Metilkloroizotiyazolinon ve Metilizotiyazolinon karışımına ilaveten tek başına Metilizotiyazolinon kullanımı uygun değildir."
+  ],
+  "AB": [
+   "EU-V-39 (None): EU-V-39 ile AB-V-57 aynı üründe birlikte kullanılamaz: Methylisothiazolinone is also regulated in entry 57. The two entries are mutually exclusive: the use of the mixture of Methylchloroisothiazolinone (and) Methylisothiazolinone is incompatible with the use of Methylisothiazolinone alone in the same product.",
+   "EU-V-39 (None): EU-V-39 ile AB-V-57 aynı üründe birlikte kullanılamaz: Methylisothiazolinone is also regulated in entry 57. The two entries are mutually exclusive: the use of the mixture of Methylchloroisothiazolinone (and) Methylisothiazolinone is incompatible with the use of Methylisothiazolinone alone in the same product.",
+   "EU-V-57 (None): EU-V-57 ile AB-V-39 aynı üründe birlikte kullanılamaz: Methylisothiazolinone is also regulated in entry 39 of Annex V in a mixture with methylchloroisothiazolinone. The two entries are mutually exclusive: the use of the mixture of Methylchloroisothiazolinone (and) Methylisothiazolinone is incompatible with the use of Methylisothiazolinone alone in the same product."
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-39",
+   "inci": null,
+   "C_min": null,
+   "C_max": null,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun_degil",
+   "ham_sonuc": "uygun_degil",
+   "kategori": "mutlak_yasak",
+   "rol": "birincil",
+   "gerekce": "EU-V-39 ile AB-V-57 aynı üründe birlikte kullanılamaz: Methylisothiazolinone is also regulated in entry 57. The two entries are mutually exclusive: the use of the mixture of Methylchloroisothiazolinone (and) Methylisothiazolinone is incompatible with the use of Methylisothiazolinone alone in the same product.",
+   "kapi_notu": null,
+   "hesap_adimlari": [],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "39",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "39 | Mixture of 5-Chloro-2-methyl-isothiazol-3(2H)-one and 2-methylisothiazol-3(2H)-one | Methylchloroisothiazolinone (and) Methylisothiazolinone ( 17 ) | 26172-55-4, 2682-20-4, 55965-84-9 | 247-500-7, 220-239-6 | Rinse-off products | 0,0015 % (of a mixture in the ratio 3:1 of 5-chloro-2-methylisothiazol 3(2H)-one and 2-methylisothiazol-3 (2H)-one) |  | ",
+    "konum": "Annex V, reference number 39",
+    "getiren_degisiklik": "Commission Regulation (EU) No 1003/2014 (M7)"
+   },
+   "yururluk_tarihi": "2015-07-16",
+   "yururluk_durumu": null,
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-39",
+   "inci": null,
+   "C_min": null,
+   "C_max": null,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun_degil",
+   "ham_sonuc": "uygun_degil",
+   "kategori": "mutlak_yasak",
+   "rol": "birincil",
+   "gerekce": "EU-V-39 ile AB-V-57 aynı üründe birlikte kullanılamaz: Methylisothiazolinone is also regulated in entry 57. The two entries are mutually exclusive: the use of the mixture of Methylchloroisothiazolinone (and) Methylisothiazolinone is incompatible with the use of Methylisothiazolinone alone in the same product.",
+   "kapi_notu": null,
+   "hesap_adimlari": [],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "39",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "39 | Mixture of 5-Chloro-2-methyl-isothiazol-3(2H)-one and 2-methylisothiazol-3(2H)-one | Methylchloroisothiazolinone (and) Methylisothiazolinone ( 17 ) | 26172-55-4, 2682-20-4, 55965-84-9 | 247-500-7, 220-239-6 | Rinse-off products | 0,0015 % (of a mixture in the ratio 3:1 of 5-chloro-2-methylisothiazol 3(2H)-one and 2-methylisothiazol-3 (2H)-one) |  | ",
+    "konum": "Annex V, reference number 39",
+    "getiren_degisiklik": "Commission Regulation (EU) No 1003/2014 (M7)"
+   },
+   "yururluk_tarihi": "2015-07-16",
+   "yururluk_durumu": null,
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-39",
+   "inci": "METHYLCHLOROISOTHIAZOLINONE",
+   "C_min": 0.001125,
+   "C_max": 0.001125,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "belirsizlik",
+   "rol": "birincil",
+   "gerekce": "kapsam belirlenemedi: ürün tipi belirsiz: ürün kategorisi boş; durulanan/durulanmayan bilgisi yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-05: 0.1 × 1.125/100 = 0.001125"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "39",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "39 | Mixture of 5-Chloro-2-methyl-isothiazol-3(2H)-one and 2-methylisothiazol-3(2H)-one | Methylchloroisothiazolinone (and) Methylisothiazolinone ( 17 ) | 26172-55-4, 2682-20-4, 55965-84-9 | 247-500-7, 220-239-6 | Rinse-off products | 0,0015 % (of a mixture in the ratio 3:1 of 5-chloro-2-methylisothiazol 3(2H)-one and 2-methylisothiazol-3 (2H)-one) |  | ",
+    "konum": "Annex V, reference number 39",
+    "getiren_degisiklik": "Commission Regulation (EU) No 1003/2014 (M7)"
+   },
+   "yururluk_tarihi": "2015-07-16",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-39",
+   "inci": "METHYLISOTHIAZOLINONE",
+   "C_min": 0.000375,
+   "C_max": 0.000375,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "belirsizlik",
+   "rol": "birincil",
+   "gerekce": "kapsam belirlenemedi: ürün tipi belirsiz: ürün kategorisi boş; durulanan/durulanmayan bilgisi yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-05: 0.1 × 0.375/100 = 0.000375"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "39",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "39 | Mixture of 5-Chloro-2-methyl-isothiazol-3(2H)-one and 2-methylisothiazol-3(2H)-one | Methylchloroisothiazolinone (and) Methylisothiazolinone ( 17 ) | 26172-55-4, 2682-20-4, 55965-84-9 | 247-500-7, 220-239-6 | Rinse-off products | 0,0015 % (of a mixture in the ratio 3:1 of 5-chloro-2-methylisothiazol 3(2H)-one and 2-methylisothiazol-3 (2H)-one) |  | ",
+    "konum": "Annex V, reference number 39",
+    "getiren_degisiklik": "Commission Regulation (EU) No 1003/2014 (M7)"
+   },
+   "yururluk_tarihi": "2015-07-16",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-57",
+   "inci": null,
+   "C_min": null,
+   "C_max": null,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun_degil",
+   "ham_sonuc": "uygun_degil",
+   "kategori": "mutlak_yasak",
+   "rol": "birincil",
+   "gerekce": "EU-V-57 ile AB-V-39 aynı üründe birlikte kullanılamaz: Methylisothiazolinone is also regulated in entry 39 of Annex V in a mixture with methylchloroisothiazolinone. The two entries are mutually exclusive: the use of the mixture of Methylchloroisothiazolinone (and) Methylisothiazolinone is incompatible with the use of Methylisothiazolinone alone in the same product.",
+   "kapi_notu": null,
+   "hesap_adimlari": [],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "57",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "57 | 2-Methyl-2H-isothiazol-3-one | Methylisothiazolinone ( 18 ) | 2682-20-4 | 220-239-6 | Rinse-off products | 0,0015 % |  | ",
+    "konum": "Annex V, reference number 57",
+    "getiren_degisiklik": "Commission Regulation (EU) 2017/1224 (M22)"
+   },
+   "yururluk_tarihi": "2017-07-27",
+   "yururluk_durumu": null,
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-57",
+   "inci": "METHYLISOTHIAZOLINONE",
+   "C_min": 0.000375,
+   "C_max": 0.000375,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "belirsizlik",
+   "rol": "birincil",
+   "gerekce": "kapsam belirlenemedi: ürün tipi belirsiz: ürün kategorisi boş; durulanan/durulanmayan bilgisi yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-05: 0.1 × 0.375/100 = 0.000375"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "57",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "57 | 2-Methyl-2H-isothiazol-3-one | Methylisothiazolinone ( 18 ) | 2682-20-4 | 220-239-6 | Rinse-off products | 0,0015 % |  | ",
+    "konum": "Annex V, reference number 57",
+    "getiren_degisiklik": "Commission Regulation (EU) 2017/1224 (M22)"
+   },
+   "yururluk_tarihi": "2017-07-27",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-39",
+   "inci": null,
+   "C_min": null,
+   "C_max": null,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun_degil",
+   "ham_sonuc": "uygun_degil",
+   "kategori": "mutlak_yasak",
+   "rol": "birincil",
+   "gerekce": "TR-V-39 ile TR-V-57 aynı üründe birlikte kullanılamaz: Metilizotiyazolinon aynı zamanda 57 numaralı satırda da düzenlenmiştir. Metilkloroizotiyazolinon ve Metilizotiyazolinon karışımının aynı üründe tek başına Metilizotiyazolinon ile birlikte kullanımı uygun değildir.",
+   "kapi_notu": null,
+   "hesap_adimlari": [],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "39",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "39 | 5-Kloro2-metil-izotiyazol- 3(2H)-on ve 2- metilizotiyazol- 3(2H)-on karışımı | Methylchloroisothiazo linone and Methylisothiazolinone ( 17) | 26172-55-4, 2682-20-4, 55965-84-9 | 247-500-7, 220-239-6 | Durulanan ürünler | % 0,0015 (5- kloro-2- metilizotiyazol 3(2H)-on ve 2- metilizotiyazol-3 (2H)-on)’un 3:1 oranında karışımı) |  | ",
+    "konum": "Ek V, referans numarası 39",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": null,
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-39",
+   "inci": null,
+   "C_min": null,
+   "C_max": null,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun_degil",
+   "ham_sonuc": "uygun_degil",
+   "kategori": "mutlak_yasak",
+   "rol": "birincil",
+   "gerekce": "TR-V-39 ile TR-V-57 aynı üründe birlikte kullanılamaz: Metilizotiyazolinon aynı zamanda 57 numaralı satırda da düzenlenmiştir. Metilkloroizotiyazolinon ve Metilizotiyazolinon karışımının aynı üründe tek başına Metilizotiyazolinon ile birlikte kullanımı uygun değildir.",
+   "kapi_notu": null,
+   "hesap_adimlari": [],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "39",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "39 | 5-Kloro2-metil-izotiyazol- 3(2H)-on ve 2- metilizotiyazol- 3(2H)-on karışımı | Methylchloroisothiazo linone and Methylisothiazolinone ( 17) | 26172-55-4, 2682-20-4, 55965-84-9 | 247-500-7, 220-239-6 | Durulanan ürünler | % 0,0015 (5- kloro-2- metilizotiyazol 3(2H)-on ve 2- metilizotiyazol-3 (2H)-on)’un 3:1 oranında karışımı) |  | ",
+    "konum": "Ek V, referans numarası 39",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": null,
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-39",
+   "inci": "METHYLCHLOROISOTHIAZOLINONE",
+   "C_min": 0.001125,
+   "C_max": 0.001125,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "belirsizlik",
+   "rol": "birincil",
+   "gerekce": "kapsam belirlenemedi: ürün tipi belirsiz: ürün kategorisi boş; durulanan/durulanmayan bilgisi yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-05: 0.1 × 1.125/100 = 0.001125"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "39",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "39 | 5-Kloro2-metil-izotiyazol- 3(2H)-on ve 2- metilizotiyazol- 3(2H)-on karışımı | Methylchloroisothiazo linone and Methylisothiazolinone ( 17) | 26172-55-4, 2682-20-4, 55965-84-9 | 247-500-7, 220-239-6 | Durulanan ürünler | % 0,0015 (5- kloro-2- metilizotiyazol 3(2H)-on ve 2- metilizotiyazol-3 (2H)-on)’un 3:1 oranında karışımı) |  | ",
+    "konum": "Ek V, referans numarası 39",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-39",
+   "inci": "METHYLISOTHIAZOLINONE",
+   "C_min": 0.000375,
+   "C_max": 0.000375,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "belirsizlik",
+   "rol": "birincil",
+   "gerekce": "kapsam belirlenemedi: ürün tipi belirsiz: ürün kategorisi boş; durulanan/durulanmayan bilgisi yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-05: 0.1 × 0.375/100 = 0.000375"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "39",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "39 | 5-Kloro2-metil-izotiyazol- 3(2H)-on ve 2- metilizotiyazol- 3(2H)-on karışımı | Methylchloroisothiazo linone and Methylisothiazolinone ( 17) | 26172-55-4, 2682-20-4, 55965-84-9 | 247-500-7, 220-239-6 | Durulanan ürünler | % 0,0015 (5- kloro-2- metilizotiyazol 3(2H)-on ve 2- metilizotiyazol-3 (2H)-on)’un 3:1 oranında karışımı) |  | ",
+    "konum": "Ek V, referans numarası 39",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-57",
+   "inci": null,
+   "C_min": null,
+   "C_max": null,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun_degil",
+   "ham_sonuc": "uygun_degil",
+   "kategori": "mutlak_yasak",
+   "rol": "birincil",
+   "gerekce": "TR-V-57 ile TR-V-39 aynı üründe birlikte kullanılamaz: Metilizotiyazolinonun Metilkloroizotiyazolinon ile olan karışımı Ek V’in 39 numaralı satırında düzenlenmiştir. Metilkloroizotiyazolinon ve Metilizotiyazolinon karışımına ilaveten tek başına Metilizotiyazolinon kullanımı uygun değildir.",
+   "kapi_notu": null,
+   "hesap_adimlari": [],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "57",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "57 | 2-Metil-2H-izotiyazol-3-on | Methylisothiazolinone ( 18) | 2682-20-4 | 220-239-6 | Durulanan ürünler | % 0,0015 |  | ",
+    "konum": "Ek V, referans numarası 57",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": null,
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-57",
+   "inci": "METHYLISOTHIAZOLINONE",
+   "C_min": 0.000375,
+   "C_max": 0.000375,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "belirsizlik",
+   "rol": "birincil",
+   "gerekce": "kapsam belirlenemedi: ürün tipi belirsiz: ürün kategorisi boş; durulanan/durulanmayan bilgisi yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-05: 0.1 × 0.375/100 = 0.000375"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "57",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "57 | 2-Metil-2H-izotiyazol-3-on | Methylisothiazolinone ( 18) | 2682-20-4 | 220-239-6 | Durulanan ürünler | % 0,0015 |  | ",
+    "konum": "Ek V, referans numarası 57",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  }
+ ],
+ "etiket_yukumlulukleri": [],
+ "uyarilar": [],
+ "cakismalar": [],
+ "eksik_veriler": [
+  "INPUT-VALIDATION-MISSING-METADATA: Zorunlu ürün bilgisi boş: Urun kategorisi, Durulanan urun mu?"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "body_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": null,
+  "belirsizlikler": [
+   "ürün kategorisi boş",
+   "durulanan/durulanmayan bilgisi yok"
+  ]
+ },
+ "maddeler": [
+  {
+   "inci": "AQUA",
+   "cas": [
+    "7732-18-5"
+   ],
+   "C_min": 84.9985,
+   "C_max": 84.9985,
+   "C_alerjen_max": 84.9985,
+   "hesap_adimlari": [
+    "HM-01: 84.9 × 100/100 = 84.9",
+    "HM-05: 0.1 × 98.5/100 = 0.0985",
+    "Toplam C(AQUA) = 84.9985"
+   ],
+   "ham_maddeler": [
+    "HM-01",
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM LAURETH SULFATE",
+   "cas": [
+    "68891-38-3"
+   ],
+   "C_min": 10.0,
+   "C_max": 10.0,
+   "C_alerjen_max": 10.0,
+   "hesap_adimlari": [
+    "HM-02: 10 × 100/100 = 10"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "COCAMIDOPROPYL BETAINE",
+   "cas": [
+    "61789-40-0"
+   ],
+   "C_min": 4.0,
+   "C_max": 4.0,
+   "C_alerjen_max": 4.0,
+   "hesap_adimlari": [
+    "HM-03: 4 × 100/100 = 4"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM CHLORIDE",
+   "cas": [
+    "7647-14-5"
+   ],
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-04: 1 × 100/100 = 1"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "METHYLCHLOROISOTHIAZOLINONE",
+   "cas": [
+    "26172-55-4"
+   ],
+   "C_min": 0.001125,
+   "C_max": 0.001125,
+   "C_alerjen_max": 0.001125,
+   "hesap_adimlari": [
+    "HM-05: 0.1 × 1.125/100 = 0.001125"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-V-39"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-V-39"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "METHYLISOTHIAZOLINONE",
+   "cas": [
+    "2682-20-4"
+   ],
+   "C_min": 0.000375,
+   "C_max": 0.000375,
+   "C_alerjen_max": 0.000375,
+   "hesap_adimlari": [
+    "HM-05: 0.1 × 0.375/100 = 0.000375"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-V-39",
+      "TR-V-57"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-V-39",
+      "EU-V-57"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-3b1db2524a1e9c0b",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

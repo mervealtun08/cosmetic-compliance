@@ -1,0 +1,314 @@
+{
+ "vaka_kodu": "GF-082",
+ "karar": "uygun_degil",
+ "yetki_alani_sonuclari": {
+  "TR": "uygun_degil",
+  "AB": "uygun_degil"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "TR-III-1a (BORIC ACID): 3 yaş altı çocuklara yönelik üründe kullanılamaz (3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır); 3 yaş altı çocuklara yönelik üründe kullanılamaz (3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır); 3 yaş altı çocuklara yönelik üründe kullanılamaz (3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır)"
+  ],
+  "AB": [
+   "EU-II-1395 (BORIC ACID): Ek II yasaklı madde formülde bulunuyor (C = %1–%1)"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-II-1395",
+   "inci": "BORIC ACID",
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun_degil",
+   "ham_sonuc": "uygun_degil",
+   "kategori": "yasak",
+   "rol": "birincil",
+   "gerekce": "Ek II yasaklı madde formülde bulunuyor (C = %1–%1)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-05: 1 × 100/100 = 1"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "II",
+    "sira": "1395",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "1395 | Boric acid [1] Boric acid [2] | 10043-35-3 [1] 11113-50-1 [2] | 233-139-2 [1] 234-343-4 [2]",
+    "konum": "Annex II, reference number 1395 (PDF s. 109)",
+    "getiren_degisiklik": "Commission Regulation (EU) 2019/831 (M32)"
+   },
+   "yururluk_tarihi": "2019-06-12",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-III-1a",
+   "inci": "BORIC ACID",
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun_degil",
+   "ham_sonuc": "uygun_degil",
+   "kategori": "mutlak_yasak",
+   "rol": "birincil",
+   "gerekce": "3 yaş altı çocuklara yönelik üründe kullanılamaz (3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır); 3 yaş altı çocuklara yönelik üründe kullanılamaz (3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır); 3 yaş altı çocuklara yönelik üründe kullanılamaz (3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-05: 1 × 100/100 = 1"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "III",
+    "sira": "1a",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "1a | Ek II 1184, 1400, 1401, 1427 ve 1462 nolu satırlardaki maddeler haricindeki Borik asit, boratlar ve tetraboratlar | Boric acid | 10043- 35-3/ 11113- 50-1 | 233-139- 2/ 234- 343-4 | (a) Talk (b) Ağız bakım ürünleri (c) Diğer ürünler (banyo ürünleri ve saç dalgalandırıcı ürünler hariç) | (a)% 5 (borik asit olarak) (b) % 0,1 (borik asit olarak) (c) % 3 (borik asit olarak) | (a) 3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır. Serbest çözünebilir borat konsantrasyonu % 1,5 (borik asit olarak) ‘i aşması durumunda soyucu olarak ya da tahriş olmuş ciltte kullanılmamalıdır. (b) 3 yaş alt",
+    "konum": "Ek III, referans numarası 1a",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  }
+ ],
+ "etiket_yukumlulukleri": [
+  {
+   "yetki_alani": "TR",
+   "inci": "BORIC ACID",
+   "C": 1.0,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "3 yaş altı çocuklar için kullanılmamalıdır. Soyucu olarak ya da tahriş olmuş ciltte kullanılmamalıdır.",
+   "gerekce": "TR Ek III s.1a",
+   "kural_id": "TR-III-1a",
+   "grup_adi": null,
+   "dogrulama_durumu": "taslak"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "BORIC ACID",
+   "C": 1.0,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Yutulmamalıdır. 3 yaş altı çocuklar için kullanılmamalıdır.",
+   "gerekce": "TR Ek III s.1a",
+   "kural_id": "TR-III-1a",
+   "grup_adi": null,
+   "dogrulama_durumu": "taslak"
+  }
+ ],
+ "uyarilar": [],
+ "cakismalar": [],
+ "eksik_veriler": [
+  "HM-01 (MIRANOL BM Conc.): bileşim durumu 'beyan_edilmemis'; 'DISODIUM COCOAMPHODIPROPIONATE' payı için TDS/bileşim belgesi gerekli"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "children_under_3_products",
+   "hair_products",
+   "rinse_off_products",
+   "shampoo"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": 0.0,
+  "durulanan": true,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "DISODIUM COCOAMPHODIPROPIONATE",
+   "cas": [
+    "68604-71-7"
+   ],
+   "C_min": 0.0,
+   "C_max": 17.0,
+   "C_alerjen_max": 17.0,
+   "hesap_adimlari": [
+    "HM-01: 17 × [0–100]/100 = [0–17] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM TRIDECETH SULFATE",
+   "cas": [
+    "25446-78-0"
+   ],
+   "C_min": 7.5,
+   "C_max": 7.5,
+   "C_alerjen_max": 7.5,
+   "hesap_adimlari": [
+    "HM-02: 7.5 × 100/100 = 7.5"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "POLYSORBATE 20",
+   "cas": [
+    "9005-64-5"
+   ],
+   "C_min": 10.0,
+   "C_max": 10.0,
+   "C_alerjen_max": 10.0,
+   "hesap_adimlari": [
+    "HM-03: 10 × 100/100 = 10"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PEG-150 DISTEARATE",
+   "cas": [
+    "9005-08-7"
+   ],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-04: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "BORIC ACID",
+   "cas": [
+    "10043-35-3"
+   ],
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-05: 1 × 100/100 = 1"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-III-1a"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-II-1395"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "AQUA",
+   "cas": [
+    "7732-18-5"
+   ],
+   "C_min": 61.5,
+   "C_max": 61.5,
+   "C_alerjen_max": 61.5,
+   "hesap_adimlari": [
+    "HM-06: 61.5 × 100/100 = 61.5"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-0bd113c248da7c3c",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

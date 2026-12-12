@@ -1,0 +1,245 @@
+{
+ "vaka_kodu": "GF-199",
+ "karar": "uzman_incelemesi_gerekli",
+ "yetki_alani_sonuclari": {
+  "AB": "uzman_incelemesi_gerekli"
+ },
+ "karar_gerekcesi": {
+  "AB": [
+   "EU-III-377 (ALPHA-ARBUTIN): kapsam belirlenemedi: ürünün kapsamdaki 'face_cream' tipine girip girmediği kategoriden kesin çıkarılamıyor"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-III-377",
+   "inci": "ALPHA-ARBUTIN",
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "belirsizlik",
+   "rol": "birincil",
+   "gerekce": "kapsam belirlenemedi: ürünün kapsamdaki 'face_cream' tipine girip girmediği kategoriden kesin çıkarılamıyor",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-04: 2 × 100/100 = 2"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "III",
+    "sira": "377",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "377 | 4-Hydroxyphenyl-alpha-D-glucopyranoside ( 44 ) | Alpha-Arbutin | 84380-01-8 | 617-561-8 | (a) Face cream (b) Body lotion | (a) 2 % (b) 0,5 % | Hydroquinone levels shall remain as low as possible in formulations containing alpha-Arbutin and shall not be higher than the unavoidable trace level. | ",
+    "konum": "Annex III, reference number 377",
+    "getiren_degisiklik": "Commission Regulation (EU) 2024/996 (M51)"
+   },
+   "yururluk_tarihi": "2024-04-24",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-29",
+   "inci": "PHENOXYETHANOL",
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "sinir": 1.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %1 <= sınır %1",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-06: 1 × 100/100 = 1"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "29",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "29 | 2-Phenoxyethanol | Phenoxyethanol | 122-99-6 | 204-589-7 |  | 1,0 % |  | ",
+    "konum": "Annex V, reference number 29",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  }
+ ],
+ "etiket_yukumlulukleri": [],
+ "uyarilar": [],
+ "cakismalar": [],
+ "eksik_veriler": [],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "face_products",
+   "leave_on_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": false,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "AQUA",
+   "cas": [
+    "7732-18-5"
+   ],
+   "C_min": 88.0,
+   "C_max": 88.0,
+   "C_alerjen_max": 88.0,
+   "hesap_adimlari": [
+    "HM-01: 88 × 100/100 = 88"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PROPANEDIOL",
+   "cas": [
+    "504-63-2"
+   ],
+   "C_min": 5.0,
+   "C_max": 5.0,
+   "C_alerjen_max": 5.0,
+   "hesap_adimlari": [
+    "HM-02: 5 × 100/100 = 5"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERIN",
+   "cas": [
+    "56-81-5"
+   ],
+   "C_min": 3.5,
+   "C_max": 3.5,
+   "C_alerjen_max": 3.5,
+   "hesap_adimlari": [
+    "HM-03: 3.5 × 100/100 = 3.5"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "ALPHA-ARBUTIN",
+   "cas": [
+    "84380-01-8"
+   ],
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-04: 2 × 100/100 = 2"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-III-377"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM HYALURONATE",
+   "cas": [
+    "9067-32-7"
+   ],
+   "C_min": 0.5,
+   "C_max": 0.5,
+   "C_alerjen_max": 0.5,
+   "hesap_adimlari": [
+    "HM-05: 0.5 × 100/100 = 0.5"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PHENOXYETHANOL",
+   "cas": [
+    "122-99-6"
+   ],
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-06: 1 × 100/100 = 1"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-V-29"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-3e82833f8ee9e193",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

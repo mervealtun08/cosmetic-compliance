@@ -1,0 +1,401 @@
+{
+ "vaka_kodu": "GF-187",
+ "karar": "uygun_degil",
+ "yetki_alani_sonuclari": {
+  "TR": "uygun_degil",
+  "AB": "uygun_degil"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "TR-V-34 (BENZYL ALCOHOL): C %1.2 > sınır %1"
+  ],
+  "AB": [
+   "EU-V-34 (BENZYL ALCOHOL): C %1.2 > sınır %1"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-34",
+   "inci": "BENZYL ALCOHOL",
+   "C_min": 1.2,
+   "C_max": 1.2,
+   "sinir": 1.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun_degil",
+   "ham_sonuc": "uygun_degil",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %1.2 > sınır %1",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-20: 1.2 × 100/100 = 1.2"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "34",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "34 | Benzyl alcohol ( 7 ) | Benzyl Alcohol | 100-51-6 | 202-859-9 |  | 1,0 % |  | ",
+    "konum": "Annex V, reference number 34",
+    "getiren_degisiklik": "Commission Regulation (EU) No 344/2013 (M1)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-34",
+   "inci": "BENZYL ALCOHOL",
+   "C_min": 1.2,
+   "C_max": 1.2,
+   "sinir": 1.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun_degil",
+   "ham_sonuc": "uygun_degil",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %1.2 > sınır %1",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-20: 1.2 × 100/100 = 1.2"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "34",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "34 | Benzil alkol ( 7) | Benzyl Alcohol | 100-51-6 | 202-859-9 |  | % 1,0 |  | ",
+    "konum": "Ek V, referans numarası 34",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  }
+ ],
+ "etiket_yukumlulukleri": [
+  {
+   "yetki_alani": "AB",
+   "inci": "BENZYL ALCOHOL",
+   "C": 1.2,
+   "esik": 0.001,
+   "tur": "alerjen",
+   "metin": "Bileşen listesinde belirtilmeli",
+   "gerekce": "AB Ek III s.45",
+   "kural_id": "EU-III-45",
+   "grup_adi": null,
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "BENZYL ALCOHOL",
+   "C": 1.2,
+   "esik": 0.001,
+   "tur": "alerjen",
+   "metin": "Bileşen listesinde belirtilmeli",
+   "gerekce": "TR Ek III s.45",
+   "kural_id": "TR-III-45",
+   "grup_adi": null,
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  }
+ ],
+ "uyarilar": [
+  "[AB] EU-III-45 (BENZYL ALCOHOL) uygulanmadı: koruyucu amaçla kullanıldığından Ek V hükmü uygulanır",
+  "[TR] TR-III-45 (BENZYL ALCOHOL) uygulanmadı: koruyucu amaçla kullanıldığından Ek V hükmü uygulanır"
+ ],
+ "cakismalar": [],
+ "eksik_veriler": [],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "face_cream",
+   "face_products",
+   "leave_on_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": false,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "AQUA",
+   "cas": [
+    "7732-18-5"
+   ],
+   "C_min": 81.4,
+   "C_max": 81.4,
+   "C_alerjen_max": 81.4,
+   "hesap_adimlari": [
+    "HM-01: 81.4 × 100/100 = 81.4"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERIN",
+   "cas": [
+    "56-81-5"
+   ],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-02: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "XANTHAN GUM",
+   "cas": [
+    "11138-66-2"
+   ],
+   "C_min": 0.3,
+   "C_max": 0.3,
+   "C_alerjen_max": 0.3,
+   "hesap_adimlari": [
+    "HM-03: 0.3 × 100/100 = 0.3"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CAPRYLIC/CAPRIC TRIGLYCERIDE",
+   "cas": [
+    "65381-09-1"
+   ],
+   "C_min": 8.0,
+   "C_max": 8.0,
+   "C_alerjen_max": 8.0,
+   "hesap_adimlari": [
+    "HM-04: 8 × 100/100 = 8"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERYL STEARATE CITRATE",
+   "cas": [],
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-05: 2 × 100/100 = 2"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CETEARYL ALCOHOL",
+   "cas": [
+    "67762-27-0"
+   ],
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-06: 2 × 100/100 = 2"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SUCROSE STEARATE",
+   "cas": [
+    "25168-73-4"
+   ],
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-07: 2 × 100/100 = 2"
+   ],
+   "ham_maddeler": [
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "DISODIUM EDTA",
+   "cas": [
+    "139-33-3"
+   ],
+   "C_min": 0.1,
+   "C_max": 0.1,
+   "C_alerjen_max": 0.1,
+   "hesap_adimlari": [
+    "HM-08: 0.1 × 100/100 = 0.1"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "BENZYL ALCOHOL",
+   "cas": [
+    "100-51-6"
+   ],
+   "C_min": 1.2,
+   "C_max": 1.2,
+   "C_alerjen_max": 1.2,
+   "hesap_adimlari": [
+    "HM-20: 1.2 × 100/100 = 1.2"
+   ],
+   "ham_maddeler": [
+    "HM-20"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-III-45",
+      "TR-V-34"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-III-45",
+      "EU-V-34"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-6c64f28311acfdc2",
+  "degerlendirme_tarihi": "2026-12-10"
+ }
+}

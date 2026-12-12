@@ -17,6 +17,7 @@
     ]
   },
   "scope": {
+    "covers_salts": false,
     "product_types": [
       "bath_shower_products",
       "body_lotion",
@@ -47,7 +48,11 @@
       "source_text": "4 %"
     },
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "rinse_off_products",
+      "except_product_types": [
+        "oral_products",
+        "bath_shower_products"
+      ],
       "max_percent": 0.5,
       "basis": "as_is",
       "concentration_in": "ready_for_use_preparation",
@@ -166,5 +171,19 @@
       "kind": "transitional_dates",
       "effect": "dates"
     }
-  ]
+  ],
+  "verification": {
+    "status": "taslak",
+    "checks": [
+      "sema",
+      "kaynak",
+      "kisit_tipi",
+      "ab_tr_tutarlilik"
+    ],
+    "failed_checks": [
+      "kapsam: limits[0].applies_to unmapped_scope; limits[3].applies_to unmapped_scope; structuring.limits=partial; structuring.unparsed (1 metin)"
+    ],
+    "date": "2026-12-11",
+    "by": null
+  }
 }

@@ -14,6 +14,7 @@
     "ec": ["200-712-3", "212-525-4", "242-669-3", "261-963-2", "200-198-0", "209-421-6", "218-531-3"]
   },
   "scope": {
+    "covers_salts": true,
     "product_types": ["all"],
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
@@ -60,5 +61,18 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "AB'de asit ve tuzlar için koşullar ayrı. applies_from: 2019/1966 uygulama tarihi EUR-Lex'ten kontrol edilecek. Tuzların CAS listesi PDF'te ayrık yazılmış, CAS-EC eşleşmesi tek tek kontrol edilecek."
+  "notes": "AB'de asit ve tuzlar için koşullar ayrı. applies_from: 2019/1966 uygulama tarihi EUR-Lex'ten kontrol edilecek. Tuzların CAS listesi PDF'te ayrık yazılmış, CAS-EC eşleşmesi tek tek kontrol edilecek.",
+  "verification": {
+    "status": "otomatik_dogrulandi",
+    "checks": [
+      "sema",
+      "kaynak",
+      "kisit_tipi",
+      "kapsam",
+      "ab_tr_tutarlilik"
+    ],
+    "failed_checks": [],
+    "date": "2026-12-11",
+    "by": null
+  }
 }

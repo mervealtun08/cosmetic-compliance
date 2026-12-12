@@ -1,0 +1,16 @@
+{
+ "zip_taramasi_kalan": 0,
+ "zip_kalan_ornek": [],
+ "sayfa_xml_disi_uye_farki": [],
+ "hedef_disi_hucre_farki": 0,
+ "hucre_fark_ornek": [],
+ "hedef_satirlarda_kalan_dolu_hucre": 0,
+ "acilamayan_dosya": [],
+ "blok_basligi_bulunan_dosya": {
+  "1 - URUN BILGILERI": 200,
+  "2 - FORMUL": 200,
+  "3 - HAM MADDE ICERIKLERI": 200
+ },
+ "blok_farki_beklenmeyen": [],
+ "okuyucu_cikti_farki": []
+}

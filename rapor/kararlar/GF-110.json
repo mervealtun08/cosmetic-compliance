@@ -1,0 +1,798 @@
+{
+ "vaka_kodu": "GF-110",
+ "karar": "uzman_incelemesi_gerekli",
+ "yetki_alani_sonuclari": {
+  "TR": "uzman_incelemesi_gerekli",
+  "AB": "uzman_incelemesi_gerekli"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "TR-V-1 (SODIUM BENZOATE): belirsizlik aralığı sınırı kesiyor: C %0–%0.847408, sınır %0.5 [None) Durulanmayan ürünler]; TDS/bileşim belgesi gerekli (asit eşdeğeri (benzoic acid) × 0.847408)",
+   "TR-V-4 (POTASSIUM SORBATE): belirsizlik aralığı sınırı kesiyor: C %0–%0.746435, sınır %0.6; TDS/bileşim belgesi gerekli (asit eşdeğeri (sorbic acid) × 0.746435)"
+  ],
+  "AB": [
+   "EU-V-1 (SODIUM BENZOATE): belirsizlik aralığı sınırı kesiyor: C %0–%0.847408, sınır %0.5 [None) Leave-on products]; TDS/bileşim belgesi gerekli (asit eşdeğeri (benzoic acid) × 0.847408)",
+   "EU-V-4 (POTASSIUM SORBATE): belirsizlik aralığı sınırı kesiyor: C %0–%0.746435, sınır %0.6; TDS/bileşim belgesi gerekli (asit eşdeğeri (sorbic acid) × 0.746435)"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-1",
+   "inci": "SODIUM BENZOATE",
+   "C_min": 0.0,
+   "C_max": 0.847408,
+   "sinir": 0.5,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "asit eşdeğeri (benzoic acid) × 0.847408",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "belirsizlik aralığı sınırı kesiyor: C %0–%0.847408, sınır %0.5 [None) Leave-on products]; TDS/bileşim belgesi gerekli (asit eşdeğeri (benzoic acid) × 0.847408)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-02: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "1",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "1 | Benzoic acid and its sodium salt | Benzoic acid Sodium Benzoate | 65-85-0 532-32-1 | 200-618-2 208-534-8 | Rinse-off products, except oral products: 2,5 % (acid) | Oral products: 1,7 % (acid) | Leave-on products: 0,5 % (acid) | 2,5 % (acid) | 1,7 % (acid) | 0,5 % (acid) |  | ",
+    "konum": "Annex V, reference number 1",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-34",
+   "inci": "BENZYL ALCOHOL",
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "sinir": 1.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %1 <= sınır %1",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-02: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "34",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "34 | Benzyl alcohol ( 7 ) | Benzyl Alcohol | 100-51-6 | 202-859-9 |  | 1,0 % |  | ",
+    "konum": "Annex V, reference number 34",
+    "getiren_degisiklik": "Commission Regulation (EU) No 344/2013 (M1)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-4",
+   "inci": "POTASSIUM SORBATE",
+   "C_min": 0.0,
+   "C_max": 0.746435,
+   "sinir": 0.6,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "asit eşdeğeri (sorbic acid) × 0.746435",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "belirsizlik aralığı sınırı kesiyor: C %0–%0.746435, sınır %0.6; TDS/bileşim belgesi gerekli (asit eşdeğeri (sorbic acid) × 0.746435)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-02: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "4",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "4 | Hexa-2,4-dienoic acid and its salts | Sorbic acid, calcium sorbate, sodium sorbate, potassium sorbate | 110-44-1, 7492-55-9, 7757-81-5, 24634-61-5 | 203-768-7, 231-321-6, 231-819-3, 246-376-1 |  | 0,6 % (acid) |  | ",
+    "konum": "Annex V, reference number 4",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-1",
+   "inci": "SODIUM BENZOATE",
+   "C_min": 0.0,
+   "C_max": 0.847408,
+   "sinir": 0.5,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "asit eşdeğeri (benzoic acid) × 0.847408",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "belirsizlik aralığı sınırı kesiyor: C %0–%0.847408, sınır %0.5 [None) Durulanmayan ürünler]; TDS/bileşim belgesi gerekli (asit eşdeğeri (benzoic acid) × 0.847408)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-02: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "1",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "1 | Benzoik asit ve onun sodyum tuzu | Benzoic acid Sodium Benzoate | 65-85-0 532-32-1 | 200-618-2 208-534-8 | Ağız bakım ürünleri hariç durulanan ürünler Ağız bakım ürünleri Durulanmayan ürünler | % 2,5 (asit) % 1,7 (asit) % 0,5 (asit) |  | ",
+    "konum": "Ek V, referans numarası 1",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-34",
+   "inci": "BENZYL ALCOHOL",
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "sinir": 1.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %1 <= sınır %1",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-02: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "34",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "34 | Benzil alkol ( 7) | Benzyl Alcohol | 100-51-6 | 202-859-9 |  | % 1,0 |  | ",
+    "konum": "Ek V, referans numarası 34",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-4",
+   "inci": "POTASSIUM SORBATE",
+   "C_min": 0.0,
+   "C_max": 0.746435,
+   "sinir": 0.6,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "asit eşdeğeri (sorbic acid) × 0.746435",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "belirsizlik aralığı sınırı kesiyor: C %0–%0.746435, sınır %0.6; TDS/bileşim belgesi gerekli (asit eşdeğeri (sorbic acid) × 0.746435)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-02: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "4",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "4 | Hekza-2,4-dienoik asit ve tuzları | Sorbic acid, calcium sorbate, sodium sorbate, potassium sorbate | 110-44-1, 7492-55-9, 7757-81-5, 24634-61-5 | 203-768-7, 231-321-6, 231-819-3, 246-376-1 |  | % 0,6 (asit) |  | ",
+    "konum": "Ek V, referans numarası 4",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  }
+ ],
+ "etiket_yukumlulukleri": [
+  {
+   "yetki_alani": "AB",
+   "inci": "BENZYL ALCOHOL",
+   "C": 1.0,
+   "esik": 0.001,
+   "tur": "alerjen",
+   "metin": "Bileşen listesinde belirtilmeli",
+   "gerekce": "AB Ek III s.45",
+   "kural_id": "EU-III-45",
+   "grup_adi": null,
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "BENZYL ALCOHOL",
+   "C": 1.0,
+   "esik": 0.001,
+   "tur": "alerjen",
+   "metin": "Bileşen listesinde belirtilmeli",
+   "gerekce": "TR Ek III s.45",
+   "kural_id": "TR-III-45",
+   "grup_adi": null,
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  }
+ ],
+ "uyarilar": [
+  "INPUT-ARZ-TARIHI: Piyasaya arz edildi ama ilk arz tarihi boş",
+  "[AB] EU-III-45 (BENZYL ALCOHOL) uygulanmadı: koruyucu amaçla kullanıldığından Ek V hükmü uygulanır",
+  "[TR] TR-III-45 (BENZYL ALCOHOL) uygulanmadı: koruyucu amaçla kullanıldığından Ek V hükmü uygulanır"
+ ],
+ "cakismalar": [
+  {
+   "yetki_alani": "TR",
+   "tur": "veri_eksik",
+   "aciklama": "HM-11 (Argan Infusion (240046)): PARFUM için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "veri_eksik",
+   "aciklama": "HM-11 (Argan Infusion (240046)): PARFUM için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  }
+ ],
+ "eksik_veriler": [
+  "HM-02 (Optiphen BSB-W): bileşim durumu 'beyan_edilmemis'; 'AQUA' payı için TDS/bileşim belgesi gerekli",
+  "HM-02 (Optiphen BSB-W): bileşim durumu 'beyan_edilmemis'; 'BENZYL ALCOHOL' payı için TDS/bileşim belgesi gerekli",
+  "HM-02 (Optiphen BSB-W): bileşim durumu 'beyan_edilmemis'; 'POTASSIUM SORBATE' payı için TDS/bileşim belgesi gerekli",
+  "HM-02 (Optiphen BSB-W): bileşim durumu 'beyan_edilmemis'; 'SODIUM BENZOATE' payı için TDS/bileşim belgesi gerekli",
+  "HM-06 (VASLight): bileşim durumu 'beyan_edilmemis'; 'COCO-CAPRYLATE/CAPRATE' payı için TDS/bileşim belgesi gerekli",
+  "HM-06 (VASLight): bileşim durumu 'beyan_edilmemis'; 'HYDROGENATED OLIVE OIL UNSAPONIFIABLES' payı için TDS/bileşim belgesi gerekli",
+  "HM-06 (VASLight): bileşim durumu 'beyan_edilmemis'; 'TRIDECANE' payı için TDS/bileşim belgesi gerekli",
+  "HM-06 (VASLight): bileşim durumu 'beyan_edilmemis'; 'UNDECANE' payı için TDS/bileşim belgesi gerekli",
+  "HM-10 (Dermofeel Toco 70 Non-GMO): bileşim durumu 'beyan_edilmemis'; 'HELIANTHUS ANNUUS (SUNFLOWER) SEED OIL' payı için TDS/bileşim belgesi gerekli",
+  "HM-10 (Dermofeel Toco 70 Non-GMO): bileşim durumu 'beyan_edilmemis'; 'TOCOPHEROL' payı için TDS/bileşim belgesi gerekli",
+  "[AB] HM-11: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli",
+  "[TR] HM-11: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "face_cream",
+   "face_products",
+   "leave_on_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": false,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "AQUA",
+   "cas": [],
+   "C_min": 30.1,
+   "C_max": 31.1,
+   "C_alerjen_max": 31.1,
+   "hesap_adimlari": [
+    "HM-01: 30.1 × 100/100 = 30.1",
+    "HM-02: 1 × [0–100]/100 = [0–1] (en kötü durum)",
+    "HM-12: 0 × 90/100 = 0",
+    "Toplam C(AQUA) = [30.1–31.1]"
+   ],
+   "ham_maddeler": [
+    "HM-01",
+    "HM-02",
+    "HM-12"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "BENZYL ALCOHOL",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-02: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "inci",
+     "kurallar": [
+      "TR-III-45",
+      "TR-V-34"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "inci",
+     "kurallar": [
+      "EU-III-45",
+      "EU-V-34"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM BENZOATE",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-02: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "inci",
+     "kurallar": [
+      "TR-V-1"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "inci",
+     "kurallar": [
+      "EU-V-1"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "POTASSIUM SORBATE",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-02: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "inci",
+     "kurallar": [
+      "TR-V-4"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "inci",
+     "kurallar": [
+      "EU-V-4"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERIN",
+   "cas": [],
+   "C_min": 5.0,
+   "C_max": 5.0,
+   "C_alerjen_max": 5.0,
+   "hesap_adimlari": [
+    "HM-03: 5 × 100/100 = 5"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SCLEROTIUM GUM",
+   "cas": [],
+   "C_min": 0.3,
+   "C_max": 0.3,
+   "C_alerjen_max": 0.3,
+   "hesap_adimlari": [
+    "HM-04: 0.3 × 100/100 = 0.3"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "XANTHAN GUM",
+   "cas": [],
+   "C_min": 0.3,
+   "C_max": 0.3,
+   "C_alerjen_max": 0.3,
+   "hesap_adimlari": [
+    "HM-05: 0.3 × 100/100 = 0.3"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "UNDECANE",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 20.0,
+   "C_alerjen_max": 20.0,
+   "hesap_adimlari": [
+    "HM-06: 20 × [0–100]/100 = [0–20] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "TRIDECANE",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 20.0,
+   "C_alerjen_max": 20.0,
+   "hesap_adimlari": [
+    "HM-06: 20 × [0–100]/100 = [0–20] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "HYDROGENATED OLIVE OIL UNSAPONIFIABLES",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 20.0,
+   "C_alerjen_max": 20.0,
+   "hesap_adimlari": [
+    "HM-06: 20 × [0–100]/100 = [0–20] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "COCO-CAPRYLATE/CAPRATE",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 20.0,
+   "C_alerjen_max": 20.0,
+   "hesap_adimlari": [
+    "HM-06: 20 × [0–100]/100 = [0–20] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SHEA BUTTER ETHYL ESTERS",
+   "cas": [],
+   "C_min": 20.0,
+   "C_max": 20.0,
+   "C_alerjen_max": 20.0,
+   "hesap_adimlari": [
+    "HM-07: 20 × 100/100 = 20"
+   ],
+   "ham_maddeler": [
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "VITIS VINIFERA (GRAPE) SEED OIL",
+   "cas": [],
+   "C_min": 19.8,
+   "C_max": 19.8,
+   "C_alerjen_max": 19.8,
+   "hesap_adimlari": [
+    "HM-08: 19.8 × 100/100 = 19.8"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SUCROSE STEARATE",
+   "cas": [],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-09: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-09"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "TOCOPHEROL",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 0.2,
+   "C_alerjen_max": 0.2,
+   "hesap_adimlari": [
+    "HM-10: 0.2 × [0–100]/100 = [0–0.2] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-10"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "HELIANTHUS ANNUUS (SUNFLOWER) SEED OIL",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 0.2,
+   "C_alerjen_max": 0.2,
+   "hesap_adimlari": [
+    "HM-10: 0.2 × [0–100]/100 = [0–0.2] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-10"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PARFUM",
+   "cas": [],
+   "C_min": 0.3,
+   "C_max": 0.3,
+   "C_alerjen_max": 0.3,
+   "hesap_adimlari": [
+    "HM-11: 0.3 × 100/100 = 0.3"
+   ],
+   "ham_maddeler": [
+    "HM-11"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CITRIC ACID",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 0.0,
+   "C_alerjen_max": 0.0,
+   "hesap_adimlari": [
+    "HM-12: 0 × 10/100 = 0"
+   ],
+   "ham_maddeler": [
+    "HM-12"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-306033690352f030",
+  "degerlendirme_tarihi": "2026-12-07"
+ }
+}

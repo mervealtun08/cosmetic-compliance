@@ -1,0 +1,739 @@
+{
+ "vaka_kodu": "GF-001",
+ "karar": "uzman_incelemesi_gerekli",
+ "yetki_alani_sonuclari": {
+  "TR": "uzman_incelemesi_gerekli",
+  "AB": "uzman_incelemesi_gerekli"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "TR-III-307 (HYDROLYZED WHEAT PROTEIN): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=none; structuring.unparsed (1 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=none)",
+   "kural_dogrulanmamis: TR-III-307: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)"
+  ],
+  "AB": [
+   "EU-III-307 (HYDROLYZED WHEAT PROTEIN): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=none; structuring.unparsed (1 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=none)",
+   "EU-IV-31 (CI 15985): güvenilirlik kapısı: doğrulama durumu: taslak (kapsam: scope.covers_salts belirlenemedi (null))",
+   "kural_dogrulanmamis: EU-III-307: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "kural_dogrulanmamis: EU-IV-31: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-III-307",
+   "inci": "HYDROLYZED WHEAT PROTEIN",
+   "C_min": 0.0,
+   "C_max": 2.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=none; structuring.unparsed (1 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=none)",
+   "hesap_adimlari": [
+    "HM-09: 2 × [0–100]/100 = [0–2] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "III",
+    "sira": "307",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "307 | Hydrolyzed wheat protein | Hydrolyzed Wheat Protein | 94350-06-8 / 222400-28-4 / 70084-87-6 / 100209-50-5 | 305-225-0 309-358-5 |  |  | Maximum molecular weight average of the peptides in hydrolysates: 3,5 kDa ( 23 ) | ",
+    "konum": "Annex III, reference number 307",
+    "getiren_degisiklik": "Commission Regulation (EU) 2017/2228 (M25)"
+   },
+   "yururluk_tarihi": "2017-12-25",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-IV-31",
+   "inci": "CI 15985",
+   "C_min": 0.001,
+   "C_max": 0.001,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": "güvenilirlik kapısı: doğrulama durumu: taslak (kapsam: scope.covers_salts belirlenemedi (null))",
+   "hesap_adimlari": [
+    "HM-12: 1 × 0.1/100 = 0.001"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "IV",
+    "sira": "31",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "31 | Disodium 6-hydroxy-5-[(4-sulphonatophenyl)azo]naphthalene-2-sulphonate and its insoluble barium, strontium and zirconium lakes, salts and pigments | 15985 |  | 220-491-7 | Yellow |  |  | Purity criteria as set out in Commission Directive 95/45/EC (E 110) | ",
+    "konum": "Annex IV, reference number 31",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-4",
+   "inci": "POTASSIUM SORBATE",
+   "C_min": 0.149287,
+   "C_max": 0.149287,
+   "sinir": 0.6,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "asit eşdeğeri (sorbic acid) × 0.746435",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.149287 <= sınır %0.6 (asit eşdeğeri (sorbic acid) × 0.746435)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-08: 0.2 × 100/100 = 0.2"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "4",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "4 | Hexa-2,4-dienoic acid and its salts | Sorbic acid, calcium sorbate, sodium sorbate, potassium sorbate | 110-44-1, 7492-55-9, 7757-81-5, 24634-61-5 | 203-768-7, 231-321-6, 231-819-3, 246-376-1 |  | 0,6 % (acid) |  | ",
+    "konum": "Annex V, reference number 4",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-III-307",
+   "inci": "HYDROLYZED WHEAT PROTEIN",
+   "C_min": 0.0,
+   "C_max": 2.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=none; structuring.unparsed (1 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=none)",
+   "hesap_adimlari": [
+    "HM-09: 2 × [0–100]/100 = [0–2] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "III",
+    "sira": "307",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "307 | Hidrolize buğday proteini | Hydrolyzed Wheat Protein | 94350- 06-8 / 222400- 28-4 / 70084- 87-6 / 100209- 50-5 | 305-225- 0 309-358- 5 |  |  | Hidrolizatların içindeki peptitlerin maksimum moleküler kütle ağırlık ortalaması: 3,5 kDa | ",
+    "konum": "Ek III, referans numarası 307",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-IV-31",
+   "inci": "CI 15985",
+   "C_min": 0.001,
+   "C_max": 0.001,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-12: 1 × 0.1/100 = 0.001"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "IV",
+    "sira": "31",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "31 | Disodyum 6-hidroksi-5-[(4- sülfonatofenil)azo]naftalen-2- sülfonat ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri | 15985 |  | 220-491-7 | Sarı |  |  | E 110(*) | ",
+    "konum": "Ek IV, referans numarası 31",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-4",
+   "inci": "POTASSIUM SORBATE",
+   "C_min": 0.149287,
+   "C_max": 0.149287,
+   "sinir": 0.6,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "asit eşdeğeri (sorbic acid) × 0.746435",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.149287 <= sınır %0.6 (asit eşdeğeri (sorbic acid) × 0.746435)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-08: 0.2 × 100/100 = 0.2"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "4",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "4 | Hekza-2,4-dienoik asit ve tuzları | Sorbic acid, calcium sorbate, sodium sorbate, potassium sorbate | 110-44-1, 7492-55-9, 7757-81-5, 24634-61-5 | 203-768-7, 231-321-6, 231-819-3, 246-376-1 |  | % 0,6 (asit) |  | ",
+    "konum": "Ek V, referans numarası 4",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  }
+ ],
+ "etiket_yukumlulukleri": [],
+ "uyarilar": [
+  "INPUT-ARZ-TARIHI: Piyasaya arz edildi ama ilk arz tarihi boş",
+  "[AB] EU-IV-31 (CI 15985): ham madde belgesiyle doğrulanmalı — Purity criteria as set out in Commission Directive 95/45/EC (E 110)",
+  "[TR] TR-IV-31 (CI 15985): ham madde belgesiyle doğrulanmalı — E 110(*)"
+ ],
+ "cakismalar": [
+  {
+   "yetki_alani": "TR",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "TR-III-307: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "HYDROLYZED WHEAT PROTEIN"
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "veri_eksik",
+   "aciklama": "HM-13 (Fragrance Raisins & Peanuts 2025426): PARFUM için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "EU-III-307: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "HYDROLYZED WHEAT PROTEIN"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "EU-IV-31: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "CI 15985"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "veri_eksik",
+   "aciklama": "HM-13 (Fragrance Raisins & Peanuts 2025426): PARFUM için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  }
+ ],
+ "eksik_veriler": [
+  "HM-05 (APPYCLEAN 6382): bileşim durumu 'beyan_edilmemis'; 'AQUA' payı için TDS/bileşim belgesi gerekli",
+  "HM-05 (APPYCLEAN 6382): bileşim durumu 'beyan_edilmemis'; 'DECYL GLUCOSIDE' payı için TDS/bileşim belgesi gerekli",
+  "HM-05 (APPYCLEAN 6382): bileşim durumu 'beyan_edilmemis'; 'LAURYL ALCOHOL' payı için TDS/bileşim belgesi gerekli",
+  "HM-05 (APPYCLEAN 6382): bileşim durumu 'beyan_edilmemis'; 'XYLOSE' payı için TDS/bileşim belgesi gerekli",
+  "HM-09 (Wheat Protein): bileşim durumu 'beyan_edilmemis'; 'GLYCERIN' payı için TDS/bileşim belgesi gerekli",
+  "HM-09 (Wheat Protein): bileşim durumu 'beyan_edilmemis'; 'HYDROLYZED WHEAT PROTEIN' payı için TDS/bileşim belgesi gerekli",
+  "[AB] HM-13: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli",
+  "[TR] HM-13: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "face_products",
+   "rinse_off_products",
+   "soap"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": true,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "GLYCERIN",
+   "cas": [],
+   "C_min": 9.45,
+   "C_max": 11.45,
+   "C_alerjen_max": 11.45,
+   "hesap_adimlari": [
+    "HM-01: 9.45 × 100/100 = 9.45",
+    "HM-09: 2 × [0–100]/100 = [0–2] (en kötü durum)",
+    "Toplam C(GLYCERIN) = [9.45–11.45]"
+   ],
+   "ham_maddeler": [
+    "HM-01",
+    "HM-09"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "COCOS NUCIFERA OIL",
+   "cas": [],
+   "C_min": 5.0,
+   "C_max": 5.0,
+   "C_alerjen_max": 5.0,
+   "hesap_adimlari": [
+    "HM-02: 5 × 100/100 = 5"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM LAUROYL METHYL ISETHIONATE",
+   "cas": [],
+   "C_min": 15.0,
+   "C_max": 15.0,
+   "C_alerjen_max": 15.0,
+   "hesap_adimlari": [
+    "HM-03: 15 × 100/100 = 15"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "POLYGLYCERYL-4 COCOATE",
+   "cas": [],
+   "C_min": 5.0,
+   "C_max": 5.0,
+   "C_alerjen_max": 5.0,
+   "hesap_adimlari": [
+    "HM-04: 5 × 100/100 = 5"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "DECYL GLUCOSIDE",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 5.0,
+   "C_alerjen_max": 5.0,
+   "hesap_adimlari": [
+    "HM-05: 5 × [0–100]/100 = [0–5] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "XYLOSE",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 5.0,
+   "C_alerjen_max": 5.0,
+   "hesap_adimlari": [
+    "HM-05: 5 × [0–100]/100 = [0–5] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "LAURYL ALCOHOL",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 5.0,
+   "C_alerjen_max": 5.0,
+   "hesap_adimlari": [
+    "HM-05: 5 × [0–100]/100 = [0–5] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "AQUA",
+   "cas": [],
+   "C_min": 1.069,
+   "C_max": 6.069,
+   "C_alerjen_max": 6.069,
+   "hesap_adimlari": [
+    "HM-05: 5 × [0–100]/100 = [0–5] (en kötü durum)",
+    "HM-11: 0.35 × 20/100 = 0.07",
+    "HM-12: 1 × 99.9/100 = 0.999",
+    "Toplam C(AQUA) = [1.069–6.069]"
+   ],
+   "ham_maddeler": [
+    "HM-05",
+    "HM-11",
+    "HM-12"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM COCOYL ISETHIONATE",
+   "cas": [],
+   "C_min": 50.0,
+   "C_max": 50.0,
+   "C_alerjen_max": 50.0,
+   "hesap_adimlari": [
+    "HM-06: 50 × 100/100 = 50"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "ZEA MAYS STARCH",
+   "cas": [],
+   "C_min": 5.0,
+   "C_max": 5.0,
+   "C_alerjen_max": 5.0,
+   "hesap_adimlari": [
+    "HM-07: 5 × 100/100 = 5"
+   ],
+   "ham_maddeler": [
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "POTASSIUM SORBATE",
+   "cas": [],
+   "C_min": 0.2,
+   "C_max": 0.2,
+   "C_alerjen_max": 0.2,
+   "hesap_adimlari": [
+    "HM-08: 0.2 × 100/100 = 0.2"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "inci",
+     "kurallar": [
+      "TR-V-4"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "inci",
+     "kurallar": [
+      "EU-V-4"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "HYDROLYZED WHEAT PROTEIN",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-09: 2 × [0–100]/100 = [0–2] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-09"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "inci",
+     "kurallar": [
+      "TR-III-307"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "inci",
+     "kurallar": [
+      "EU-III-307"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "TRISODIUM ETHYLENEDIAMINE DISUCCINATE",
+   "cas": [],
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-10: 1 × 100/100 = 1"
+   ],
+   "ham_maddeler": [
+    "HM-10"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "LACTIC ACID",
+   "cas": [],
+   "C_min": 0.28,
+   "C_max": 0.28,
+   "C_alerjen_max": 0.28,
+   "hesap_adimlari": [
+    "HM-11: 0.35 × 80/100 = 0.28"
+   ],
+   "ham_maddeler": [
+    "HM-11"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CI 15985",
+   "cas": [],
+   "C_min": 0.001,
+   "C_max": 0.001,
+   "C_alerjen_max": 0.001,
+   "hesap_adimlari": [
+    "HM-12: 1 × 0.1/100 = 0.001"
+   ],
+   "ham_maddeler": [
+    "HM-12"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "ci",
+     "kurallar": [
+      "TR-IV-31"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "ci",
+     "kurallar": [
+      "EU-IV-31"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PARFUM",
+   "cas": [],
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-13: 1 × 100/100 = 1"
+   ],
+   "ham_maddeler": [
+    "HM-13"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-caaf864b19f0e30e",
+  "degerlendirme_tarihi": "2026-12-07"
+ }
+}

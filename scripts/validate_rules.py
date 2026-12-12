@@ -342,7 +342,9 @@ def check_semantic_consistency(rule: dict) -> tuple[list[str], list[str]]:
     #    (istisna: "All cosmetic products ..." / "Tum kozmetik urunler" ya da sutun yalnizca dislama iceriyorsa)
     # 2026-11-26: "(a) X (b) Diger urunler" bentleri birlikte tum urunleri kapsar; "Rust inhibitor" islev ifadesidir
     subparted_all = bool(
-        re.search(r"other (?:cosmetic |non-spray cosmetic |leave-on and rinse-off )?products|diğer (?:kozmetik )?ürünler",
+        re.search(r"other (?:cosmetic |non-spray cosmetic |leave-on and rinse-off )?products|diğer (?:kozmetik )?ürünler"
+                  # v2.0 (2026-12-11, ADIMLAR 3): III-15a "(d) Other uses as pH adjuster" her ürün tipinde kullanım
+                  r"|other uses as ph adjuster|diğer ph ayarlayıcısı olarak kullanımlar",
                   raw_pt, re.I))  # v1.6: EU-III-376 "(b) other leave-on and rinse-off products" = other_products
     function_only = bool(re.fullmatch(r"\s*(?:rust inhibitor|anti-?corrosive agent|korozyon önleyici|pas önleyici|pas giderici)\s*",
                                       raw_pt, re.I))
@@ -722,7 +724,16 @@ def main():
         if exts and not covers:
             problems.append(f"dipnot ({exts[0]['no']}) effect=scope_extension ama scope.covers_salts/covers_free_base yok")
         if covers and not exts:
-            problems.append(f"scope.{covers[0]}=true ama scope_extension etkili dipnot yok (dayanaksiz genisleme)")
+            # v2.0 (2026-12-11, ADIMLAR 2a): covers_salts=true'nin dayanagi baslik metni de olabilir
+            # ("and its salts" / "ve tuzlari"; src/kozmetik/kurallar/tuzlar.py). Dayanaksiz true yine hata.
+            baslik_dayanagi = False
+            if covers == ["covers_salts"]:
+                sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+                from kozmetik.kurallar.tuzlar import covers_salts as _baslik_tuz
+                baslik_dayanagi = _baslik_tuz(rule.get("substance", {}).get("name") or "")[0] is True
+            if not baslik_dayanagi:
+                problems.append(f"scope.{covers[0]}=true ama scope_extension etkili dipnot da baslikta genel tuz "
+                                f"ifadesi de yok (dayanaksiz genisleme)")
         for i, n in enumerate(rule.get("footnotes", [])):
             if n.get("effect") == "informative" and LEGAL_EFFECT_RE.search(n.get("text", "")):
                 problems.append(f"footnotes[{i}] dipnot ({n['no']}) effect=informative ama metni hukum doguruyor "

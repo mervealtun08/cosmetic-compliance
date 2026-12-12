@@ -15,6 +15,7 @@
     ]
   },
   "scope": {
+    "covers_salts": false,
     "product_types": [
       "hair_dye_products",
       "eyelash_dye_products"
@@ -46,5 +47,18 @@
       "kind": "transitional_dates",
       "effect": "dates"
     }
-  ]
+  ],
+  "verification": {
+    "status": "otomatik_dogrulandi",
+    "checks": [
+      "sema",
+      "kaynak",
+      "kisit_tipi",
+      "kapsam",
+      "ab_tr_tutarlilik"
+    ],
+    "failed_checks": [],
+    "date": "2026-12-11",
+    "by": null
+  }
 }

@@ -51,5 +51,19 @@
   "verified_by": null,
   "verified_date": null,
   "eu_counterpart": "EU-VI-27a",
-  "notes": "2026-11-24 düzeltildi: TR i sütunu boş değil, AB ile aynı dudak uyarısını içeriyor. Nano koşulları otomatik kontrol edilemez."
+  "notes": "2026-11-24 düzeltildi: TR i sütunu boş değil, AB ile aynı dudak uyarısını içeriyor. Nano koşulları otomatik kontrol edilemez.",
+  "verification": {
+    "status": "taslak",
+    "checks": [
+      "sema",
+      "kaynak",
+      "kisit_tipi",
+      "ab_tr_tutarlilik"
+    ],
+    "failed_checks": [
+      "kapsam: unrepresentable_conditions dolu"
+    ],
+    "date": "2026-12-11",
+    "by": null
+  }
 }

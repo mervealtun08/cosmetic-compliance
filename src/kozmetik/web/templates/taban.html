@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block baslik %}Kozmetik Mevzuat Uygunluk{% endblock %}</title>
+<style>
+  :root { --yesil:#1b7f3b; --kirmizi:#b3261e; --sari:#b07d00; --gri:#666; --zemin:#f7f7f5; }
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; background: var(--zemin); color: #1d1d1d; font-size: 14px; }
+  header { background: #233; color: #fff; padding: 12px 24px; }
+  header a { color: #fff; text-decoration: none; font-weight: 600; }
+  main { max-width: 1280px; margin: 0 auto; padding: 20px 24px 60px; }
+  h1 { font-size: 20px; } h2 { font-size: 16px; margin-top: 28px; border-bottom: 1px solid #ccc; padding-bottom: 4px; }
+  table { border-collapse: collapse; width: 100%; background: #fff; }
+  th, td { border: 1px solid #ddd; padding: 4px 6px; text-align: left; vertical-align: top; }
+  th { background: #eee; font-weight: 600; }
+  input, select { font: inherit; padding: 3px 4px; width: 100%; }
+  button, .dugme { font: inherit; padding: 6px 14px; border: 1px solid #233; background: #233; color: #fff; border-radius: 4px; cursor: pointer; text-decoration: none; display: inline-block; }
+  .ikincil { background: #fff; color: #233; }
+  .kutu { background: #fff; border: 1px solid #ddd; border-radius: 6px; padding: 12px 16px; margin: 12px 0; }
+  .karar { font-size: 22px; font-weight: 700; color: #fff; padding: 14px 18px; border-radius: 6px; }
+  .uygun { background: var(--yesil); } .uygun_degil { background: var(--kirmizi); } .uzman_incelemesi_gerekli { background: var(--sari); }
+  .etiket { display: inline-block; padding: 1px 7px; border-radius: 10px; font-size: 12px; color: #fff; }
+  .rozet-ok { background: var(--yesil); } .rozet-hata { background: var(--kirmizi); }
+  .kucuk { font-size: 12px; color: var(--gri); }
+  .alinti { font-style: italic; color: #333; font-size: 12px; }
+  .uyari { color: var(--kirmizi); }
+</style>
+</head>
+<body>
+<header><a href="/">Kozmetik Formülasyon Mevzuat Uygunluk Motoru</a> <span class="kucuk" style="color:#ccd">· TÜBİTAK 1002 prototip · karar deterministik motordan; LLM yalnız açıklar</span></header>
+<main>{% block icerik %}{% endblock %}</main>
+</body>
+</html>

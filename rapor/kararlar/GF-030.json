@@ -1,0 +1,504 @@
+{
+ "vaka_kodu": "GF-030",
+ "karar": "uzman_incelemesi_gerekli",
+ "yetki_alani_sonuclari": {
+  "TR": "uygun",
+  "AB": "uzman_incelemesi_gerekli"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+  ],
+  "AB": [
+   "EU-IV-44 (CI 19140): güvenilirlik kapısı: doğrulama durumu: taslak (kapsam: scope.covers_salts belirlenemedi (null))",
+   "kural_dogrulanmamis: EU-IV-44: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-IV-135",
+   "inci": "IRON OXIDES (CI 77491)",
+   "C_min": 1.5,
+   "C_max": 1.5,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-20: 1.5 × 100/100 = 1.5"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "IV",
+    "sira": "135",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "135 | Iron Oxide Red | 77491 |  | 215-168-2 | Red |  |  | Purity criteria as set out in Commission Directive 95/45/EC (E 172) | ",
+    "konum": "Annex IV, reference number 135",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-IV-44",
+   "inci": "CI 19140",
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": "güvenilirlik kapısı: doğrulama durumu: taslak (kapsam: scope.covers_salts belirlenemedi (null))",
+   "hesap_adimlari": [
+    "HM-21: 2 × 100/100 = 2"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "IV",
+    "sira": "44",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "44 | Trisodium 5-hydroxy-1-(4-sulphophenyl)-4-((4-sulphophenyl)azo)pyrazole-3-carboxylate and its insoluble barium, strontium and zirconium lakes, salts and pigments | 19140 |  | 217-699-5 | Yellow |  |  | Purity criteria as set out in Commission Directive 95/45/EC (E 102) | ",
+    "konum": "Annex IV, reference number 44",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-IV-135",
+   "inci": "IRON OXIDES (CI 77491)",
+   "C_min": 1.5,
+   "C_max": 1.5,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-20: 1.5 × 100/100 = 1.5"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "IV",
+    "sira": "135",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "135 | Demir oksit kırmızısı | 77491 |  | 215-168-2 | Kırmızı |  |  | E 172(*) | ",
+    "konum": "Ek IV, referans numarası 135",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-IV-44",
+   "inci": "CI 19140",
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-21: 2 × 100/100 = 2"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "IV",
+    "sira": "44",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "44 | Trisodyum 5-hidroksi-1-(4- sülfofenil)-4-((4- sülfofenil)azo)pirazole-3- karboksilate ve onun çözünmeyen baryum, stronsiyum ve zirkonyum lakeleri, tuzları ve pigmentleri | 19140 |  | 217-699-5 | Sarı |  |  | E 102(*) | ",
+    "konum": "Ek IV, referans numarası 44",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  }
+ ],
+ "etiket_yukumlulukleri": [],
+ "uyarilar": [
+  "[AB] EU-III-189 (CI 19140) bu ürün tipine uygulanmaz (ürün tipi kapsam dışı (kapsam: non_oxidative_hair_dye_products)); madde EU-IV-44 kapsamında değerlendirildi",
+  "[AB] EU-IV-135 (IRON OXIDES (CI 77491)): ham madde belgesiyle doğrulanmalı — Purity criteria as set out in Commission Directive 95/45/EC (E 172)",
+  "[AB] EU-IV-44 (CI 19140): ham madde belgesiyle doğrulanmalı — Purity criteria as set out in Commission Directive 95/45/EC (E 102)",
+  "[TR] TR-III-189 (CI 19140) bu ürün tipine uygulanmaz (ürün tipi kapsam dışı (kapsam: non_oxidative_hair_dye_products)); madde TR-IV-44 kapsamında değerlendirildi",
+  "[TR] TR-IV-135 (IRON OXIDES (CI 77491)): ham madde belgesiyle doğrulanmalı — E 172(*)",
+  "[TR] TR-IV-44 (CI 19140): ham madde belgesiyle doğrulanmalı — E 102(*)"
+ ],
+ "cakismalar": [
+  {
+   "yetki_alani": "TR",
+   "tur": "islev_belirsiz",
+   "aciklama": "HM-04 'Koruyucu' işleviyle beyan edildi ama içindeki hiçbir bileşen TR Ek V pozitif listesinde bulunamadı",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "EU-IV-44: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "CI 19140"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "islev_belirsiz",
+   "aciklama": "HM-04 'Koruyucu' işleviyle beyan edildi ama içindeki hiçbir bileşen AB Ek V pozitif listesinde bulunamadı",
+   "engelleyici": false
+  },
+  {
+   "tur": "yetki_alani_ayrismasi",
+   "engelleyici": false,
+   "aciklama": "AB ve TR sonuçları farklı: TR=uygun, AB=uzman_incelemesi_gerekli"
+  }
+ ],
+ "eksik_veriler": [],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "leave_on_products",
+   "lip_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": false,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "AQUA",
+   "cas": [
+    "7732-18-5"
+   ],
+   "C_min": 73.4,
+   "C_max": 73.4,
+   "C_alerjen_max": 73.4,
+   "hesap_adimlari": [
+    "HM-01: 73.4 × 100/100 = 73.4"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERIN",
+   "cas": [
+    "56-81-5"
+   ],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-02: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "XANTHAN GUM",
+   "cas": [
+    "11138-66-2"
+   ],
+   "C_min": 0.6,
+   "C_max": 0.6,
+   "C_alerjen_max": 0.6,
+   "hesap_adimlari": [
+    "HM-03: 0.6 × 100/100 = 0.6"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PROPANEDIOL",
+   "cas": [
+    "504-63-2"
+   ],
+   "C_min": 1.5,
+   "C_max": 1.5,
+   "C_alerjen_max": 1.5,
+   "hesap_adimlari": [
+    "HM-04: 1.5 × 100/100 = 1.5"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SUCROSE STEARATE",
+   "cas": [
+    "25168-73-4"
+   ],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-05: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SQUALANE",
+   "cas": [
+    "111-01-3"
+   ],
+   "C_min": 6.0,
+   "C_max": 6.0,
+   "C_alerjen_max": 6.0,
+   "hesap_adimlari": [
+    "HM-06: 6 × 100/100 = 6"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CANOLA OIL",
+   "cas": [
+    "120962-03-0"
+   ],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-07: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SIMMONDSIA CHINENSIS (JOJOBA) SEED OIL",
+   "cas": [
+    "61789-91-1"
+   ],
+   "C_min": 6.0,
+   "C_max": 6.0,
+   "C_alerjen_max": 6.0,
+   "hesap_adimlari": [
+    "HM-08: 6 × 100/100 = 6"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "IRON OXIDES (CI 77491)",
+   "cas": [
+    "1309-37-1"
+   ],
+   "C_min": 1.5,
+   "C_max": 1.5,
+   "C_alerjen_max": 1.5,
+   "hesap_adimlari": [
+    "HM-20: 1.5 × 100/100 = 1.5"
+   ],
+   "ham_maddeler": [
+    "HM-20"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "ec",
+     "kurallar": [
+      "TR-IV-135"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "ec",
+     "kurallar": [
+      "EU-IV-135"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CI 19140",
+   "cas": [
+    "1934-21-0"
+   ],
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-21: 2 × 100/100 = 2"
+   ],
+   "ham_maddeler": [
+    "HM-21"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-III-189",
+      "TR-IV-44"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-III-189",
+      "EU-IV-44"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-e8226aef667eecb8",
+  "degerlendirme_tarihi": "2026-12-10"
+ }
+}

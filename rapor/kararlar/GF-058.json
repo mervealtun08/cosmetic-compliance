@@ -1,0 +1,392 @@
+{
+ "vaka_kodu": "GF-058",
+ "karar": "uzman_incelemesi_gerekli",
+ "yetki_alani_sonuclari": {
+  "TR": "uzman_incelemesi_gerekli",
+  "AB": "uzman_incelemesi_gerekli"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "INPUT-CATEGORY-CONFLICT: Kategori 'Yuz bakim kremi' ile 'Durulanan urun mu?' = Evet çelişiyor"
+  ],
+  "AB": [
+   "INPUT-CATEGORY-CONFLICT: Kategori 'Yuz bakim kremi' ile 'Durulanan urun mu?' = Evet çelişiyor"
+  ]
+ },
+ "tetiklenen_kurallar": [],
+ "etiket_yukumlulukleri": [],
+ "uyarilar": [
+  "INPUT-ARZ-TARIHI: Piyasaya arz edildi ama ilk arz tarihi boş"
+ ],
+ "cakismalar": [
+  {
+   "yetki_alani": "TR",
+   "tur": "veri_eksik",
+   "aciklama": "HM-08 (Vibrant Energy 261236-A): PARFUM için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "veri_eksik",
+   "aciklama": "HM-08 (Vibrant Energy 261236-A): PARFUM için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  }
+ ],
+ "eksik_veriler": [
+  "HM-05 (VAL - Vegetable Alternative to Lanolin): bileşim durumu 'beyan_edilmemis'; 'BUTYROSPERMUM PARKII (SHEA) BUTTER' payı için TDS/bileşim belgesi gerekli",
+  "HM-05 (VAL - Vegetable Alternative to Lanolin): bileşim durumu 'beyan_edilmemis'; 'GLYCERYL ROSINATE' payı için TDS/bileşim belgesi gerekli",
+  "HM-05 (VAL - Vegetable Alternative to Lanolin): bileşim durumu 'beyan_edilmemis'; 'OLEA EUROPAEA (OLIVE) OIL UNSAPONIFIABLES' payı için TDS/bileşim belgesi gerekli",
+  "HM-07 (Tocomix L70-IP): bileşim durumu 'beyan_edilmemis'; 'HELIANTHUS ANNUUS (SUNFLOWER) SEED OIL' payı için TDS/bileşim belgesi gerekli",
+  "HM-07 (Tocomix L70-IP): bileşim durumu 'beyan_edilmemis'; 'TOCOPHEROL' payı için TDS/bileşim belgesi gerekli",
+  "INPUT-CATEGORY-CONFLICT: Kategori 'Yuz bakim kremi' ile 'Durulanan urun mu?' = Evet çelişiyor",
+  "[AB] HM-08: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli",
+  "[TR] HM-08: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "face_cream",
+   "face_products",
+   "leave_on_products",
+   "rinse_off_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": true,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "GLYCERIN",
+   "cas": [],
+   "C_min": 38.0,
+   "C_max": 38.0,
+   "C_alerjen_max": 38.0,
+   "hesap_adimlari": [
+    "HM-01: 38 × 100/100 = 38"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SUCROSE STEARATE",
+   "cas": [],
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-02: 2 × 100/100 = 2"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SQUALANE",
+   "cas": [],
+   "C_min": 5.0,
+   "C_max": 5.0,
+   "C_alerjen_max": 5.0,
+   "hesap_adimlari": [
+    "HM-03: 5 × 100/100 = 5"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PRUNUS ARMENIACA (APRICOT) KERNEL OIL",
+   "cas": [],
+   "C_min": 12.5,
+   "C_max": 12.5,
+   "C_alerjen_max": 12.5,
+   "hesap_adimlari": [
+    "HM-04: 12.5 × 100/100 = 12.5"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "BUTYROSPERMUM PARKII (SHEA) BUTTER",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 9.0,
+   "C_alerjen_max": 9.0,
+   "hesap_adimlari": [
+    "HM-05: 9 × [0–100]/100 = [0–9] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERYL ROSINATE",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 9.0,
+   "C_alerjen_max": 9.0,
+   "hesap_adimlari": [
+    "HM-05: 9 × [0–100]/100 = [0–9] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "OLEA EUROPAEA (OLIVE) OIL UNSAPONIFIABLES",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 9.0,
+   "C_alerjen_max": 9.0,
+   "hesap_adimlari": [
+    "HM-05: 9 × [0–100]/100 = [0–9] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SIMMONDSIA CHINENSIS (JOJOBA) SEED OIL",
+   "cas": [],
+   "C_min": 12.4,
+   "C_max": 12.4,
+   "C_alerjen_max": 12.4,
+   "hesap_adimlari": [
+    "HM-06: 12.4 × 100/100 = 12.4"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "TOCOPHEROL",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 0.1,
+   "C_alerjen_max": 0.1,
+   "hesap_adimlari": [
+    "HM-07: 0.1 × [0–100]/100 = [0–0.1] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "HELIANTHUS ANNUUS (SUNFLOWER) SEED OIL",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 0.1,
+   "C_alerjen_max": 0.1,
+   "hesap_adimlari": [
+    "HM-07: 0.1 × [0–100]/100 = [0–0.1] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PARFUM",
+   "cas": [],
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-08: 1 × 100/100 = 1"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "ILLITE",
+   "cas": [],
+   "C_min": 20.0,
+   "C_max": 20.0,
+   "C_alerjen_max": 20.0,
+   "hesap_adimlari": [
+    "HM-09: 20 × 100/100 = 20"
+   ],
+   "ham_maddeler": [
+    "HM-09"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-03a45f5930e8eb0a",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

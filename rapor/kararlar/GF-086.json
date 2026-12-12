@@ -1,0 +1,708 @@
+{
+ "vaka_kodu": "GF-086",
+ "karar": "uzman_incelemesi_gerekli",
+ "yetki_alani_sonuclari": {
+  "TR": "uzman_incelemesi_gerekli",
+  "AB": "uzman_incelemesi_gerekli"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "TR-III-321 (TITANIUM DIOXIDE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.limits=partial; structuring.other_conditions=partial; structuring.unparsed (2 metin)); koşul serbest metin olarak kaldı (structuring.limits=partial); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "TR-IV-143 (TITANIUM DIOXIDE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=partial; structuring.unparsed (1 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "TR-VI-27 (TITANIUM DIOXIDE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=none; structuring.unparsed (4 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=none)",
+   "INPUT-QS: HM-14 (Dentarom EU) 'Parfum / aroma' işleviyle q.s. verildi ama formülde pay kalmıyor (q.s. dışı toplam %100); miktarı bilinmiyor",
+   "kural_dogrulanmamis: TR-III-321: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "kural_dogrulanmamis: TR-IV-143: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "kural_dogrulanmamis: TR-VI-27: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)"
+  ],
+  "AB": [
+   "EU-III-321 (TITANIUM DIOXIDE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.limits=partial; structuring.other_conditions=partial; structuring.unparsed (2 metin)); koşul serbest metin olarak kaldı (structuring.limits=partial); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "EU-IV-143 (TITANIUM DIOXIDE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=partial; structuring.unparsed (1 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "EU-VI-27 (TITANIUM DIOXIDE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=none; structuring.unparsed (4 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=none)",
+   "INPUT-QS: HM-14 (Dentarom EU) 'Parfum / aroma' işleviyle q.s. verildi ama formülde pay kalmıyor (q.s. dışı toplam %100); miktarı bilinmiyor",
+   "kural_dogrulanmamis: EU-III-321: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "kural_dogrulanmamis: EU-IV-143: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "kural_dogrulanmamis: EU-VI-27: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-III-321",
+   "inci": "TITANIUM DIOXIDE",
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.limits=partial; structuring.other_conditions=partial; structuring.unparsed (2 metin)); koşul serbest metin olarak kaldı (structuring.limits=partial); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "hesap_adimlari": [
+    "HM-10: 1 × 100/100 = 1"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "III",
+    "sira": "321",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "321 | Titanium dioxide in powder form containing 1 % or more of particles with aerodynamic diameter ≤ 10 μm | Titanium Dioxide | 13463-67-7/1317-70-0/1317-80-2 | 236-675-5/215-280-1/215-282-2 | (a) face products in loose powder form (b) hair aerosol spray products (c) other products | (a) 25 %; (b) 1,4 % for general consumers, and 1.1 % for professional use. | (a) (b) Only in the pigmentary form (c) Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation | ",
+    "konum": "Annex III, reference number 321",
+    "getiren_degisiklik": "Commission Regulation (EU) 2021/850 (M40)"
+   },
+   "yururluk_tarihi": "2021-10-01",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-IV-143",
+   "inci": "TITANIUM DIOXIDE",
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=partial; structuring.unparsed (1 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "hesap_adimlari": [
+    "HM-10: 1 × 100/100 = 1"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "IV",
+    "sira": "143",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "143 | Titanium dioxide ( 1 ) | 77891 |  | 236-675-5 | White |  |  | — Purity criteria as set out in Commission Directive 95/45/E (E 171) — Titanium dioxide in powder form containing 1 % or more of particles with aerodynamic diameter ≤ 10 μm, to be used in compliance with Annex III, No 321 | ",
+    "konum": "Annex IV, reference number 143",
+    "getiren_degisiklik": "Commission Regulation (EU) 2021/850 (M40)"
+   },
+   "yururluk_tarihi": "2021-10-01",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-VI-27",
+   "inci": "TITANIUM DIOXIDE",
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "sinir": 25.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "ikincil",
+   "gerekce": "C %1 <= sınır %25",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=none; structuring.unparsed (4 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=none)",
+   "hesap_adimlari": [
+    "HM-10: 1 × 100/100 = 1"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "VI",
+    "sira": "27",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "27 | Titanium dioxide ( 2 ) | Titanium Dioxide | 13463-67-7/1317-70-0/1317-80-2 | 236-675-5/215-280-1/215-282-2 |  | 25 % ( 4 ) | Titanium dioxide in powder form containing 1 % or more of particles with aerodynamic diameter ≤ 10 μm, to be used in compliance with Annex III, No 321. For the product types under letter (c) of column (f) in Annex III, No 321, the maximum concentration in ready for use preparation provided in column (g) of this entry applies. | ",
+    "konum": "Annex VI, reference number 27",
+    "getiren_degisiklik": "Commission Regulation (EU) 2021/850 (M40)"
+   },
+   "yururluk_tarihi": "2021-10-01",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-III-321",
+   "inci": "TITANIUM DIOXIDE",
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.limits=partial; structuring.other_conditions=partial; structuring.unparsed (2 metin)); koşul serbest metin olarak kaldı (structuring.limits=partial); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "hesap_adimlari": [
+    "HM-10: 1 × 100/100 = 1"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "III",
+    "sira": "321",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "321 | Aerodinamik çapı ≤ 10 µm olan, %1 veya daha fazla partikül içeren toz halinde titanyum dioksit | Titanium Dioxide | 13463- 67- 7/1317- 70- 0/1317- 80-2 | 236-675- 5/215- 280- 1/215- 282-2 | (a) gevşek toz formunda yüz ürünleri (b) saç aerosol sprey ürünleri (c) Diğer ürünler | (a) %25; (b) Genel tüketiciler için %1,4 ve profesyonel kullanım için % 1,1 | (a) (b)Sadece pigment formunda (c) Solunum yoluyla nihai kullanıcının akciğerlerinin maruz kalmasına neden olabilecek uygulamalarda kullanılmamalıdır. | ",
+    "konum": "Ek III, referans numarası 321",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-IV-143",
+   "inci": "TITANIUM DIOXIDE",
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "kosullu_izin",
+   "rol": "birincil",
+   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=partial; structuring.unparsed (1 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "hesap_adimlari": [
+    "HM-10: 1 × 100/100 = 1"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "IV",
+    "sira": "143",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "143 | Titanyum dioksit (1) | 77891 |  | 236-675-5 | Beyaz |  |  | E 171(*) -Ek III, No 321'e uygun olarak kullanılacak, aerodinamik çapı ≤ 10 µm olan partiküllerin %1 veya daha fazlasını içeren toz halinde titanyum dioksit | ",
+    "konum": "Ek IV, referans numarası 143",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-VI-27",
+   "inci": "TITANIUM DIOXIDE",
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "sinir": 25.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "ikincil",
+   "gerekce": "C %1 <= sınır %25",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.other_conditions=none; structuring.unparsed (4 metin)); koşul serbest metin olarak kaldı (structuring.other_conditions=none)",
+   "hesap_adimlari": [
+    "HM-10: 1 × 100/100 = 1"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "VI",
+    "sira": "27",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "27 | Titanyum dioksit (2) | Titanium Dioxide | 13463-67-7/ 1317-70-0/ 1317-80-2 | 236-675-5/ 215-280-1/ 215-282-2 |  | % 25 (4) | Ek III, No 321'e uygun olarak kullanılacak, aerodinamik çapı ≤ 10 µm olan, %1 veya daha fazla partikül içeren toz halinde titanyum dioksit. Ek III, No 321'deki (f) sütununun (c) harfi altındaki ürün türleri için, bu girdinin (g) sütununda verilen kullanıma hazır müstahzardaki maksimum konsantrasyon geçerlidir. | ",
+    "konum": "Ek VI, referans numarası 27",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  }
+ ],
+ "etiket_yukumlulukleri": [],
+ "uyarilar": [
+  "INPUT-QS: Birden çok q.s. ham maddesi: HM-13 (Citric Acid), HM-14 (Dentarom EU); her biri [0, %0] aralığında (en kötü durum) hesaplandı",
+  "[AB] EU-III-321 (TITANIUM DIOXIDE): ürün sayısal sınırı olmayan bent(ler)e (c) girebilir; o bentlerin koşulları uygulandı",
+  "[AB] EU-IV-143 (TITANIUM DIOXIDE): ham madde belgesiyle doğrulanmalı — Purity criteria as set out in Commission Directive 95/45/E (E 171)",
+  "[TR] TR-III-321 (TITANIUM DIOXIDE): ürün sayısal sınırı olmayan bent(ler)e (c) girebilir; o bentlerin koşulları uygulandı",
+  "[TR] TR-IV-143 (TITANIUM DIOXIDE): ham madde belgesiyle doğrulanmalı — E 171(*)"
+ ],
+ "cakismalar": [
+  {
+   "yetki_alani": "TR",
+   "tur": "ek_capismasi",
+   "inci": "TITANIUM DIOXIDE",
+   "engelleyici": false,
+   "aciklama": "TITANIUM DIOXIDE: beyan edilen işlev Ek IV; Madde 17 gereği TR-VI-27 (Ek VI) koşulları da kontrol edildi"
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "TR-III-321: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "TITANIUM DIOXIDE"
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "TR-IV-143: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "TITANIUM DIOXIDE"
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "TR-VI-27: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "TITANIUM DIOXIDE"
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "veri_eksik",
+   "aciklama": "HM-14 (Dentarom EU): AROMA için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "ek_capismasi",
+   "inci": "TITANIUM DIOXIDE",
+   "engelleyici": false,
+   "aciklama": "TITANIUM DIOXIDE: beyan edilen işlev Ek IV; Madde 17 gereği EU-VI-27 (Ek VI) koşulları da kontrol edildi"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "EU-III-321: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "TITANIUM DIOXIDE"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "EU-IV-143: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "TITANIUM DIOXIDE"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "EU-VI-27: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "TITANIUM DIOXIDE"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "veri_eksik",
+   "aciklama": "HM-14 (Dentarom EU): AROMA için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  }
+ ],
+ "eksik_veriler": [
+  "HM-08 (POLYFIX ZRC 25 GP): bileşim durumu 'beyan_edilmemis'; 'PROPANEDIOL' payı için TDS/bileşim belgesi gerekli",
+  "HM-08 (POLYFIX ZRC 25 GP): bileşim durumu 'beyan_edilmemis'; 'TETRASODIUM GLUTAMATE DIACETATE' payı için TDS/bileşim belgesi gerekli",
+  "HM-08 (POLYFIX ZRC 25 GP): bileşim durumu 'beyan_edilmemis'; 'ZINC RICINOLEATE' payı için TDS/bileşim belgesi gerekli",
+  "HM-13 (Citric Acid): bileşim durumu 'tam'; 'CITRIC ACID' payı için TDS/bileşim belgesi gerekli",
+  "HM-14 (Dentarom EU): bileşim durumu 'beyan_edilmemis'; 'AROMA' payı için TDS/bileşim belgesi gerekli",
+  "INPUT-QS: HM-14 (Dentarom EU) 'Parfum / aroma' işleviyle q.s. verildi ama formülde pay kalmıyor (q.s. dışı toplam %100); miktarı bilinmiyor",
+  "[AB] HM-14: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli",
+  "[TR] HM-14: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "oral_products",
+   "rinse_off_products",
+   "toothpaste"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": true,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "AQUA",
+   "cas": [],
+   "C_min": 58.853,
+   "C_max": 58.853,
+   "C_alerjen_max": 58.853,
+   "hesap_adimlari": [
+    "HM-01: 52.95 × 100/100 = 52.95",
+    "HM-05: 0.1 × 53/100 = 0.053",
+    "HM-07: 1.5 × 70/100 = 1.05",
+    "HM-09: 4.8 × 100/100 = 4.8",
+    "Toplam C(AQUA) = 58.853"
+   ],
+   "ham_maddeler": [
+    "HM-01",
+    "HM-05",
+    "HM-07",
+    "HM-09"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERIN",
+   "cas": [],
+   "C_min": 7.5,
+   "C_max": 7.5,
+   "C_alerjen_max": 7.5,
+   "hesap_adimlari": [
+    "HM-02: 7.5 × 100/100 = 7.5"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SORBITOL",
+   "cas": [],
+   "C_min": 14.2,
+   "C_max": 14.2,
+   "C_alerjen_max": 14.2,
+   "hesap_adimlari": [
+    "HM-03: 14.2 × 100/100 = 14.2"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CELLULOSE GUM",
+   "cas": [],
+   "C_min": 0.45,
+   "C_max": 0.45,
+   "C_alerjen_max": 0.45,
+   "hesap_adimlari": [
+    "HM-04: 0.45 × 100/100 = 0.45"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "TETRASODIUM GLUTAMATE DIACETATE",
+   "cas": [],
+   "C_min": 0.047,
+   "C_max": 1.047,
+   "C_alerjen_max": 1.047,
+   "hesap_adimlari": [
+    "HM-05: 0.1 × 47/100 = 0.047",
+    "HM-08: 1 × [0–100]/100 = [0–1] (en kötü durum)",
+    "Toplam C(TETRASODIUM GLUTAMATE DIACETATE) = [0.047–1.047]"
+   ],
+   "ham_maddeler": [
+    "HM-05",
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM SACCHARIN",
+   "cas": [],
+   "C_min": 0.5,
+   "C_max": 0.5,
+   "C_alerjen_max": 0.5,
+   "hesap_adimlari": [
+    "HM-06: 0.5 × 100/100 = 0.5"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM LAUROYL SARCOSINATE",
+   "cas": [],
+   "C_min": 0.45,
+   "C_max": 0.45,
+   "C_alerjen_max": 0.45,
+   "hesap_adimlari": [
+    "HM-07: 1.5 × 30/100 = 0.45"
+   ],
+   "ham_maddeler": [
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "ZINC RICINOLEATE",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-08: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PROPANEDIOL",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-08: 1 × [0–100]/100 = [0–1] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "TITANIUM DIOXIDE",
+   "cas": [
+    "13463-67-7"
+   ],
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-10: 1 × 100/100 = 1"
+   ],
+   "ham_maddeler": [
+    "HM-10"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-III-321",
+      "TR-VI-27",
+      "TR-VI-27a",
+      "TR-IV-143"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-III-321",
+      "EU-VI-27",
+      "EU-VI-27a",
+      "EU-IV-143"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "HYDRATED SILICA",
+   "cas": [],
+   "C_min": 16.0,
+   "C_max": 16.0,
+   "C_alerjen_max": 16.0,
+   "hesap_adimlari": [
+    "HM-11: 5.5 × 100/100 = 5.5",
+    "HM-12: 10.5 × 100/100 = 10.5",
+    "Toplam C(HYDRATED SILICA) = 16"
+   ],
+   "ham_maddeler": [
+    "HM-11",
+    "HM-12"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CITRIC ACID",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 0.0,
+   "C_alerjen_max": 0.0,
+   "hesap_adimlari": [
+    "HM-13: 0 × 100/100 = 0"
+   ],
+   "ham_maddeler": [
+    "HM-13"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "AROMA",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 0.0,
+   "C_alerjen_max": 0.0,
+   "hesap_adimlari": [
+    "HM-14: 0 × 100/100 = 0"
+   ],
+   "ham_maddeler": [
+    "HM-14"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-b25bda64d4b4f70b",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

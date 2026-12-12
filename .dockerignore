@@ -1,0 +1,12 @@
+.venv
+.git
+**/__pycache__
+sources/raw
+veri
+rapor
+review
+testcases
+tests
+*.xlsx
+.env
+secrets

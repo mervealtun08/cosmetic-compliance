@@ -45,5 +45,18 @@
   "verified_by": null,
   "verified_date": null,
   "eu_counterpart": "EU-III-328",
-  "notes": "AB ile 1 günlük tarih farkı (AB: 2026-08-01, TR: 2026-07-31). Metin farkı mı, anlam farkı mı? Uzmana sorulacak. Madde no farkı: AB Art. 19(1)(g) = TR Madde 22(1)(g)."
+  "notes": "AB ile 1 günlük tarih farkı (AB: 2026-08-01, TR: 2026-07-31). Metin farkı mı, anlam farkı mı? Uzmana sorulacak. Madde no farkı: AB Art. 19(1)(g) = TR Madde 22(1)(g).",
+  "verification": {
+    "status": "otomatik_dogrulandi",
+    "checks": [
+      "sema",
+      "kaynak",
+      "kisit_tipi",
+      "kapsam",
+      "ab_tr_tutarlilik"
+    ],
+    "failed_checks": [],
+    "date": "2026-12-11",
+    "by": null
+  }
 }

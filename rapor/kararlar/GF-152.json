@@ -1,0 +1,662 @@
+{
+ "vaka_kodu": "GF-152",
+ "karar": "uygun_degil",
+ "yetki_alani_sonuclari": {
+  "TR": "uzman_incelemesi_gerekli",
+  "AB": "uygun_degil"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "TR-III-1a (BORIC ACID): alt sınır seçilemedi: alt bent (a) kapsamı eşlenmemiş: Talk; alt bent (c) kapsamı eşlenmemiş: Diğer ürünler (banyo ürünleri ve saç dalgalandırıcı ürünler hariç)"
+  ],
+  "AB": [
+   "EU-II-1395 (BORIC ACID): Ek II yasaklı madde formülde bulunuyor (C = %0.5–%0.5)"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-II-1395",
+   "inci": "BORIC ACID",
+   "C_min": 0.5,
+   "C_max": 0.5,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun_degil",
+   "ham_sonuc": "uygun_degil",
+   "kategori": "yasak",
+   "rol": "birincil",
+   "gerekce": "Ek II yasaklı madde formülde bulunuyor (C = %0.5–%0.5)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-11: 0.5 × 100/100 = 0.5"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "II",
+    "sira": "1395",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "1395 | Boric acid [1] Boric acid [2] | 10043-35-3 [1] 11113-50-1 [2] | 233-139-2 [1] 234-343-4 [2]",
+    "konum": "Annex II, reference number 1395 (PDF s. 109)",
+    "getiren_degisiklik": "Commission Regulation (EU) 2019/831 (M32)"
+   },
+   "yururluk_tarihi": "2019-06-12",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-III-376",
+   "inci": "RETINYL PALMITATE",
+   "C_min": 0.0,
+   "C_max": 0.109153,
+   "sinir": 0.3,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "retinol eşdeğeri × 0.545765",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %0.109153 <= sınır %0.3 (retinol eşdeğeri × 0.545765)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-03: 0.2 × [0–100]/100 = [0–0.2] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "III",
+    "sira": "376",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "(a) Body lotion: 0,05 % Retinol Equivalent (RE); (b) other leave-on and rinse-off products: 0,3 % RE | For any cosmetic product containing Retinol, Retinyl Acetate or Retinyl Palmitate the following labelling is obligatory: 'Contains Vitamin A. Consider your daily intake before use'. | (45) From 1 November 2025 ... shall not be placed on the Union market. From 1 May 2027 ...",
+    "konum": "Annex III, reference number 376, footnote (45)",
+    "getiren_degisiklik": "Commission Regulation (EU) 2024/996 (M51)"
+   },
+   "yururluk_tarihi": "2024-04-24",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-III-1a",
+   "inci": "BORIC ACID",
+   "C_min": 0.5,
+   "C_max": 0.5,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "belirsizlik",
+   "rol": "birincil",
+   "gerekce": "alt sınır seçilemedi: alt bent (a) kapsamı eşlenmemiş: Talk; alt bent (c) kapsamı eşlenmemiş: Diğer ürünler (banyo ürünleri ve saç dalgalandırıcı ürünler hariç)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-11: 0.5 × 100/100 = 0.5"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "III",
+    "sira": "1a",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "1a | Ek II 1184, 1400, 1401, 1427 ve 1462 nolu satırlardaki maddeler haricindeki Borik asit, boratlar ve tetraboratlar | Boric acid | 10043- 35-3/ 11113- 50-1 | 233-139- 2/ 234- 343-4 | (a) Talk (b) Ağız bakım ürünleri (c) Diğer ürünler (banyo ürünleri ve saç dalgalandırıcı ürünler hariç) | (a)% 5 (borik asit olarak) (b) % 0,1 (borik asit olarak) (c) % 3 (borik asit olarak) | (a) 3 yaş altı çocuklara yönelik ürünlerde kullanılmamalıdır. Serbest çözünebilir borat konsantrasyonu % 1,5 (borik asit olarak) ‘i aşması durumunda soyucu olarak ya da tahriş olmuş ciltte kullanılmamalıdır. (b) 3 yaş alt",
+    "konum": "Ek III, referans numarası 1a",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  }
+ ],
+ "etiket_yukumlulukleri": [
+  {
+   "yetki_alani": "AB",
+   "inci": "CAMPHOR",
+   "C": 0.1,
+   "esik": 0.001,
+   "tur": "alerjen",
+   "metin": "Bileşen listesinde belirtilmeli",
+   "gerekce": "AB Ek III s.331",
+   "kural_id": "EU-III-331",
+   "grup_adi": null,
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  },
+  {
+   "yetki_alani": "AB",
+   "inci": "MENTHOL",
+   "C": 0.1,
+   "esik": 0.001,
+   "tur": "alerjen",
+   "metin": "Bileşen listesinde belirtilmeli",
+   "gerekce": "AB Ek III s.338",
+   "kural_id": "EU-III-338",
+   "grup_adi": null,
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "CAMPHOR",
+   "C": 0.1,
+   "esik": 0.001,
+   "tur": "alerjen",
+   "metin": "Bileşen listesinde belirtilmeli",
+   "gerekce": "TR Ek III s.331",
+   "kural_id": "TR-III-331",
+   "grup_adi": null,
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "MENTHOL",
+   "C": 0.1,
+   "esik": 0.001,
+   "tur": "alerjen",
+   "metin": "Bileşen listesinde belirtilmeli",
+   "gerekce": "TR Ek III s.338",
+   "kural_id": "TR-III-338",
+   "grup_adi": null,
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "BORIC ACID",
+   "C": 0.5,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "3 yaş altı çocuklar için kullanılmamalıdır. Soyucu olarak ya da tahriş olmuş ciltte kullanılmamalıdır.",
+   "gerekce": "TR Ek III s.1a",
+   "kural_id": "TR-III-1a",
+   "grup_adi": null,
+   "dogrulama_durumu": "taslak"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "BORIC ACID",
+   "C": 0.5,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Yutulmamalıdır. 3 yaş altı çocuklar için kullanılmamalıdır.",
+   "gerekce": "TR Ek III s.1a",
+   "kural_id": "TR-III-1a",
+   "grup_adi": null,
+   "dogrulama_durumu": "taslak"
+  }
+ ],
+ "uyarilar": [],
+ "cakismalar": [
+  {
+   "yetki_alani": "TR",
+   "tur": "veri_eksik",
+   "aciklama": "HM-10 (Cremogen Hamamelis Dest.): HAMAMELIS VIRGINIANA WATER için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "veri_eksik",
+   "aciklama": "HM-10 (Cremogen Hamamelis Dest.): HAMAMELIS VIRGINIANA WATER için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  },
+  {
+   "tur": "yetki_alani_ayrismasi",
+   "engelleyici": false,
+   "aciklama": "AB ve TR sonuçları farklı: TR=uzman_incelemesi_gerekli, AB=uygun_degil"
+  }
+ ],
+ "eksik_veriler": [
+  "HM-01 (Emulgade F Special): bileşim durumu 'beyan_edilmemis'; 'CETEARYL ALCOHOL' payı için TDS/bileşim belgesi gerekli",
+  "HM-01 (Emulgade F Special): bileşim durumu 'beyan_edilmemis'; 'PEG-40 CASTOR OIL' payı için TDS/bileşim belgesi gerekli",
+  "HM-01 (Emulgade F Special): bileşim durumu 'beyan_edilmemis'; 'SODIUM CETEARYL SULFATE' payı için TDS/bileşim belgesi gerekli",
+  "HM-03 (Vitamin (A+D3) Concentrate CLR): bileşim durumu 'beyan_edilmemis'; 'RETINYL PALMITATE' payı için TDS/bileşim belgesi gerekli",
+  "HM-10 (Cremogen Hamamelis Dest.): bileşim durumu 'beyan_edilmemis'; 'HAMAMELIS VIRGINIANA WATER' payı için TDS/bileşim belgesi gerekli",
+  "[AB] HM-10: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli",
+  "[TR] HM-10: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "face_cream",
+   "face_products",
+   "leave_on_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": false,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "CETEARYL ALCOHOL",
+   "cas": [
+    "67762-27-0"
+   ],
+   "C_min": 0.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-01: 2 × [0–100]/100 = [0–2] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PEG-40 CASTOR OIL",
+   "cas": [
+    "61791-12-6"
+   ],
+   "C_min": 0.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-01: 2 × [0–100]/100 = [0–2] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM CETEARYL SULFATE",
+   "cas": [
+    "59186-41-3"
+   ],
+   "C_min": 0.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-01: 2 × [0–100]/100 = [0–2] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "DECYL OLEATE",
+   "cas": [
+    "3687-46-5"
+   ],
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-02: 2 × 100/100 = 2"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "RETINYL PALMITATE",
+   "cas": [
+    "79-81-2"
+   ],
+   "C_min": 0.0,
+   "C_max": 0.2,
+   "C_alerjen_max": 0.2,
+   "hesap_adimlari": [
+    "HM-03: 0.2 × [0–100]/100 = [0–0.2] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-III-376"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "MENTHOL",
+   "cas": [
+    "89-78-1"
+   ],
+   "C_min": 0.1,
+   "C_max": 0.1,
+   "C_alerjen_max": 0.1,
+   "hesap_adimlari": [
+    "HM-04: 0.1 × 100/100 = 0.1"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-III-338"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-III-338"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CAMPHOR",
+   "cas": [
+    "76-22-2"
+   ],
+   "C_min": 0.1,
+   "C_max": 0.1,
+   "C_alerjen_max": 0.1,
+   "hesap_adimlari": [
+    "HM-05: 0.1 × 100/100 = 0.1"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-III-331"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-III-331"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "ALCOHOL",
+   "cas": [
+    "64-17-5"
+   ],
+   "C_min": 28.8,
+   "C_max": 28.8,
+   "C_alerjen_max": 28.8,
+   "hesap_adimlari": [
+    "HM-06: 30 × 96/100 = 28.8"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "AQUA",
+   "cas": [
+    "7732-18-5"
+   ],
+   "C_min": 58.5,
+   "C_max": 58.5,
+   "C_alerjen_max": 58.5,
+   "hesap_adimlari": [
+    "HM-06: 30 × 4/100 = 1.2",
+    "HM-08: 57.3 × 100/100 = 57.3",
+    "Toplam C(AQUA) = 58.5"
+   ],
+   "ham_maddeler": [
+    "HM-06",
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CARBOMER",
+   "cas": [
+    "9003-01-4"
+   ],
+   "C_min": 0.3,
+   "C_max": 0.3,
+   "C_alerjen_max": 0.3,
+   "hesap_adimlari": [
+    "HM-07: 0.3 × 100/100 = 0.3"
+   ],
+   "ham_maddeler": [
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERIN",
+   "cas": [
+    "56-81-5"
+   ],
+   "C_min": 2.0,
+   "C_max": 2.0,
+   "C_alerjen_max": 2.0,
+   "hesap_adimlari": [
+    "HM-09: 2 × 100/100 = 2"
+   ],
+   "ham_maddeler": [
+    "HM-09"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "HAMAMELIS VIRGINIANA WATER",
+   "cas": [
+    "84696-19-5"
+   ],
+   "C_min": 0.0,
+   "C_max": 5.0,
+   "C_alerjen_max": 5.0,
+   "hesap_adimlari": [
+    "HM-10: 5 × [0–100]/100 = [0–5] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-10"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "BORIC ACID",
+   "cas": [
+    "10043-35-3"
+   ],
+   "C_min": 0.5,
+   "C_max": 0.5,
+   "C_alerjen_max": 0.5,
+   "hesap_adimlari": [
+    "HM-11: 0.5 × 100/100 = 0.5"
+   ],
+   "ham_maddeler": [
+    "HM-11"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-III-1a"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-II-1395"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "TRIETHANOLAMINE",
+   "cas": [
+    "102-71-6"
+   ],
+   "C_min": 0.5,
+   "C_max": 0.5,
+   "C_alerjen_max": 0.5,
+   "hesap_adimlari": [
+    "HM-12: 0.5 × 100/100 = 0.5"
+   ],
+   "ham_maddeler": [
+    "HM-12"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-96fb8896ca02a31d",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

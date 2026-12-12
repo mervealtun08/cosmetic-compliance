@@ -1,0 +1,547 @@
+{
+ "vaka_kodu": "GF-022",
+ "karar": "uygun",
+ "yetki_alani_sonuclari": {
+  "TR": "uygun",
+  "AB": "uygun"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+  ],
+  "AB": [
+   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+  ]
+ },
+ "tetiklenen_kurallar": [],
+ "etiket_yukumlulukleri": [
+  {
+   "yetki_alani": "AB",
+   "inci": "JASMINUM OFFICINALE (JASMINE) OIL",
+   "C": 27.0,
+   "esik": 0.001,
+   "tur": "alerjen_grup",
+   "metin": "Bileşen listesinde 'Jasmine Oil/Extract' grup adı yazılmalı",
+   "gerekce": "AB Ek III s.357 (grup adı: h sütunu)",
+   "kural_id": "EU-III-357",
+   "grup_adi": "Jasmine Oil/Extract",
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "JASMINUM OFFICINALE (JASMINE) OIL",
+   "C": 27.0,
+   "esik": 0.001,
+   "tur": "alerjen_grup",
+   "metin": "Bileşen listesinde 'Jasmine Oil/Extract' grup adı yazılmalı",
+   "gerekce": "TR Ek III s.357 (grup adı: h sütunu)",
+   "kural_id": "TR-III-357",
+   "grup_adi": "Jasmine Oil/Extract",
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  }
+ ],
+ "uyarilar": [],
+ "cakismalar": [
+  {
+   "yetki_alani": "TR",
+   "tur": "veri_eksik",
+   "aciklama": "HM-01 (Jasmin Butter): JASMINUM OFFICINALE (JASMINE) OIL için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "veri_eksik",
+   "aciklama": "HM-08 (Cutibiome CLR): LEPTOSPERMUM SCOPARIUM BRANCH/LEAF OIL, MAGNOLIA OFFICINALIS BARK EXTRACT, PIPER NIGRUM (PEPPER) SEED EXTRACT için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "veri_eksik",
+   "aciklama": "HM-01 (Jasmin Butter): JASMINUM OFFICINALE (JASMINE) OIL için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "veri_eksik",
+   "aciklama": "HM-08 (Cutibiome CLR): LEPTOSPERMUM SCOPARIUM BRANCH/LEAF OIL, MAGNOLIA OFFICINALIS BARK EXTRACT, PIPER NIGRUM (PEPPER) SEED EXTRACT için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  }
+ ],
+ "eksik_veriler": [
+  "HM-01 (Jasmin Butter): bileşim durumu 'beyan_edilmemis'; 'HYDROGENATED VEGETABLE OIL' payı için TDS/bileşim belgesi gerekli",
+  "HM-01 (Jasmin Butter): bileşim durumu 'beyan_edilmemis'; 'JASMINUM OFFICINALE (JASMINE) OIL' payı için TDS/bileşim belgesi gerekli",
+  "HM-01 (Jasmin Butter): bileşim durumu 'beyan_edilmemis'; 'PRUNUS AMYGDALUS DULCIS (SWEET ALMOND) OIL' payı için TDS/bileşim belgesi gerekli",
+  "HM-05 (VAS - Vegetable Alternative to Silicone): bileşim durumu 'beyan_edilmemis'; 'HYDROGENATED ETHYLHEXYL OLIVATE' payı için TDS/bileşim belgesi gerekli",
+  "HM-05 (VAS - Vegetable Alternative to Silicone): bileşim durumu 'beyan_edilmemis'; 'HYDROGENATED OLIVE OIL UNSAPONIFIABLES' payı için TDS/bileşim belgesi gerekli",
+  "HM-07 (Dermofeel Toco 70 Non-GMO): bileşim durumu 'beyan_edilmemis'; 'HELIANTHUS ANNUUS (SUNFLOWER) SEED OIL' payı için TDS/bileşim belgesi gerekli",
+  "HM-07 (Dermofeel Toco 70 Non-GMO): bileşim durumu 'beyan_edilmemis'; 'TOCOPHEROL' payı için TDS/bileşim belgesi gerekli",
+  "HM-08 (Cutibiome CLR): bileşim durumu 'beyan_edilmemis'; 'LEPTOSPERMUM SCOPARIUM BRANCH/LEAF OIL' payı için TDS/bileşim belgesi gerekli",
+  "HM-08 (Cutibiome CLR): bileşim durumu 'beyan_edilmemis'; 'MAGNOLIA OFFICINALIS BARK EXTRACT' payı için TDS/bileşim belgesi gerekli",
+  "HM-08 (Cutibiome CLR): bileşim durumu 'beyan_edilmemis'; 'OCTYLDODECANOL' payı için TDS/bileşim belgesi gerekli",
+  "HM-08 (Cutibiome CLR): bileşim durumu 'beyan_edilmemis'; 'PIPER NIGRUM (PEPPER) SEED EXTRACT' payı için TDS/bileşim belgesi gerekli",
+  "[AB] HM-01: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli",
+  "[AB] HM-08: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli",
+  "[TR] HM-01: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli",
+  "[TR] HM-08: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "face_products",
+   "leave_on_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": false,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "PRUNUS AMYGDALUS DULCIS (SWEET ALMOND) OIL",
+   "cas": [
+    "8007-69-0"
+   ],
+   "C_min": 0.0,
+   "C_max": 27.0,
+   "C_alerjen_max": 27.0,
+   "hesap_adimlari": [
+    "HM-01: 27 × [0–100]/100 = [0–27] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "HYDROGENATED VEGETABLE OIL",
+   "cas": [
+    "68334-28-1"
+   ],
+   "C_min": 0.0,
+   "C_max": 27.0,
+   "C_alerjen_max": 27.0,
+   "hesap_adimlari": [
+    "HM-01: 27 × [0–100]/100 = [0–27] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "JASMINUM OFFICINALE (JASMINE) OIL",
+   "cas": [
+    "8022-96-6"
+   ],
+   "C_min": 0.0,
+   "C_max": 27.0,
+   "C_alerjen_max": 27.0,
+   "hesap_adimlari": [
+    "HM-01: 27 × [0–100]/100 = [0–27] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-III-357"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-III-357"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "EUPHORBIA CERIFERA (CANDELILLA) WAX",
+   "cas": [
+    "8006-44-8"
+   ],
+   "C_min": 2.5,
+   "C_max": 2.5,
+   "C_alerjen_max": 2.5,
+   "hesap_adimlari": [
+    "HM-02: 2.5 × 100/100 = 2.5"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "HYDROGENATED SUNFLOWER SEED OIL",
+   "cas": [
+    "68937-99-5"
+   ],
+   "C_min": 7.4,
+   "C_max": 7.4,
+   "C_alerjen_max": 7.4,
+   "hesap_adimlari": [
+    "HM-03: 7.4 × 100/100 = 7.4"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CAPRYLIC/CAPRIC TRIGLYCERIDE",
+   "cas": [
+    "73398-61-5"
+   ],
+   "C_min": 35.0,
+   "C_max": 35.0,
+   "C_alerjen_max": 35.0,
+   "hesap_adimlari": [
+    "HM-04: 35 × 100/100 = 35"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "HYDROGENATED ETHYLHEXYL OLIVATE",
+   "cas": [
+    "22047-49-0"
+   ],
+   "C_min": 0.0,
+   "C_max": 15.0,
+   "C_alerjen_max": 15.0,
+   "hesap_adimlari": [
+    "HM-05: 15 × [0–100]/100 = [0–15] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "HYDROGENATED OLIVE OIL UNSAPONIFIABLES",
+   "cas": [
+    "111-01-3"
+   ],
+   "C_min": 0.0,
+   "C_max": 15.0,
+   "C_alerjen_max": 15.0,
+   "hesap_adimlari": [
+    "HM-05: 15 × [0–100]/100 = [0–15] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SUCROSE TETRASTEARATE TRIACETATE",
+   "cas": [
+    "126-13-6"
+   ],
+   "C_min": 10.0,
+   "C_max": 10.0,
+   "C_alerjen_max": 10.0,
+   "hesap_adimlari": [
+    "HM-06: 10 × 100/100 = 10"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "TOCOPHEROL",
+   "cas": [
+    "59-02-9"
+   ],
+   "C_min": 0.0,
+   "C_max": 0.1,
+   "C_alerjen_max": 0.1,
+   "hesap_adimlari": [
+    "HM-07: 0.1 × [0–100]/100 = [0–0.1] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "HELIANTHUS ANNUUS (SUNFLOWER) SEED OIL",
+   "cas": [
+    "8001-21-6"
+   ],
+   "C_min": 0.0,
+   "C_max": 0.1,
+   "C_alerjen_max": 0.1,
+   "hesap_adimlari": [
+    "HM-07: 0.1 × [0–100]/100 = [0–0.1] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "OCTYLDODECANOL",
+   "cas": [
+    "5333-42-6"
+   ],
+   "C_min": 0.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-08: 3 × [0–100]/100 = [0–3] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "LEPTOSPERMUM SCOPARIUM BRANCH/LEAF OIL",
+   "cas": [
+    "223749-44-8"
+   ],
+   "C_min": 0.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-08: 3 × [0–100]/100 = [0–3] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PIPER NIGRUM (PEPPER) SEED EXTRACT",
+   "cas": [
+    "84929-41-9"
+   ],
+   "C_min": 0.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-08: 3 × [0–100]/100 = [0–3] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "MAGNOLIA OFFICINALIS BARK EXTRACT",
+   "cas": [
+    "223749-68-6"
+   ],
+   "C_min": 0.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-08: 3 × [0–100]/100 = [0–3] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-4b9d3dacb3fbbcaa",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

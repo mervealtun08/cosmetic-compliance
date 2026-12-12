@@ -65,5 +65,19 @@
   "verified_by": null,
   "verified_date": null,
   "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'Etanol ve izopropil alkolü denatüre etmek için'; sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f).",
-  "eu_counterpart": "EU-III-52"
+  "eu_counterpart": "EU-III-52",
+  "verification": {
+    "status": "taslak",
+    "checks": [
+      "sema",
+      "kaynak",
+      "kisit_tipi",
+      "ab_tr_tutarlilik"
+    ],
+    "failed_checks": [
+      "kapsam: scope.product_types unmapped_scope; limits[0].applies_to unmapped_scope; structuring.limits=partial; structuring.unparsed (1 metin)"
+    ],
+    "date": "2026-12-11",
+    "by": null
+  }
 }

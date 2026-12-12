@@ -1,0 +1,18 @@
+{
+ "covers_salts": {
+  "true": 555,
+  "false": 239,
+  "null": 28,
+  "mevcut_dokunulmadi": 32
+ },
+ "kapsam_notlari": [
+  "EU-III-59: scope.product_types unmapped_scope -> ['all'] ('(a) Powdery products intended to be used for children under 3 years of age (b) Other products')",
+  "EU-III-70 (h): limits.applies_to unmapped_scope -> {'applies_to': 'rinse_off_products', 'except_product_types': ['oral_products']} ('Skin and hair rinse-off products')",
+  "EU-III-75 (b): limits.applies_to unmapped_scope -> {'applies_to': 'rinse_off_products', 'except_product_types': ['oral_products', 'bath_shower_products']} ('Rinse-off skin and hair products (except shower gel/bath products)')",
+  "EU-III-99 (c): limits.applies_to unmapped_scope -> {'applies_to_all_of': ['self_tanning_products', 'face_products']} ('Self-tanning products for the face')",
+  "EU-III-99: structuring.limits partial -> complete, unparsed (yalnız unmapped_scope notu) kaldırıldı",
+  "TR-III-59: scope.product_types unmapped_scope -> ['all'] ('(a) 3 yaş altı çocuklar için hazırlanan toz ürünler (b) Diğer ürünler')",
+  "TR-III-99 (c): limits.applies_to unmapped_scope -> {'applies_to_all_of': ['self_tanning_products', 'face_products']} ('Otobronzan yüz ürünleri')",
+  "TR-III-99: structuring.limits partial -> complete, unparsed (yalnız unmapped_scope notu) kaldırıldı"
+ ]
+}

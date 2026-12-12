@@ -1,0 +1,432 @@
+{
+ "vaka_kodu": "GF-027",
+ "karar": "uzman_incelemesi_gerekli",
+ "yetki_alani_sonuclari": {
+  "TR": "uzman_incelemesi_gerekli",
+  "AB": "uzman_incelemesi_gerekli"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "TR-III-2a (THIOGLYCOLIC ACID): alt sınır seçilemedi: alt bent (b) kapsamı eşlenmemiş: Tüy dökücüler (depilatuvarlar); ürün verisinden doğrulanamayan koşul: kullanıma hazır üründe pH 7 – 9,5; ürün verisinden doğrulanamayan koşul: kullanıma hazır üründe pH 7 – 9,5; ürün verisinden doğrulanamayan koşul: kullanıma hazır üründe pH 7 – 9,5",
+   "TR-III-4 (AMMONIA): hesaplama bazı 'element_esdegeri' için dönüşüm yapılamadı: 'AMMONIA' için 'NH3' eşdeğeri katsayısı tabloda yok",
+   "INPUT-KIMYASAL-REAKSIYON: Üretimde kimyasal reaksiyon beyan edilmiş; bitmiş ürün bileşimi girdiden farklıdır"
+  ],
+  "AB": [
+   "EU-III-2a (THIOGLYCOLIC ACID): alt sınır seçilemedi: alt bent (b) kapsamı eşlenmemiş: Depilatories; ürün verisinden doğrulanamayan koşul: ready for use pH 7 to 9,5; ürün verisinden doğrulanamayan koşul: ready for use pH 7 to 9,5; ürün verisinden doğrulanamayan koşul: ready for use pH 7 to 9,5",
+   "EU-III-4 (AMMONIA): hesaplama bazı 'element_esdegeri' için dönüşüm yapılamadı: 'AMMONIA' için 'NH 3' eşdeğeri katsayısı tabloda yok",
+   "INPUT-KIMYASAL-REAKSIYON: Üretimde kimyasal reaksiyon beyan edilmiş; bitmiş ürün bileşimi girdiden farklıdır"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-III-2a",
+   "inci": "THIOGLYCOLIC ACID",
+   "C_min": 10.0,
+   "C_max": 10.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "belirsizlik",
+   "rol": "birincil",
+   "gerekce": "alt sınır seçilemedi: alt bent (b) kapsamı eşlenmemiş: Depilatories; ürün verisinden doğrulanamayan koşul: ready for use pH 7 to 9,5; ürün verisinden doğrulanamayan koşul: ready for use pH 7 to 9,5; ürün verisinden doğrulanamayan koşul: ready for use pH 7 to 9,5",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-02: 12.5 × 80/100 = 10"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "III",
+    "sira": "2a",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "2a | Thioglycolic acid and its salts | Thioglycolic acid | 68-11-1 | 200-677-4 | (a) Hair waving or straightening products (b) Depilatories (c) Other hair rinse-off products (d) Products intended for eyelash waving | (a) (i) 8 % (ii) 11 % (b) 5 % (c) 2 % (d) 11 % The abovementioned percentages are calculated as thioglycolic acid | (a) (i) General use ready for use pH 7 to 9,5 (ii) Professional use ready for use pH 7 to 9,5 (b) ready for use pH 7 to 12,7 (c) ready for use pH 7 to 9,5 (d) For professional use ready for use pH 7 to 9,5 | Conditions of use: (a) (b) (c) (d) Avoid contact with eyes ",
+    "konum": "Annex III, reference number 2a",
+    "getiren_degisiklik": "Commission Regulation (EU) 2015/1190 (M9)"
+   },
+   "yururluk_tarihi": "2015-08-10",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-III-4",
+   "inci": "AMMONIA",
+   "C_min": 4.7,
+   "C_max": 4.7,
+   "sinir": 6.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "'AMMONIA' için 'NH 3' eşdeğeri katsayısı tabloda yok",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "hesaplama bazı 'element_esdegeri' için dönüşüm yapılamadı: 'AMMONIA' için 'NH 3' eşdeğeri katsayısı tabloda yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-03: 18.8 × 25/100 = 4.7"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "III",
+    "sira": "4",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "4 | Ammonia | Ammonia | 7664-41-7/1336-21-6 | 231-635-3/215-647-6 |  | 6 % (as NH 3 ) |  | Above 2 %: Contains ammonia",
+    "konum": "Annex III, reference number 4",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-III-2a",
+   "inci": "THIOGLYCOLIC ACID",
+   "C_min": 10.0,
+   "C_max": 10.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "belirsizlik",
+   "rol": "birincil",
+   "gerekce": "alt sınır seçilemedi: alt bent (b) kapsamı eşlenmemiş: Tüy dökücüler (depilatuvarlar); ürün verisinden doğrulanamayan koşul: kullanıma hazır üründe pH 7 – 9,5; ürün verisinden doğrulanamayan koşul: kullanıma hazır üründe pH 7 – 9,5; ürün verisinden doğrulanamayan koşul: kullanıma hazır üründe pH 7 – 9,5",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-02: 12.5 × 80/100 = 10"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "III",
+    "sira": "2a",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "2a | Tiyoglikolik asit ve tuzları | Thioglycolic acid | 68-11-1 | 200-677- 4 | (a) Saç dalgalandırıcı veya düzleştirici ürünler (b) Tüy dökücüler (depilatuvarlar) (c) Diğer durulanan saç ürünleri (d) Kirpik perması için kullanılan ürünler | (a) (i) % 8 (ii) % 11 (b) % 5 (c) % 2 (d) %11 Yukarıda belirtilen yüzdeler tiyoglikolik asit olarak hesaplanmıştır. | (a) Genel kullanım kullanıma hazır üründe pH 7 – 9,5 Profesyonel kullanım kullanıma hazır üründe pH 7 – 9,5 (b) kullanıma hazır üründe pH 7 – 12,7 (c) kullanıma hazır üründe pH 7 – 9,5 (d) Profesyonel kullanım kullanıma hazır üründe pH 7 – 9",
+    "konum": "Ek III, referans numarası 2a",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-III-4",
+   "inci": "AMMONIA",
+   "C_min": 4.7,
+   "C_max": 4.7,
+   "sinir": 6.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "'AMMONIA' için 'NH3' eşdeğeri katsayısı tabloda yok",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "hesaplama bazı 'element_esdegeri' için dönüşüm yapılamadı: 'AMMONIA' için 'NH3' eşdeğeri katsayısı tabloda yok",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-03: 18.8 × 25/100 = 4.7"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "III",
+    "sira": "4",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "4 | Amonyak | Ammonia | 7664-41- 7/ 1336-21- 6 | 231-635- 3/ 215-647- 6 |  | %6 (NH3 olarak) |  | %2’nin üzerindeki konsantrasyonlar için: Amonyak içerir.",
+    "konum": "Ek III, referans numarası 4",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  }
+ ],
+ "etiket_yukumlulukleri": [
+  {
+   "yetki_alani": "AB",
+   "inci": "AMMONIA",
+   "C": 4.7,
+   "esik": 2.0,
+   "tur": "uyari_metni",
+   "metin": "Contains ammonia",
+   "gerekce": "AB Ek III s.4",
+   "kural_id": "EU-III-4",
+   "grup_adi": null,
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  },
+  {
+   "yetki_alani": "AB",
+   "inci": "THIOGLYCOLIC ACID",
+   "C": 10.0,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Avoid contact with eyes Rinse eyes immediately if product comes into contact with them.",
+   "gerekce": "AB Ek III s.2a",
+   "kural_id": "EU-III-2a",
+   "grup_adi": null,
+   "dogrulama_durumu": "taslak"
+  },
+  {
+   "yetki_alani": "AB",
+   "inci": "THIOGLYCOLIC ACID",
+   "C": 10.0,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Wear suitable gloves",
+   "gerekce": "AB Ek III s.2a",
+   "kural_id": "EU-III-2a",
+   "grup_adi": null,
+   "dogrulama_durumu": "taslak"
+  },
+  {
+   "yetki_alani": "AB",
+   "inci": "THIOGLYCOLIC ACID",
+   "C": 10.0,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Contains thioglycolate Follow the instructions Keep out of reach of children",
+   "gerekce": "AB Ek III s.2a",
+   "kural_id": "EU-III-2a",
+   "grup_adi": null,
+   "dogrulama_durumu": "taslak"
+  },
+  {
+   "yetki_alani": "AB",
+   "inci": "THIOGLYCOLIC ACID",
+   "C": 10.0,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "For professional use only Contains thioglycolate Follow the instructions",
+   "gerekce": "AB Ek III s.2a",
+   "kural_id": "EU-III-2a",
+   "grup_adi": null,
+   "dogrulama_durumu": "taslak"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "AMMONIA",
+   "C": 4.7,
+   "esik": 2.0,
+   "tur": "uyari_metni",
+   "metin": "Amonyak içerir.",
+   "gerekce": "TR Ek III s.4",
+   "kural_id": "TR-III-4",
+   "grup_adi": null,
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "THIOGLYCOLIC ACID",
+   "C": 10.0,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Göz ile temasından kaçınınız. Gözle temas halinde derhal bol su ile durulayınız.",
+   "gerekce": "TR Ek III s.2a",
+   "kural_id": "TR-III-2a",
+   "grup_adi": null,
+   "dogrulama_durumu": "taslak"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "THIOGLYCOLIC ACID",
+   "C": 10.0,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Uygun eldiven kullanınız.",
+   "gerekce": "TR Ek III s.2a",
+   "kural_id": "TR-III-2a",
+   "grup_adi": null,
+   "dogrulama_durumu": "taslak"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "THIOGLYCOLIC ACID",
+   "C": 10.0,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Tiyoglikolat içerir. Kullanım talimatlarına uyunuz. Çocukların erişebileceği yerlerden uzak tutunuz.",
+   "gerekce": "TR Ek III s.2a",
+   "kural_id": "TR-III-2a",
+   "grup_adi": null,
+   "dogrulama_durumu": "taslak"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "THIOGLYCOLIC ACID",
+   "C": 10.0,
+   "esik": null,
+   "tur": "uyari_metni",
+   "metin": "Sadece profesyonel kullanım içindir. Tiyoglikolat içerir. Kullanım talimatlarına uyunuz.",
+   "gerekce": "TR Ek III s.2a",
+   "kural_id": "TR-III-2a",
+   "grup_adi": null,
+   "dogrulama_durumu": "taslak"
+  }
+ ],
+ "uyarilar": [
+  "[AB] EU-III-2a (THIOGLYCOLIC ACID): yalnız profesyonel kullanım — Professional use",
+  "[TR] TR-III-2a (THIOGLYCOLIC ACID): yalnız profesyonel kullanım — Profesyonel kullanım"
+ ],
+ "cakismalar": [],
+ "eksik_veriler": [
+  "INPUT-KIMYASAL-REAKSIYON: Üretimde kimyasal reaksiyon beyan edilmiş; bitmiş ürün bileşimi girdiden farklıdır",
+  "[AB] THIOGLYCOLIC ACID: EU-III-2a — ready for use pH 7 to 9,5",
+  "[TR] THIOGLYCOLIC ACID: TR-III-2a — kullanıma hazır üründe pH 7 – 9,5"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "hair_products",
+   "rinse_off_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": true,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "HYDROXYETHYL CETYLDIMONIUM PHOSPHATE",
+   "cas": [
+    "89452-22-2"
+   ],
+   "C_min": 1.5,
+   "C_max": 1.5,
+   "C_alerjen_max": 1.5,
+   "hesap_adimlari": [
+    "HM-01: 1.5 × 100/100 = 1.5"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "THIOGLYCOLIC ACID",
+   "cas": [
+    "68-11-1"
+   ],
+   "C_min": 10.0,
+   "C_max": 10.0,
+   "C_alerjen_max": 10.0,
+   "hesap_adimlari": [
+    "HM-02: 12.5 × 80/100 = 10"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-III-2a"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-III-2a"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "AQUA",
+   "cas": [
+    "7732-18-5"
+   ],
+   "C_min": 83.8,
+   "C_max": 83.8,
+   "C_alerjen_max": 83.8,
+   "hesap_adimlari": [
+    "HM-02: 12.5 × 20/100 = 2.5",
+    "HM-03: 18.8 × 75/100 = 14.1",
+    "HM-04: 67.2 × 100/100 = 67.2",
+    "Toplam C(AQUA) = 83.8"
+   ],
+   "ham_maddeler": [
+    "HM-02",
+    "HM-03",
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "AMMONIA",
+   "cas": [
+    "7664-41-7"
+   ],
+   "C_min": 4.7,
+   "C_max": 4.7,
+   "C_alerjen_max": 4.7,
+   "hesap_adimlari": [
+    "HM-03: 18.8 × 25/100 = 4.7"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-III-4"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-III-4"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-d484110ce8b5a580",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

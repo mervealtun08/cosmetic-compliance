@@ -1,0 +1,253 @@
+{
+ "vaka_kodu": "GF-062",
+ "karar": "uygun_degil",
+ "yetki_alani_sonuclari": {
+  "AB": "uygun_degil"
+ },
+ "karar_gerekcesi": {
+  "AB": [
+   "EU-II-1730 (4-METHYLBENZYLIDENE CAMPHOR): Ek II yasaklı madde formülde bulunuyor (C = %4–%4)"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-II-1730",
+   "inci": "4-METHYLBENZYLIDENE CAMPHOR",
+   "C_min": 4.0,
+   "C_max": 4.0,
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
+   "sonuc": "uygun_degil",
+   "ham_sonuc": "uygun_degil",
+   "kategori": "yasak",
+   "rol": "birincil",
+   "gerekce": "Ek II yasaklı madde formülde bulunuyor (C = %4–%4)",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-03: 4 × 100/100 = 4"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "II",
+    "sira": "1730",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "1730 | 3-(4'-methylbenzylidene)-camphor ( 12); [INCI: 4-Methylbenzylidene Camphor] | 36861-47-9/ 38102-62-4 | 253-242-6/-",
+    "konum": "Annex II, reference number 1730 (PDF s. 137)",
+    "getiren_degisiklik": "Commission Regulation (EU) 2024/996 (M51)"
+   },
+   "yururluk_tarihi": "2024-04-24",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-29",
+   "inci": "PHENOXYETHANOL",
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "sinir": 1.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uygun",
+   "ham_sonuc": "uygun",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "C %1 <= sınır %1",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-06: 1 × 100/100 = 1"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "29",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "29 | 2-Phenoxyethanol | Phenoxyethanol | 122-99-6 | 204-589-7 |  | 1,0 % |  | ",
+    "konum": "Annex V, reference number 29",
+    "getiren_degisiklik": "Regulation (EC) No 1223/2009 (B, asıl metin)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  }
+ ],
+ "etiket_yukumlulukleri": [],
+ "uyarilar": [],
+ "cakismalar": [
+  {
+   "yetki_alani": "AB",
+   "tur": "islev_belirsiz",
+   "aciklama": "HM-03 'UV filtresi' işleviyle beyan edildi ama içindeki hiçbir bileşen AB Ek VI pozitif listesinde bulunamadı",
+   "engelleyici": true
+  }
+ ],
+ "eksik_veriler": [],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "body_products",
+   "leave_on_products",
+   "sunscreen_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": false,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "AQUA",
+   "cas": [
+    "7732-18-5"
+   ],
+   "C_min": 76.0,
+   "C_max": 76.0,
+   "C_alerjen_max": 76.0,
+   "hesap_adimlari": [
+    "HM-01: 76 × 100/100 = 76"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERIN",
+   "cas": [
+    "56-81-5"
+   ],
+   "C_min": 4.0,
+   "C_max": 4.0,
+   "C_alerjen_max": 4.0,
+   "hesap_adimlari": [
+    "HM-02: 4 × 100/100 = 4"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "4-METHYLBENZYLIDENE CAMPHOR",
+   "cas": [
+    "36861-47-9"
+   ],
+   "C_min": 4.0,
+   "C_max": 4.0,
+   "C_alerjen_max": 4.0,
+   "hesap_adimlari": [
+    "HM-03: 4 × 100/100 = 4"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-II-1730"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CAPRYLIC/CAPRIC TRIGLYCERIDE",
+   "cas": [
+    "73398-61-5"
+   ],
+   "C_min": 12.0,
+   "C_max": 12.0,
+   "C_alerjen_max": 12.0,
+   "hesap_adimlari": [
+    "HM-04: 12 × 100/100 = 12"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CETEARYL ALCOHOL",
+   "cas": [
+    "67762-27-0"
+   ],
+   "C_min": 3.0,
+   "C_max": 3.0,
+   "C_alerjen_max": 3.0,
+   "hesap_adimlari": [
+    "HM-05: 3 × 100/100 = 3"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PHENOXYETHANOL",
+   "cas": [
+    "122-99-6"
+   ],
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-06: 1 × 100/100 = 1"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-V-29"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-72c4da0152653513",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

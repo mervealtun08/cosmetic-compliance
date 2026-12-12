@@ -1,0 +1,441 @@
+{
+ "vaka_kodu": "GF-007",
+ "karar": "uzman_incelemesi_gerekli",
+ "yetki_alani_sonuclari": {
+  "TR": "uzman_incelemesi_gerekli",
+  "AB": "uzman_incelemesi_gerekli"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "TR-V-34 (BENZYL ALCOHOL): belirsizlik aralığı sınırı kesiyor: C %0–%50, sınır %1; TDS/bileşim belgesi gerekli"
+  ],
+  "AB": [
+   "EU-V-34 (BENZYL ALCOHOL): belirsizlik aralığı sınırı kesiyor: C %0–%50, sınır %1; TDS/bileşim belgesi gerekli"
+  ]
+ },
+ "tetiklenen_kurallar": [
+  {
+   "yetki_alani": "AB",
+   "kural_id": "EU-V-34",
+   "inci": "BENZYL ALCOHOL",
+   "C_min": 0.0,
+   "C_max": 50.0,
+   "sinir": 1.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "belirsizlik aralığı sınırı kesiyor: C %0–%50, sınır %1; TDS/bileşim belgesi gerekli",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-02: [0–50] (q.s.) × [100–100]/100 = [0–50] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Tüzük (AT) No 1223/2009 (AB Kozmetik Ürünler Tüzüğü)",
+    "ek": "V",
+    "sira": "34",
+    "metin_surumu": "CELEX 02009R1223-20260518",
+    "alinti": "34 | Benzyl alcohol ( 7 ) | Benzyl Alcohol | 100-51-6 | 202-859-9 |  | 1,0 % |  | ",
+    "konum": "Annex V, reference number 34",
+    "getiren_degisiklik": "Commission Regulation (EU) No 344/2013 (M1)"
+   },
+   "yururluk_tarihi": "2013-07-11",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  },
+  {
+   "yetki_alani": "TR",
+   "kural_id": "TR-V-34",
+   "inci": "BENZYL ALCOHOL",
+   "C_min": 0.0,
+   "C_max": 50.0,
+   "sinir": 1.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "doğrudan",
+   "sonuc": "uzman_incelemesi_gerekli",
+   "ham_sonuc": "uzman_incelemesi_gerekli",
+   "kategori": "azami_konsantrasyon",
+   "rol": "birincil",
+   "gerekce": "belirsizlik aralığı sınırı kesiyor: C %0–%50, sınır %1; TDS/bileşim belgesi gerekli",
+   "kapi_notu": null,
+   "hesap_adimlari": [
+    "HM-02: [0–50] (q.s.) × [100–100]/100 = [0–50] (en kötü durum)"
+   ],
+   "mevzuat_atfi": {
+    "mevzuat": "Kozmetik Ürünler Yönetmeliği (RG 08.05.2023/32184)",
+    "ek": "V",
+    "sira": "34",
+    "metin_surumu": "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480",
+    "alinti": "34 | Benzil alkol ( 7) | Benzyl Alcohol | 100-51-6 | 202-859-9 |  | % 1,0 |  | ",
+    "konum": "Ek V, referans numarası 34",
+    "getiren_degisiklik": "RG 08.05.2023/32184 mük. (asıl metin)"
+   },
+   "yururluk_tarihi": "2023-11-08",
+   "yururluk_durumu": "yururlukte",
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
+  }
+ ],
+ "etiket_yukumlulukleri": [
+  {
+   "yetki_alani": "AB",
+   "inci": "BENZYL ALCOHOL",
+   "C": 50.0,
+   "esik": 0.01,
+   "tur": "alerjen",
+   "metin": "Bileşen listesinde belirtilmeli",
+   "gerekce": "AB Ek III s.45",
+   "kural_id": "EU-III-45",
+   "grup_adi": null,
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  },
+  {
+   "yetki_alani": "TR",
+   "inci": "BENZYL ALCOHOL",
+   "C": 50.0,
+   "esik": 0.01,
+   "tur": "alerjen",
+   "metin": "Bileşen listesinde belirtilmeli",
+   "gerekce": "TR Ek III s.45",
+   "kural_id": "TR-III-45",
+   "grup_adi": null,
+   "dogrulama_durumu": "otomatik_dogrulandi"
+  }
+ ],
+ "uyarilar": [
+  "INPUT-QS: Birden çok q.s. ham maddesi: HM-02 (Benzyl Alcohol), HM-03 (Citric Acid), HM-04 (Water); her biri [0, %50] aralığında (en kötü durum) hesaplandı",
+  "[AB] EU-III-45 (BENZYL ALCOHOL) uygulanmadı: koruyucu amaçla kullanıldığından Ek V hükmü uygulanır",
+  "[TR] TR-III-45 (BENZYL ALCOHOL) uygulanmadı: koruyucu amaçla kullanıldığından Ek V hükmü uygulanır"
+ ],
+ "cakismalar": [],
+ "eksik_veriler": [
+  "HM-02 (Benzyl Alcohol): bileşim durumu 'tam'; 'BENZYL ALCOHOL' payı için TDS/bileşim belgesi gerekli",
+  "HM-03 (Citric Acid): bileşim durumu 'tam'; 'CITRIC ACID' payı için TDS/bileşim belgesi gerekli",
+  "HM-04 (Water): bileşim durumu 'tam'; 'AQUA' payı için TDS/bileşim belgesi gerekli"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "children_under_3_products",
+   "hair_products",
+   "rinse_off_products",
+   "shampoo"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": 0.0,
+  "durulanan": true,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "PEG-80 SORBITAN LAURATE",
+   "cas": [
+    "9005-64-5"
+   ],
+   "C_min": 9.7,
+   "C_max": 9.7,
+   "C_alerjen_max": 9.7,
+   "hesap_adimlari": [
+    "HM-01: 50 × 19.4/100 = 9.7"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM TRIDECETH SULFATE",
+   "cas": [
+    "25446-78-0"
+   ],
+   "C_min": 6.02,
+   "C_max": 6.02,
+   "C_alerjen_max": 6.02,
+   "hesap_adimlari": [
+    "HM-01: 50 × 12.04/100 = 6.02"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PEG-150 DISTEARATE",
+   "cas": [
+    "9005-08-7"
+   ],
+   "C_min": 2.5,
+   "C_max": 2.5,
+   "C_alerjen_max": 2.5,
+   "hesap_adimlari": [
+    "HM-01: 50 × 5/100 = 2.5"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "COCAMIDOPROPYL HYDROXYSULTAINE",
+   "cas": [
+    "68139-30-0"
+   ],
+   "C_min": 2.6,
+   "C_max": 2.6,
+   "C_alerjen_max": 2.6,
+   "hesap_adimlari": [
+    "HM-01: 50 × 5.2/100 = 2.6"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "DISODIUM LAUROAMPHODIACETATE",
+   "cas": [
+    "14350-97-1"
+   ],
+   "C_min": 5.3,
+   "C_max": 5.3,
+   "C_alerjen_max": 5.3,
+   "hesap_adimlari": [
+    "HM-01: 50 × 10.6/100 = 5.3"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM LAURETH-13 CARBOXYLATE",
+   "cas": [
+    "33939-64-9"
+   ],
+   "C_min": 1.0,
+   "C_max": 1.0,
+   "C_alerjen_max": 1.0,
+   "hesap_adimlari": [
+    "HM-01: 50 × 2/100 = 1"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "QUATERNIUM-15",
+   "cas": [
+    "4080-31-3"
+   ],
+   "C_min": 0.05,
+   "C_max": 0.05,
+   "C_alerjen_max": 0.05,
+   "hesap_adimlari": [
+    "HM-01: 50 × 0.1/100 = 0.05"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "AQUA",
+   "cas": [
+    "7732-18-5"
+   ],
+   "C_min": 22.83,
+   "C_max": 72.83,
+   "C_alerjen_max": 72.83,
+   "hesap_adimlari": [
+    "HM-01: 50 × 45.66/100 = 22.83",
+    "HM-04: [0–50] (q.s.) × [100–100]/100 = [0–50] (en kötü durum)",
+    "Toplam C(AQUA) = [22.83–72.83]"
+   ],
+   "ham_maddeler": [
+    "HM-01",
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "BENZYL ALCOHOL",
+   "cas": [
+    "100-51-6"
+   ],
+   "C_min": 0.0,
+   "C_max": 50.0,
+   "C_alerjen_max": 50.0,
+   "hesap_adimlari": [
+    "HM-02: [0–50] (q.s.) × [100–100]/100 = [0–50] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "cas",
+     "kurallar": [
+      "TR-III-45",
+      "TR-V-34"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "cas",
+     "kurallar": [
+      "EU-III-45",
+      "EU-V-34"
+     ],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CITRIC ACID",
+   "cas": [
+    "77-92-9"
+   ],
+   "C_min": 0.0,
+   "C_max": 50.0,
+   "C_alerjen_max": 50.0,
+   "hesap_adimlari": [
+    "HM-03: [0–50] (q.s.) × [100–100]/100 = [0–50] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-360f81a1a30608db",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

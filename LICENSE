@@ -19,3 +19,18 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---------------------------------------------------------------------------
+KAPSAM NOTU / SCOPE NOTE
+
+MIT lisansı yalnız bu depodaki KAYNAK KODU (src/, scripts/, tests/ ve yardımcı
+dosyalar) kapsar. Aşağıdakiler bu lisansla YENİDEN LİSANSLANMAZ:
+  * Mevzuat metinleri ve türevleri (sources/raw/, AB 1223/2009 konsolide metni,
+    TR Kozmetik Ürünler Yönetmeliği, değişiklik tüzük/tebliğleri, TİTCK kılavuzu);
+    bunlar kendi kaynaklarının kullanım koşullarına tabidir.
+  * Gerçek formülasyon verileri ve test kümesi (veri/test_kumesi/, tedarikçi
+    formülasyon rehberlerinden alınan vakalar); bkz. 00_INDEKS_v4.0.xlsx
+    "Kaynak_Kunyesi" ve "TELIF NOTU".
+
+The MIT license covers the SOURCE CODE only. Legislative texts and real
+formulation / test-set data are NOT relicensed under MIT.

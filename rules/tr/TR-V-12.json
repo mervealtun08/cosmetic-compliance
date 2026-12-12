@@ -21,6 +21,7 @@
     ]
   },
   "scope": {
+    "covers_salts": true,
     "product_types": ["all"],
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
@@ -68,5 +69,18 @@
   "verified_by": null,
   "verified_date": null,
   "eu_counterpart": "EU-V-12",
-  "notes": "applies_from: Yönetmelik Madde 39 gereği yayımdan 6 ay sonra (8.11.2023). Eski 2005 yönetmeliğinde aynı sınırın daha önce de bulunup bulunmadığı bu projede kapsam dışı."
+  "notes": "applies_from: Yönetmelik Madde 39 gereği yayımdan 6 ay sonra (8.11.2023). Eski 2005 yönetmeliğinde aynı sınırın daha önce de bulunup bulunmadığı bu projede kapsam dışı.",
+  "verification": {
+    "status": "otomatik_dogrulandi",
+    "checks": [
+      "sema",
+      "kaynak",
+      "kisit_tipi",
+      "kapsam",
+      "ab_tr_tutarlilik"
+    ],
+    "failed_checks": [],
+    "date": "2026-12-11",
+    "by": null
+  }
 }

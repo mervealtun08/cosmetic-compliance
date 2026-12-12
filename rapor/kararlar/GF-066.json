@@ -1,0 +1,275 @@
+{
+ "vaka_kodu": "GF-066",
+ "karar": "uygun",
+ "yetki_alani_sonuclari": {
+  "TR": "uygun",
+  "AB": "uygun"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+  ],
+  "AB": [
+   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+  ]
+ },
+ "tetiklenen_kurallar": [],
+ "etiket_yukumlulukleri": [],
+ "uyarilar": [],
+ "cakismalar": [],
+ "eksik_veriler": [
+  "HM-04 (POLYFIX ZRC 50 TB): bileşim durumu 'beyan_edilmemis'; 'LAURETH-3' payı için TDS/bileşim belgesi gerekli",
+  "HM-04 (POLYFIX ZRC 50 TB): bileşim durumu 'beyan_edilmemis'; 'PROPYLENE GLYCOL' payı için TDS/bileşim belgesi gerekli",
+  "HM-04 (POLYFIX ZRC 50 TB): bileşim durumu 'beyan_edilmemis'; 'TETRAHYDROXYPROPYL ETHYLENEDIAMINE' payı için TDS/bileşim belgesi gerekli",
+  "HM-04 (POLYFIX ZRC 50 TB): bileşim durumu 'beyan_edilmemis'; 'ZINC RICINOLEATE' payı için TDS/bileşim belgesi gerekli"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "deodorants_antiperspirants",
+   "inhalation_exposure_products",
+   "leave_on_products"
+  ],
+  "kip": "pump_spray",
+  "solunum": true,
+  "yas_alt": null,
+  "durulanan": false,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "ALCOHOL",
+   "cas": [],
+   "C_min": 40.7,
+   "C_max": 40.7,
+   "C_alerjen_max": 40.7,
+   "hesap_adimlari": [
+    "HM-01: 40.7 × 100/100 = 40.7"
+   ],
+   "ham_maddeler": [
+    "HM-01"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "LAURETH-3",
+   "cas": [],
+   "C_min": 3.0,
+   "C_max": 4.5,
+   "C_alerjen_max": 4.5,
+   "hesap_adimlari": [
+    "HM-02: 3 × 100/100 = 3",
+    "HM-04: 1.5 × [0–100]/100 = [0–1.5] (en kötü durum)",
+    "Toplam C(LAURETH-3) = [3–4.5]"
+   ],
+   "ham_maddeler": [
+    "HM-02",
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "TETRAHYDROXYPROPYL ETHYLENEDIAMINE",
+   "cas": [],
+   "C_min": 0.3,
+   "C_max": 1.8,
+   "C_alerjen_max": 1.8,
+   "hesap_adimlari": [
+    "HM-03: 0.3 × 100/100 = 0.3",
+    "HM-04: 1.5 × [0–100]/100 = [0–1.5] (en kötü durum)",
+    "Toplam C(TETRAHYDROXYPROPYL ETHYLENEDIAMINE) = [0.3–1.8]"
+   ],
+   "ham_maddeler": [
+    "HM-03",
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "ZINC RICINOLEATE",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 1.5,
+   "C_alerjen_max": 1.5,
+   "hesap_adimlari": [
+    "HM-04: 1.5 × [0–100]/100 = [0–1.5] (en kötü durum)"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PROPYLENE GLYCOL",
+   "cas": [],
+   "C_min": 2.0,
+   "C_max": 3.5,
+   "C_alerjen_max": 3.5,
+   "hesap_adimlari": [
+    "HM-04: 1.5 × [0–100]/100 = [0–1.5] (en kötü durum)",
+    "HM-07: 2 × 100/100 = 2",
+    "Toplam C(PROPYLENE GLYCOL) = [2–3.5]"
+   ],
+   "ham_maddeler": [
+    "HM-04",
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "AQUA",
+   "cas": [],
+   "C_min": 40.5,
+   "C_max": 40.5,
+   "C_alerjen_max": 40.5,
+   "hesap_adimlari": [
+    "HM-05: 40.5 × 100/100 = 40.5"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "ALUMINUM CHLOROHYDRATE",
+   "cas": [
+    "12042-91-0"
+   ],
+   "C_min": 12.0,
+   "C_max": 12.0,
+   "C_alerjen_max": 12.0,
+   "hesap_adimlari": [
+    "HM-06: 12 × 100/100 = 12"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "LACTIC ACID",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 0.0,
+   "C_alerjen_max": 0.0,
+   "hesap_adimlari": [
+    "HM-08: 0 × 100/100 = 0"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-cff4986b42dca58b",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

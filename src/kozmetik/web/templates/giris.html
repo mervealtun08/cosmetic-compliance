@@ -1,0 +1,68 @@
+{% extends "taban.html" %}
+{% macro secim(ad, liste, bos=True) -%}
+<select name="{{ ad }}">{% if bos %}<option value=""></option>{% endif %}{% for x in liste %}<option>{{ x }}</option>{% endfor %}</select>
+{%- endmacro %}
+{% block icerik %}
+<h1>Formülasyon girişi</h1>
+
+<div class="kutu">
+  <form action="/yukle" method="post" enctype="multipart/form-data">
+    <b>Şablon v1.1 .xlsx yükle:</b> <input type="file" name="dosya" accept=".xlsx" style="width:auto" required>
+    <button>Yükle ve değerlendir</button>
+  </form>
+  <p class="kucuk">Ya da aşağıdaki üç bloğu doldurun (şablonla birebir aynı alanlar). Bilmediğiniz değeri BOŞ bırakın — boş, "bilinmiyor" demektir, sıfır değil.</p>
+</div>
+
+<form action="/degerlendir" method="post">
+<h2>1 - Ürün bilgileri</h2>
+<table>
+<tr><th>Urun kodu</th><th>Urun adi</th><th>Yetki alani</th><th>Urun kategorisi</th><th>Durulanan urun mu?</th><th>Uygulama bolgesi</th><th>Hedef yas grubu</th></tr>
+<tr>
+  <td><input name="urun_kodu"></td><td><input name="urun_adi"></td>
+  <td>{{ secim("yetki_alani", L.yetki, False) }}</td><td>{{ secim("urun_kategorisi", L.kategori) }}</td>
+  <td>{{ secim("durulanan", ["Evet", "Hayir"]) }}</td><td>{{ secim("uygulama_bolgesi", L.bolge) }}</td>
+  <td>{{ secim("hedef_yas_grubu", L.yas) }}</td>
+</tr>
+<tr><th>Urun formu</th><th>Degerlendirme tarihi (GG.AA.YYYY)</th><th>Piyasaya arz durumu</th><th>Ilk piyasaya arz tarihi</th><th>Kimyasal reaksiyon var mi?</th><th colspan="2">Sablon surumu</th></tr>
+<tr>
+  <td>{{ secim("urun_formu", L.form) }}</td><td><input name="degerlendirme_tarihi" placeholder="10.12.2026"></td>
+  <td>{{ secim("piyasaya_arz_durumu", L.arz) }}</td><td><input name="ilk_piyasaya_arz_tarihi"></td>
+  <td>{{ secim("kimyasal_reaksiyon", ["Hayir", "Evet"]) }}</td><td colspan="2">1.1</td>
+</tr>
+</table>
+
+<h2>2 - Formül <span class="kucuk">(her satır = bir ham madde; toplam 100; su için "q.s." yazılabilir)</span></h2>
+<table id="formul">
+<tr><th>Faz</th><th>Ham madde kodu</th><th>Ticari ad</th><th>Tedarikci</th><th>Formuldeki yuzde (%)</th><th>Beyan edilen islev</th><th>Dogal kompleks madde mi?</th><th>Bilesim durumu</th></tr>
+{% for i in range(6) %}
+<tr>
+  <td><input name="hm_faz"></td><td><input name="hm_kod" placeholder="HM-0{{ i+1 }}"></td><td><input name="hm_ticari_ad"></td>
+  <td><input name="hm_tedarikci"></td><td><input name="hm_h"></td><td>{{ secim("hm_islev", L.islev) }}</td>
+  <td>{{ secim("hm_dogal", ["Hayir", "Evet"], False) }}</td><td>{{ secim("hm_durum", L.durum, False) }}</td>
+</tr>
+{% endfor %}
+</table>
+<button type="button" class="ikincil" onclick="satirEkle('formul')">+ satır</button>
+
+<h2>3 - Ham madde içerikleri <span class="kucuk">(her satır = bir ham maddenin içindeki bir INCI bileşeni; alerjen_beyani satırları bileşim toplamına girmez)</span></h2>
+<table id="icerik">
+<tr><th>Ham madde kodu</th><th>INCI adi</th><th>CAS No</th><th>EC No</th><th>Ham madde icindeki yuzde (%)</th><th>... MAX (%)</th><th>Kaynak tipi</th><th>Satir tipi</th><th>Nano form mu?</th></tr>
+{% for i in range(10) %}
+<tr>
+  <td><input name="ic_kod"></td><td><input name="ic_inci"></td><td><input name="ic_cas"></td><td><input name="ic_ec"></td>
+  <td><input name="ic_b"></td><td><input name="ic_bmax"></td><td>{{ secim("ic_kaynak", L.kaynak, False) }}</td>
+  <td>{{ secim("ic_satir", L.satir, False) }}</td><td>{{ secim("ic_nano", ["Hayir", "Evet", ""], False) }}</td>
+</tr>
+{% endfor %}
+</table>
+<button type="button" class="ikincil" onclick="satirEkle('icerik')">+ satır</button>
+<p><button>Değerlendir</button></p>
+</form>
+<script>
+function satirEkle(id) {
+  const t = document.getElementById(id), son = t.rows[t.rows.length - 1], yeni = son.cloneNode(true);
+  yeni.querySelectorAll("input").forEach(e => e.value = "");
+  t.tBodies[0].appendChild(yeni);
+}
+</script>
+{% endblock %}

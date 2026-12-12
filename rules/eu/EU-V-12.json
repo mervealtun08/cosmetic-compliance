@@ -21,6 +21,7 @@
     ]
   },
   "scope": {
+    "covers_salts": true,
     "product_types": ["all"],
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
@@ -67,5 +68,18 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "0,8 % karışım sınırı Ek V 12a (butil/propil paraben) ile ilişkili olabilir; iki satır arası toplam hesabı uzmana sorulacak. INCI ile CAS/EC listeleri aynı sırada."
+  "notes": "0,8 % karışım sınırı Ek V 12a (butil/propil paraben) ile ilişkili olabilir; iki satır arası toplam hesabı uzmana sorulacak. INCI ile CAS/EC listeleri aynı sırada.",
+  "verification": {
+    "status": "otomatik_dogrulandi",
+    "checks": [
+      "sema",
+      "kaynak",
+      "kisit_tipi",
+      "kapsam",
+      "ab_tr_tutarlilik"
+    ],
+    "failed_checks": [],
+    "date": "2026-12-11",
+    "by": null
+  }
 }

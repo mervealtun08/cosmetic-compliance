@@ -1,0 +1,361 @@
+{
+ "vaka_kodu": "GF-074",
+ "karar": "uzman_incelemesi_gerekli",
+ "yetki_alani_sonuclari": {
+  "TR": "uzman_incelemesi_gerekli",
+  "AB": "uzman_incelemesi_gerekli"
+ },
+ "karar_gerekcesi": {
+  "TR": [
+   "INPUT-QS: HM-08 (Fragrances White Tea & Lotus) 'Parfum / aroma' işleviyle q.s. verildi ama formülde pay kalmıyor (q.s. dışı toplam %100); miktarı bilinmiyor",
+   "INPUT-QS: HM-09 (Preservatives etc.) 'Koruyucu' işleviyle q.s. verildi ama formülde pay kalmıyor (q.s. dışı toplam %100); miktarı bilinmiyor",
+   "veri_eksik: girdi_belirsiz: 'PRESERVATIVE UNSPECIFIED' jenerik/belirsiz bir ad; INCI eşleştirmesi yapılmadı"
+  ],
+  "AB": [
+   "INPUT-QS: HM-08 (Fragrances White Tea & Lotus) 'Parfum / aroma' işleviyle q.s. verildi ama formülde pay kalmıyor (q.s. dışı toplam %100); miktarı bilinmiyor",
+   "INPUT-QS: HM-09 (Preservatives etc.) 'Koruyucu' işleviyle q.s. verildi ama formülde pay kalmıyor (q.s. dışı toplam %100); miktarı bilinmiyor",
+   "veri_eksik: girdi_belirsiz: 'PRESERVATIVE UNSPECIFIED' jenerik/belirsiz bir ad; INCI eşleştirmesi yapılmadı"
+  ]
+ },
+ "tetiklenen_kurallar": [],
+ "etiket_yukumlulukleri": [],
+ "uyarilar": [
+  "INPUT-QS: Birden çok q.s. ham maddesi: HM-07 (Citric Acid), HM-08 (Fragrances White Tea & Lotus), HM-09 (Preservatives etc.); her biri [0, %0] aralığında (en kötü durum) hesaplandı"
+ ],
+ "cakismalar": [
+  {
+   "yetki_alani": "TR",
+   "tur": "veri_eksik",
+   "aciklama": "girdi_belirsiz: 'PRESERVATIVE UNSPECIFIED' jenerik/belirsiz bir ad; INCI eşleştirmesi yapılmadı",
+   "engelleyici": true,
+   "inci": "PRESERVATIVE UNSPECIFIED"
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "islev_belirsiz",
+   "aciklama": "HM-09 'Koruyucu' işleviyle beyan edildi ama içindeki hiçbir bileşen TR Ek V pozitif listesinde bulunamadı",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "TR",
+   "tur": "veri_eksik",
+   "aciklama": "HM-08 (Fragrances White Tea & Lotus): PARFUM için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "veri_eksik",
+   "aciklama": "girdi_belirsiz: 'PRESERVATIVE UNSPECIFIED' jenerik/belirsiz bir ad; INCI eşleştirmesi yapılmadı",
+   "engelleyici": true,
+   "inci": "PRESERVATIVE UNSPECIFIED"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "islev_belirsiz",
+   "aciklama": "HM-09 'Koruyucu' işleviyle beyan edildi ama içindeki hiçbir bileşen AB Ek V pozitif listesinde bulunamadı",
+   "engelleyici": false
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "veri_eksik",
+   "aciklama": "HM-08 (Fragrances White Tea & Lotus): PARFUM için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
+   "engelleyici": false
+  }
+ ],
+ "eksik_veriler": [
+  "HM-07 (Citric Acid): bileşim durumu 'tam'; 'CITRIC ACID' payı için TDS/bileşim belgesi gerekli",
+  "HM-08 (Fragrances White Tea & Lotus): bileşim durumu 'beyan_edilmemis'; 'PARFUM' payı için TDS/bileşim belgesi gerekli",
+  "HM-09 (Preservatives etc.): bileşim durumu 'beyan_edilmemis'; 'PRESERVATIVE UNSPECIFIED' payı için TDS/bileşim belgesi gerekli",
+  "INPUT-QS: HM-08 (Fragrances White Tea & Lotus) 'Parfum / aroma' işleviyle q.s. verildi ama formülde pay kalmıyor (q.s. dışı toplam %100); miktarı bilinmiyor",
+  "INPUT-QS: HM-09 (Preservatives etc.) 'Koruyucu' işleviyle q.s. verildi ama formülde pay kalmıyor (q.s. dışı toplam %100); miktarı bilinmiyor",
+  "[AB] HM-08: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli",
+  "[TR] HM-08: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli"
+ ],
+ "kapsam_disi": false,
+ "urun_profili": {
+  "tipler": [
+   "bath_shower_products",
+   "body_products",
+   "face_products",
+   "rinse_off_products"
+  ],
+  "kip": "not_sprayed",
+  "solunum": false,
+  "yas_alt": null,
+  "durulanan": true,
+  "belirsizlikler": []
+ },
+ "maddeler": [
+  {
+   "inci": "AQUA",
+   "cas": [
+    "7732-18-5"
+   ],
+   "C_min": 88.2,
+   "C_max": 88.2,
+   "C_alerjen_max": 88.2,
+   "hesap_adimlari": [
+    "HM-01: 73.9 × 100/100 = 73.9",
+    "HM-04: 3 × 48/100 = 1.44",
+    "HM-05: 5 × 70/100 = 3.5",
+    "HM-06: 13 × 72/100 = 9.36",
+    "Toplam C(AQUA) = 88.2"
+   ],
+   "ham_maddeler": [
+    "HM-01",
+    "HM-04",
+    "HM-05",
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "GLYCERIN",
+   "cas": [
+    "56-81-5"
+   ],
+   "C_min": 5.0,
+   "C_max": 5.0,
+   "C_alerjen_max": 5.0,
+   "hesap_adimlari": [
+    "HM-02: 5 × 100/100 = 5"
+   ],
+   "ham_maddeler": [
+    "HM-02"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "XANTHAN GUM",
+   "cas": [
+    "11138-66-2"
+   ],
+   "C_min": 0.1,
+   "C_max": 0.1,
+   "C_alerjen_max": 0.1,
+   "hesap_adimlari": [
+    "HM-03: 0.1 × 100/100 = 0.1"
+   ],
+   "ham_maddeler": [
+    "HM-03"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "COCO-GLUCOSIDE",
+   "cas": [
+    "110615-47-9"
+   ],
+   "C_min": 1.56,
+   "C_max": 1.59,
+   "C_alerjen_max": 1.59,
+   "hesap_adimlari": [
+    "HM-04: 3 × [52–53]/100 = [1.56–1.59]"
+   ],
+   "ham_maddeler": [
+    "HM-04"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM COCOYL SARCOSINATE",
+   "cas": [
+    "61791-59-1"
+   ],
+   "C_min": 1.5,
+   "C_max": 1.5,
+   "C_alerjen_max": 1.5,
+   "hesap_adimlari": [
+    "HM-05: 5 × 30/100 = 1.5"
+   ],
+   "ham_maddeler": [
+    "HM-05"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "SODIUM LAURETH SULFATE",
+   "cas": [
+    "68891-38-3"
+   ],
+   "C_min": 3.64,
+   "C_max": 3.64,
+   "C_alerjen_max": 3.64,
+   "hesap_adimlari": [
+    "HM-06: 13 × 28/100 = 3.64"
+   ],
+   "ham_maddeler": [
+    "HM-06"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "CITRIC ACID",
+   "cas": [
+    "77-92-9"
+   ],
+   "C_min": 0.0,
+   "C_max": 0.0,
+   "C_alerjen_max": 0.0,
+   "hesap_adimlari": [
+    "HM-07: 0 × 100/100 = 0"
+   ],
+   "ham_maddeler": [
+    "HM-07"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PARFUM",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 0.0,
+   "C_alerjen_max": 0.0,
+   "hesap_adimlari": [
+    "HM-08: 0 × 100/100 = 0"
+   ],
+   "ham_maddeler": [
+    "HM-08"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    },
+    "AB": {
+     "yol": "yok",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": null
+    }
+   }
+  },
+  {
+   "inci": "PRESERVATIVE UNSPECIFIED",
+   "cas": [],
+   "C_min": 0.0,
+   "C_max": 0.0,
+   "C_alerjen_max": 0.0,
+   "hesap_adimlari": [
+    "HM-09: 0 × 100/100 = 0"
+   ],
+   "ham_maddeler": [
+    "HM-09"
+   ],
+   "eslesme": {
+    "TR": {
+     "yol": "belirsiz",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": "'PRESERVATIVE UNSPECIFIED' jenerik/belirsiz bir ad; INCI eşleştirmesi yapılmadı"
+    },
+    "AB": {
+     "yol": "belirsiz",
+     "kurallar": [],
+     "celiski": null,
+     "girdi_belirsiz": "'PRESERVATIVE UNSPECIFIED' jenerik/belirsiz bir ad; INCI eşleştirmesi yapılmadı"
+    }
+   }
+  }
+ ],
+ "guvenilirlik_kapisi": "tam",
+ "surumler": {
+  "kural_surumu": "kural-5c19d2f9cd616754",
+  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "veri_surumu": "sha256-202bda1c32d8be46",
+  "degerlendirme_tarihi": "2026-12-08"
+ }
+}

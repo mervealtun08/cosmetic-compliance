@@ -50,7 +50,10 @@
       "source_text": "6,7 % (as free SO 2 )"
     },
     {
-      "applies_to": "unmapped_scope",
+      "applies_to_all_of": [
+        "self_tanning_products",
+        "face_products"
+      ],
       "max_percent": 0.45,
       "basis": "as_equivalent",
       "equivalent_to": "free SO 2",
@@ -81,13 +84,10 @@
     }
   ],
   "structuring": {
-    "limits": "partial",
+    "limits": "complete",
     "other_conditions": "complete",
     "label_warnings": "not_applicable",
-    "footnotes": "complete",
-    "unparsed": [
-      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
-    ]
+    "footnotes": "complete"
   },
   "dates": {
     "applies_from": "2013-07-11",
@@ -116,5 +116,18 @@
       ],
       "effect": "informative"
     }
-  ]
+  ],
+  "verification": {
+    "status": "otomatik_dogrulandi",
+    "checks": [
+      "sema",
+      "kaynak",
+      "kisit_tipi",
+      "kapsam",
+      "ab_tr_tutarlilik"
+    ],
+    "failed_checks": [],
+    "date": "2026-12-11",
+    "by": null
+  }
 }
