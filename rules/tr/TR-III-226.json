@@ -127,7 +127,8 @@
     "limits": "complete",
     "other_conditions": "complete",
     "label_warnings": "complete",
-    "footnotes": "complete"
+    "footnotes": "complete",
+    "scope": "complete"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -144,7 +145,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-226",
   "footnotes": [
     {
@@ -155,6 +156,11 @@
       "effect": "scope_extension"
     }
   ],
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "otomatik_dogrulandi",
     "checks": [
@@ -165,7 +171,7 @@
       "ab_tr_tutarlilik"
     ],
     "failed_checks": [],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

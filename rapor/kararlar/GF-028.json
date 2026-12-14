@@ -7,11 +7,11 @@
  },
  "karar_gerekcesi": {
   "TR": [
-   "TR-III-15a (SODIUM HYDROXIDE): ürün verisinden doğrulanamayan koşul: pH < 12,7; ürün verisinden doğrulanamayan koşul: pH < 11",
+   "TR-III-15a (SODIUM HYDROXIDE): ürün verisinden doğrulanamayan koşul: pH < 11",
    "veri_eksik: girdi_belirsiz: 'PLANT EXTRACT' jenerik/belirsiz bir ad; INCI eşleştirmesi yapılmadı"
   ],
   "AB": [
-   "EU-III-15a (SODIUM HYDROXIDE): ürün verisinden doğrulanamayan koşul: pH < 12,7; ürün verisinden doğrulanamayan koşul: pH < 11",
+   "EU-III-15a (SODIUM HYDROXIDE): ürün verisinden doğrulanamayan koşul: pH < 11",
    "veri_eksik: girdi_belirsiz: 'PLANT EXTRACT' jenerik/belirsiz bir ad; INCI eşleştirmesi yapılmadı"
   ]
  },
@@ -29,7 +29,7 @@
    "ham_sonuc": "uzman_incelemesi_gerekli",
    "kategori": "belirsizlik",
    "rol": "birincil",
-   "gerekce": "ürün verisinden doğrulanamayan koşul: pH < 12,7; ürün verisinden doğrulanamayan koşul: pH < 11",
+   "gerekce": "ürün verisinden doğrulanamayan koşul: pH < 11",
    "kapi_notu": null,
    "hesap_adimlari": [
     "HM-05: 0.5 × 100/100 = 0.5"
@@ -45,8 +45,8 @@
    },
    "yururluk_tarihi": "2016-05-12",
    "yururluk_durumu": "yururlukte",
-   "dogrulama_durumu": "taslak",
-   "guvenilir": false
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
   },
   {
    "yetki_alani": "AB",
@@ -93,7 +93,7 @@
    "ham_sonuc": "uzman_incelemesi_gerekli",
    "kategori": "belirsizlik",
    "rol": "birincil",
-   "gerekce": "ürün verisinden doğrulanamayan koşul: pH < 12,7; ürün verisinden doğrulanamayan koşul: pH < 11",
+   "gerekce": "ürün verisinden doğrulanamayan koşul: pH < 11",
    "kapi_notu": null,
    "hesap_adimlari": [
     "HM-05: 0.5 × 100/100 = 0.5"
@@ -145,37 +145,8 @@
    "guvenilir": true
   }
  ],
- "etiket_yukumlulukleri": [
-  {
-   "yetki_alani": "AB",
-   "inci": "SODIUM HYDROXIDE",
-   "C": 0.5,
-   "esik": null,
-   "tur": "uyari_metni",
-   "metin": "Keep out of reach of children Avoid contact with eyes",
-   "gerekce": "AB Ek III s.15a",
-   "kural_id": "EU-III-15a",
-   "grup_adi": null,
-   "dogrulama_durumu": "taslak"
-  },
-  {
-   "yetki_alani": "TR",
-   "inci": "SODIUM HYDROXIDE",
-   "C": 0.5,
-   "esik": null,
-   "tur": "uyari_metni",
-   "metin": "Çocukların erişebileceği yerlerden uzak tutunuz. Göz ile temasından kaçınınız.",
-   "gerekce": "TR Ek III s.15a",
-   "kural_id": "TR-III-15a",
-   "grup_adi": null,
-   "dogrulama_durumu": "otomatik_dogrulandi"
-  }
- ],
- "uyarilar": [
-  "[AB] EU-III-15a (SODIUM HYDROXIDE): yalnız profesyonel kullanım — Professional use",
-  "[AB] EU-III-15a (SODIUM HYDROXIDE): ürün sayısal sınırı olmayan bent(ler)e (c, d) girebilir; o bentlerin koşulları uygulandı",
-  "[TR] TR-III-15a (SODIUM HYDROXIDE): ürün sayısal sınırı olmayan bent(ler)e (c, d) girebilir; o bentlerin koşulları uygulandı"
- ],
+ "etiket_yukumlulukleri": [],
+ "uyarilar": [],
  "cakismalar": [
   {
    "yetki_alani": "TR",
@@ -208,10 +179,8 @@
   "HM-04 (Herbal Complex H-12): bileşim durumu 'beyan_edilmemis'; 'PLANT EXTRACT' payı için TDS/bileşim belgesi gerekli",
   "[AB] HM-04: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli",
   "[AB] SODIUM HYDROXIDE: EU-III-15a — pH < 11",
-  "[AB] SODIUM HYDROXIDE: EU-III-15a — pH < 12,7",
   "[TR] HM-04: alerjen beyanı (parfüm/doğal kompleks madde) — etiket için gerekli",
-  "[TR] SODIUM HYDROXIDE: TR-III-15a — pH < 11",
-  "[TR] SODIUM HYDROXIDE: TR-III-15a — pH < 12,7"
+  "[TR] SODIUM HYDROXIDE: TR-III-15a — pH < 11"
  ],
  "kapsam_disi": false,
  "urun_profili": {
@@ -410,8 +379,8 @@
  ],
  "guvenilirlik_kapisi": "tam",
  "surumler": {
-  "kural_surumu": "kural-5c19d2f9cd616754",
-  "kod_surumu": "0.1.0+569840c5ac9f3c29.git-708962bc",
+  "kural_surumu": "kural-250ad6ae24b40654",
+  "kod_surumu": "0.1.0+24bc5a4990f83da0.git-4cb0a5ba",
   "veri_surumu": "sha256-387e76c5f4ec47f4",
   "degerlendirme_tarihi": "2026-12-08"
  }

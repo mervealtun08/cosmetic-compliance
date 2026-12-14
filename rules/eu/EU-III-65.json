@@ -135,6 +135,7 @@
     "other_conditions": "partial",
     "label_warnings": "complete",
     "footnotes": "complete",
+    "scope": "complete",
     "unparsed": [
       "h: In the final products the concentrations of benzalkonium chloride, bromide and saccharinate with an alkyl chain of C 14 , or less must not exceed 0,1 % (as benzalkonium chloride)"
     ]
@@ -154,7 +155,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
   "footnotes": [
     {
       "no": "8",
@@ -167,6 +168,11 @@
       "effect": "informative"
     }
   ],
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -178,7 +184,7 @@
     "failed_checks": [
       "kapsam: structuring.other_conditions=partial; structuring.unparsed (1 metin)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

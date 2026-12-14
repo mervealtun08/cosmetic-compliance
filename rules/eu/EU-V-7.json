@@ -135,7 +135,8 @@
     "limits": "complete",
     "other_conditions": "complete",
     "label_warnings": "complete",
-    "footnotes": "not_applicable"
+    "footnotes": "not_applicable",
+    "scope": "complete"
   },
   "dates": {
     "applies_from": "2026-05-01",
@@ -152,7 +153,12 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M53 (sources/eu_amendment_dates.json).",
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py). Tarihler: M53 (sources/eu_amendment_dates.json).",
+  "provenance": {
+    "importer": "import_eu_annex_v_vi.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -164,7 +170,7 @@
     "failed_checks": [
       "ab_tr_tutarlilik: AB–TR CAS farkı (['132-27-4', '90-43-7'] / ['90-43-7'])"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

@@ -11,8 +11,8 @@
    "veri_eksik: 1,4-DIOXANE: Madde 20 safsızlık değerlendirmesi gerekli"
   ],
   "AB": [
-   "EU-II-343 (1,4-DIOXANE): Ek II maddesi yalnız safsızlık/kalıntı olarak bulunuyor; teknik olarak kaçınılmazsa ve ürün Madde 5'e uygunsa izinlidir (Madde 20) — uzman kararı",
-   "veri_eksik: 1,4-DIOXANE: Madde 20 safsızlık değerlendirmesi gerekli"
+   "EU-II-343 (1,4-DIOXANE): Ek II maddesi yalnız safsızlık/kalıntı olarak bulunuyor; teknik olarak kaçınılmazsa ve ürün Article 3'e uygunsa izinlidir (Article 17) — uzman kararı",
+   "veri_eksik: 1,4-DIOXANE: Article 17 safsızlık değerlendirmesi gerekli"
   ]
  },
  "tetiklenen_kurallar": [
@@ -29,7 +29,7 @@
    "ham_sonuc": "uzman_incelemesi_gerekli",
    "kategori": "madde_20",
    "rol": "birincil",
-   "gerekce": "Ek II maddesi yalnız safsızlık/kalıntı olarak bulunuyor; teknik olarak kaçınılmazsa ve ürün Madde 5'e uygunsa izinlidir (Madde 20) — uzman kararı",
+   "gerekce": "Ek II maddesi yalnız safsızlık/kalıntı olarak bulunuyor; teknik olarak kaçınılmazsa ve ürün Article 3'e uygunsa izinlidir (Article 17) — uzman kararı",
    "kapi_notu": null,
    "hesap_adimlari": [
     "HM-20: 8 × 0.0015/100 = 0.00012"
@@ -94,7 +94,7 @@
   {
    "yetki_alani": "AB",
    "tur": "veri_eksik",
-   "aciklama": "1,4-DIOXANE: Madde 20 safsızlık değerlendirmesi gerekli",
+   "aciklama": "1,4-DIOXANE: Article 17 safsızlık değerlendirmesi gerekli",
    "engelleyici": true,
    "inci": "1,4-DIOXANE"
   }
@@ -409,8 +409,8 @@
  ],
  "guvenilirlik_kapisi": "tam",
  "surumler": {
-  "kural_surumu": "kural-5c19d2f9cd616754",
-  "kod_surumu": "0.1.0+569840c5ac9f3c29.git-708962bc",
+  "kural_surumu": "kural-250ad6ae24b40654",
+  "kod_surumu": "0.1.0+24bc5a4990f83da0.git-4cb0a5ba",
   "veri_surumu": "sha256-0436e177383383d6",
   "degerlendirme_tarihi": "2026-12-10"
  }

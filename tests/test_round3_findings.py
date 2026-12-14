@@ -117,9 +117,11 @@ class ExceptLimits(unittest.TestCase):
     def test_broad_exceptions_stay_unmapped(self):
         # eye shadow -> eye_products, roll-on deodorant -> tum deodorantlar: dislama genisler, yanlis bilgi olur
         for t in ("Other products except body lotion, eye shadow, mascara, eyeliner, lipstick, roll-on deodorant",
-                  "Rinse-off skin products (except hand wash) and rinse-off hair products",
-                  "Diğer ürünler (banyo ürünleri ve saç dalgalandırıcı ürünler hariç)"):
+                  "Rinse-off skin products (except hand wash) and rinse-off hair products"):
             self.assertEqual(E.product_types_for(t), ["unmapped_scope"], t)
+        # kapanis turu G2.1: saç dalgalandırıcı artik sozlukte (hair_waving_products), banyo urunleri -> bath_shower
+        self.assertEqual(E.product_types_for("Diğer ürünler (banyo ürünleri ve saç dalgalandırıcı ürünler hariç)"),
+                         [("except", "other_products", ["bath_shower_products", "hair_waving_products"])])
 
     def test_tr_v1_limits_complete(self):
         r = rule("Ağız bakım ürünleri hariç durulanan ürünler Ağız bakım ürünleri Durulanmayan ürünler",

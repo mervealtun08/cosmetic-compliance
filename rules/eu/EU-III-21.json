@@ -65,7 +65,8 @@
     "limits": "complete",
     "other_conditions": "not_applicable",
     "label_warnings": "not_applicable",
-    "footnotes": "not_applicable"
+    "footnotes": "not_applicable",
+    "scope": "complete"
   },
   "dates": {
     "applies_from": "2013-07-11",
@@ -82,7 +83,12 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta.",
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -94,7 +100,7 @@
     "failed_checks": [
       "ab_tr_tutarlilik: AB–TR yapılandırma asimetrisi (limits; tr_kaynak_kusuru: TR Word hucresi '(b) %0,2 (kinin' ile bitiyor; esas ifadesi eksik.)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

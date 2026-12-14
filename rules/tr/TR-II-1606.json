@@ -34,7 +34,8 @@
     "limits": "not_applicable",
     "label_warnings": "not_applicable",
     "other_conditions": "complete",
-    "footnotes": "not_applicable"
+    "footnotes": "not_applicable",
+    "scope": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -51,8 +52,13 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2). ELLE KONTROL: sinir degeri.",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py). ELLE KONTROL: sinir degeri.",
   "eu_counterpart": "EU-II-1606",
+  "provenance": {
+    "importer": "import_tr_annex_ii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "otomatik_dogrulandi",
     "checks": [
@@ -63,7 +69,7 @@
       "ab_tr_tutarlilik"
     ],
     "failed_checks": [],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

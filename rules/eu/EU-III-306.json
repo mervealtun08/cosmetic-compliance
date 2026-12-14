@@ -195,9 +195,13 @@
   ],
   "structuring": {
     "limits": "not_applicable",
-    "other_conditions": "complete",
+    "other_conditions": "partial",
     "label_warnings": "not_applicable",
-    "footnotes": "complete"
+    "footnotes": "complete",
+    "scope": "not_applicable",
+    "unparsed": [
+      "safsizlik esiginin olculdugu taban okunamadi (max_impurity_content): Maximum concentration of peanut proteins: 0,5 ppm"
+    ]
   },
   "dates": {
     "applies_from": "2017-12-25",
@@ -214,7 +218,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M25; dipnot (22) (sources/eu_amendment_dates.json).",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta. Tarihler: M25; dipnot (22) (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
   "footnotes": [
     {
       "no": "22",
@@ -224,17 +228,23 @@
       "effect": "dates"
     }
   ],
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
-    "status": "otomatik_dogrulandi",
+    "status": "taslak",
     "checks": [
       "sema",
       "kaynak",
       "kisit_tipi",
-      "kapsam",
       "ab_tr_tutarlilik"
     ],
-    "failed_checks": [],
-    "date": "2026-12-11",
+    "failed_checks": [
+      "kapsam: structuring.other_conditions=partial; structuring.unparsed (1 metin)"
+    ],
+    "date": "2026-12-14",
     "by": null
   }
 }

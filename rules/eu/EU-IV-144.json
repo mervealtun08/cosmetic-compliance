@@ -42,7 +42,8 @@
     "limits": "not_applicable",
     "other_conditions": "complete",
     "label_warnings": "not_applicable",
-    "footnotes": "complete"
+    "footnotes": "complete",
+    "scope": "not_applicable"
   },
   "dates": {
     "applies_from": "2017-08-24",
@@ -59,7 +60,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). Tarihler: M24 (sources/eu_amendment_dates.json).",
+  "notes": "Otomatik aktarım (import_annex_iv.py). Tarihler: M24 (sources/eu_amendment_dates.json).",
   "footnotes": [
     {
       "no": "2",
@@ -73,6 +74,11 @@
       "effect": "informative"
     }
   ],
+  "provenance": {
+    "importer": "import_annex_iv.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "otomatik_dogrulandi",
     "checks": [
@@ -83,7 +89,7 @@
       "ab_tr_tutarlilik"
     ],
     "failed_checks": [],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

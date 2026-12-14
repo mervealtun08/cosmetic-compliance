@@ -1,6 +1,6 @@
 # TR Ek II otomatik aktarım raporu
 
-- Program: import_tr_annex_ii.py v0.2
+- Program: import_tr_annex_ii.py (zincir v2.4)
 - Kaynak: `tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx`
 - Okunan referans numarası: **1690**
 - Yazılan/güncellenen dosya: **1689**

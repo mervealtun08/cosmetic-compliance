@@ -187,6 +187,8 @@ def product_types_for(text):
       'Rinse-off skin and hair products' -> [unmapped_scope]                    (kip bagli birlesim: ifade edilemez)
     """
     t = (text or "").strip()
+    if t in VERIFIED_TEXT_TARGETS:
+        return [VERIFIED_TEXT_TARGETS[t]]
     # EU-V-58 / V-1: f hucresine deger karismis ("Other products: (b) 0,4 %") -> urun metni yalniz iki noktadan once
     t = re.sub(rf"\s*:\s*(?:\([a-z]\)\s*)?(?:%\s*{NUM}|{NUM}\s*%).*$", "", t)
     # v1.7: kip ifadeleri tip eslemesinden once silinir (kip limits[].product_form'a ayrica yazilir):
@@ -200,6 +202,11 @@ def product_types_for(text):
     exc = except_limit_target(t)
     if exc:
         return [exc]
+    import scope_parser as SP
+    if SP.OTHER_RE.search(t):
+        # "Other products except body lotion, eye shadow, ..." (III-98 (b)): diger + birebir eslesmeyen istisna ->
+        # ifade edilemez. scope_parser'in "diger bent varsa kapsam tumu" kurali KURAL kapsamidir, bent hedefi degil.
+        return ["unmapped_scope"]
     scope, _ = parse_scope(t, "")
     pts = scope.get("product_types", [])
     if scope.get("excluded_product_types") or not pts:
@@ -213,6 +220,11 @@ def product_types_for(text):
         if len(mods) == 1 and len(areas) == 1 and len(pts) == 2 and not COORD_RE.search(t):
             return [("intersection", [mods[0], areas[0]])]
         return ["unmapped_scope"]  # "Rinse-off skin and hair products": kip birden cok alana bagli -> elle
+    if len(pts) == 2 and not COORD_RE.search(t) and sum(p in AREA_TYPES for p in pts) == 1 \
+            and not any(p in MODALITY_TYPES for p in pts):
+        # v2.1 (G2.1, K-35 zincire): ozel urun + bolge niteleyicisi KESISIMDIR: "Self-tanning products for the face" /
+        # "Otobronzan yüz ürünleri" -> yuz icin otobronzan (EU/TR-III-99 (c))
+        return [("intersection", [p for p in pts if p not in AREA_TYPES] + [p for p in pts if p in AREA_TYPES])]
     if len(pts) > 1 and not COORD_RE.search(t):
         # Bagliacsiz coklu tip (or. TR-V-25 (a) noktalama olmadan siralanmis urunler): siniri hangi tipe ait belirsiz
         return ["unmapped_scope"]
@@ -228,7 +240,18 @@ EXACT_EXCEPT = (
     (r"shower gels?/bath products|bath products/shower gels|banyo ürünleri/duş jelleri", "bath_shower_products"),
     (r"shampoos?|şampuan", "shampoo"),
     (r"lip products|dudak ürünleri", "lip_products"),
+    # v2.1 (G2.1): TR-III-1a (c) "Diğer ürünler (banyo ürünleri ve saç dalgalandırıcı ürünler hariç)"
+    (r"bath products|banyo ürünleri", "bath_shower_products"),
+    (r"hair waving products|saç dalgalandırıcı ürünler", "hair_waving_products"),
 )
+
+# K-35 (2026-12-11, kullanici onayli) kapsam tablosu ZINCIRE alindi (kapanis turu G2.1): kaynak metin BIREBIR ise hedef.
+# Eskiden scripts/kutuphane_yaz.py::KAPSAM_DUZELTME zincirin disinda yaziyordu; zincir yeniden calisinca kayboluyordu.
+VERIFIED_TEXT_TARGETS = {
+    "Skin and hair rinse-off products": ("except", "rinse_off_products", ["oral_products"]),
+    "Rinse-off skin and hair products (except shower gel/bath products)":
+        ("except", "rinse_off_products", ["oral_products", "bath_shower_products"]),
+}
 EXCEPT_EN_RE = re.compile(r"^(?P<base>[^()]+?),?\s*(?:\(\s*)?(?:except|excluding|other than)\s+(?P<exc>[^()]+?)\s*\)?$", re.I)
 EXCEPT_TR_RE = re.compile(r"^(?P<exc>[^()]+?)\s+(?:hariç,?|dışındaki)\s+(?P<base>[^()]+)$"
                           r"|^(?P<base2>[^()]+?)\s*\((?P<exc2>[^()]+?)\s+hariç\s*\)$",
@@ -425,6 +448,198 @@ def build_limits(rule, raw):
 
 _GRIDS = {}
 
+# ---------------- G1.2 (ii): kaynak satir yapisi -> bent etiketi -------------------------------------------------
+LEAD_LABEL_RE = re.compile(r"^\s*(?:For\s*)?\(?\s*[a-z]\s*\)|^\s*\(\s*(?:i|ii|iii|iv|v)\s*\)", re.I)
+SECTION_HEAD_RE = re.compile(r"^\s*(?:Conditions of use|Warnings|To be printed on the label|Kullanım koşulları|Uyarılar|"
+                             r"Etikette belirtilecek|Aşağıdakiler etikette)", re.I)
+ROW_COLUMNS = ((6, "max_concentration"), (7, "other"), (8, "label_warnings"))
+ROMANS = ("i", "ii", "iii", "iv", "v")
+
+
+def row_labeled_raw(rule):
+    """
+    Kapanis turu G1.2 (ii): AB konsolide HTML'de bir bendin degeri / kosulu / uyarisi ayri tablo SATIRINDA durur ve
+    hucrenin kendisinde bent etiketi yoktur (EU-III-15a: f "(b) Hair straightener" iki satir; g "2 % ( 4 )" /
+    "4,5 % ( 4 )", h "General use" / "Professional use"). Sutunlar birlestirilince satir bagi kaybolur ve deger hangi
+    bende ait oldugu bilinmez hale gelir. Bu fonksiyon kaynak satirlarini okur ve etiketsiz hucreye AYNI SATIRIN f
+    etiketini onekler; ayni bent birden cok satirda kendi (farkli) degerini tasiyorsa satir sirasi iki kademeli alt bent
+    olur: "(b) (i) 2 % ( 4 ) (b) (ii) 4,5 % ( 4 )" (TR metni bu etiketleri acikca yazar: "(b) (i) % 2 (b) (ii) % 4,5").
+    raw_columns DEGISMEZ (kaynak metin); yalniz ayristiriciya verilen metin etiketlenir. Butun satirlarda ayni olan
+    hucre (rowspan) tum bentlere aittir, etiketlenmez. Yalniz AB Ek III/V/VI; degisiklik yoksa None.
+    """
+    if rule.get("annex") not in ("III", "V", "VI"):
+        return None
+    if rule.get("jurisdiction") == "TR":
+        return _tr_row_labeled_raw(rule)
+    if rule.get("jurisdiction") != "EU":
+        return None
+    rows = _source_rows(rule)
+    if not rows or len(rows) < 2:
+        return None
+    flabs = []
+    for r in rows:
+        m = re.match(r"^\s*\(\s*([a-z])\s*\)", " ".join(r["parts"][5]))
+        flabs.append(m.group(1) if m else None)
+    if not any(flabs):
+        return None
+    out = {}
+    raw = rule.get("raw_columns") or {}
+    for col, key in ROW_COLUMNS:
+        texts = [re.sub(r"\s+", " ", " ".join(r["parts"][col])).strip() for r in rows]
+        own = [t for t in texts if t]
+        if len(set(own)) <= 1:
+            continue  # bos ya da tek (rowspan) hucre: tum bentlere ait
+        unl = Counter(fl for fl, t in zip(flabs, texts)
+                      if t and fl and not LEAD_LABEL_RE.match(t) and not SECTION_HEAD_RE.match(t))
+        seq, parts, prev, added = Counter(), [], None, False
+        for fl, t in zip(flabs, texts):
+            if not t or t == prev:
+                prev = t or prev
+                continue
+            prev = t
+            if fl and ROMAN_LEAD_RE.match(t):
+                t = f"({fl}) {t}"  # "(i) 8 % (ii) 11 %" satiri (a) bendinin alt-alt bentleri
+            elif fl and not LEAD_LABEL_RE.match(t) and not SECTION_HEAD_RE.match(t):
+                if unl[fl] > 1:
+                    seq[fl] += 1
+                    t = f"({fl}) ({ROMANS[seq[fl] - 1]}) {t}"
+                else:
+                    t = f"({fl}) {t}"
+                added = True
+            parts.append(t)
+        new = " ".join(parts)
+        if added and _norm_cmp(new) != _norm_cmp(raw.get(key, "")):
+            out[key] = new
+    return out or None
+
+
+ROMAN_LEAD_RE = re.compile(r"^\s*\(\s*(?:i|ii|iii|iv|v)\s*\)")
+
+
+def _norm_cmp(t):
+    return re.sub(r"[\s|]+", "", t or "")
+
+
+def _tr_row_labeled_raw(rule):
+    """
+    TR Word tablosu FIZIKSEL satirlara bolunmustur (bir uyari metni birkac satira yayilir), bu yuzden AB kurali
+    korlemesine uygulanmaz. Iki dar kural:
+      (1) cok satirli giris: bos f hucreli satir onceki etiketli satirin bendindedir. YALNIZ g ve h sutunu; bir bentte
+          birden cok kendi hucresi varsa (i)/(ii) sirasi verilir AMA ancak g ile h'de o bendin hucre sayisi ayniysa
+          (TR-III-15b: (a) g "% 2" / "% 4,5", h "Genel" / "Profesyonel"); tutarsizsa sutuna dokunulmaz.
+      (2) tek satirli giris: f paragraflarinin hepsi etiketli, g paragraf sayisi f bent sayisina esit ve her g
+          paragrafi tek basina bir deger ise paragraf sirasi = bent sirasi (TR-III-53).
+    """
+    rows = _source_rows(rule)
+    if not rows:
+        return None
+    raw = rule.get("raw_columns") or {}
+    out = {}
+    if len(rows) == 1:
+        fps = rows[0]["cells"][5]
+        gps = rows[0]["cells"][6]
+        labs = [re.match(r"^\s*\(\s*([a-z])\s*\)", p) for p in fps]
+        if len(fps) >= 2 and all(labs) and len(gps) == len(fps) and all(
+                not LEAD_LABEL_RE.match(g) and (parse_value(g) or [None] * 6)[4] in (None, "") and parse_value(g)
+                for g in gps):
+            new = " ".join(f"({m.group(1)}) {g}" for m, g in zip(labs, gps))
+            if _norm_cmp(new) != _norm_cmp(raw.get("max_concentration", "")):
+                out["max_concentration"] = new
+        return out or None
+    flabs, cur = [], None
+    for r in rows:
+        m = re.match(r"^\s*\(\s*([a-z])\s*\)", " ".join(r["cells"][5]))
+        if m:
+            cur = m.group(1)
+        flabs.append(cur)
+    if not any(flabs):
+        return None
+    cols = {}
+    for col, key in ROW_COLUMNS[:2]:
+        texts = [re.sub(r"\s+", " ", " ".join(r["cells"][col])).strip() for r in rows]
+        cols[key] = texts
+    counts = {key: Counter(fl for fl, t in zip(flabs, texts)
+                           if t and fl and not LEAD_LABEL_RE.match(t) and not SECTION_HEAD_RE.match(t))
+              for key, texts in cols.items()}
+    # YALNIZ gercek ic ice bent: bir bentte g'de ve h'de AYNI sayida (>= 2) kendi hucresi var; aksi halde fiziksel
+    # satir kaymasi (devam satiri) olabilir -> TR'de satir etiketlemesi hic yapilmaz
+    g_c, h_c = counts["max_concentration"], counts["other"]
+    nested = {fl for fl, n in g_c.items() if n > 1 and h_c.get(fl) == n}
+    if not nested or any(n > 1 and fl not in nested for c in (g_c, h_c) for fl, n in c.items()):
+        return None
+    for key, texts in cols.items():
+        own = [t for t in texts if t]
+        if len(set(own)) <= 1:
+            continue
+        seq, parts = Counter(), []
+        for fl, t in zip(flabs, texts):
+            if not t:
+                continue
+            if fl and not LEAD_LABEL_RE.match(t) and not SECTION_HEAD_RE.match(t):
+                if counts[key][fl] > 1:
+                    seq[fl] += 1
+                    t = f"({fl}) ({ROMANS[seq[fl] - 1]}) {t}"
+                else:
+                    t = f"({fl}) {t}"
+            parts.append(t)
+        new = " ".join(parts)
+        if _norm_cmp(new) != _norm_cmp(raw.get(key, "")):
+            out[key] = new
+    return out or None
+
+
+# ---------------- G1.2 (i): sayisal siniri olmayan bentler ------------------------------------------------------
+# "pH adjuster for depilatories" / "Tüy dökücüler için pH ayarlayıcı": urun + islev; "Other uses as pH adjuster" /
+# "Diğer pH ayarlayıcısı olarak kullanımlar": islev, urun kisiti yok (diger bent). "(e.g. ...)" ornektir, kisit degil.
+PURPOSE_FOR_RE = re.compile(r"^(?P<purpose>pH adjuster) for (?P<prod>.+)$|^(?P<prod2>.+?) için (?P<purpose2>pH ayarlayıcı\w*)$",
+                            re.I)
+OTHER_USES_RE = re.compile(r"^(?:other uses|diğer (?:[\wçğıöşü]+ ){0,3}?kullanımlar)\b(?P<rest>.*)$", re.I)
+USES_AS_RE = re.compile(r"\buses as (?P<p>pH adjuster)\b|(?P<p2>pH ayarlayıcı\w*) olarak kullanımlar", re.I)
+
+
+def bent_targets(text):
+    """Alt bent metni -> (applies listesi, kullanim amaci ya da None). Islev bentleri burada; gerisi product_types_for."""
+    t = (text or "").strip()
+    m = OTHER_USES_RE.match(t)
+    if m:
+        u = USES_AS_RE.search(t)
+        purpose = (u.group("p") or u.group("p2")) if u else None
+        # "(for rinse-off products only)" / "(sadece durulanabilen ürünler için)": diger ∩ urun tipi -> ifade edilemez
+        if re.search(r"products|ürün", m.group("rest"), re.I):
+            return ["unmapped_scope"], purpose
+        return ["other_products"], purpose
+    m = PURPOSE_FOR_RE.match(t)
+    if m:
+        return product_types_for(m.group("prod") or m.group("prod2")), m.group("purpose") or m.group("purpose2")
+    return product_types_for(t), None
+
+
+def no_max_limits(base, fmap, g_text, limits):
+    """f'in etiketli bentlerinden g'de DEGERI OLMAYANLAR: limits[]'e no_maximum girdisi (bent hicbir yerde kaybolmaz;
+    motor 'diger urunler'i hesaplarken ve 'hicbir sinir uymuyor' kuralinda bu bendi bilir). g'de etiketiyle anilan
+    (ayristirilamamis olsa bile) bent ve etiketsiz g parcasi (tum bentlere) atlanir. Islev bendine permitted_use_purpose."""
+    g_labels = set()
+    unlabeled = False
+    for labels, seg in split_subparts(g_text):
+        if labels:
+            g_labels |= {base_label(x) for x in labels}
+        elif seg.strip():
+            unlabeled = True
+    if unlabeled:
+        return [], []
+    have = {base_label(l["subpart"]) for l in limits if l.get("subpart")}
+    out, reqs = [], []
+    for lab, ftxt in fmap.items():
+        if lab == "*" or base_label(lab) in g_labels or base_label(lab) in have:
+            continue
+        applies_list, purpose = bent_targets(ftxt)
+        for applies in applies_list:
+            out.append({**limit_target(applies), "no_maximum": True, "subpart": lab, "product_text": ftxt,
+                        "source_text": ftxt})
+        if purpose:
+            reqs.append({"type": "permitted_use_purpose", "subparts": [lab], "text": purpose, "source_text": ftxt})
+    return out, reqs
+
 
 def _source_rows(rule):
     """Kaynak satirlari (paragraf duzeyinde) -- D5 icin. AB: konsolide HTML, TR: Word."""
@@ -561,7 +776,8 @@ H_PATTERNS = [
     ("ph_range", re.compile(rf"(?:ready for use |kullanıma hazır üründe )?pH(?: value)?\s*(?:from\s*)?({NUM})\s*(?:to|-|–)\s*({NUM})", re.I)),
     ("ph_max", re.compile(rf"pH(?: value)?\s*(<|≤|=<)\s*({NUM})", re.I)),
     ("free_from", re.compile(r"free from ([\w\s-]+?ions?)\b|([\wçğıöşü\s]+? iyonu) içermemeli(?:dir)?", re.I)),
-    ("min_purity", re.compile(rf"(?:Minimum purity|Purity)\s*(?::|≥|>=)\s*({NUM})\s*%|Minimum saflık\s*:?\s*%\s*({NUM})", re.I)),
+    # v2.3 (kapanis turu G3.2): AB "Purity > 97 %" (EU-IV-126/126a) da esiktir; yon kaynak metinden (assign_operators)
+    ("min_purity", re.compile(rf"(?:Minimum purity|Purity)\s*(?::|≥|>=|>)\s*({NUM})\s*%|Minimum saflık\s*:?\s*%\s*({NUM})", re.I)),
     # TR saflik esigi: "Saflık > % 97", "Saflık ≥ % 98", "Saflık ≥ 97 %", "Saflık ≥ 98.5 olmalı" (yuzde isareti yok).
     # Yazim bicimi normalize_purity ile tek bicime indirilir. "Saflık kriterleri: ... ≤ %0,2" esik degil, safsizlik
     # listesidir (max_impurity_content): kalip "Saflık"tan hemen sonra karsilastirma isareti ister.
@@ -957,8 +1173,14 @@ def unquote_block(text):
     for i, ch in enumerate(text):
         depth += (ch == o) - (ch == c)
         if depth == 0:
-            if text[i + 1:].strip(" ") not in ("", "."):
-                return text, False  # blok metin bitmeden kapandi (TR-III-203 (c) iki blok)
+            rest = text[i + 1:].strip(" ")
+            if rest not in ("", "."):
+                # kapanis turu G4.2: blok metin bitmeden kapaniyor. Kalan kisimda HIC tirnak yoksa (TR-III-9a (a):
+                # '“ Saç boyaları ... yaşanmışsa.” Fenilendiaminler (Toluendiaminler) içerir.') dis tirnak cifti
+                # bellidir ve atilir; kalan kisimda tirnak varsa (TR-III-203 (c) iki blok) DOKUNULMAZ.
+                if any(q in rest for q in "‘’“”\"'"):
+                    return text, False
+                return (text[1:i].strip() + " " + rest).strip(), True
             return (text[1:i].strip() + text[i + 1:].strip(" ")).strip(), True
     return text, False
 
@@ -1133,12 +1355,203 @@ ANNEX_II_FORMALDEHYDE_TR = re.compile(
     rf"\s*[’']?\w*\s*(?P<op>eşit ve fazla|fazla) ise", re.I)
 ANNEX_II_COND_HINT = re.compile(r"if (?:it|they)\b|a/a cinsinden|refining history|rafine edilme geçmişi|releasable formaldehyde", re.I)
 
+# --- v2.1 (kapanis turu G1.1): Ek II adindaki KULLANIM AMACI ve ISTISNA kosullari -------------------------------
+# Tetikleyiciler: adda bir kullanim/istisna kosulu oldugunu gosteren ifadeler. Her tetikleyici ya asagidaki bir
+# taniyicinin eslesme araliginin icinde kalir (yapilandirildi), ya urun tipi kapsamina cevrilmistir (scope; G1.1
+# kapsami disi, "sac boyalarinda kullanildiginda"), ya da structuring.unparsed'a yazilir. Ucuncu bir yol yok.
+ANNEX_II_TRIGGER = re.compile(
+    r"\bwhen used\b|\bexcept\b|\bexception\b|\bother than\b|\bexcluding\b"
+    r"|kullanıldığında|hariç|haricindeki|dışında|istisna olmak üzere"
+    r"|\bprovided\b|\bshall\b|koşuluyla|olmalıdır", re.I)  # ek kosul cumleleri (II-358, II-360)
+# "when used / kullanildiginda" urun tipine indirgenip scope'a yazildiysa (scope != all) G1.1'in konusu degil.
+ANNEX_II_SCOPE_TRIGGER = re.compile(r"\bwhen used\b|kullanıldığında", re.I)
+ROMAN = r"(?:VI|IV|V|III|II)"
+_ANNEX_II_RECOGNIZERS = []  # (regex, kurucu): kurucu(eslesme) -> requirement sozlugu
+
+
+def _ii(rx, flags=re.I):
+    def deco(fn):
+        _ANNEX_II_RECOGNIZERS.append((re.compile(rx, flags), fn))
+        return fn
+    return deco
+
+
+def _clean(s):
+    return re.sub(r"\s+", " ", s).strip(" ,.;")
+
+
+@_ii(r",?\s*when used as a fragrance ingredient"
+     r"|,?\s*koku bileşeni olarak kullanıldığında"
+     r"|kullanıldığında\s*\([^)]*\),\s*koku bileşeni")  # TR-II-1133: kaynakta sozcuk sirasi ters
+def _fragrance(m):
+    return {"type": "prohibited_only_for_purpose", "purpose": "fragrance_ingredient", "source_text": _clean(m.group(0))}
+
+
+# AB: "with the exception of X under the conditions set out (under|in) entry/reference No N in Annex R"
+@_ii(rf"(?:with the exception of|except(?: for)?)\s+(?P<what>[^;]*?)\s*(?:under the conditions (?:set out|laid down)\s+)?"
+     rf"(?:provided for\s+)?(?:(?:under|in)\s+)?(?:entry|reference (?:No|number))\s+(?P<no>\d+[a-z]?)\s+(?:in|of)\s+Annex\s+"
+     rf"(?P<annex>{ROMAN})\b(?!\s+to\b)")
+def _en_entry(m):
+    q = {"type": "exception_listed_in_annex", "related_entries": [f"{m.group('annex')}-{m.group('no')}"],
+         "source_text": _clean(m.group(0))}
+    what = _clean(m.group("what"))
+    if what and not re.fullmatch(r"(?:entry|the substances listed|the uses of the sulphate)", what, re.I):
+        q["text"] = what
+    return q
+
+
+# AB: "with the exception of those given / the one listed / those special cases included in Annex R"
+@_ii(rf"(?:with the exception of|except)\s+(?:those|the one)\s+(?:special cases\s+)?(?:given|listed|included)\s+in\s+"
+     rf"Annex\s+(?P<annex>{ROMAN})\b(?!\s+to\b)")
+def _en_annex(m):
+    return {"type": "exception_listed_in_annex", "annexes": [m.group("annex")], "source_text": _clean(m.group(0))}
+
+
+# AB: "with the exception of X under the conditions laid down in Annex R" (sira numarasiz)
+@_ii(rf"with the exception of (?P<what>[^,;]+?) under the conditions (?:laid down|set out) in Annex (?P<annex>{ROMAN})\b"
+     rf"(?!\s+to\b)")
+def _en_annex_named(m):
+    return {"type": "exception_listed_in_annex", "annexes": [m.group("annex")], "text": _clean(m.group("what")),
+            "source_text": _clean(m.group(0))}
+
+
+# AB: "..., and (of) X (of|prepared from) (the) colouring agents when listed in Annex IV"
+@_ii(r",?\s*and (?:of )?(?:the )?(?P<what>(?:(?!Annex|exception)[^;])+?) (?:of|prepared from) (?:the )?colouring agents "
+     r"when listed in Annex IV")
+def _en_colorants(m):
+    return {"type": "exception_listed_in_annex", "annexes": ["IV"], "text": _clean(m.group("what")),
+            "source_text": _clean(m.group(0))}
+
+
+# AB: "with the exception of those specified elsewhere in this list / in this Annex" (Ek II'nin kendisi)
+@_ii(r"with the exception of those specified elsewhere in this (?:list|Annex)")
+def _en_self(m):
+    return {"type": "exception_listed_in_annex", "annexes": ["II"], "source_text": _clean(m.group(0))}
+
+
+@_ii(r",?\s*except as impurity in (?P<what>[^,;]+)")
+def _en_impurity(m):
+    return {"type": "exception_as_impurity_in", "text": _clean(m.group("what")), "source_text": _clean(m.group(0))}
+
+
+@_ii(r"except for normal content in (?:the )?natural essences used|Kullanılan doğal esanslardaki normal içerik hariç"
+     r"(?: olmak üzere)?")
+def _natural(m):
+    return {"type": "exception_natural_essence_content", "source_text": _clean(m.group(0))}
+
+
+# AB: "X, with the exception of <adi verilen madde>" (adin sonunda; Annex/those/the one icermeyen duz madde adi)
+@_ii(r",\s*with the exception of (?P<what>(?!those\b|the one\b)[a-z][a-z \-]+?)\s*$")
+def _en_substance(m):
+    return {"type": "exception_substance", "text": _clean(m.group("what")), "source_text": _clean(m.group(0))}
+
+
+# TR: "..., <adi verilen madde> hariç" (adin sonunda, ekten/atiftan bagimsiz duz madde adi)
+@_ii(r",\s*(?P<what>(?![^,]*\bEk\b)[a-zçğıöşü][a-zçğıöşü \-]{2,40}?) hariç\s*$")
+def _tr_substance(m):
+    return {"type": "exception_substance", "text": _clean(m.group("what")), "source_text": _clean(m.group(0))}
+
+
+@_ii(r",?\s*(?P<what>[^,;]+?)[’'`]?\w*\s+safsızlık olarak bulunduğu durum hariç")
+def _tr_impurity(m):
+    what = re.sub(r"[’'`]\w*$", "", _clean(m.group("what")))
+    return {"type": "exception_as_impurity_in", "text": what, "source_text": _clean(m.group(0))}
+
+
+# TR: "bu listenin baska bir yerinde belirtilenler disindaki" / "bu EK'te spesifik olarak belirtilen yerler disinda"
+@_ii(r",?\s*bu (?:listenin başka bir yerinde belirtilenler dışındaki|EK[’'`]?\w*\s+spesifik olarak belirtilen yerler "
+     r"dışında)")
+def _tr_self(m):
+    return {"type": "exception_listed_in_annex", "annexes": ["II"], "source_text": _clean(m.group(0))}
+
+
+# TR: Ek/ sira atfi ile istisna; istisna ifadesi atiftan SONRA gelir (Turkce on-ek yapisi). Her "Ek R [N]" atfi bir
+# kayit uretir: sira numarasi varsa related_entries, yoksa annexes. Baska yonetmeligin eki ("Yonetmeligin Ek VI'si")
+# kozmetik eki degildir: bu taniyici onu atlar (tetikleyici unparsed'a duser).
+TR_ANNEX_REF = re.compile(
+    rf"(?<!Yönetmeliğin )\bE[Kk]\s+(?P<annex>{ROMAN})(?![IVX])[’'`]?\w*,?(?:\s+(?P<no>\d+[a-z]?)(?=\s*(?:\.|üncü|inci|ıncı|"
+    rf"uncu|numaralı|no[’'`]?lu))\s*\S*\s*(?:satır\w*|madde\w*)?)?")
+TR_EXCEPTION_END = re.compile(r"hariç(?: olmak üzere)?|dışında|istisna olmak üzere")
+
+
+def tr_annex_exceptions(name):
+    """TR on-ek istisnalari: [(aralik_bas, aralik_son, requirement)]. Atif ile bir sonraki istisna sozcugu arasi."""
+    out = []
+    if "Yönetmeliğin Ek" in name:
+        return out
+    for ex in TR_EXCEPTION_END.finditer(name):
+        start = max([e for _, e, _ in out] + [0])  # onceki istisnanin bittigi yer
+        seg = name[start:ex.end()]
+        refs = list(TR_ANNEX_REF.finditer(seg))
+        if not refs:
+            continue
+        s0 = start + refs[0].start()
+        grup = []
+        for r in refs:
+            q = {"type": "exception_listed_in_annex"}
+            if r.group("no"):
+                q["related_entries"] = [f"{r.group('annex')}-{r.group('no')}"]
+            else:
+                q["annexes"] = [r.group("annex")]
+            q["source_text"] = _clean(name[s0:ex.end()])
+            grup.append(q)
+        out.append((s0, ex.end(), grup))
+    return out
+
+
+def annex_ii_name_conditions(base):
+    """G1.1: (taninan kosullar [requirement], taninmayan tetikleyici parcalari [metin], scope'a gitmis mi).
+    Ad ice aktaricinin yazdigi (normallestirilmemis) bicimiyle okunur: source_text kaynak parcasidir (DECISIONS 75)."""
+    name = base["substance"]["name"] or ""
+    # D1 taniyicilarinin (esik, rafinasyon gecmisi istisnasi) araliklari zaten yapilandirilmis sayilir
+    spans = [(m.start(), m.end()) for rx in (ANNEX_II_EXCEPTION, ANNEX_II_THRESHOLD_EN, ANNEX_II_FORMALDEHYDE_EN,
+                                              ANNEX_II_FORMALDEHYDE_TR, ANNEX_II_THRESHOLD_TR)
+             for m in rx.finditer(name)]
+    reqs = []
+    for rx, fn in _ANNEX_II_RECOGNIZERS:
+        for m in rx.finditer(name):
+            if any(m.start() < e and m.end() > s for s, e in spans):
+                continue
+            spans.append((m.start(), m.end()))
+            reqs.append((m.start(), fn(m)))
+    for s, e, grup in tr_annex_exceptions(name):
+        if not any(s < e0 and e > s0 for s0, e0 in spans):
+            reqs += [(s, q) for q in grup]
+            spans.append((s, e))
+    scoped = (base.get("scope") or {}).get("product_types") not in (["all"], None)
+    unparsed = []
+    for t in ANNEX_II_TRIGGER.finditer(name):
+        if any(s <= t.start() < e for s, e in spans):
+            continue
+        if scoped and ANNEX_II_SCOPE_TRIGGER.fullmatch(t.group(0)):
+            continue
+        a = max(0, t.start() - 80)
+        unparsed.append(f"ad: …{name[a:t.end() + 120]}…" if a or t.end() + 120 < len(name) else f"ad: {name}")
+    reqs = [q for _, q in sorted(reqs, key=lambda x: x[0])]
+    # ayni istisna atfi iki kez yazilmasin (birlesik kayit: ayni tip + ayni hedef)
+    merged = []
+    for q in reqs:
+        if q not in merged:
+            merged.append(q)
+    return merged, unparsed
+
 
 def enrich_annex_ii(base):
-    """D1: Ek II madde adindaki kosullar (safsizlik esigi, rafinasyon gecmisi istisnasi)."""
+    """D1: Ek II madde adindaki kosullar (safsizlik esigi, rafinasyon gecmisi istisnasi).
+    G1.1 (v2.1): kullanim amaci (koku bileseni) ve istisnalar; taninmayan kosul structuring.unparsed'a."""
     name = base["substance"]["name"]
+    cond_reqs, cond_unparsed = annex_ii_name_conditions(base)
     if not ANNEX_II_COND_HINT.search(name):
-        return base, None
+        if not cond_reqs and not cond_unparsed:
+            return base, None
+        st = {"limits": "not_applicable", "label_warnings": "not_applicable",
+              "other_conditions": status(True, bool(cond_reqs), bool(cond_unparsed))}
+        if cond_unparsed:
+            st["unparsed"] = cond_unparsed
+        if cond_reqs:
+            base["requirements"] = cond_reqs
+        base["structuring"] = st
+        return base, st
     reqs, found = [], 0
     for rx in (ANNEX_II_THRESHOLD_EN, ANNEX_II_FORMALDEHYDE_EN):
         for m in rx.finditer(name):
@@ -1163,10 +1576,14 @@ def enrich_annex_ii(base):
         reqs.append({"type": "exception_known_refining_history_non_carcinogen", "source_text": m.group(0).strip()})
         found += 1
     hints = len(ANNEX_II_COND_HINT.findall(name))
+    reqs += cond_reqs
     st = {"limits": "not_applicable", "label_warnings": "not_applicable",
           "other_conditions": "complete" if found and found >= min(hints, 1) else "none"}
     if not found:
         st["unparsed"] = [f"ad: {name[:300]}"]
+    if cond_unparsed:
+        st["other_conditions"] = "partial" if (found or cond_reqs) else "none"
+        st["unparsed"] = st.get("unparsed", []) + cond_unparsed
     if reqs:
         base["requirements"] = reqs
     base["structuring"] = st
@@ -1228,8 +1645,9 @@ def clean_notes(base, st):
         for rx, dim, partial in FLAG_DIMENSION:
             if re.fullmatch(rx, item):
                 out = None if st[dim] in ("complete", "not_applicable") else (partial if st[dim] == "partial" else item)
+        # v2.2: f sutunu bayragi structuring.scope'a gore (eskiden limits'e bakiliyordu; f'in boyutu artik scope)
         if (item == "urun tipi kosulu var (f)" or item.startswith("kategori hem izinli hem haric")) and not unmapped \
-                and st["limits"] in ("complete", "not_applicable"):
+                and st.get("scope", st["limits"]) in ("complete", "not_applicable"):
             out = None
         if out:
             kept.append(out)
@@ -1321,6 +1739,230 @@ def assign_operators(base, st):
         base["requirements"] = out
 
 
+# ---------------- G3.1: max_impurity_content olcum tabani (requirements[].concentration_in, sema v2.3) ----------------
+PURITY_HEAD_RE = re.compile(r"purity criteri\w*|impurity profile|saflık kriter\w*|safsızlık profili", re.I)
+EXTRACT_RE = re.compile(r"in the extract/oil|in the extract|ekstredeki/yağdaki|ekstredeki", re.I)
+COLOURANT_RE = re.compile(r"in the colouring agent|boya maddesindeki", re.I)
+IMPURITY_IN_RE = re.compile(r"(?i:impurity) (?:of [^,;]+? )?in (?P<x>[A-Z][\w\- ]+?)(?=\s+(?:for|must|should|is|shall)\b|[.,;]|$)"
+                            r"|(?:^|[\s,:])(?P<x_tr>[A-ZÇĞİÖŞÜ][\wçğıöşü\- ]*?)(?:[’'`]\w+)?\s+içindeki\b")
+
+
+def _translit(s):
+    """INCI/Ingilizce yazim -> Turkce okunus karsilastirmasi icin (Ethoxydiglycol ~ Etoksidiglikol)."""
+    s = re.sub(r"[^a-zçğıöşü]", "", (s or "").casefold())
+    for a, b in (("th", "t"), ("ph", "f"), ("x", "ks"), ("y", "i"), ("c", "k"), ("ı", "i"), ("ü", "u"), ("ö", "o"),
+                 ("ş", "s"), ("ç", "c"), ("ğ", "g"), ("q", "k"), ("w", "v")):
+        s = s.replace(a, b)
+    return s
+
+
+def _own_substance(base, x):
+    """x kaydin kendi maddesi mi (INCI, ad ya da adin parantezli kisaltmasi; Turkce yazim da)?"""
+    sub = base.get("substance") or {}
+    names = list(sub.get("inci") or []) + [sub.get("name") or ""]
+    names += re.findall(r"\(([A-Z][A-Za-z0-9]{2,})\)", " ".join(names))
+    xt = _translit(x)
+    return bool(xt) and any(xt == _translit(n) or (len(xt) >= 4 and xt in _translit(n)) for n in names if n)
+
+
+def impurity_base(base, q, raw):
+    """max_impurity_content'in olculdugu taban, YALNIZ kaynak metinden: (deger | None, gerekce)."""
+    src = q.get("source_text") or ""
+    cell = next((raw.get(k, "") for k in ("other", "max_concentration", "label_warnings")
+                 if src and src[:25] in (raw.get(k) or "")), "")
+    head = cell[:cell.find(src[:25])] if cell and src[:25] in cell else ""
+    if PURITY_HEAD_RE.search(head) or PURITY_HEAD_RE.search(src):
+        return "substance", "maddenin saflik olcutu ('Purity criteria' / 'impurity profile')"
+    if EXTRACT_RE.search(src):
+        return "raw_material", "'in the extract/oil' (hammadde)"
+    if COLOURANT_RE.search(src):
+        return "substance", "'in the colouring agent' (boyar maddenin kendisi)"
+    m = IMPURITY_IN_RE.search(src)
+    if m:
+        x = (m.group("x") or m.group("x_tr") or "").strip()
+        if _own_substance(base, x):
+            return "substance", f"'impurity in {x}': kaydin kendi maddesi"
+    return None, "kaynak metinde taban yazmiyor ya da uc degerden birine birebir uymuyor"
+
+
+def assign_impurity_bases(base, st):
+    """G3.1: her max_impurity_content'e concentration_in; okunamazsa alan yazilmaz, boyut kismi, parca unparsed'da."""
+    raw = base.get("raw_columns") or {}
+    for q in base.get("requirements") or []:
+        if q["type"] != "max_impurity_content":
+            continue
+        val, _ = impurity_base(base, q, raw)
+        q.pop("concentration_in", None)
+        if val:
+            items = list(q.items())
+            pos = next((i + 1 for i, (k, _) in enumerate(items) if k == "unit"), len(items))
+            q.clear()
+            q.update(dict(items[:pos] + [("concentration_in", val)] + items[pos:]))
+        elif st is not None:
+            src = q.get("source_text", "")
+            dim = "limits" if src and src in raw.get("max_concentration", "") else "other_conditions"
+            st[dim] = {"complete": "partial", "not_applicable": "none"}.get(st[dim], st[dim])
+            rest = st.pop("unparsed", None) or []
+            rest.append(f"safsizlik esiginin olculdugu taban okunamadi (max_impurity_content): {src[:200]}")
+            st["unparsed"] = rest
+
+
+# Elle modellenmis korunan pilotlar (docs/import-reports/protected-pilots-lag.md, 2026-12-07): otomatik kosul
+# yapilandirmasi uygulanmaz; structuring pilot_structuring ile mekanik hesaplanir (G2.3).
+MANUAL_PILOTS = {"EU-III-328", "TR-III-328", "EU-III-376", "EU-IV-49", "TR-IV-49", "EU-V-12", "TR-V-12", "EU-V-3",
+                 "TR-V-3", "EU-VI-27a", "TR-VI-27a"}
+
+
+def add_scope_dimension(st, scope_result):
+    """structuring.scope'u ekler; unparsed her zaman son anahtar kalir."""
+    val, un = scope_result
+    rest = st.pop("unparsed", None) or []
+    st["scope"] = val
+    rest += [u for u in un if u not in rest]
+    if rest:
+        st["unparsed"] = rest
+
+
+def scope_status(base):
+    """
+    v2.2 (kapanis turu G2.2) structuring.scope: urun tipi sutununun (raw_columns.product_type_body_parts; Ek III/V/VI
+    f, Ek IV g) kapsama cevrilme durumu. f bos -> not_applicable; f'in eslenmeyen parcasi yok -> complete; bir kismi
+    eslenmemis (scope'ta ya da bir alt bent siniri hedefinde unmapped_scope) -> partial; hicbir urun tipine
+    eslenmemis -> none. Eslenemeyen parca structuring.unparsed'a "f: ..." olarak yazilir. -> (deger, unparsed)
+    """
+    import scope_parser as SP
+    f = ((base.get("raw_columns") or {}).get("product_type_body_parts") or "").strip()
+    if not f:
+        return "not_applicable", []
+    pts = (base.get("scope") or {}).get("product_types") or []
+    un = []
+    if "unmapped_scope" in pts:
+        bents = SP._unmapped_bents(f)
+        un += [f"f: {b}" for b in bents] or [f"f: {f[:300]}"]
+    lims = base.get("limits") or []
+    for lim in lims:
+        if lim.get("applies_to") == "unmapped_scope":
+            msg = f"f: ({lim.get('subpart')}) {lim.get('product_text')}" if lim.get("subpart") else \
+                f"f: {lim.get('product_text') or f[:300]}"
+            if msg not in un and not any(msg[3:] in u for u in un):
+                un.append(msg)
+    if not un:
+        return "complete", []
+    mapped = any(p != "unmapped_scope" for p in pts) or any(
+        (lim.get("applies_to") not in (None, "unmapped_scope")) or lim.get("applies_to_all_of") for lim in lims)
+    return ("partial" if mapped else "none"), un
+
+
+# ---------------- G2.3: korunan pilotlarin structuring'i (mekanik karsilastirma, elle yazilmaz) -----------------
+NUM_TOKEN_RE = re.compile(rf"({NUM})\s*(?:%|ppm|mg/kg|μg/kg|kDa)|%\s*({NUM})")
+PILOT_FN_MARK_RE = re.compile(r"(?<![\w(])\(\s*(\d{1,2})\s*\)")
+
+
+def _norm_txt(t):
+    t = PILOT_FN_MARK_RE.sub(" ", t or "")
+    return re.sub(r"[\W_]+", " ", t.casefold()).strip()
+
+
+def _pilot_numbers(rule):
+    nums = set()
+
+    def walk(o, key=None):
+        if isinstance(o, dict):
+            for k, v in o.items():
+                if k not in ("raw_columns", "source", "verification", "dates", "substance"):
+                    walk(v, k)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v, key)
+        elif isinstance(o, (int, float)) and not isinstance(o, bool):
+            nums.add(round(float(o), 6))
+    walk(rule)
+    return nums
+
+
+def _pilot_tags(rule):
+    tags = set((rule.get("scope") or {}).get("excluded_product_types") or [])
+    for c in rule.get("conditions") or []:
+        tags |= set(c.get("excluded_product_types") or []) | set(c.get("exception_product_types") or [])
+        if "children_under_3" in (c.get("excluded_user_groups") or []):
+            tags.add("children_under_3_products")
+    for q in rule.get("requirements") or []:
+        tags |= set(q.get("product_types") or []) | set(q.get("except_product_types") or [])
+    return tags
+
+
+def pilot_structuring(rule):
+    """
+    Korunan (elle modellenmis) pilotun structuring'i, pilotun KENDI yapilandirilmis alanlari ile kaynak sutunlarinin
+    mekanik karsilastirmasindan (deger elle yazilmaz; sema v2.2 geregi defterli eklenir, rule_protection):
+      limits (g) / other_conditions (h): sutundaki her sayisal deger pilotun yapilandirilmis alanlarinda var; h'deki
+        her yasak cumlesinin urun tipi etiketleri (scope_parser) pilot kosullarinda var; unrepresentable_conditions bos.
+      label_warnings (i): otomatik etiket ayristiricisinin cikardigi her uyari metni pilot uyarilarinda var.
+      footnotes: kaynak hucrede dipnot isareti var ama footnotes[] yok -> none (dipnot islenmemis).
+      scope: scope_status.
+    Saglanmayan boyut partial (bir kismi yapilandirilmis) ya da none; nedeni unparsed'a.
+    """
+    import scope_parser as SP
+    raw = rule.get("raw_columns") or {}
+    nums = _pilot_numbers(rule)
+    st, un = {}, []
+    unrep = bool(rule.get("unrepresentable_conditions"))
+    for dim, col in (("limits", "max_concentration"), ("other_conditions", "other"), ("label_warnings", "label_warnings")):
+        text = raw.get(col, "") or ""
+        if not text.strip():
+            st[dim] = "not_applicable"
+            continue
+        clean = PILOT_FN_MARK_RE.sub(" ", text)
+        missing = [m.group(1) or m.group(2) for m in NUM_TOKEN_RE.finditer(clean)
+                   if round(to_float(m.group(1) or m.group(2)), 6) not in nums]
+        if dim == "other_conditions":
+            have = _pilot_tags(rule)
+            for sent in re.split(r"(?<=\.)\s+", clean):
+                _, excl = SP._split(sent)
+                want = set(SP._excluded_tags(excl))
+                m = re.search(r"except for (\w+)|(\w+) hariç", sent, re.I)
+                if m:
+                    want |= set(SP._categories(m.group(1) or m.group(2)))
+                if want - have:
+                    missing.append(sent.strip()[:120])
+            if unrep:
+                missing.append("unrepresentable_conditions dolu")
+        if dim == "label_warnings":
+            have = [_norm_txt(w.get("text") if isinstance(w, dict) else w) for w in rule.get("warnings") or []]
+            have += [_norm_txt(q.get("text")) for q in rule.get("requirements") or [] if q.get("type") == "label_warning"]
+            for q in build_label_warnings(text):
+                # ayni uyari farkli dipnot isaretleriyle art arda yazilmis olabilir (V-3 "( 12 ) ... ( 2 )"):
+                # dipnot isaretlerinden bolunen her parca ayri karsilastirilir
+                for part in PILOT_FN_MARK_RE.split(q.get("source_text") or q.get("text") or ""):
+                    n = _norm_txt(part)
+                    if n and not n.isdigit() and n not in have:
+                        missing.append(part.strip()[:120])
+        structured = bool(rule.get("limits")) if dim == "limits" else bool(
+            rule.get("conditions") or rule.get("requirements") or rule.get("label_requirement")) \
+            if dim == "other_conditions" else bool(rule.get("warnings") or rule.get("label_requirement"))
+        if not missing and structured:
+            st[dim] = "complete"
+        else:
+            st[dim] = "partial" if structured else "none"
+            un += [f"pilot {col}: elle modellenmis alanlarda bulunamadi: {x}" for x in missing] or \
+                [f"pilot {col}: yapilandirilmis alan yok"]
+    marks = sorted({m.group(1) for c in ("max_concentration", "other", "label_warnings")
+                    for m in PILOT_FN_MARK_RE.finditer(raw.get(c, "") or "")}, key=int)
+    if rule.get("footnotes"):
+        st["footnotes"] = footnote_status(rule["footnotes"])
+    elif marks:
+        st["footnotes"] = "none"
+        un += [f"pilot: dipnot ({n}) kaynakta isaretli, kayitta islenmemis (footnotes[] yok)" for n in marks]
+    else:
+        st["footnotes"] = "not_applicable"
+    sc, sc_un = scope_status(rule)
+    st["scope"] = sc
+    un += sc_un
+    if un:
+        st["unparsed"] = un
+    return st
+
+
 def enrich(rule):
     base, st = enrich_core(rule)
     set_nano_scope(base)  # v1.2: TUM kurallar (Ek II dahil); deger preamble.json'daki nano hukmunden
@@ -1334,7 +1976,16 @@ def enrich_core(rule):
         base, st = enrich_annex_ii(base)
         merge_footnotes(base, st)
         assign_operators(base, st)
+        if st is not None:
+            add_scope_dimension(st, ("not_applicable", []))  # v2.2: Ek II'de urun tipi sutunu yok
         return base, st
+    if rule.get("rule_id") in MANUAL_PILOTS and "status" in rule and protection_reason(rule):
+        # v2.2 (kapanis turu G2.3): structuring pilotun kendi alanlarinin kaynak sutunlariyla MEKANIK
+        # karsilastirmasindan (pilot_structuring); sema geregi eklenir (rule_protection SCHEMA_REQUIRED_ADDITIONS,
+        # defterli). Pilotun baska hicbir alani degismez.
+        out = json.loads(json.dumps(rule))
+        out["structuring"] = pilot_structuring(rule)
+        return out, out["structuring"]
     if "status" in rule and protection_reason(rule) and "structuring" not in rule:
         # Elle modellenmis pilot kural (kosullar elle: conditions/warnings ...; hic otomatik yapilandirilmamis).
         # v1.4'te raw_columns kaynaktan eklendi; otomatik yapilandirma uygulanmaz (onceki davranis korunur).
@@ -1348,15 +1999,25 @@ def enrich_core(rule):
         # yoksa uc boyut not_applicable; dipnot boyutu footnotes[]'ten (Ek IV 194 kayit, hepsi not_applicable).
         st = {"limits": "not_applicable", "other_conditions": "not_applicable", "label_warnings": "not_applicable"}
         merge_footnotes(base, st)
+        add_scope_dimension(st, scope_status(base))
         base["structuring"] = st
+        clean_notes(base, st)
         return base, st
     fmap = subpart_map(raw.get("product_type_body_parts", ""))
     owned_limits = bool(base.get("limits"))  # ice aktarici / elle: dokunma
     unparsed = []
+    # G1.2 (ii): ayristirici kaynak satir yapisindan etiketlenmis metni okur (raw_columns degismez)
+    praw = dict(raw, **(row_labeled_raw(base) or {}))
 
-    limits_g, un_g, reqs_g = ([], [], []) if owned_limits else build_limits(base, raw)
-    reqs_h, limits_h, un_h, consumed_h = build_requirements_h(base, raw.get("other", ""), fmap)
-    reqs_i = build_label_warnings(raw.get("label_warnings", ""))
+    limits_g, un_g, reqs_g = ([], [], []) if owned_limits else build_limits(base, praw)
+    reqs_h, limits_h, un_h, consumed_h = build_requirements_h(base, praw.get("other", ""), fmap)
+    reqs_nomax = []
+    if limits_g and not owned_limits:
+        # G1.2 (i): g'de degeri olmayan bentler kaybolmaz (no_maximum); islev bendinin amaci requirements'a.
+        # h'den gelen sinirlar (or. karistirma sonrasi azami) da o bendin karsiligidir.
+        nomax, reqs_nomax = no_max_limits(base, fmap, praw.get("max_concentration", ""), limits_g + limits_h)
+        limits_g += nomax
+    reqs_i = build_label_warnings(praw.get("label_warnings", ""))
     if owned_limits:
         limits_h = [l for l in limits_h if not any(
             o.get("concentration_in") == "after_mixing_oxidative" for o in base["limits"])]
@@ -1367,7 +2028,7 @@ def enrich_core(rule):
     if new_limits:
         base["limits"] = new_limits
         assign_limit_forms(base)
-    reqs = reqs_g + reqs_h + reqs_i
+    reqs = reqs_g + reqs_nomax + reqs_h + reqs_i
     f_txt = raw.get("product_type_body_parts", "")
     if FUNCTION_ONLY_RE.match(f_txt):  # EU-III-17 "Rust inhibitor": urun degil kullanim amaci
         reqs.insert(0, {"type": "permitted_use_purpose", "text": f_txt.strip(), "source_text": f_txt.strip()})
@@ -1379,17 +2040,70 @@ def enrich_core(rule):
         "other_conditions": status(bool(raw.get("other")), bool(reqs_h or limits_h or consumed_h), bool(un_h)),
         "label_warnings": status(bool(raw.get("label_warnings")), bool(reqs_i), False),
     }
-    if any(l.get("applies_to") == "unmapped_scope" for l in limits_g + limits_h):
-        if st["limits"] == "complete":
-            st["limits"] = "partial"
-        unparsed.append("limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)")
+    # v2.2 (G2.2): urun tipi eslenemeyen alt bent (applies_to=unmapped_scope) artik limits boyutunu DUSURMEZ
+    # (g degeri ayristirildi); f sutununun boyutu structuring.scope'tur.
     if unparsed:
         st["unparsed"] = unparsed
     merge_footnotes(base, st)
     assign_operators(base, st)  # dipnot requirement'lari da dahil; notlar structuring'e gore temizlenmeden ONCE
+    assign_impurity_bases(base, st)  # v2.3 (G3.1)
+    add_scope_dimension(st, scope_status(base))
     base["structuring"] = st
     clean_notes(base, st)
     return base, st
+
+
+def insert_object_keys(text, obj, items):
+    """Elle bicimli dosyada '"obj": {...}' nesnesinin SONUNA anahtarlari metin icinde ekler (nanomaterial.
+    insert_scope_keys ile ayni yontem); baska satira dokunmaz. Nesne yoksa ya da anahtar zaten varsa None."""
+    m = re.search(rf'"{obj}"\s*:\s*\{{', text)
+    if not m:
+        return None
+    depth, i, in_str = 1, m.end(), False
+    while i < len(text) and depth:
+        ch = text[i]
+        if in_str:
+            if ch == "\\":
+                i += 1
+            elif ch == '"':
+                in_str = False
+        elif ch == '"':
+            in_str = True
+        elif ch == "{":
+            depth += 1
+        elif ch == "}":
+            depth -= 1
+        i += 1
+    if depth:
+        return None
+    close = i - 1
+    body = text[m.end():close]
+    if any(f'"{k}"' in body for k in items):
+        return None
+    last = m.end() + len(body.rstrip())
+    vals = [f'"{k}": {json.dumps(v, ensure_ascii=False)}' for k, v in items.items()]
+    if "\n" in body:
+        line_start = text.rfind("\n", 0, last) + 1
+        indent = re.match(r"[ \t]*", text[line_start:]).group(0)
+        ins = "".join(f",\n{indent}{v}" for v in vals)
+    else:
+        ins = "".join(f", {v}" for v in vals)
+    return text[:last] + ins + text[last:]
+
+
+def insert_top_key(text, key, value):
+    """Elle bicimli dosyada ust duzey anahtari 'verification'dan once (yoksa kapanis '}'tan once) metin icinde ekler;
+    baska hicbir satira dokunmaz. Anahtar zaten varsa None."""
+    if f'"{key}"' in text:
+        return None
+    block = json.dumps(value, ensure_ascii=False, indent=2).replace("\n", "\n  ")
+    anchor = ',\n  "verification": '
+    if anchor in text:
+        i = text.index(anchor)
+        return text[:i] + f',\n  "{key}": {block}' + text[i:]
+    j = text.rstrip().rfind("}")
+    head = text[:j].rstrip()
+    return head + f',\n  "{key}": {block}\n' + text[j:]
 
 
 def order_keys(rule):
@@ -1398,6 +2112,8 @@ def order_keys(rule):
              "limits", "requirements", "structuring"]
     out = {k: rule[k] for k in order if k in rule}
     out.update({k: v for k, v in rule.items() if k not in out})
+    if "verification" in out:  # kapanis turu: verification daima SON anahtar (kutuphane_yaz metin duzeyinde yazar)
+        out["verification"] = out.pop("verification")
     return out
 
 
@@ -1429,6 +2145,18 @@ def main():
             # v1.2: elle bicimli dosyada TEK degisiklik nano kapsam alanlarinin eklenmesiyse metin icinde eklenir
             # (bicim korunur); sonuc beklenen sozlukle birebir ayni degilse yazilmaz.
             over, add = diff_paths(json.loads(text), new)
+            if not over and add and all(p.startswith("structuring.") and p.count(".") == 1 for p, _ in add):
+                # v2.2 (G2.2): elle bicimli korunan dosyanin structuring nesnesine yeni boyut (scope) metin icinde
+                patched = insert_object_keys(text, "structuring", {p.split(".", 1)[1]: v for p, v in add})
+                if patched and json.loads(patched) == new and guard.write(path, json.loads(text), new, patched):
+                    written += 1
+                    continue
+            if not over and add and all(p == "structuring" for p, _ in add):
+                # v2.2 (G2.3): elle bicimli pilota structuring blogu metin icinde eklenir (bicim korunur)
+                patched = insert_top_key(text, "structuring", new["structuring"])
+                if patched and json.loads(patched) == new and guard.write(path, json.loads(text), new, patched):
+                    written += 1
+                    continue
             if not over and add and all(p.startswith("scope.nanomaterial_") for p, _ in add):
                 patched = insert_scope_keys(text, new["scope"]["nanomaterial_covered"],
                                             new["scope"]["nanomaterial_basis"])

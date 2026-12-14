@@ -1,0 +1,49 @@
+{
+  "description": "AB Tüzük (AT) No 1223/2009 madde numaraları ile TR Kozmetik Ürünler Yönetmeliği madde numaralarının eşlemesi. Her metin kaynaktan birebir (yalnız boşluk normalleştirildi) scripts/build_article_mapping.py ile çıkarılır; emin olunmayan eşleme yazılmaz. validate_rules.py varlığını ve şeklini denetler.",
+  "sources": {
+    "EU": "eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html",
+    "TR": "tr_yonetmelik_konsolide_madde-metni_mevzuat-gov-tr.pdf"
+  },
+  "mappings": [
+    {
+      "topic": "Ek II önceliği (yasaklı maddeler)",
+      "eu": {
+        "article": "Article 14(1)(a)",
+        "heading": "Restrictions for substances listed in the Annexes",
+        "text": "Without prejudice to Article 3, cosmetic products shall not contain any of the following: (a) prohibited substances — prohibited substances listed in Annex II;"
+      },
+      "tr": {
+        "article": "Madde 17(1)(a)",
+        "text": "Kozmetik ürünler, 5 inci madde hükümleri saklı kalmak koşuluyla, aşağıdakilerden herhangi birini içermez: a) Ek II’de listelenen yasaklı maddeleri."
+      }
+    },
+    {
+      "topic": "Alerjen beyanı (parfüm/aroma ve Ek III 'diğer' sütununa göre belirtilecek maddeler)",
+      "eu": {
+        "article": "Article 19(1)(g)",
+        "heading": "Labelling",
+        "part": "paragraph 'Perfume and aromatic compositions ...' of point (g)",
+        "text": "Perfume and aromatic compositions and their raw materials shall be referred to by the terms ‘parfum’ or ‘aroma’. Moreover, the presence of substances, the mention of which is required under the column ‘Other’ in Annex III, shall be indicated in the list of ingredients in addition to the terms parfum or aroma."
+      },
+      "tr": {
+        "article": "Madde 22(1)(g)",
+        "part": "bendin tamamı",
+        "text": "Parfümler, aromatik bileşikler ve bunların ham maddeleri “parfüm” ya da “aroma” terimleri ile ifade edilir. Ayrıca, Ek III’ün “diğer” sütununa göre belirtilmesi gereken maddelerin varlığı, ürün bileşenleri listesinde parfüm veya aroma terimlerine ek olarak belirtilir."
+      },
+      "note": "AB 19(1)(g) bileşen listesinin tamamını düzenler; TR bu hükmü 22(1)(f), (g), (ğ), (h), (ı) bentlerine bölmüştür. Eşleme yalnız alerjen beyanı paragrafı içindir (AB 19(1)(g) <-> TR 22(1)(g) tam karşılık değildir)."
+    },
+    {
+      "topic": "Yasaklı maddenin kasıtlı olmayan varlığı (kalıntı)",
+      "eu": {
+        "article": "Article 17",
+        "heading": "Traces of prohibited substances",
+        "text": "The non-intended presence of a small quantity of a prohibited substance, stemming from impurities of natural or synthetic ingredients, the manufacturing process, storage, migration from packaging, which is technically unavoidable in good manufacturing practice, shall be permitted provided that such presence is in conformity with Article 3."
+      },
+      "tr": {
+        "article": "Madde 20",
+        "text": "İyi imalat uygulamalarına uygun üretim sürecinde teknik olarak kaçınılmaz olan miktarlarda, doğal veya sentetik bileşenlerin safsızlıklarından, imalat sürecinden, depolamadan ve ambalajdan geçişlerden kaynaklanan ve kasıtlı olmayan yasaklı madde varlığına, ürünün 5 inci maddeye uygun olması halinde izin verilir."
+      },
+      "note": "Görev metnindeki 'Article 20 <-> Madde 23' bu konu için yanlış: kaynakta Article 20 'Product claims', Madde 23 ürün iddialarıdır. Kalıntı hükmü Article 17 <-> Madde 20 (iki kaynakta da başlık/metin teyit edildi)."
+    }
+  ]
+}

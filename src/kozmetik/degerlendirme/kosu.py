@@ -291,6 +291,12 @@ def kos(vaka_klasoru: Path = VAKALAR, rapor: Path = RAPOR, tekrar: int = TEKRAR,
                             "2026-12-14 indeks gerekçe düzeltmesi: GF-072, GF-124, GF-142'nin referans gerekçesi "
                             "formüldeki bileşenlerle örtüşmüyordu; kural kimlikleri ve gerekçeler kaynak kütüphaneden "
                             "doğrulanarak düzeltildi. Beklenen kararlar (uygun) ve metrikler değişmedi (K-41)."]},
+        "kural_kutuphanesi_turlari": [
+            "2026-12-14 kural kütüphanesi kapanış turu (şema v2.4, KARARLAR K-42, rapor/kapanis_turu.md): Ek II adındaki "
+            "kullanım amacı/istisna koşulları, sayısal sınırı olmayan alt bentler (no_maximum), structuring.scope, "
+            "korunan pilotlara mekanik structuring, safsızlık eşiği tabanı, provenance. Kural dosyaları değiştiği için "
+            "metrikler değişti; bu turdan sonraki sonuçlar 'kapanış turu sonrası' olarak etiketlidir. Motor ayarı "
+            "için bağımsız test (30) ve ek küme (100) kullanılmadı."],
         "ayar_kullanimi": "Motor ayarı yalnız çekirdek-geliştirme (70) vakalarındaki hatalara bakılarak yapıldı; "
                           "bağımsız test (30) ve ek küme (100) ayarda kullanılmadı.",
         "degerlendirme_tarihleri": sorted({p["surumler"]["degerlendirme_tarihi"] for p in paketler.values()

@@ -493,5 +493,431 @@
     "schema_version": "v1.9",
     "script": "enrich_conditions.py",
     "protection": "status=auto_checked"
+  },
+  {
+    "date": "2026-12-14",
+    "rule_id": "EU-III-328",
+    "file": "rules/eu/EU-III-328.json",
+    "path": "structuring",
+    "value": {
+      "limits": "not_applicable",
+      "other_conditions": "complete",
+      "label_warnings": "not_applicable",
+      "footnotes": "not_applicable",
+      "scope": "not_applicable"
+    },
+    "schema_version": "v2.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-14",
+    "rule_id": "EU-III-376",
+    "file": "rules/eu/EU-III-376.json",
+    "path": "structuring",
+    "value": {
+      "limits": "complete",
+      "other_conditions": "not_applicable",
+      "label_warnings": "partial",
+      "footnotes": "not_applicable",
+      "scope": "complete",
+      "unparsed": [
+        "pilot label_warnings: elle modellenmis alanlarda bulunamadi: For any cosmetic product containing Retinol, Retinyl Acetate or Retinyl Palmitate the following, labelling is obligatory"
+      ]
+    },
+    "schema_version": "v2.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-14",
+    "rule_id": "EU-IV-49",
+    "file": "rules/eu/EU-IV-49.json",
+    "path": "structuring",
+    "value": {
+      "limits": "not_applicable",
+      "other_conditions": "not_applicable",
+      "label_warnings": "not_applicable",
+      "footnotes": "not_applicable",
+      "scope": "complete"
+    },
+    "schema_version": "v2.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-14",
+    "rule_id": "EU-V-12",
+    "file": "rules/eu/EU-V-12.json",
+    "path": "structuring",
+    "value": {
+      "limits": "complete",
+      "other_conditions": "not_applicable",
+      "label_warnings": "not_applicable",
+      "footnotes": "not_applicable",
+      "scope": "not_applicable"
+    },
+    "schema_version": "v2.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-14",
+    "rule_id": "EU-V-3",
+    "file": "rules/eu/EU-V-3.json",
+    "path": "structuring",
+    "value": {
+      "limits": "complete",
+      "other_conditions": "complete",
+      "label_warnings": "complete",
+      "footnotes": "none",
+      "scope": "not_applicable",
+      "unparsed": [
+        "pilot: dipnot (2) kaynakta isaretli, kayitta islenmemis (footnotes[] yok)",
+        "pilot: dipnot (12) kaynakta isaretli, kayitta islenmemis (footnotes[] yok)"
+      ]
+    },
+    "schema_version": "v2.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-14",
+    "rule_id": "EU-V-56",
+    "file": "rules/eu/EU-V-56.json",
+    "path": "structuring.scope",
+    "value": "complete",
+    "schema_version": "v2.2",
+    "script": "enrich_conditions.py",
+    "protection": "status=auto_checked"
+  },
+  {
+    "date": "2026-12-14",
+    "rule_id": "EU-VI-27a",
+    "file": "rules/eu/EU-VI-27a.json",
+    "path": "structuring",
+    "value": {
+      "limits": "complete",
+      "other_conditions": "none",
+      "label_warnings": "partial",
+      "footnotes": "none",
+      "scope": "not_applicable",
+      "unparsed": [
+        "pilot other: elle modellenmis alanlarda bulunamadi: 99",
+        "pilot other: elle modellenmis alanlarda bulunamadi: 5",
+        "pilot other: elle modellenmis alanlarda bulunamadi: 16",
+        "pilot other: elle modellenmis alanlarda bulunamadi: 6",
+        "pilot other: elle modellenmis alanlarda bulunamadi: 7",
+        "pilot other: elle modellenmis alanlarda bulunamadi: 0,7",
+        "pilot other: elle modellenmis alanlarda bulunamadi: 3",
+        "pilot other: elle modellenmis alanlarda bulunamadi: 9",
+        "pilot other: elle modellenmis alanlarda bulunamadi: 10",
+        "pilot other: elle modellenmis alanlarda bulunamadi: Only nanomaterials having the following characteristics are allowed: — purity ≥ 99 %, — rutile form, or rutile with up t",
+        "pilot other: elle modellenmis alanlarda bulunamadi: unrepresentable_conditions dolu",
+        "pilot label_warnings: elle modellenmis alanlarda bulunamadi: For face products containing Titanium Dioxide (nano) coated with the combination Alumina and Manganese Dioxide: Not to b",
+        "pilot: dipnot (4) kaynakta isaretli, kayitta islenmemis (footnotes[] yok)"
+      ]
+    },
+    "schema_version": "v2.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-14",
+    "rule_id": "TR-III-328",
+    "file": "rules/tr/TR-III-328.json",
+    "path": "structuring",
+    "value": {
+      "limits": "not_applicable",
+      "other_conditions": "complete",
+      "label_warnings": "not_applicable",
+      "footnotes": "none",
+      "scope": "not_applicable",
+      "unparsed": [
+        "pilot: dipnot (1) kaynakta isaretli, kayitta islenmemis (footnotes[] yok)"
+      ]
+    },
+    "schema_version": "v2.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-14",
+    "rule_id": "TR-IV-49",
+    "file": "rules/tr/TR-IV-49.json",
+    "path": "structuring",
+    "value": {
+      "limits": "not_applicable",
+      "other_conditions": "not_applicable",
+      "label_warnings": "not_applicable",
+      "footnotes": "not_applicable",
+      "scope": "complete"
+    },
+    "schema_version": "v2.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-14",
+    "rule_id": "TR-V-12",
+    "file": "rules/tr/TR-V-12.json",
+    "path": "structuring",
+    "value": {
+      "limits": "complete",
+      "other_conditions": "not_applicable",
+      "label_warnings": "not_applicable",
+      "footnotes": "not_applicable",
+      "scope": "not_applicable"
+    },
+    "schema_version": "v2.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-14",
+    "rule_id": "TR-V-3",
+    "file": "rules/tr/TR-V-3.json",
+    "path": "structuring",
+    "value": {
+      "limits": "complete",
+      "other_conditions": "complete",
+      "label_warnings": "complete",
+      "footnotes": "none",
+      "scope": "not_applicable",
+      "unparsed": [
+        "pilot: dipnot (2) kaynakta isaretli, kayitta islenmemis (footnotes[] yok)",
+        "pilot: dipnot (12) kaynakta isaretli, kayitta islenmemis (footnotes[] yok)"
+      ]
+    },
+    "schema_version": "v2.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-14",
+    "rule_id": "TR-VI-27a",
+    "file": "rules/tr/TR-VI-27a.json",
+    "path": "structuring",
+    "value": {
+      "limits": "complete",
+      "other_conditions": "none",
+      "label_warnings": "partial",
+      "footnotes": "none",
+      "scope": "not_applicable",
+      "unparsed": [
+        "pilot other: elle modellenmis alanlarda bulunamadi: 99",
+        "pilot other: elle modellenmis alanlarda bulunamadi: 5",
+        "pilot other: elle modellenmis alanlarda bulunamadi: 16",
+        "pilot other: elle modellenmis alanlarda bulunamadi: 6",
+        "pilot other: elle modellenmis alanlarda bulunamadi: 7",
+        "pilot other: elle modellenmis alanlarda bulunamadi: 0,7",
+        "pilot other: elle modellenmis alanlarda bulunamadi: 3",
+        "pilot other: elle modellenmis alanlarda bulunamadi: 9",
+        "pilot other: elle modellenmis alanlarda bulunamadi: 10",
+        "pilot other: elle modellenmis alanlarda bulunamadi: Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: — saflık ≥ % 99 — rutil form veya küresel, iğne veya m",
+        "pilot other: elle modellenmis alanlarda bulunamadi: unrepresentable_conditions dolu",
+        "pilot label_warnings: elle modellenmis alanlarda bulunamadi: Alümina ve Manganez Dioksit kombinasyo- nu ile kaplanmış Titanyum Dioksit (nano) içeren yüz ürünleri için: Dudaklarda ku",
+        "pilot: dipnot (4) kaynakta isaretli, kayitta islenmemis (footnotes[] yok)"
+      ]
+    },
+    "schema_version": "v2.2",
+    "script": "enrich_conditions.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-14",
+    "rule_id": "EU-II-1695",
+    "file": "rules/eu/EU-II-1695.json",
+    "path": "provenance",
+    "value": {
+      "importer": "elle",
+      "version": null,
+      "generated": null
+    },
+    "schema_version": "v2.4",
+    "script": "kutuphane_son.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-14",
+    "rule_id": "EU-III-328",
+    "file": "rules/eu/EU-III-328.json",
+    "path": "provenance",
+    "value": {
+      "importer": "elle",
+      "version": null,
+      "generated": null
+    },
+    "schema_version": "v2.4",
+    "script": "kutuphane_son.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-14",
+    "rule_id": "EU-III-376",
+    "file": "rules/eu/EU-III-376.json",
+    "path": "provenance",
+    "value": {
+      "importer": "elle",
+      "version": null,
+      "generated": null
+    },
+    "schema_version": "v2.4",
+    "script": "kutuphane_son.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-14",
+    "rule_id": "EU-IV-49",
+    "file": "rules/eu/EU-IV-49.json",
+    "path": "provenance",
+    "value": {
+      "importer": "elle",
+      "version": null,
+      "generated": null
+    },
+    "schema_version": "v2.4",
+    "script": "kutuphane_son.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-14",
+    "rule_id": "EU-V-12",
+    "file": "rules/eu/EU-V-12.json",
+    "path": "provenance",
+    "value": {
+      "importer": "elle",
+      "version": null,
+      "generated": null
+    },
+    "schema_version": "v2.4",
+    "script": "kutuphane_son.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-14",
+    "rule_id": "EU-V-3",
+    "file": "rules/eu/EU-V-3.json",
+    "path": "provenance",
+    "value": {
+      "importer": "elle",
+      "version": null,
+      "generated": null
+    },
+    "schema_version": "v2.4",
+    "script": "kutuphane_son.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-14",
+    "rule_id": "EU-V-56",
+    "file": "rules/eu/EU-V-56.json",
+    "path": "provenance",
+    "value": {
+      "importer": "elle",
+      "version": null,
+      "generated": null
+    },
+    "schema_version": "v2.4",
+    "script": "kutuphane_son.py",
+    "protection": "status=auto_checked"
+  },
+  {
+    "date": "2026-12-14",
+    "rule_id": "EU-VI-27a",
+    "file": "rules/eu/EU-VI-27a.json",
+    "path": "provenance",
+    "value": {
+      "importer": "elle",
+      "version": null,
+      "generated": null
+    },
+    "schema_version": "v2.4",
+    "script": "kutuphane_son.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-14",
+    "rule_id": "TR-II-1695",
+    "file": "rules/tr/TR-II-1695.json",
+    "path": "provenance",
+    "value": {
+      "importer": "elle",
+      "version": null,
+      "generated": null
+    },
+    "schema_version": "v2.4",
+    "script": "kutuphane_son.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-14",
+    "rule_id": "TR-III-328",
+    "file": "rules/tr/TR-III-328.json",
+    "path": "provenance",
+    "value": {
+      "importer": "elle",
+      "version": null,
+      "generated": null
+    },
+    "schema_version": "v2.4",
+    "script": "kutuphane_son.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-14",
+    "rule_id": "TR-IV-49",
+    "file": "rules/tr/TR-IV-49.json",
+    "path": "provenance",
+    "value": {
+      "importer": "elle",
+      "version": null,
+      "generated": null
+    },
+    "schema_version": "v2.4",
+    "script": "kutuphane_son.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-14",
+    "rule_id": "TR-V-12",
+    "file": "rules/tr/TR-V-12.json",
+    "path": "provenance",
+    "value": {
+      "importer": "elle",
+      "version": null,
+      "generated": null
+    },
+    "schema_version": "v2.4",
+    "script": "kutuphane_son.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-14",
+    "rule_id": "TR-V-3",
+    "file": "rules/tr/TR-V-3.json",
+    "path": "provenance",
+    "value": {
+      "importer": "elle",
+      "version": null,
+      "generated": null
+    },
+    "schema_version": "v2.4",
+    "script": "kutuphane_son.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
+  },
+  {
+    "date": "2026-12-14",
+    "rule_id": "TR-VI-27a",
+    "file": "rules/tr/TR-VI-27a.json",
+    "path": "provenance",
+    "value": {
+      "importer": "elle",
+      "version": null,
+      "generated": null
+    },
+    "schema_version": "v2.4",
+    "script": "kutuphane_son.py",
+    "protection": "notes otomatik aktarım kalıbında değil"
   }
 ]

@@ -69,6 +69,18 @@
   "verified_by": null,
   "verified_date": null,
   "notes": "0,8 % karışım sınırı Ek V 12a (butil/propil paraben) ile ilişkili olabilir; iki satır arası toplam hesabı uzmana sorulacak. INCI ile CAS/EC listeleri aynı sırada.",
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable",
+    "footnotes": "not_applicable",
+    "scope": "not_applicable"
+  },
+  "provenance": {
+    "importer": "elle",
+    "version": null,
+    "generated": null
+  },
   "verification": {
     "status": "otomatik_dogrulandi",
     "checks": [
@@ -79,7 +91,7 @@
       "ab_tr_tutarlilik"
     ],
     "failed_checks": [],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

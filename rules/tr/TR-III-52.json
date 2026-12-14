@@ -41,12 +41,13 @@
     }
   ],
   "structuring": {
-    "limits": "partial",
+    "limits": "complete",
     "other_conditions": "not_applicable",
     "label_warnings": "not_applicable",
     "footnotes": "not_applicable",
+    "scope": "none",
     "unparsed": [
-      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
+      "f: Etanol ve izopropil alkolü denatüre etmek için"
     ]
   },
   "dates": {
@@ -64,8 +65,13 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'Etanol ve izopropil alkolü denatüre etmek için'; sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'Etanol ve izopropil alkolü denatüre etmek için'; urun tipi kosulu var (f).",
   "eu_counterpart": "EU-III-52",
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -75,9 +81,9 @@
       "ab_tr_tutarlilik"
     ],
     "failed_checks": [
-      "kapsam: scope.product_types unmapped_scope; limits[0].applies_to unmapped_scope; structuring.limits=partial; structuring.unparsed (1 metin)"
+      "kapsam: scope.product_types unmapped_scope; limits[0].applies_to unmapped_scope; structuring.scope=none; structuring.unparsed (1 metin)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

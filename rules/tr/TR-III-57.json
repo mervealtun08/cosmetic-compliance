@@ -43,6 +43,7 @@
     "other_conditions": "not_applicable",
     "label_warnings": "complete",
     "footnotes": "not_applicable",
+    "scope": "complete",
     "unparsed": [
       "g: etiketsiz birden cok deger, yapilandirilmadi: % 3,5 (stronsiyum olarak). İzin verilen diğer stronsiyum ürünleri ile karıştırıldığında toplam stronsiyum içeriği % 3,5’i aşmamalıdır. % 2,1 (stronsiyum olarak). İzin verilen diğer stronsiyum ürünleri ile karıştırıldığında toplam stronsiyum içeriği % 2,1’i aşmamalıdır."
     ]
@@ -62,20 +63,25 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g).",
   "eu_counterpart": "EU-III-57",
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
       "sema",
       "kaynak",
-      "kisit_tipi",
-      "ab_tr_tutarlilik"
+      "kisit_tipi"
     ],
     "failed_checks": [
-      "kapsam: structuring.limits=none; structuring.unparsed (1 metin)"
+      "kapsam: structuring.limits=none; structuring.unparsed (1 metin)",
+      "ab_tr_tutarlilik: AB–TR yapılandırma asimetrisi (limits; tr_kaynak_kusuru: TR Word hucresinde (a)/(b) degerleri ayri satirda degil ve etiketsiz ('% 3,5 (stronsiyum olarak) ... % 2,1 ...'); AB HTM)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

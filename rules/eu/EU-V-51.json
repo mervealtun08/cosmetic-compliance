@@ -55,8 +55,10 @@
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
     "footnotes": "not_applicable",
+    "scope": "not_applicable",
     "unparsed": [
-      "h: Not to be used unless it can be shown that the maximum theoretical concentration of rel w/w"
+      "h: Not to be used unless it can be shown that the maximum theoretical concentration of rel w/w",
+      "safsizlik esiginin olculdugu taban okunamadi (max_impurity_content): easable formaldehyde, irrespective of the source, in the mixture as placed on the market is < 0,1 %"
     ]
   },
   "dates": {
@@ -74,7 +76,12 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M46; maddeye özgü hüküm (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py). Tarihler: M46; maddeye özgü hüküm (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "provenance": {
+    "importer": "import_eu_annex_v_vi.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -84,9 +91,9 @@
       "ab_tr_tutarlilik"
     ],
     "failed_checks": [
-      "kapsam: structuring.other_conditions=partial; structuring.unparsed (1 metin)"
+      "kapsam: structuring.other_conditions=partial; structuring.unparsed (2 metin)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

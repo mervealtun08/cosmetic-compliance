@@ -28,7 +28,8 @@
       "face_products",
       "hand_products",
       "body_products",
-      "hair_products"
+      "hair_products",
+      "unmapped_scope"
     ],
     "excluded_product_types": [
       "children_under_3_products"
@@ -163,13 +164,16 @@
     }
   ],
   "structuring": {
-    "limits": "partial",
+    "limits": "complete",
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
     "footnotes": "not_applicable",
+    "scope": "partial",
     "unparsed": [
       "h: with the exception of (d) ‘Toothpaste’ and",
-      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
+      "f: (a) Hydroalcoholic-based fragrances (except hydroalcoholic-based fragrances intended for children below 3 years of age)",
+      "f: (b) All rinse-off products (except shower gel/bath products, hand wash, hair conditioner and shampoo intended for children below 3 years of age)",
+      "f: (c) All leave-on products (except hair conditioner, body lotion, face cream, hand cream, lipstick/lip balm and fragrance products intended for children below 3 years of age)"
     ]
   },
   "dates": {
@@ -187,7 +191,12 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M53 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f); diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta. Tarihler: M53 (sources/eu_amendment_dates.json). ELLE KONTROL: alt bent urun tipine eslestirilemedi: (a) Hydroalcoholic-based fragrances (except hydroalcoholic-based fragrances intended for children below 3 years of age); urun tipi kosulu var (f); diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -197,9 +206,9 @@
       "ab_tr_tutarlilik"
     ],
     "failed_checks": [
-      "kapsam: limits[0].applies_to unmapped_scope; limits[1].applies_to unmapped_scope; limits[2].applies_to unmapped_scope; structuring.limits=partial; structuring.other_conditions=partial; structuring.unparsed (2 metin)"
+      "kapsam: scope.product_types unmapped_scope; limits[0].applies_to unmapped_scope; limits[1].applies_to unmapped_scope; limits[2].applies_to unmapped_scope; structuring.other_conditions=partial; structuring.scope=partial; structuring.unparsed (4 metin)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

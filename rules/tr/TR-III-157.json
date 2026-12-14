@@ -121,6 +121,13 @@
       "subpart": "b",
       "product_text": "Diğer ürünler",
       "source_text": "% 0,02"
+    },
+    {
+      "applies_to": "oral_products",
+      "no_maximum": true,
+      "subpart": "a",
+      "product_text": "Ağız ürünleri",
+      "source_text": "Ağız ürünleri"
     }
   ],
   "requirements": [
@@ -158,7 +165,8 @@
     "limits": "complete",
     "other_conditions": "complete",
     "label_warnings": "not_applicable",
-    "footnotes": "complete"
+    "footnotes": "complete",
+    "scope": "complete"
   },
   "dates": {
     "applies_from": "2024-03-05",
@@ -175,7 +183,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: CAS kontrol hanesi hatali: 23726-92-2.",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: CAS kontrol hanesi hatali: 23726-92-2.",
   "eu_counterpart": "EU-III-157",
   "footnotes": [
     {
@@ -198,6 +206,11 @@
       "effect": "dates"
     }
   ],
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -209,7 +222,7 @@
     "failed_checks": [
       "ab_tr_tutarlilik: AB–TR CAS farkı (['23696-85-7', '23726-91-2', '23726-92-3', '23726-94-5', '24720-09-0', '43052-87-5', '57378-68-4', '71048-82-3'] / ['23696-85-7', '23726-91-2', '23726-92-2', '23726-94-5', '24720-09-0', '43052-87-5', '57378-68-4', '71048-82-3'])"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

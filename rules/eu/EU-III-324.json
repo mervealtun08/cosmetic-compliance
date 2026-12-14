@@ -29,7 +29,8 @@
       "deodorants_antiperspirants",
       "face_products",
       "hand_products",
-      "hair_products"
+      "hair_products",
+      "unmapped_scope"
     ],
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
@@ -195,12 +196,16 @@
     }
   ],
   "structuring": {
-    "limits": "partial",
+    "limits": "complete",
     "other_conditions": "complete",
     "label_warnings": "not_applicable",
     "footnotes": "complete",
+    "scope": "partial",
     "unparsed": [
-      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
+      "f: (i) Hydroalcoholic-based fragrances",
+      "f: (a) Leave-on skin products (except face makeup, spray/aerosol body lotion, spray/aerosol deodorant and hydroalcoholic-based fragrances) and leave on hair products (except spray/aerosol products)",
+      "f: (b) Face makeup (except lip products, eye makeup and makeup remover)",
+      "f: (g) Rinse-off skin products (except hand wash) and rinse-off hair products"
     ]
   },
   "dates": {
@@ -218,7 +223,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M49; dipnot (38) (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta. Tarihler: M49; dipnot (38) (sources/eu_amendment_dates.json). ELLE KONTROL: alt bent urun tipine eslestirilemedi: (i) Hydroalcoholic-based fragrances; urun tipi kosulu var (f).",
   "footnotes": [
     {
       "no": "38",
@@ -228,6 +233,11 @@
       "effect": "dates"
     }
   ],
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -237,9 +247,9 @@
       "ab_tr_tutarlilik"
     ],
     "failed_checks": [
-      "kapsam: limits[0].applies_to unmapped_scope; limits[1].applies_to unmapped_scope; limits[6].applies_to unmapped_scope; limits[8].applies_to unmapped_scope; structuring.limits=partial; structuring.unparsed (1 metin)"
+      "kapsam: scope.product_types unmapped_scope; limits[0].applies_to unmapped_scope; limits[1].applies_to unmapped_scope; limits[6].applies_to unmapped_scope; limits[8].applies_to unmapped_scope; structuring.scope=partial; structuring.unparsed (4 metin)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

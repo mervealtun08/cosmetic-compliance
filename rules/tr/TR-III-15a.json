@@ -61,7 +61,7 @@
       "equivalent_to": "sodyum hidroksit"
     },
     {
-      "applies_to": "hair_products",
+      "applies_to": "hair_straightening_products",
       "max_percent": 2.0,
       "basis": "as_equivalent",
       "concentration_in": "ready_for_use_preparation",
@@ -71,7 +71,7 @@
       "equivalent_to": "sodyum hidroksit"
     },
     {
-      "applies_to": "hair_products",
+      "applies_to": "hair_straightening_products",
       "max_percent": 4.5,
       "basis": "as_equivalent",
       "concentration_in": "ready_for_use_preparation",
@@ -79,9 +79,39 @@
       "product_text": "Saç düzleştirici",
       "source_text": "% 4,5 ( 4)",
       "equivalent_to": "sodyum hidroksit"
+    },
+    {
+      "applies_to": "depilatory_products",
+      "no_maximum": true,
+      "subpart": "c",
+      "product_text": "Tüy dökücüler için pH ayarlayıcı",
+      "source_text": "Tüy dökücüler için pH ayarlayıcı"
+    },
+    {
+      "applies_to": "other_products",
+      "no_maximum": true,
+      "subpart": "d",
+      "product_text": "Diğer pH ayarlayıcısı olarak kullanımlar",
+      "source_text": "Diğer pH ayarlayıcısı olarak kullanımlar"
     }
   ],
   "requirements": [
+    {
+      "type": "permitted_use_purpose",
+      "subparts": [
+        "c"
+      ],
+      "text": "pH ayarlayıcı",
+      "source_text": "Tüy dökücüler için pH ayarlayıcı"
+    },
+    {
+      "type": "permitted_use_purpose",
+      "subparts": [
+        "d"
+      ],
+      "text": "pH ayarlayıcısı",
+      "source_text": "Diğer pH ayarlayıcısı olarak kullanımlar"
+    },
     {
       "type": "general_use",
       "subparts": [
@@ -212,7 +242,8 @@
     "limits": "complete",
     "other_conditions": "complete",
     "label_warnings": "complete",
-    "footnotes": "complete"
+    "footnotes": "complete",
+    "scope": "complete"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -229,7 +260,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-15a",
   "footnotes": [
     {
@@ -255,6 +286,11 @@
       "effect": "informative"
     }
   ],
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "otomatik_dogrulandi",
     "checks": [
@@ -265,7 +301,7 @@
       "ab_tr_tutarlilik"
     ],
     "failed_checks": [],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

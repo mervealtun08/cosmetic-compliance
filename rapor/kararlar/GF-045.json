@@ -7,12 +7,12 @@
  },
  "karar_gerekcesi": {
   "TR": [
-   "TR-III-12 (HYDROGEN PEROXIDE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.limits=none; structuring.other_conditions=partial; structuring.unparsed (7 metin)); koşul serbest metin olarak kaldı (structuring.limits=none); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "TR-III-12 (HYDROGEN PEROXIDE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: scope.product_types unmapped_scope; structuring.limits=none; structuring.other_conditions=partial; structuring.scope=partial; structuring.unparsed (8 metin)); koşul serbest metin olarak kaldı (structuring.limits=none); koşul serbest metin olarak kaldı (structuring.other_conditions=partial); koşul serbest metin olarak kaldı (structuring.scope=partial); kural kapsamı (scope.product_types) eşlenemedi",
    "INPUT-KIMYASAL-REAKSIYON: Üretimde kimyasal reaksiyon beyan edilmiş; bitmiş ürün bileşimi girdiden farklıdır",
    "kural_dogrulanmamis: TR-III-12: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)"
   ],
   "AB": [
-   "EU-III-12 (HYDROGEN PEROXIDE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.limits=none; structuring.other_conditions=partial; structuring.unparsed (7 metin)); koşul serbest metin olarak kaldı (structuring.limits=none); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "EU-III-12 (HYDROGEN PEROXIDE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: scope.product_types unmapped_scope; structuring.limits=none; structuring.other_conditions=partial; structuring.scope=partial; structuring.unparsed (8 metin)); koşul serbest metin olarak kaldı (structuring.limits=none); koşul serbest metin olarak kaldı (structuring.other_conditions=partial); koşul serbest metin olarak kaldı (structuring.scope=partial); kural kapsamı (scope.product_types) eşlenemedi",
    "INPUT-KIMYASAL-REAKSIYON: Üretimde kimyasal reaksiyon beyan edilmiş; bitmiş ürün bileşimi girdiden farklıdır",
    "kural_dogrulanmamis: EU-III-12: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)"
   ]
@@ -32,7 +32,7 @@
    "kategori": "kosullu_izin",
    "rol": "birincil",
    "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
-   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.limits=none; structuring.other_conditions=partial; structuring.unparsed (7 metin)); koşul serbest metin olarak kaldı (structuring.limits=none); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: scope.product_types unmapped_scope; structuring.limits=none; structuring.other_conditions=partial; structuring.scope=partial; structuring.unparsed (8 metin)); koşul serbest metin olarak kaldı (structuring.limits=none); koşul serbest metin olarak kaldı (structuring.other_conditions=partial); koşul serbest metin olarak kaldı (structuring.scope=partial); kural kapsamı (scope.product_types) eşlenemedi",
    "hesap_adimlari": [
     "HM-02: 10 × 30/100 = 3"
    ],
@@ -64,7 +64,7 @@
    "kategori": "kosullu_izin",
    "rol": "birincil",
    "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
-   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.limits=none; structuring.other_conditions=partial; structuring.unparsed (7 metin)); koşul serbest metin olarak kaldı (structuring.limits=none); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: scope.product_types unmapped_scope; structuring.limits=none; structuring.other_conditions=partial; structuring.scope=partial; structuring.unparsed (8 metin)); koşul serbest metin olarak kaldı (structuring.limits=none); koşul serbest metin olarak kaldı (structuring.other_conditions=partial); koşul serbest metin olarak kaldı (structuring.scope=partial); kural kapsamı (scope.product_types) eşlenemedi",
    "hesap_adimlari": [
     "HM-02: 10 × 30/100 = 3"
    ],
@@ -356,8 +356,8 @@
  ],
  "guvenilirlik_kapisi": "tam",
  "surumler": {
-  "kural_surumu": "kural-5c19d2f9cd616754",
-  "kod_surumu": "0.1.0+569840c5ac9f3c29.git-708962bc",
+  "kural_surumu": "kural-250ad6ae24b40654",
+  "kod_surumu": "0.1.0+24bc5a4990f83da0.git-4cb0a5ba",
   "veri_surumu": "sha256-3152783aac1b3f95",
   "degerlendirme_tarihi": "2026-12-08"
  }

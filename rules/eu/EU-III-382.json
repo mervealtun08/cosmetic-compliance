@@ -40,7 +40,8 @@
     "product_types": [
       "rinse_off_products",
       "leave_on_products",
-      "deodorants_antiperspirants"
+      "deodorants_antiperspirants",
+      "unmapped_scope"
     ],
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
@@ -99,13 +100,17 @@
     }
   ],
   "structuring": {
-    "limits": "partial",
+    "limits": "complete",
     "other_conditions": "none",
     "label_warnings": "not_applicable",
     "footnotes": "complete",
+    "scope": "partial",
     "unparsed": [
       "h: (a,b,c,d,e) stabilised with 1 % alpha- tocopherol (applies to raw materials)",
-      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
+      "f: (a) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray)",
+      "f: (c) Make-up products",
+      "f: (a) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) )",
+      "f: (c) Make-up products )"
     ]
   },
   "dates": {
@@ -123,7 +128,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M54; dipnot (46) (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f); diger kosul var (h).",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta. Tarihler: M54; dipnot (46) (sources/eu_amendment_dates.json). ELLE KONTROL: alt bent urun tipine eslestirilemedi: (a) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray); (c) Make-up products; urun tipi kosulu var (f); diger kosul var (h).",
   "footnotes": [
     {
       "no": "46",
@@ -133,6 +138,11 @@
       "effect": "dates"
     }
   ],
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -142,9 +152,9 @@
       "ab_tr_tutarlilik"
     ],
     "failed_checks": [
-      "kapsam: limits[0].applies_to unmapped_scope; limits[2].applies_to unmapped_scope; structuring.limits=partial; structuring.other_conditions=none; structuring.unparsed (2 metin)"
+      "kapsam: scope.product_types unmapped_scope; limits[0].applies_to unmapped_scope; limits[2].applies_to unmapped_scope; structuring.other_conditions=none; structuring.scope=partial; structuring.unparsed (5 metin)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

@@ -36,7 +36,12 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). ELLE KONTROL: CAS kontrol hanesi hatali: 542-56-2.",
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py). ELLE KONTROL: CAS kontrol hanesi hatali: 542-56-2.",
+  "provenance": {
+    "importer": "import_eu_annex_ii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -48,7 +53,7 @@
     "failed_checks": [
       "ab_tr_tutarlilik: AB–TR CAS farkı (['542-56-2'] / ['542-56-3'])"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

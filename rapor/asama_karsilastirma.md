@@ -135,7 +135,7 @@ Kesin karar verilemeyen vakaların öncelikli nedeni (her vaka bir kez sayıldı
 
 | Neden | Vaka | Vakalar |
 |---|---|---|
-| taslak kural (verification.status = taslak) | 29 | GF-001, GF-002, GF-006, GF-011, GF-030, GF-034, GF-043, GF-045, GF-048, GF-053, GF-063, GF-077, GF-081, GF-086, GF-091, GF-093, GF-102, GF-106, GF-107, GF-118, GF-122, GF-143, GF-148, GF-162, GF-166, GF-173, GF-190, GF-193, GF-196 |
+| taslak kural (verification.status = taslak) | 32 | GF-001, GF-002, GF-006, GF-011, GF-030, GF-034, GF-043, GF-045, GF-048, GF-053, GF-063, GF-068, GF-077, GF-081, GF-086, GF-091, GF-093, GF-102, GF-106, GF-107, GF-118, GF-122, GF-143, GF-148, GF-162, GF-166, GF-173, GF-178, GF-180, GF-190, GF-193, GF-196 |
 | girdi doğrulama (formül/bileşim toplamı, eksik üst veri, kategori çelişkisi, kimyasal reaksiyon, q.s.) | 14 | GF-008, GF-013, GF-018, GF-029, GF-047, GF-054, GF-058, GF-065, GF-074, GF-099, GF-139, GF-181, GF-191, GF-197 |
 | beyan edilmemiş/aralıklı bileşim: en kötü durum sınırı kesiyor (TDS gerekli) | 9 | GF-004, GF-007, GF-016, GF-067, GF-073, GF-110, GF-133, GF-144, GF-186 |
 | kapsam dışı mevzuat (REACH siloksan) | 3 | GF-010, GF-031, GF-057 |

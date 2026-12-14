@@ -32,7 +32,9 @@ SOURCE = Path("sources/raw/tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx")
 OUT_DIR = Path("rules/tr")
 REPORT = Path("docs/import-reports/tr-annex-ii.md")
 IDENTIFIER = "RG 08.05.2023/32184 mük. + RG 05.03.2024/32480"
-VERSION = "import_tr_annex_ii.py v0.2"
+SCRIPT = "import_tr_annex_ii.py"  # G4.1: notlarda yalniz betik adi; surum provenance.version'da
+from pipeline_version import PIPELINE_VERSION  # noqa: E402
+VERSION = f"{SCRIPT} (zincir {PIPELINE_VERSION})"  # yalniz raporlarda
 
 ANNEX_II_TABLES = (0, 1)
 
@@ -196,7 +198,7 @@ def build_rule(e):
         "status": "draft",
         "verified_by": None,
         "verified_date": None,
-        "notes": f"Otomatik aktarım ({VERSION})."
+        "notes": f"Otomatik aktarım ({SCRIPT})."
                  + (" ELLE KONTROL: " + "; ".join(flags) + "." if flags else ""),
     }
     return rule, flags

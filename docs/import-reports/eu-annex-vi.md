@@ -1,6 +1,6 @@
 # AB Ek VI otomatik aktarım raporu
 
-- Program: import_eu_annex_v_vi.py v0.2
+- Program: import_eu_annex_v_vi.py (zincir v2.4)
 - Kaynak: `eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html`
 - Okunan referans numarası: **35**
 - Kaldırılmış/boş (dosya üretilmedi): **2** 1, 5

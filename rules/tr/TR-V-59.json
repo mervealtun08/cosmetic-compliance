@@ -47,6 +47,7 @@
     "other_conditions": "complete",
     "label_warnings": "not_applicable",
     "footnotes": "not_applicable",
+    "scope": "not_applicable",
     "unparsed": [
       "g: % 0,2 (% 0,0024 gümüşe denk gelen)"
     ]
@@ -66,8 +67,13 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2). ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik).",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py). ELLE KONTROL: sinir degeri yapilandirilmadi (g/f/h sutunu karmasik).",
   "eu_counterpart": "EU-V-59",
+  "provenance": {
+    "importer": "import_tr_annex_v_vi.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -79,7 +85,7 @@
     "failed_checks": [
       "kapsam: structuring.limits=none; structuring.unparsed (1 metin)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

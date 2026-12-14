@@ -31,6 +31,11 @@
   "verified_by": null,
   "verified_date": null,
   "notes": "applies_from: 2023/1490'in uygulama tarihi EUR-Lex'ten kontrol edilecek. Ek II'de INCI sütunu yok, inci null.",
+  "provenance": {
+    "importer": "elle",
+    "version": null,
+    "generated": null
+  },
   "verification": {
     "status": "otomatik_dogrulandi",
     "checks": [

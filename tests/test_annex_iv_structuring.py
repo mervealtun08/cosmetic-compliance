@@ -30,10 +30,13 @@ class Structuring(unittest.TestCase):
         missing = [r["rule_id"] for r in annex_iv() if "structuring" not in r and not protection_reason(r)]
         self.assertEqual(missing, [])
 
-    def test_protected_pilots_not_written(self):
-        # EU/TR-IV-49 korunan pilot: structuring istege bagli yeni alan, koruma kapisi engeller -> yazilmaz
+    def test_protected_pilots_structuring_mechanical(self):
+        # kapanis turu G2.3 (sema v2.2): korunan pilota structuring sema geregi, defterli eklenir; deger pilotun kendi
+        # alanlarinin kaynak sutunlariyla mekanik karsilastirmasindan. IV-49: g/h/i bos, f kapsama cevrilmis.
         for rid in ("EU-IV-49", "TR-IV-49"):
-            self.assertNotIn("structuring", load(rid), rid)
+            self.assertEqual(load(rid)["structuring"], {"limits": "not_applicable", "other_conditions": "not_applicable",
+                                                        "label_warnings": "not_applicable", "footnotes": "not_applicable",
+                                                        "scope": "complete"}, rid)
 
     def test_contentless_record_all_not_applicable(self):
         # EU-IV-100: g/h/i sutunlari bos -> dort boyut not_applicable

@@ -109,17 +109,34 @@
   "verified_date": null,
   "eu_counterpart": "EU-V-3",
   "notes": "2026-11-24 düzeltildi: İlk sürüm Word satırının yalnızca ilk alt satırından yazılmıştı; tuzlar, ağız ürünü/solunum yasağı ve şampuan istisnası TR metninde de var. AB ile içerik olarak aynı. TR i sütununda ikinci uyarı '(2)' dipnot işaretiyle tekrar ediyor, dipnot içeriği kontrol edilecek.",
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "complete",
+    "label_warnings": "complete",
+    "footnotes": "none",
+    "scope": "not_applicable",
+    "unparsed": [
+      "pilot: dipnot (2) kaynakta isaretli, kayitta islenmemis (footnotes[] yok)",
+      "pilot: dipnot (12) kaynakta isaretli, kayitta islenmemis (footnotes[] yok)"
+    ]
+  },
+  "provenance": {
+    "importer": "elle",
+    "version": null,
+    "generated": null
+  },
   "verification": {
-    "status": "otomatik_dogrulandi",
+    "status": "taslak",
     "checks": [
       "sema",
       "kaynak",
       "kisit_tipi",
-      "kapsam",
       "ab_tr_tutarlilik"
     ],
-    "failed_checks": [],
-    "date": "2026-12-11",
+    "failed_checks": [
+      "kapsam: structuring.footnotes=none; structuring.unparsed (2 metin)"
+    ],
+    "date": "2026-12-14",
     "by": null
   }
 }

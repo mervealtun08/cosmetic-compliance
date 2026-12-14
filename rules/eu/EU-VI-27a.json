@@ -51,6 +51,33 @@
   "verified_by": null,
   "verified_date": null,
   "notes": "Nano özellik koşulları formülasyondan kontrol edilemez, motor bu kural için çekimser kalmalı. Kaplama kombinasyonlarının konsantrasyonları (silika %16/setil fosfat %6 vb.) unrepresentable_conditions içinde özetlendi, tam liste kaynaktan eklenecek. Dipnot (2) ve (4) içeriği kontrol edilecek. applies_from: 2019/1857 uygulama tarihi kontrol edilecek.",
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "none",
+    "label_warnings": "partial",
+    "footnotes": "none",
+    "scope": "not_applicable",
+    "unparsed": [
+      "pilot other: elle modellenmis alanlarda bulunamadi: 99",
+      "pilot other: elle modellenmis alanlarda bulunamadi: 5",
+      "pilot other: elle modellenmis alanlarda bulunamadi: 16",
+      "pilot other: elle modellenmis alanlarda bulunamadi: 6",
+      "pilot other: elle modellenmis alanlarda bulunamadi: 7",
+      "pilot other: elle modellenmis alanlarda bulunamadi: 0,7",
+      "pilot other: elle modellenmis alanlarda bulunamadi: 3",
+      "pilot other: elle modellenmis alanlarda bulunamadi: 9",
+      "pilot other: elle modellenmis alanlarda bulunamadi: 10",
+      "pilot other: elle modellenmis alanlarda bulunamadi: Only nanomaterials having the following characteristics are allowed: — purity ≥ 99 %, — rutile form, or rutile with up t",
+      "pilot other: elle modellenmis alanlarda bulunamadi: unrepresentable_conditions dolu",
+      "pilot label_warnings: elle modellenmis alanlarda bulunamadi: For face products containing Titanium Dioxide (nano) coated with the combination Alumina and Manganese Dioxide: Not to b",
+      "pilot: dipnot (4) kaynakta isaretli, kayitta islenmemis (footnotes[] yok)"
+    ]
+  },
+  "provenance": {
+    "importer": "elle",
+    "version": null,
+    "generated": null
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -60,9 +87,9 @@
       "ab_tr_tutarlilik"
     ],
     "failed_checks": [
-      "kapsam: unrepresentable_conditions dolu"
+      "kapsam: structuring.other_conditions=none; structuring.label_warnings=partial; structuring.footnotes=none; structuring.unparsed (13 metin); unrepresentable_conditions dolu"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

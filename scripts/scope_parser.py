@@ -71,6 +71,15 @@ EYELASH_DYE_RE = re.compile(r"(eyelash dye\w*|colou?ring (?:the )?eyelashes|kirp
 # Ozel urun tipleri (2026-11-25, sozluk v0.4): genel kaliplardan ONCE eslenir ve metinden silinir
 # ("agiz gargarasi" ayrica oral_products sayilmaz). "El sabunu" bilerek hand_products kalir.
 SPECIFIC_PATTERNS = [
+    # v2.1 (kapanis turu G2.1): kaynakta kendi adiyla sayilan urunler ust tipe genisletilmez (fail-closed).
+    # "Hair waving or straightening products" / "Saç dalgalandırıcı veya düzleştirici ürünler" -> iki ayri tip.
+    (re.compile(r"\b(depilator\w*|tüy dökücü\w*|depilatuvar\w*)", re.I), "depilatory_products"),
+    (re.compile(r"\b(callosity softener\w*(?:\s*/\s*remover\w*)?|nasır yumuşatıcı\w*(?:\s*/\s*aşındırıcı\w*)?)", re.I),
+     "callus_softener_products"),
+    (re.compile(r"\b(eyelash waving|kirpik perma\w*)", re.I), "eyelash_waving_products"),
+    (re.compile(r"\b(hair[- ]waving|saç dalgalandırıcı\w*)", re.I), "hair_waving_products"),
+    (re.compile(r"\b(hair straighten\w*|straightening products?|(?:saç )?düzleştirici\w*)", re.I),
+     "hair_straightening_products"),
     (re.compile(r"\b(mouthwash\w*|mouth ?rinse\w*|ağız çalkalama\w*(?: su\w*)?|ağız gargara\w*|gargara\w*)", re.I), "mouthwash"),
     # v0.9: şampuan alt tipi zaten durulanan üründür; önündeki "rinse-off / durulanan" ayrıca rinse_off_products
     # üretmez (V-32 (d) "Rinse-off shampoo" -> yalnız shampoo). Kepek önleyici şampuan genel şampuandan ÖNCE.
@@ -125,7 +134,10 @@ ITEM_SPLIT_RE = re.compile(r",| and | ve | veya | or ", re.I)
 
 ALL_RE = re.compile(r"(all cosmetic products|all products|tüm kozmetik ürünler|bütün kozmetik ürünler)", re.I)
 OTHER_RE = re.compile(
-    r"\b(other (cosmetic |non-spray cosmetic )?products|diğer (kozmetik )?ürünler|sprey olmayan diğer)\b", re.I
+    r"\b(other (cosmetic |non-spray cosmetic )?products|diğer (kozmetik )?ürünler|sprey olmayan diğer"
+    # kapanis turu G1.2: islev bendi "Other uses as pH adjuster" / "Diğer pH ayarlayıcısı olarak kullanımlar" /
+    # "Other uses (e.g. pH adjuster, processing aid)": urun tipi kisiti olmayan "diger" bent (III-15a/b/c (d)/(c))
+    r"|other uses|diğer (?:[\wçğıöşü]+ ){0,3}?kullanımlar)\b", re.I
 )
 INCLUDING_SPRAY_RE = re.compile(r"(including[^.;|]*spray|sprey\w*[^.;|]*dahil)", re.I)
 NON_SPRAY_RE = re.compile(r"(non[- ]spray|sprey olmayan)", re.I)
@@ -380,12 +392,24 @@ def parse_scope(product_col: str, other_col: str = "", is_annex_ii: bool = False
         r"[\s\W\d_]*", re.sub(r"\b[a-z]\)|\b(?:the following|products?|ürün\w*)\b", " ",
                               OTHER_RE.sub(" ", PF.strip_forms(p_residue)), flags=re.I))
 
+    # Kapanis turu G1.2 (i): alt bentli f'te HER bent ayri denetlenir. Eskiden bir bent hicbir urun tipine
+    # eslesmese de baska bentler eslestigi icin SESSIZCE atlaniyordu (III-15a "(c) pH adjuster for depilatories",
+    # "(d) Other uses as pH adjuster"). Eslesmeyen bent kapsami genisletmez (fail-closed): kapsama unmapped_scope
+    # eklenir; bendin kendisi limits[]'te unmapped_scope ile durur (enrich_conditions).
+    unmapped_bents = _unmapped_bents(p_clean)
+    if unmapped_bents and included and not has_other and not has_all:
+        flags.append("alt bent urun tipine eslestirilemedi: " + "; ".join(unmapped_bents)[:200])
+
     scope: dict = {}
     if not p_clean or has_all:
         scope["product_types"] = ["all"]
-    elif has_other and (included or form_only):
-        # "(a) X (b) Diger urunler": bentler birlikte tum urunleri kapsar; bende ozgu sinirlar limits'te
+    elif has_other:
+        # "(a) X (b) Diger urunler": bentler birlikte tum urunleri kapsar; bende ozgu sinirlar limits'te.
+        # v2.1 (G2.1): X eslesmese de (III-59 "(a) Powdery products intended ... children under 3") "diger" bendi
+        # X disindaki her urunu kapsadigi icin birlesim TUM urunlerdir (K-35'in elle duzeltmesi zincire alindi).
         scope["product_types"] = ["all"]
+    elif included and unmapped_bents:
+        scope["product_types"] = included + ["unmapped_scope"]
     elif included:
         scope["product_types"] = included
     elif re.fullmatch(r"\s*(?:rust inhibitor|anti-?corrosive agent|korozyon önleyici|pas önleyici|pas giderici)\s*",
@@ -412,6 +436,24 @@ def parse_scope(product_col: str, other_col: str = "", is_annex_ii: bool = False
 
 
 MODALITY_TYPES = {"rinse_off_products", "leave_on_products"}
+FUNCTION_ONLY_RE = re.compile(r"^\s*(?:rust inhibitor|anti-?corrosive agent|korozyon önleyici|pas önleyici|pas giderici)"
+                              r"\s*$", re.I)
+
+
+def _unmapped_bents(p_clean: str) -> list[str]:
+    """G1.2: f'in etiketli bentlerinden hicbir urun tipine / 'diger' / 'tum urunler' / islev kalibina eslesmeyenler."""
+    from subparts import split_subparts
+    segs = [(labels, seg) for labels, seg in split_subparts(p_clean) if labels]
+    if len(segs) < 2:
+        return []
+    out = []
+    for labels, seg in segs:
+        residue, _ = _split(seg)
+        if _categories(PF.strip_forms(residue)) or OTHER_RE.search(residue) or ALL_RE.search(residue) \
+                or FUNCTION_ONLY_RE.match(residue) or _is_only_filler(PF.strip_forms(residue)):
+            continue
+        out.append(f"({','.join(labels)}) {seg.strip()}")
+    return out
 
 
 def _rule_level_form(excl_parts):

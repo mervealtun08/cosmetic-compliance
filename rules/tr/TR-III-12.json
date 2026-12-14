@@ -24,7 +24,8 @@
       "eye_products",
       "oral_products",
       "nail_products",
-      "hair_products"
+      "hair_products",
+      "unmapped_scope"
     ],
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
@@ -85,6 +86,7 @@
     "other_conditions": "partial",
     "label_warnings": "complete",
     "footnotes": "not_applicable",
+    "scope": "partial",
     "unparsed": [
       "g: (a) % 12 H2O2 (40 volüm), mevcut veya açığa çıkan",
       "g: (b) % 4 H2O2, mevcut veya açığa çıkan",
@@ -92,7 +94,8 @@
       "g: (d) ≤ % 0,1 H2O2, mevcut veya açığa çıkan",
       "g: (e) > % 0,1 ≤ % 6 H2O2, mevcut veya açığa çıkan",
       "g: (f) % 2 H2O2, mevcut veya açığa çıkan",
-      "h: (e) Sadece diş hekimlerine satılabilir. Her kullanım periyodunun ilk kullanımında diş hekimleri tarafından uygulanır veya diş hekimlerinin uygun görmesi durumunda ilk kullanım ve daha sonra gerekli kullanım süresini tamamlamak için tüketicinin kullanımına sunulabilir. 18 yaşın altındaki kişilerin kullanımına uygun değildir"
+      "h: (e) Sadece diş hekimlerine satılabilir. Her kullanım periyodunun ilk kullanımında diş hekimleri tarafından uygulanır veya diş hekimlerinin uygun görmesi durumunda ilk kullanım ve daha sonra gerekli kullanım süresini tamamlamak için tüketicinin kullanımına sunulabilir. 18 yaşın altındaki kişilerin kullanımına uygun değildir",
+      "f: (b) Cilt bakım ürünleri"
     ]
   },
   "dates": {
@@ -110,8 +113,13 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: alt bent urun tipine eslestirilemedi: (b) Cilt bakım ürünleri; sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f); diger kosul kismen yapilandirildi (structuring.unparsed).",
   "eu_counterpart": "EU-III-12",
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -121,9 +129,9 @@
       "ab_tr_tutarlilik"
     ],
     "failed_checks": [
-      "kapsam: structuring.limits=none; structuring.other_conditions=partial; structuring.unparsed (7 metin)"
+      "kapsam: scope.product_types unmapped_scope; structuring.limits=none; structuring.other_conditions=partial; structuring.scope=partial; structuring.unparsed (8 metin)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

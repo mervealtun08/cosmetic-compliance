@@ -44,6 +44,7 @@
     "other_conditions": "none",
     "label_warnings": "not_applicable",
     "footnotes": "complete",
+    "scope": "complete",
     "unparsed": [
       "h: Hydroquinone levels shall remain as low as possible in formulations containing Arbutin and shall not be higher than the unavoidable trace level"
     ]
@@ -63,7 +64,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M51; dipnot (44) (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul var (h).",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta. Tarihler: M51; dipnot (44) (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul var (h).",
   "footnotes": [
     {
       "no": "44",
@@ -73,6 +74,11 @@
       "effect": "dates"
     }
   ],
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -84,7 +90,7 @@
     "failed_checks": [
       "kapsam: structuring.other_conditions=none; structuring.unparsed (1 metin)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

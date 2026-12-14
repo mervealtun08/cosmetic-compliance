@@ -23,6 +23,16 @@
     "nanomaterial_covered": true,
     "nanomaterial_basis": "annex_ii_not_exempted"
   },
+  "structuring": {
+    "limits": "not_applicable",
+    "label_warnings": "not_applicable",
+    "other_conditions": "none",
+    "footnotes": "not_applicable",
+    "scope": "not_applicable",
+    "unparsed": [
+      "ad: …-Amino-2-nitrophenyl)azo]-7-hydroxy-2-naphthyl)trimethylammonium and its salts, except Basic Red 118 (CAS 71134-97-9) as impurity in Basic Brown 17, when used as a substance in hair dye products…"
+    ]
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,
@@ -38,18 +48,24 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). ELLE KONTROL: istisna/kosul.",
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py). ELLE KONTROL: istisna/kosul.",
+  "provenance": {
+    "importer": "import_eu_annex_ii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
-    "status": "otomatik_dogrulandi",
+    "status": "taslak",
     "checks": [
       "sema",
       "kaynak",
       "kisit_tipi",
-      "kapsam",
       "ab_tr_tutarlilik"
     ],
-    "failed_checks": [],
-    "date": "2026-12-11",
+    "failed_checks": [
+      "kapsam: structuring.other_conditions=none; structuring.unparsed (1 metin)"
+    ],
+    "date": "2026-12-14",
     "by": null
   }
 }

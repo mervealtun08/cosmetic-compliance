@@ -14,7 +14,7 @@
   },
   "scope": {
     "product_types": [
-      "unmapped_scope"
+      "depilatory_products"
     ],
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
@@ -27,7 +27,7 @@
   },
   "limits": [
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "depilatory_products",
       "max_percent": 2.0,
       "basis": "as_equivalent",
       "equivalent_to": "sülfür",
@@ -37,7 +37,7 @@
       "source_text": "% 2 (sülfür olarak)"
     },
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "depilatory_products",
       "max_percent": 6.0,
       "basis": "as_equivalent",
       "equivalent_to": "sülfür",
@@ -67,13 +67,11 @@
     }
   ],
   "structuring": {
-    "limits": "partial",
+    "limits": "complete",
     "other_conditions": "complete",
     "label_warnings": "complete",
     "footnotes": "not_applicable",
-    "unparsed": [
-      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
-    ]
+    "scope": "complete"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -90,20 +88,24 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): '(a) Tüy dökücüler (b) Tüy dökücüler'; sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta.",
   "eu_counterpart": "EU-III-23",
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
-    "status": "taslak",
+    "status": "otomatik_dogrulandi",
     "checks": [
       "sema",
       "kaynak",
       "kisit_tipi",
+      "kapsam",
       "ab_tr_tutarlilik"
     ],
-    "failed_checks": [
-      "kapsam: scope.product_types unmapped_scope; limits[0].applies_to unmapped_scope; limits[1].applies_to unmapped_scope; structuring.limits=partial; structuring.unparsed (1 metin)"
-    ],
-    "date": "2026-12-11",
+    "failed_checks": [],
+    "date": "2026-12-14",
     "by": null
   }
 }

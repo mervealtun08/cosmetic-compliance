@@ -50,6 +50,11 @@
     "self_tanning_products": {"kind": "product_type"},
     "toothpaste": {"kind": "product_type"},
     "bath_shower_products": {"kind": "product_type"},
-    "body_cream": {"kind": "product_type"}
+    "body_cream": {"kind": "product_type"},
+    "depilatory_products": {"kind": "product_type"},
+    "callus_softener_products": {"kind": "product_type"},
+    "hair_straightening_products": {"kind": "product_type"},
+    "hair_waving_products": {"kind": "product_type"},
+    "eyelash_waving_products": {"kind": "product_type"}
   }
 }

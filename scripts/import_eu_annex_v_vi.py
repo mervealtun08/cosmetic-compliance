@@ -37,7 +37,9 @@ except ImportError:
 SOURCE = Path("sources/raw/eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html")
 OUT_DIR = Path("rules/eu")
 IDENTIFIER = "CELEX 02009R1223-20260518"
-VERSION = "import_eu_annex_v_vi.py v0.2"
+SCRIPT = "import_eu_annex_v_vi.py"  # G4.1: notlarda yalniz betik adi; surum provenance.version'da
+from pipeline_version import PIPELINE_VERSION  # noqa: E402
+VERSION = f"{SCRIPT} (zincir {PIPELINE_VERSION})"  # yalniz raporlarda
 
 CAS_RE = re.compile(r"\b\d{2,7}\s*-\s*\d{2}\s*-\s*\d\b")
 EC_RE = re.compile(r"\b\d{3}\s*-\s*\d{3}\s*-\s*\d\b")
@@ -254,7 +256,7 @@ def build_rule(annex, e, amendment_names):
         "status": "draft",
         "verified_by": None,
         "verified_date": None,
-        "notes": f"Otomatik aktarım ({VERSION})."
+        "notes": f"Otomatik aktarım ({SCRIPT})."
                  + ("" if applies_from else " applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek.")
                  + (" ELLE KONTROL: " + "; ".join(flags) + "." if flags else ""),
     })

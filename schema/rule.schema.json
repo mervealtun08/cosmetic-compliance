@@ -2,13 +2,14 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "rule.schema.json",
   "title": "Kozmetik mevzuat kural kaydi",
-  "description": "v1.9 - Pilot kurallardan cikarildi (v0.1); v0.2 sablon genisletmesi; v0.3 substance.components; v0.4 limits alt bent alanlari, requirements ve structuring; v0.5 yeni urun tipleri (definitions/product_type_hierarchy.json); v0.6 kesisim siniri (applies_to=intersection + applies_to_all_of), toothpaste/bath_shower_products/body_cream, after_mixing_for_use, atom_ratio_range ve requirements daraltma alanlari; v0.7 grup toplami esasi/uyeleri, etiket kosullari (concentration_range, children_under_age, above_percent, exempt_if...), limits.except_product_types, satir dipnotlari (footnotes); v0.8 oxidative_hair_dye_products / non_oxidative_hair_dye_products (hair_dye_products alt tipleri, Ek III f sutunundaki 'okside edici (olmayan)' ayrimi); v0.9 hair_lotion (ust tipi hair_products); v1.0 requirements[].operator (<, <=, >, >=, between; value varsa zorunlu, yon kaynak metinden) ve needs_review; v1.1 requirements[].operator_source (condition_text | column_g_header; operator varsa zorunlu); v1.2 scope.nanomaterial_covered + nanomaterial_basis (zorunlu; on aciklama (3) Ek III-VI icin, Ek II'de daima true); v1.3 footnotes.effect scope_extension / scope_restriction (tanimli), scope.covers_salts / covers_free_base; Ek II onceligi definitions/precedence.json; v1.4 raw_columns Ek III-VI'da dort anahtar zorunlu / Ek II'de yok, requirements[].footnote_ref, substance.cas_ec_pairing; v1.5 esanlamli 'inhalation_exposure' kaldirildi (yalniz inhalation_exposure_products), face_cream (ust tipleri face_products, leave_on_products); v1.6 product_type ve limits.applies_to TEK tanim ($ref), kesisim yalniz applies_to_all_of (applies_to ile birbirini disler), intersection / single_ester / mixture_of_esters / other_leave_on_and_rinse_off / general / oral_hygiene kaldirildi, other_products eklendi; v1.7 urun bicimi ekseni: $defs/product_form (spray, aerosol, non_spray, non_aerosol), scope.product_form, scope.product_type_forms, limits[].product_form (yoklugu = kisit yok; birlesim kurali definitions/product_forms.json), requirements[].product_types_all_of; v1.8 requirements[].effective_from (\"As from <tarih>, to be printed on the label\" kalibindaki tarih, ISO). v1.9 structuring.footnotes (dipnotlarin yapilandirilma durumu) ve structuring dort degerinin tanimi. Her kural dosyasi bu kaliba uymalidir.",
+  "x-version": "v2.4",
+  "description": "v2.4 - Pilot kurallardan cikarildi (v0.1); v0.2 sablon genisletmesi; v0.3 substance.components; v0.4 limits alt bent alanlari, requirements ve structuring; v0.5 yeni urun tipleri (definitions/product_type_hierarchy.json); v0.6 kesisim siniri (applies_to=intersection + applies_to_all_of), toothpaste/bath_shower_products/body_cream, after_mixing_for_use, atom_ratio_range ve requirements daraltma alanlari; v0.7 grup toplami esasi/uyeleri, etiket kosullari (concentration_range, children_under_age, above_percent, exempt_if...), limits.except_product_types, satir dipnotlari (footnotes); v0.8 oxidative_hair_dye_products / non_oxidative_hair_dye_products (hair_dye_products alt tipleri, Ek III f sutunundaki 'okside edici (olmayan)' ayrimi); v0.9 hair_lotion (ust tipi hair_products); v1.0 requirements[].operator (<, <=, >, >=, between; value varsa zorunlu, yon kaynak metinden) ve needs_review; v1.1 requirements[].operator_source (condition_text | column_g_header; operator varsa zorunlu); v1.2 scope.nanomaterial_covered + nanomaterial_basis (zorunlu; on aciklama (3) Ek III-VI icin, Ek II'de daima true); v1.3 footnotes.effect scope_extension / scope_restriction (tanimli), scope.covers_salts / covers_free_base; Ek II onceligi definitions/precedence.json; v1.4 raw_columns Ek III-VI'da dort anahtar zorunlu / Ek II'de yok, requirements[].footnote_ref, substance.cas_ec_pairing; v1.5 esanlamli 'inhalation_exposure' kaldirildi (yalniz inhalation_exposure_products), face_cream (ust tipleri face_products, leave_on_products); v1.6 product_type ve limits.applies_to TEK tanim ($ref), kesisim yalniz applies_to_all_of (applies_to ile birbirini disler), intersection / single_ester / mixture_of_esters / other_leave_on_and_rinse_off / general / oral_hygiene kaldirildi, other_products eklendi; v1.7 urun bicimi ekseni: $defs/product_form (spray, aerosol, non_spray, non_aerosol), scope.product_form, scope.product_type_forms, limits[].product_form (yoklugu = kisit yok; birlesim kurali definitions/product_forms.json), requirements[].product_types_all_of; v1.8 requirements[].effective_from (\"As from <tarih>, to be printed on the label\" kalibindaki tarih, ISO). v1.9 structuring.footnotes (dipnotlarin yapilandirilma durumu) ve structuring dort degerinin tanimi. Her kural dosyasi bu kaliba uymalidir. v2.0 verification (dogrulama statusu). v2.1 requirements[].type prohibited_only_for_purpose (+ purpose), exception_listed_in_annex (+ annexes / related_entries), exception_substance, exception_as_impurity_in, exception_natural_essence_content: Ek II adindaki kullanim amaci ve istisna kosullari. v2.1 ayrica limits[].no_maximum (sayisal ust siniri olmayan bent). v2.2 structuring.scope (urun tipi sutununun kapsama cevrilmesi) ve Ek III-VI'da structuring zorunlu. v2.3 requirements[].concentration_in (max_impurity_content esiginin olculdugu taban). v2.4 provenance {importer, version, generated} (zorunlu); notes'ta surum ibaresi yok; surum tek kaynak: x-version.",
   "type": "object",
   "additionalProperties": false,
   "required": [
     "rule_id", "jurisdiction", "annex", "entry", "rule_type",
     "substance", "scope", "dates", "source",
-    "status", "verified_by", "verified_date"
+    "status", "verified_by", "verified_date", "provenance"
   ],
   "properties": {
     "rule_id": {
@@ -246,6 +247,21 @@
             "description": "v1.1: sutun basligindan turetilen yon yalniz 'Maximum concentration' -> '<=' olabilir.",
             "if": { "required": ["operator_source"], "properties": { "operator_source": { "const": "column_g_header" } } },
             "then": { "properties": { "operator": { "const": "<=" } } }
+          },
+          {
+            "description": "v2.1 (Ek II adindaki kullanim amaci): prohibited_only_for_purpose = yasak YALNIZ bu amacla kullanimda gecerlidir (permitted_use_purpose'un yasak karsiligi); amac purpose alaninda.",
+            "if": { "properties": { "type": { "const": "prohibited_only_for_purpose" } } },
+            "then": { "required": ["purpose"] }
+          },
+          {
+            "description": "v2.1 (Ek II istisnasi): exception_listed_in_annex = yasak, baska bir ek girisinde listelenen madde/kullanimi KAPSAMAZ; hedef related_entries (sira numarasi verilmisse) ya da annexes (yalniz ek verilmisse).",
+            "if": { "properties": { "type": { "const": "exception_listed_in_annex" } } },
+            "then": { "anyOf": [ { "required": ["related_entries"] }, { "required": ["annexes"] } ] }
+          },
+          {
+            "description": "v2.1: exception_substance (adi verilen madde yasak disi) ve exception_as_impurity_in (bu maddede safsizlik olarak bulunmasi yasak disi) hedefi text alanindadir.",
+            "if": { "properties": { "type": { "enum": ["exception_substance", "exception_as_impurity_in"] } } },
+            "then": { "required": ["text"] }
           }
         ],
         "properties": {
@@ -258,7 +274,9 @@
               "no_inhalation_exposure", "no_aerosol_spray", "professional_use_only", "general_use",
               "purpose_not_preservative", "purpose_apparent_from_presentation", "not_for_children_under_age",
               "avoid_nitrosamine_formation", "max_impurity_content", "group_total_max", "excluded_product_types", "prohibited_if_content_above", "exception_known_refining_history_non_carcinogen", "free_from", "min_purity", "permitted_use_purpose", "atom_ratio_range",
-              "sum_of_ratios_max", "mutually_exclusive_with", "subject_to_entry"
+              "sum_of_ratios_max", "mutually_exclusive_with", "subject_to_entry",
+              "prohibited_only_for_purpose", "exception_listed_in_annex", "exception_substance",
+              "exception_as_impurity_in", "exception_natural_essence_content"
             ]
           },
           "subparts": { "type": "array", "description": "Alt bent etiketleri: harf (a) ya da iki kademeli alt-alt bent (a(i), a(ii)); ust bent 'a' alt-alt bentlerini de kapsar.", "items": { "type": "string", "pattern": "^[a-z](\\((i|ii|iii|iv|v)\\))?$" } },
@@ -291,7 +309,7 @@
           "body_area": { "description": "Kosulun gecerli oldugu vucut bolgesi: urun bu bolgeye uygulaniyorsa kosul gecerlidir (not_for_children_under_age: bez bolgesi; excluded_product_types: vucudun buyuk bolumune uygulanan urunler, V-56 dipnot 13).", "enum": ["nappy_area", "large_body_area"] },
           "numerator": { "description": "atom_ratio_range: pay (atom).", "type": "string", "minLength": 1 },
           "denominator": { "description": "atom_ratio_range: payda (atom).", "type": "string", "minLength": 1 },
-          "related_entries": { "description": "group_total_max / sum_of_ratios_max: toplamin kapsadigi ek maddeleri (or. V-12, V-12a; kural kendi maddesini de icerir). mutually_exclusive_with / subject_to_entry: ilgili madde. label_warning + concentration_range.of=group_total: araligin hesaplandigi grup.", "type": "array", "items": { "type": "string", "pattern": "^(II|III|IV|V|VI)-[0-9]+[a-z]?$" } },
+          "related_entries": { "description": "group_total_max / sum_of_ratios_max: toplamin kapsadigi ek maddeleri (or. V-12, V-12a; kural kendi maddesini de icerir). mutually_exclusive_with / subject_to_entry: ilgili madde. label_warning + concentration_range.of=group_total: araligin hesaplandigi grup. v2.1 exception_listed_in_annex: yasagin kapsamadigi ek girisi (or. II-1339 -> III-14).", "type": "array", "items": { "type": "string", "pattern": "^(II|III|IV|V|VI)-[0-9]+[a-z]?$" } },
           "condition": { "description": "group_total_max: toplamin gecerli oldugu ek kosul (metin).", "type": "string", "minLength": 1 },
           "applies_to_raw_materials": { "description": "Kosul hammaddeye / maddenin kendisine uygulanir, bitmis urune degil ('applies to raw materials'; III dipnot 15).", "type": "boolean" },
           "basis": { "description": "Deger hangi esasla ifade edilir (limits.basis ile ayni sozluk).", "enum": ["as_is", "as_acid", "retinol_equivalent", "as_equivalent"] },
@@ -320,6 +338,9 @@
             }
           },
           "text": { "type": "string", "minLength": 1 },
+          "concentration_in": { "description": "v2.3 (kapanis turu G3.1) max_impurity_content esiginin OLCULDUGU taban, YALNIZ kaynak metinden: ready_for_use_preparation = kullanima hazir urun; raw_material = maddeyi tasiyan hammadde ('content in the extract/oil' / 'Ekstredeki/yagdaki'); substance = maddenin kendisi ('Purity criteria' / 'impurity profile' / 'in the colouring agent' / 'impurity in <kaydin kendi maddesi>'). Taban okunamazsa alan YAZILMAZ ve ilgili structuring boyutu partial olur (motor esigi yanlis tabanla karsilastirmasin).", "enum": ["ready_for_use_preparation", "raw_material", "substance"] },
+          "purpose": { "description": "v2.1 prohibited_only_for_purpose: yasagin gecerli oldugu kullanim amaci, kaynaktaki ifadeden ('when used as a fragrance ingredient' / 'koku bileseni olarak kullanildiginda' -> fragrance_ingredient).", "enum": ["fragrance_ingredient"] },
+          "annexes": { "description": "v2.1 exception_listed_in_annex: istisnanin atif yaptigi ek(ler), sira numarasi verilmemisse ('those given in Annex III'). II = Ek II'nin kendisi ('elsewhere in this list').", "type": "array", "minItems": 1, "uniqueItems": true, "items": { "enum": ["II", "III", "IV", "V", "VI"] } },
           "effective_from": { "description": "v1.8: yukumlulugun uygulanmaya basladigi gun (ISO YYYY-AA-GG). Kaynak: \"As from 3 March 2018, to be printed on the label: ...\" kalibindaki tarih; metinden cikarilir, text'te kalmaz. Yoklugu = kosulun kendi tarihi yok (kuralin dates alanlari gecerli).", "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
           "source_text": { "type": "string", "minLength": 1 }
         }
@@ -330,12 +351,13 @@
       "description": "Kosul sutunlarinin ve dipnotlarin ne kadarinin yapilandirildigi; her boyut ayni dort degeri alir (tanimlar alanlarin aciklamasinda). 'partial' / 'none' ise unparsed parcalari motor elle kontrole birakmalidir.",
       "type": "object",
       "additionalProperties": false,
-      "required": ["limits", "other_conditions", "label_warnings", "footnotes"],
+      "required": ["limits", "other_conditions", "label_warnings", "footnotes", "scope"],
       "properties": {
         "limits": { "description": "Kaynak: g sutunu (raw_columns.max_concentration; Ek III-VI) ve g sutununa bagli dipnotlar. Dort deger: not_applicable = kaynakta yapilandirilacak icerik YOK (sutun bos); none = icerik VAR ama hicbiri yapilandirilmadi, tamami structuring.unparsed'da (icerik kacirildi); partial = icerigin bir kismi yapilandirildi, kalani unparsed'da; complete = icerigin tamami yapilandirildi, bu boyut icin unparsed'da parca kalmadi. DIKKAT: none ile not_applicable ayni sey DEGILDIR; none 'icerik var, kacirildi', not_applicable 'icerik yok' der (validate_rules iki yonlu denetler).", "enum": ["complete", "partial", "none", "not_applicable"] },
         "other_conditions": { "description": "Kaynak: h sutunu (raw_columns.other; Ek II'de madde adindaki kosullar) ve h sutununa bagli dipnotlar. Dort deger: not_applicable = kaynakta yapilandirilacak icerik YOK (sutun bos); none = icerik VAR ama hicbiri yapilandirilmadi, tamami structuring.unparsed'da (icerik kacirildi); partial = icerigin bir kismi yapilandirildi, kalani unparsed'da; complete = icerigin tamami yapilandirildi, bu boyut icin unparsed'da parca kalmadi. DIKKAT: none ile not_applicable ayni sey DEGILDIR; none 'icerik var, kacirildi', not_applicable 'icerik yok' der (validate_rules iki yonlu denetler).", "enum": ["complete", "partial", "none", "not_applicable"] },
         "label_warnings": { "description": "Kaynak: i sutunu (raw_columns.label_warnings) ve i sutununa bagli dipnotlar. Dort deger: not_applicable = kaynakta yapilandirilacak icerik YOK (sutun bos); none = icerik VAR ama hicbiri yapilandirilmadi, tamami structuring.unparsed'da (icerik kacirildi); partial = icerigin bir kismi yapilandirildi, kalani unparsed'da; complete = icerigin tamami yapilandirildi, bu boyut icin unparsed'da parca kalmadi. DIKKAT: none ile not_applicable ayni sey DEGILDIR; none 'icerik var, kacirildi', not_applicable 'icerik yok' der (validate_rules iki yonlu denetler).", "enum": ["complete", "partial", "none", "not_applicable"] },
         "footnotes": { "description": "v1.9. Kaynak: footnotes[] (satir dipnotlari), footnotes[].effect alanindan hesaplanir: dipnot yok -> not_applicable; hepsinin effect'i unstructured -> none; bazisininki unstructured -> partial; hicbirininki unstructured degil -> complete. Satir duzeyindeki yapilandirilamayan dipnot YALNIZ bu boyutu dusurur (sutun boyutlarini degil). Dort deger: not_applicable = kaynakta yapilandirilacak icerik YOK (sutun bos); none = icerik VAR ama hicbiri yapilandirilmadi, tamami structuring.unparsed'da (icerik kacirildi); partial = icerigin bir kismi yapilandirildi, kalani unparsed'da; complete = icerigin tamami yapilandirildi, bu boyut icin unparsed'da parca kalmadi. DIKKAT: none ile not_applicable ayni sey DEGILDIR; none 'icerik var, kacirildi', not_applicable 'icerik yok' der (validate_rules iki yonlu denetler).", "enum": ["complete", "partial", "none", "not_applicable"] },
+        "scope": { "description": "v2.2 (kapanis turu G2.2). Kaynak: urun tipi sutunu (raw_columns.product_type_body_parts; Ek III/V/VI f, Ek IV g). not_applicable = sutun bos (Ek II'de bu sutun yok: daima not_applicable); complete = sutunun tamami kapsama cevrildi (scope.product_types ve alt bent sinirlarinin hedefleri; unmapped_scope yok); partial = bir kismi cevrildi, eslenemeyen bent unparsed'da ('f: ...'); none = hicbir urun tipine cevrilemedi. Eslenemeyen tip ASLA ust tipe genisletilmez (fail-closed). Urun tipi eslenemeyen alt bent limits boyutunu DUSURMEZ (g degeri ayristirildiysa); f'in boyutu budur.", "enum": ["complete", "partial", "none", "not_applicable"] },
         "unparsed": { "type": "array", "items": { "type": "string", "minLength": 1 } }
       }
     },
@@ -393,6 +415,15 @@
       }
     },
 
+    "provenance": {
+      "description": "v2.4 (kapanis turu G4.1) kaydin uretim kaydi; notes'taki serbest metne guvenilmez. importer = kaydi ureten betik (notes'taki 'Otomatik aktarim (<betik>)'), korunan elle duzenlenmis kayitta 'elle'; version = zincirin surumu (schema x-version; scripts/pipeline_version.py), elle kayitta null; generated = kaydin icerigi (verification ve provenance.generated haric) en son DEGISTIGI zincir calismasinin tarihi (zincir ayni icerigi yeniden uretirse tarih korunur), elle kayitta null.",
+      "type": "object", "additionalProperties": false, "required": ["importer", "version", "generated"],
+      "properties": {
+        "importer": { "type": "string", "minLength": 1 },
+        "version": { "anyOf": [ { "type": "string", "pattern": "^v[0-9]+[.][0-9]+$" }, { "type": "null" } ] },
+        "generated": { "$ref": "#/$defs/date_or_null" }
+      }
+    },
     "status": { "enum": ["draft", "auto_checked", "human_verified"] },
     "verification": {
       "description": "v2.0 dogrulama statusu (basvuru formu s.11-12: DSL'de 'dogrulama statusu' alani; dogrulamasi tamamlanmayan kurallar otomatik kesin uygunluk kararinda kullanilmaz). taslak = otomatik olcutlerden en az biri saglanmiyor (failed_checks'te); otomatik_dogrulandi = bes otomatik olcutun hepsi saglandi (checks); uzman_onayli = bir insan kurali kaynak metinle karsilastirdi (yalniz insan verir, by doludur). Olcutler: src/kozmetik/kurallar/statu.py. Uygunluk motoru otomatik_dogrulandi ve uzman_onayli kurallari kesin kararda kullanir.",
@@ -428,6 +459,11 @@
   },
 
   "allOf": [
+    {
+      "description": "v2.2 (kapanis turu G2.3): Ek III-VI'da structuring zorunlu (korunan pilotlar dahil; pilotlarda deger pilot alanlarinin kaynak sutunlariyla mekanik karsilastirmasindan, defterli eklenir).",
+      "if": { "properties": { "annex": { "enum": ["III", "IV", "V", "VI"] } } },
+      "then": { "required": ["structuring"] }
+    },
     {
       "description": "v1.4 (H5): Ek III-VI'da raw_columns zorunlu (dort anahtar); Ek II'de raw_columns bulunmaz.",
       "if": { "properties": { "annex": { "const": "II" } } },
@@ -527,6 +563,11 @@
         "toothpaste",
         "bath_shower_products",
         "body_cream",
+        "depilatory_products",
+        "callus_softener_products",
+        "hair_straightening_products",
+        "hair_waving_products",
+        "eyelash_waving_products",
         "unmapped_scope"
       ]
     },
@@ -540,12 +581,14 @@
     "limit": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["max_percent", "concentration_in"],
-      "description": "v1.6: hedef ya applies_to (tek tip/isaret) ya applies_to_all_of (kesisim) ile yazilir; ikisi birlikte olamaz, biri zorunlu.",
+      "description": "v1.6: hedef ya applies_to (tek tip/isaret) ya applies_to_all_of (kesisim) ile yazilir; ikisi birlikte olamaz, biri zorunlu. v2.1: ya sayisal sinir (max_percent + concentration_in) ya no_maximum: true (bent izinli, g sutununda sayisal ust sinir YOK).",
       "oneOf": [
         { "required": ["applies_to"], "not": { "required": ["applies_to_all_of"] } },
         { "required": ["applies_to_all_of"], "not": { "required": ["applies_to"] } }
       ],
+      "if": { "required": ["no_maximum"] },
+      "then": { "required": ["subpart", "product_text"], "not": { "anyOf": [ { "required": ["max_percent"] }, { "required": ["basis"] }, { "required": ["concentration_in"] } ] } },
+      "else": { "required": ["max_percent", "concentration_in"] },
       "properties": {
         "applies_to": {
           "description": "Sinirin uygulandigi urun tipi ya da isaret (all, other_products = bu kuralin oteki alt bentlerinde eslesmeyen her sey, unmapped_scope). Kesisim icin applies_to YAZILMAZ, applies_to_all_of kullanilir.",
@@ -554,6 +597,10 @@
         "applies_to_all_of": {
           "description": "Kesisim (v1.6: applies_to YERINE): urun bu tiplerin HEPSINE aitse sinir uygulanir (or. durulanan + sac). Alt tipler product_type_hierarchy.json'dan.",
           "type": "array", "minItems": 2, "uniqueItems": true, "items": { "$ref": "#/$defs/product_type" }
+        },
+        "no_maximum": {
+          "description": "v2.1 (kapanis turu G1.2): bu alt bent (f) izinli ama g sutununda ona ait sayisal deger YOK (or. EU-III-166 '(a) Oral products' g: '(b) 0,002 %'; III-15a '(d) Other uses as pH adjuster'). Bent hicbir yerde kaybolmaz: motor other_products'i hesaplarken bu hedefi de cikarir ve urun bu bende giriyorsa 'hicbir sinir uymuyor' (Madde 14(1)(b)) sonucu vermez; bendin kosullari requirements[].subparts ile uygulanir.",
+          "const": true
         },
         "except_product_types": {
           "description": "Sinirin gecerli OLMADIGI alt tipler ('Rinse-off products, except oral products'; 'Ağız bakım ürünleri hariç durulanan ürünler').",

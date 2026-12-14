@@ -1,5 +1,5 @@
 {
-  "description": "Urun tiplerinin ust tipleri. Bir urun alt tipe aitse ust tiplerine de aittir (or. mouthwash -> oral_products). Motor kapsam ve sinir eslestirmesinde bunu kullanir. Tanimlar: definitions/preamble.json.",
+  "description": "Urun tiplerinin ust tipleri. Bir urun alt tipe aitse ust tiplerine de aittir (or. mouthwash -> oral_products). Motor kapsam ve sinir eslestirmesinde bunu kullanir. Tanimlar: definitions/preamble.json. v2.1 (kapanis turu G2.1): depilatory_products ve callus_softener_products ust tipsiz (kaynak bir ust tip soylemiyor; kip atanmadi, hair_lotion emsali); hair_straightening_products / hair_waving_products -> hair_products; eyelash_waving_products -> eye_products.",
   "parents": {
     "mouthwash": [
       "oral_products",
@@ -70,6 +70,15 @@
     "body_cream": [
       "body_products",
       "leave_on_products"
+    ],
+    "hair_straightening_products": [
+      "hair_products"
+    ],
+    "hair_waving_products": [
+      "hair_products"
+    ],
+    "eyelash_waving_products": [
+      "eye_products"
     ]
   }
 }

@@ -23,6 +23,16 @@
     "nanomaterial_covered": true,
     "nanomaterial_basis": "annex_ii_not_exempted"
   },
+  "structuring": {
+    "limits": "not_applicable",
+    "label_warnings": "not_applicable",
+    "other_conditions": "none",
+    "footnotes": "not_applicable",
+    "scope": "not_applicable",
+    "unparsed": [
+      "ad: …Etiketlenmesi ve Ambalajlanması Hakkında Yönetmeliğin Ek VI’sında belirtilenler hariç olmak üzere 2-etilhekzanoik asit ve tuzları…"
+    ]
+  },
   "dates": {
     "applies_from": "2024-03-05",
     "placing_prohibited_from": null,
@@ -38,19 +48,25 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2). ELLE KONTROL: istisna/kosul.",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py). ELLE KONTROL: istisna/kosul.",
   "eu_counterpart": "EU-II-1024",
+  "provenance": {
+    "importer": "import_tr_annex_ii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
-    "status": "otomatik_dogrulandi",
+    "status": "taslak",
     "checks": [
       "sema",
       "kaynak",
       "kisit_tipi",
-      "kapsam",
       "ab_tr_tutarlilik"
     ],
-    "failed_checks": [],
-    "date": "2026-12-11",
+    "failed_checks": [
+      "kapsam: structuring.other_conditions=none; structuring.unparsed (1 metin)"
+    ],
+    "date": "2026-12-14",
     "by": null
   }
 }

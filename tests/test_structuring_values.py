@@ -65,6 +65,7 @@ class FootnoteDimension(unittest.TestCase):
     def test_distribution_and_records(self):
         # Yalniz structuring'i olan kayitlar (kullanici karari): 1375 / 295 / 3 / 2; 2026-12-07 Ek IV turunda kosul
         # sutunu bos 192 Ek IV kaydina da structuring yazildi (hepsi dipnotsuz) -> not_applicable 1375 + 192 = 1567
+        # 2026-12-14 kapanis turu G1.1: adinda kullanim/istisna kosulu olan 101 Ek II kaydi (dipnotsuz) -> 1668
         c, odd = Counter(), set()
         for p in glob.glob(str(ROOT / "rules" / "*" / "*.json")):
             r = json.loads(Path(p).read_text(encoding="utf-8"))
@@ -73,9 +74,13 @@ class FootnoteDimension(unittest.TestCase):
                 c[st["footnotes"]] += 1
                 if st["footnotes"] in ("partial", "none"):
                     odd.add((r["rule_id"], st["footnotes"]))
-        self.assertEqual(dict(c), {"not_applicable": 1567, "complete": 295, "partial": 3, "none": 2})
-        self.assertEqual(odd, {("EU-III-15a", "partial"), ("EU-VI-10", "partial"), ("TR-VI-10", "partial"),
-                               ("EU-III-15b", "none"), ("TR-III-15b", "none")})
+        # G1.2: III-15a/15b g sutunu kaynak satir yapisindan etiketlendi; dipnot (4)/(5) (NaOH esasi + toplam) artik
+        # uygulanabiliyor -> EU-III-15a partial ve EU/TR-III-15b none -> complete (295 + 3 = 298)
+        # G2.3: 11 korunan pilota structuring eklendi; 5'inde kaynak hucrede dipnot isareti var ama footnotes[] yok
+        # (pilotta islenmemis) -> none; 6'sinda dipnot yok -> not_applicable (1668 + 6 = 1674)
+        self.assertEqual(dict(c), {"not_applicable": 1674, "complete": 298, "partial": 2, "none": 5})
+        self.assertEqual(odd, {("EU-VI-10", "partial"), ("TR-VI-10", "partial"), ("EU-V-3", "none"), ("TR-V-3", "none"),
+                               ("EU-VI-27a", "none"), ("TR-VI-27a", "none"), ("TR-III-328", "none")})
 
 
 if __name__ == "__main__":

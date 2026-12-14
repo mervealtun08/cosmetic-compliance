@@ -9,10 +9,12 @@
    "EU-V-46 (DIAZOLIDINYL UREA): belirsizlik aralığı sınırı kesiyor: C %0–%1, sınır %0.5; TDS/bileşim belgesi gerekli",
    "EU-V-12 (METHYLPARABEN): belirsizlik aralığı sınırı kesiyor: C %0–%0.907788, sınır %0.4; TDS/bileşim belgesi gerekli (asit eşdeğeri (4-hydroxybenzoic acid) × 0.907788)",
    "EU-V-12a (PROPYLPARABEN): belirsizlik aralığı sınırı kesiyor: C %0–%0.766482, sınır %0.14; TDS/bileşim belgesi gerekli (asit eşdeğeri (4-hydroxybenzoic acid) × 0.766482)",
+   "EU-III-376 (RETINYL PALMITATE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.label_warnings=partial; structuring.unparsed (1 metin)); koşul serbest metin olarak kaldı (structuring.label_warnings=partial)",
    "EU-IV-44 (CI 19140): güvenilirlik kapısı: doğrulama durumu: taslak (kapsam: scope.covers_salts belirlenemedi (null))",
    "EU-V-12a (METHYLPARABEN, PROPYLPARABEN): grup toplamı % [0–1.67427] (METHYLPARABEN, PROPYLPARABEN) / sınır 0.8: 0,14 % (as acid) for the sum of the individual concentrations 0,8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0,14 %",
    "INPUT-VALIDATION-RAW-MATERIAL-SUM: HM-17: 'tam' bileşim toplamı %100 değil (alt %0.1, üst %0.1)",
    "INPUT-VALIDATION-RAW-MATERIAL-SUM: HM-18: 'tam' bileşim toplamı %100 değil (alt %0.1, üst %0.1)",
+   "kural_dogrulanmamis: EU-III-376: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
    "eslesme_celiskisi: CI 14700: CAS/EC ile eşleşen kurallar ['EU-II-1341'] ile INCI adıyla eşleşen kurallar ['EU-IV-18'] örtüşmüyor",
    "kural_dogrulanmamis: EU-IV-44: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)"
   ]
@@ -27,12 +29,12 @@
    "sinir": 0.3,
    "karsilastirma": "<=",
    "hesaplama_bazi": "retinol eşdeğeri × 0.545765",
-   "sonuc": "uygun",
+   "sonuc": "uzman_incelemesi_gerekli",
    "ham_sonuc": "uygun",
    "kategori": "azami_konsantrasyon",
    "rol": "birincil",
    "gerekce": "C %0.027288 <= sınır %0.3 (retinol eşdeğeri × 0.545765)",
-   "kapi_notu": null,
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.label_warnings=partial; structuring.unparsed (1 metin)); koşul serbest metin olarak kaldı (structuring.label_warnings=partial)",
    "hesap_adimlari": [
     "HM-14: 0.05 × 100/100 = 0.05"
    ],
@@ -47,8 +49,8 @@
    },
    "yururluk_tarihi": "2024-04-24",
    "yururluk_durumu": "yururlukte",
-   "dogrulama_durumu": "otomatik_dogrulandi",
-   "guvenilir": true
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
   },
   {
    "yetki_alani": "AB",
@@ -260,6 +262,13 @@
   "[AB] EU-IV-44 (CI 19140): ham madde belgesiyle doğrulanmalı — Purity criteria as set out in Commission Directive 95/45/EC (E 102)"
  ],
  "cakismalar": [
+  {
+   "yetki_alani": "AB",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "EU-III-376: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "RETINYL PALMITATE"
+  },
   {
    "yetki_alani": "AB",
    "tur": "eslesme_celiskisi",
@@ -839,8 +848,8 @@
  ],
  "guvenilirlik_kapisi": "tam",
  "surumler": {
-  "kural_surumu": "kural-5c19d2f9cd616754",
-  "kod_surumu": "0.1.0+569840c5ac9f3c29.git-708962bc",
+  "kural_surumu": "kural-250ad6ae24b40654",
+  "kod_surumu": "0.1.0+24bc5a4990f83da0.git-4cb0a5ba",
   "veri_surumu": "sha256-8d1985bc5064d46b",
   "degerlendirme_tarihi": "2026-12-08"
  }

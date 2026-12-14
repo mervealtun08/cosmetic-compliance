@@ -47,6 +47,7 @@
       "operator": "<=",
       "operator_source": "condition_text",
       "unit": "ppm",
+      "concentration_in": "substance",
       "source_text": "3,3',4,4'-Tetrachloroazobenzene ≤ 1 ppm"
     },
     {
@@ -56,6 +57,7 @@
       "operator": "<=",
       "operator_source": "condition_text",
       "unit": "ppm",
+      "concentration_in": "substance",
       "source_text": "3,3',4,4'-Tetrachloroazoxybenzene ≤ 1 ppm"
     },
     {
@@ -71,7 +73,8 @@
     "limits": "complete",
     "other_conditions": "complete",
     "label_warnings": "not_applicable",
-    "footnotes": "complete"
+    "footnotes": "complete",
+    "scope": "complete"
   },
   "dates": {
     "applies_from": "2013-07-11",
@@ -88,7 +91,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta.",
   "footnotes": [
     {
       "no": "12",
@@ -101,6 +104,11 @@
       "effect": "informative"
     }
   ],
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "otomatik_dogrulandi",
     "checks": [
@@ -111,7 +119,7 @@
       "ab_tr_tutarlilik"
     ],
     "failed_checks": [],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

@@ -56,6 +56,7 @@
     "other_conditions": "not_applicable",
     "label_warnings": "not_applicable",
     "footnotes": "partial",
+    "scope": "complete",
     "unparsed": [
       "dipnot (7): Benzophenone as an impurity and/or degradation product of Octocrylene shall be kept at trace level."
     ]
@@ -75,7 +76,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M44; dipnot (6) (sources/eu_amendment_dates.json).",
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py). Tarihler: M44; dipnot (6) (sources/eu_amendment_dates.json).",
   "footnotes": [
     {
       "no": "6",
@@ -92,6 +93,11 @@
       "effect": "unstructured"
     }
   ],
+  "provenance": {
+    "importer": "import_eu_annex_v_vi.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -103,7 +109,7 @@
     "failed_checks": [
       "kapsam: structuring.footnotes=partial; structuring.unparsed (1 metin)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

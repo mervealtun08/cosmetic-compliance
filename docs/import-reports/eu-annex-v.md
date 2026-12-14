@@ -1,6 +1,6 @@
 # AB Ek V otomatik aktarım raporu
 
-- Program: import_eu_annex_v_vi.py v0.2
+- Program: import_eu_annex_v_vi.py (zincir v2.4)
 - Kaynak: `eu_1223-2009_konsolide_CELEX-02009R1223-20260518.html`
 - Okunan referans numarası: **58**
 - Kaldırılmış/boş (dosya üretilmedi): **3** 6, 10, 36
@@ -46,4 +46,4 @@
 | EU-V-57 | 2-Methyl-2H-isothiazol-3-one | urun tipi kosulu var (f) |
 | EU-V-58 | Ethyl-N-alpha-dodecanoyl-L-arginate hydrochloride | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h); etiket uyarisi var (i) |
 | EU-V-59 | 1,2,3-Propanetricarboxylic acid, 2-hydroxy-, monohydrate and… | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); diger kosul var (h) |
-| EU-V-61 | Silver zinc zeolite | sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h) |
+| EU-V-61 | Silver zinc zeolite | alt bent urun tipine eslestirilemedi: (b) Powder foundation; sinir degeri yapilandirilmadi (g/f/h sutunu karmasik); urun tipi kosulu var (f); diger kosul var (h) |

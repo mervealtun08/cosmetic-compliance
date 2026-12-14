@@ -1,0 +1,289 @@
+{
+ "G1.1": {
+  "kosullu": {
+   "istisna": 81,
+   "koku": 64,
+   "kullanildiginda": 2
+  },
+  "kosullu_toplam": 147,
+  "yansimamis": 0,
+  "yapilandirilan": 135,
+  "isaretlenen": 12,
+  "_yansimamis": [],
+  "_isaretlenen": [
+   "EU-II-1024",
+   "EU-II-1291",
+   "EU-II-358",
+   "EU-II-360",
+   "EU-II-450",
+   "TR-II-1024",
+   "TR-II-1291",
+   "TR-II-1368",
+   "TR-II-1369",
+   "TR-II-358",
+   "TR-II-360",
+   "TR-II-450"
+  ]
+ },
+ "G1.2": {
+  "f_bent_limits_yok": 20,
+  "complete_ama_eksik": 1,
+  "_eksik": [
+   "EU-III-12",
+   "EU-III-156",
+   "EU-III-173",
+   "EU-III-287",
+   "EU-III-321",
+   "EU-III-376",
+   "EU-III-381",
+   "EU-III-59",
+   "EU-III-66",
+   "EU-III-89",
+   "TR-III-12",
+   "TR-III-156",
+   "TR-III-173",
+   "TR-III-21",
+   "TR-III-287",
+   "TR-III-321",
+   "TR-III-57",
+   "TR-III-59",
+   "TR-III-66",
+   "TR-III-89"
+  ],
+  "_complete_ama_eksik": [
+   "EU-III-376"
+  ]
+ },
+ "G2.1": {
+  "unmapped_scope": 20,
+  "taslak_olmayan": 0,
+  "_kayitlar": [
+   "EU-III-12",
+   "EU-III-15b",
+   "EU-III-186",
+   "EU-III-324",
+   "EU-III-380",
+   "EU-III-381",
+   "EU-III-382",
+   "EU-III-52",
+   "EU-III-70",
+   "EU-III-75",
+   "EU-III-98",
+   "EU-V-61",
+   "TR-III-12",
+   "TR-III-15b",
+   "TR-III-186",
+   "TR-III-1a",
+   "TR-III-324",
+   "TR-III-52",
+   "TR-III-98",
+   "TR-IV-59"
+  ],
+  "_taslak_olmayan": []
+ },
+ "G2.2": {
+  "scope_dagilim": {
+   "complete": 594,
+   "not_applicable": 598,
+   "partial": 15,
+   "none": 5
+  },
+  "scope_yok": 0
+ },
+ "G2.3": {
+  "structuring_yok": 0,
+  "_yok": [],
+  "_statu": {
+   "EU-III-328": "otomatik_dogrulandi",
+   "TR-III-328": "taslak",
+   "EU-III-376": "taslak",
+   "EU-IV-49": "otomatik_dogrulandi",
+   "TR-IV-49": "otomatik_dogrulandi",
+   "EU-V-12": "otomatik_dogrulandi",
+   "TR-V-12": "otomatik_dogrulandi",
+   "EU-V-3": "taslak",
+   "TR-V-3": "taslak",
+   "EU-VI-27a": "taslak",
+   "TR-VI-27a": "taslak"
+  }
+ },
+ "G3.1": {
+  "max_impurity_content": 57,
+  "taban_var": {
+   "substance": 49,
+   "raw_material": 4
+  },
+  "taban_yok": 4,
+  "_taban_yok": [
+   "EU-III-306",
+   "EU-V-51",
+   "TR-III-306",
+   "TR-V-51"
+  ]
+ },
+ "G3.2": {
+  "min_purity": {
+   "EU-IV-126": [
+    [
+     97.0,
+     ">"
+    ]
+   ],
+   "EU-IV-126a": [
+    [
+     97.0,
+     ">"
+    ]
+   ],
+   "TR-IV-126": [
+    [
+     97.0,
+     ">"
+    ]
+   ],
+   "TR-IV-126a": [
+    [
+     97.0,
+     ">"
+    ]
+   ]
+  },
+  "eksik": 0
+ },
+ "G4.1": {
+  "notes_surum_ibaresi": 0,
+  "provenance_yok": 0
+ },
+ "G4.2": {
+  "tirnakla_baslayan": 13,
+  "TR": 11,
+  "_liste": [
+   {
+    "rule_id": "EU-III-383",
+    "i": 1,
+    "subparts": [
+     "a"
+    ],
+    "neden": "metin kapanış tırnağıyla başlıyor ('’'): açılış eşi yok",
+    "bas": "’Hair colourants can cause severe allergic reactions. Read and follow instructions. This p",
+    "son": "ur hair, — you have experienced a reaction to a temporary ‘black henna’ tattoo in the past"
+   },
+   {
+    "rule_id": "EU-III-9a",
+    "i": 4,
+    "subparts": [
+     "a"
+    ],
+    "neden": "tırnaklar dengesiz (‘1 / ’0); eksik tırnak tahmin edilmez",
+    "bas": "‘ Hair colourants can cause severe allergic reactions. Read and follow instructions. This ",
+    "son": "a temporary “black henna” tattoo in the past. Contains phenylenediamines (toluenediamines)"
+   },
+   {
+    "rule_id": "TR-III-12",
+    "i": 4,
+    "subparts": [
+     "f"
+    ],
+    "neden": "tırnaklar dengesiz (“1 / ”2); eksik tırnak tahmin edilmez",
+    "bas": "“Sadece profesyonel kullanım içindir.” Gözle temasından kaçınınız. Ürünün gözle teması hal",
+    "son": "ndan kaçınınız. Ürünün gözle teması halinde derhal durulayınız. Hidrojen peroksit içerir.”"
+   },
+   {
+    "rule_id": "TR-III-200",
+    "i": 4,
+    "subparts": [
+     "c"
+    ],
+    "neden": "tırnaklar dengesiz (‘1 / ’0); eksik tırnak tahmin edilmez",
+    "bas": "‘Bu ürün şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki h",
+    "son": "şanmışsa. Sadece profesyonel kullanım için Ürünün gözle teması halinde derhal durulayınız."
+   },
+   {
+    "rule_id": "TR-III-203",
+    "i": 8,
+    "subparts": [
+     "c"
+    ],
+    "neden": "iki ayrı tırnaklı blok: dış tırnak tek değil",
+    "bas": "“Sadece profesyonel kullanım içindir.” “ Bu ürün şiddetli alerjik reaksiyonlara neden olab",
+    "son": "niyle daha önce bir reaksiyon yaşanmışsa. Ürünün gözle teması halinde derhal durulayınız.”"
+   },
+   {
+    "rule_id": "TR-III-242",
+    "i": 4,
+    "subparts": [
+     "b"
+    ],
+    "neden": "tırnaklar dengesiz (‘1 / ’0); eksik tırnak tahmin edilmez",
+    "bas": "‘Sadece profesyonel kullanım içindir. Bu ürün şiddetli alerjik reaksiyonlara neden olabili",
+    "son": "niyle daha önce bir reaksiyon yaşanmışsa. Ürünün gözle teması halinde derhal durulayınız.”"
+   },
+   {
+    "rule_id": "TR-III-248",
+    "i": 5,
+    "subparts": [
+     "b"
+    ],
+    "neden": "metin kapanış tırnağıyla başlıyor ('”'): açılış eşi yok",
+    "bas": "” Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağı",
+    "son": "on yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”"
+   },
+   {
+    "rule_id": "TR-III-292",
+    "i": 2,
+    "subparts": [
+     "a"
+    ],
+    "neden": "tırnaklar dengesiz (‘1 / ’0); eksik tırnak tahmin edilmez",
+    "bas": "‘” Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağ",
+    "son": "on yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”"
+   },
+   {
+    "rule_id": "TR-III-8b",
+    "i": 2,
+    "subparts": null,
+    "neden": "tırnaklar dengesiz (“4 / ”3); eksik tırnak tahmin edilmez",
+    "bas": "“Sadece profesyonel kullanım içindir. “ Bu ürün şiddetli alerjik reaksiyonlara neden olabi",
+    "son": "zle teması halinde derhal durulayınız. Fenilendiaminler içerir. Uygun eldiven kullanınız.”"
+   },
+   {
+    "rule_id": "TR-III-8c",
+    "i": 3,
+    "subparts": null,
+    "neden": "dış tırnak çifti metnin tamamını sarıyor (atılabilir; ayrıştırıcı başka bir nedenle atlamış)",
+    "bas": "“ , Aşağıdakiler etikette belirtilmelidir: Karışım oranı. Saç boyaları alerjik reaksiyonla",
+    "son": "on yaşanmışsa, — Geçici “kara kına” dövmesi nedeniyle daha önce bir reaksiyon yaşanmışsa.”"
+   },
+   {
+    "rule_id": "TR-III-9",
+    "i": 3,
+    "subparts": [
+     "a"
+    ],
+    "neden": "tırnaklar dengesiz (“3 / ”4); eksik tırnak tahmin edilmez",
+    "bas": "“ Saç boyaları şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağı",
+    "son": "iyon yaşanmışsa.” Fenilendiamin (Toluendiaminler) içerir. Kaş ve kirpiklerde kullanmayın.”"
+   },
+   {
+    "rule_id": "TR-III-9",
+    "i": 5,
+    "subparts": [
+     "b"
+    ],
+    "neden": "tırnaklar dengesiz (“3 / ”4); eksik tırnak tahmin edilmez",
+    "bas": "“Sadece profesyonel kullanım içindir. Saç boyaları şiddetli alerjik reaksiyonlara neden ol",
+    "son": " reaksiyon yaşanmışsa.” Fenilendiamin (Toluendiaminler) içerir. Uygun eldiven kullanınız.”"
+   },
+   {
+    "rule_id": "TR-III-9a",
+    "i": 8,
+    "subparts": [
+     "b"
+    ],
+    "neden": "tırnaklar dengesiz (“3 / ”4); eksik tırnak tahmin edilmez",
+    "bas": "“ Bu ürün şiddetli alerjik reaksiyonlara neden olabilir. Ürünü kullanmadan önce aşağıdaki ",
+    "son": " (Toluendiaminler) içerir. Uygun eldiven kullanınız. Sadece profesyonel kullanım içindir.”"
+   }
+  ]
+ }
+}

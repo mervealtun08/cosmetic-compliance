@@ -56,7 +56,7 @@ class S2Basis(unittest.TestCase):
     def test_alternative_expression_is_second_limit(self):  # III-203
         new, _ = E.enrich(rule("(a) Hair dye substance in oxidative hair dye products (b) Hair dye substance in "
                                "non-oxidative hair dye products", "(b) 0,68 % as free base (1,0 % as dihydrochloride)"))
-        got = sorted((l["max_percent"], l["equivalent_to"]) for l in new["limits"])
+        got = sorted((l["max_percent"], l["equivalent_to"]) for l in new["limits"] if "max_percent" in l)
         self.assertEqual(got, [(0.68, "free base"), (1.0, "dihydrochloride")])
 
     def test_whole_column_basis_sentence(self):  # III-2b
@@ -65,7 +65,8 @@ class S2Basis(unittest.TestCase):
                       ("(a) % 8 (b) % 11 Yukarıda belirtilen yüzdeler tiyoglikolik asit olarak hesaplanmıştır.",
                        "tiyoglikolik asit")):
             new, st = E.enrich(rule("Hair waving or straightening products", g))
-            self.assertEqual([l["equivalent_to"] for l in new["limits"]], [eq, eq])
+            # kapanis turu G2.1: f iki tipe eslenir (dalgalandirici + duzlestirici) -> her deger iki sinir
+            self.assertEqual([l["equivalent_to"] for l in new["limits"]], [eq, eq, eq, eq])
             self.assertEqual(st["limits"], "complete")
 
     def test_after_mixing_for_use(self):  # III-14 / III-94
@@ -100,7 +101,10 @@ class S4S5S6Conditions(unittest.TestCase):
         for h, t in cases:
             new, st = E.enrich(rule(h=h, scope=["all"]))
             self.assertTrue(reqs(new, t), h)
-            self.assertEqual(st["other_conditions"], "complete", h)
+            # kapanis turu G3.1: max_impurity_content'in olculdugu taban kaynakta yazmiyorsa (yer fistigi proteini) ya
+            # da "impurity in X"teki X kaydin kendi maddesi degilse (sentetik kaydin adi "x") boyut kismi kalir
+            want = "partial" if t == "max_impurity_content" else "complete"
+            self.assertEqual(st["other_conditions"], want, h)
 
     def test_tr_variants(self):
         cases = [

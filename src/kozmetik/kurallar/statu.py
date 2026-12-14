@@ -37,8 +37,8 @@ from kozmetik.yollar import KOK
 
 OLCUTLER = ("sema", "kaynak", "kisit_tipi", "kapsam", "ab_tr_tutarlilik")
 BOYUTSUZ = {"ph_max", "ph_min", "ph_range", "atom_ratio_range", "sum_of_ratios_max"}
-STRUCTURING_ALANLARI = ("limits", "other_conditions", "label_warnings", "footnotes")
-SIMETRI_ALANLARI = ("limits", "other_conditions", "label_warnings")
+STRUCTURING_ALANLARI = ("limits", "other_conditions", "label_warnings", "footnotes", "scope")
+SIMETRI_ALANLARI = ("limits", "other_conditions", "label_warnings", "scope")
 
 
 def _simetri_bilinen() -> dict[str, tuple[str, str]]:
@@ -103,6 +103,8 @@ def olcut_kontrol(d: dict[str, Any], ab_tr: dict[str, list[str]]) -> tuple[list[
     # 3 kısıt tipi
     sorun = []
     for i, lim in enumerate(ham.get("limits") or []):
+        if lim.get("no_maximum"):
+            continue  # v2.1: bentte sayısal sınır yok (kaynakta değer yok); değer/baz beklenmez
         if lim.get("max_percent") is None:
             sorun.append(f"limits[{i}] değer (max_percent) yok")
         if not lim.get("basis"):

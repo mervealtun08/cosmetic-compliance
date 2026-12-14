@@ -56,6 +56,7 @@
     "other_conditions": "partial",
     "label_warnings": "complete",
     "footnotes": "not_applicable",
+    "scope": "complete",
     "unparsed": [
       "h: (2-Metil-1- Naftol ve 1-Asetoksi-2- Metilnaftalen bir saç boyası formülasyonunda beraber bulunduğunda, 2- Metil-1-Naftol’ün kafadaki maksimum konsantrasyonu % 2,0’ı geçmemelidir.)"
     ]
@@ -75,8 +76,13 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
   "eu_counterpart": "EU-III-213",
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -88,7 +94,7 @@
     "failed_checks": [
       "kapsam: structuring.other_conditions=partial; structuring.unparsed (1 metin)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

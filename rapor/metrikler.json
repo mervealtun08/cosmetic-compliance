@@ -8,18 +8,18 @@
   "M5": 1.0,
   "M6": 1.0,
   "M7": 0.9974248927038627,
-  "M8_kapsama": 0.69
+  "M8_kapsama": 0.675
  },
  "ana": {
   "tum_vakalar": {
    "n_toplam": 200,
    "n_referansi_guvenli": 164,
-   "n_m1_m4_degerlendirilen": 131,
+   "n_m1_m4_degerlendirilen": 128,
    "TP": 43,
    "FP": 2,
    "FN": 1,
-   "TN": 85,
-   "cekimser_referansi_guvenli": 33,
+   "TN": 82,
+   "cekimser_referansi_guvenli": 36,
    "referans_uzman_iken_kesin_karar": 7,
    "referans_uzman_iken_uzman": 29,
    "M1_FNR": 0.022727272727272728,
@@ -38,22 +38,22 @@
     0.9959767479844506
    ],
    "M4_F1": 0.9662921348314608,
-   "M8_kapsama": 0.69,
+   "M8_kapsama": 0.675,
    "M8_GA95": [
-    0.6228282237882907,
-    0.7500105520775033
+    0.607319850609677,
+    0.7360842850561861
    ],
-   "kesin_karar_dogrulugu": 0.9770992366412213
+   "kesin_karar_dogrulugu": 0.9765625
   },
   "cekirdek_100": {
    "n_toplam": 100,
    "n_referansi_guvenli": 81,
-   "n_m1_m4_degerlendirilen": 54,
+   "n_m1_m4_degerlendirilen": 52,
    "TP": 16,
    "FP": 0,
    "FN": 1,
-   "TN": 37,
-   "cekimser_referansi_guvenli": 27,
+   "TN": 35,
+   "cekimser_referansi_guvenli": 29,
    "referans_uzman_iken_kesin_karar": 2,
    "referans_uzman_iken_uzman": 17,
    "M1_FNR": 0.058823529411764705,
@@ -72,12 +72,12 @@
     0.9895395991310502
    ],
    "M4_F1": 0.9696969696969697,
-   "M8_kapsama": 0.56,
+   "M8_kapsama": 0.54,
    "M8_GA95": [
-    0.46228104575723733,
-    0.6532797343904831
+    0.4426486024827802,
+    0.6343919176157
    ],
-   "kesin_karar_dogrulugu": 0.9814814814814815
+   "kesin_karar_dogrulugu": 0.9807692307692307
   },
   "cekirdek_gelistirme_70": {
    "n_toplam": 70,
@@ -116,12 +116,12 @@
   "cekirdek_bagimsiz_test_30": {
    "n_toplam": 30,
    "n_referansi_guvenli": 27,
-   "n_m1_m4_degerlendirilen": 14,
+   "n_m1_m4_degerlendirilen": 12,
    "TP": 4,
    "FP": 0,
    "FN": 0,
-   "TN": 10,
-   "cekimser_referansi_guvenli": 13,
+   "TN": 8,
+   "cekimser_referansi_guvenli": 15,
    "referans_uzman_iken_kesin_karar": 1,
    "referans_uzman_iken_uzman": 2,
    "M1_FNR": 0.0,
@@ -140,22 +140,22 @@
     0.9999999999999999
    ],
    "M4_F1": 1.0,
-   "M8_kapsama": 0.5,
+   "M8_kapsama": 0.43333333333333335,
    "M8_GA95": [
-    0.33154125522739103,
-    0.6684587447726089
+    0.27377485469947366,
+    0.6080269312687199
    ],
    "kesin_karar_dogrulugu": 1.0
   },
   "ek_kume_100": {
    "n_toplam": 100,
    "n_referansi_guvenli": 83,
-   "n_m1_m4_degerlendirilen": 77,
+   "n_m1_m4_degerlendirilen": 76,
    "TP": 27,
    "FP": 2,
    "FN": 0,
-   "TN": 48,
-   "cekimser_referansi_guvenli": 6,
+   "TN": 47,
+   "cekimser_referansi_guvenli": 7,
    "referans_uzman_iken_kesin_karar": 5,
    "referans_uzman_iken_uzman": 12,
    "M1_FNR": 0.0,
@@ -174,22 +174,22 @@
     1.0
    ],
    "M4_F1": 0.9642857142857143,
-   "M8_kapsama": 0.82,
+   "M8_kapsama": 0.81,
    "M8_GA95": [
-    0.7333264153744679,
-    0.8829977454133746
+    0.7222115454423077,
+    0.8748524853209148
    ],
-   "kesin_karar_dogrulugu": 0.974025974025974
+   "kesin_karar_dogrulugu": 0.9736842105263158
   },
   "gercek": {
    "n_toplam": 57,
    "n_referansi_guvenli": 42,
-   "n_m1_m4_degerlendirilen": 25,
+   "n_m1_m4_degerlendirilen": 23,
    "TP": 0,
    "FP": 0,
    "FN": 0,
-   "TN": 25,
-   "cekimser_referansi_guvenli": 17,
+   "TN": 23,
+   "cekimser_referansi_guvenli": 19,
    "referans_uzman_iken_kesin_karar": 2,
    "referans_uzman_iken_uzman": 13,
    "M1_FNR": null,
@@ -199,22 +199,22 @@
    "M3_duyarlilik": null,
    "M3_GA95": null,
    "M4_F1": null,
-   "M8_kapsama": 0.47368421052631576,
+   "M8_kapsama": 0.43859649122807015,
    "M8_GA95": [
-    0.34987167890841386,
-    0.6008198387645415
+    0.3177269681324971,
+    0.567219906437732
    ],
    "kesin_karar_dogrulugu": 1.0
   },
   "sentetik": {
    "n_toplam": 143,
    "n_referansi_guvenli": 122,
-   "n_m1_m4_degerlendirilen": 106,
+   "n_m1_m4_degerlendirilen": 105,
    "TP": 43,
    "FP": 2,
    "FN": 1,
-   "TN": 60,
-   "cekimser_referansi_guvenli": 16,
+   "TN": 59,
+   "cekimser_referansi_guvenli": 17,
    "referans_uzman_iken_kesin_karar": 5,
    "referans_uzman_iken_uzman": 16,
    "M1_FNR": 0.022727272727272728,
@@ -233,23 +233,23 @@
     0.9959767479844506
    ],
    "M4_F1": 0.9662921348314608,
-   "M8_kapsama": 0.7762237762237763,
+   "M8_kapsama": 0.7692307692307693,
    "M8_GA95": [
-    0.7012014136923609,
-    0.83679378604113
+    0.6936784215761697,
+    0.8306966465184985
    ],
-   "kesin_karar_dogrulugu": 0.9716981132075472
+   "kesin_karar_dogrulugu": 0.9714285714285714
   },
   "kategori": {
    "A": {
     "n_toplam": 90,
     "n_referansi_guvenli": 86,
-    "n_m1_m4_degerlendirilen": 78,
+    "n_m1_m4_degerlendirilen": 76,
     "TP": 22,
     "FP": 2,
     "FN": 0,
-    "TN": 54,
-    "cekimser_referansi_guvenli": 8,
+    "TN": 52,
+    "cekimser_referansi_guvenli": 10,
     "referans_uzman_iken_kesin_karar": 0,
     "referans_uzman_iken_uzman": 4,
     "M1_FNR": 0.0,
@@ -268,12 +268,12 @@
      1.0
     ],
     "M4_F1": 0.9565217391304348,
-    "M8_kapsama": 0.8666666666666667,
+    "M8_kapsama": 0.8444444444444444,
     "M8_GA95": [
-     0.7812606942091705,
-     0.9220531799227968
+     0.7556715464286436,
+     0.9050172444225983
     ],
-    "kesin_karar_dogrulugu": 0.9743589743589743
+    "kesin_karar_dogrulugu": 0.9736842105263158
    },
    "B": {
     "n_toplam": 15,
@@ -529,12 +529,12 @@
    "J": {
     "n_toplam": 23,
     "n_referansi_guvenli": 16,
-    "n_m1_m4_degerlendirilen": 15,
+    "n_m1_m4_degerlendirilen": 14,
     "TP": 6,
     "FP": 0,
     "FN": 0,
-    "TN": 9,
-    "cekimser_referansi_guvenli": 1,
+    "TN": 8,
+    "cekimser_referansi_guvenli": 2,
     "referans_uzman_iken_kesin_karar": 2,
     "referans_uzman_iken_uzman": 5,
     "M1_FNR": 0.0,
@@ -553,10 +553,10 @@
      1.0
     ],
     "M4_F1": 1.0,
-    "M8_kapsama": 0.7391304347826086,
+    "M8_kapsama": 0.6956521739130435,
     "M8_GA95": [
-     0.5352999499700668,
-     0.8745138402805501
+     0.4913424357121644,
+     0.8439597563110678
     ],
     "kesin_karar_dogrulugu": 1.0
    }
@@ -566,12 +566,12 @@
   "tum_vakalar": {
    "n_toplam": 200,
    "n_referansi_guvenli": 164,
-   "n_m1_m4_degerlendirilen": 136,
+   "n_m1_m4_degerlendirilen": 133,
    "TP": 43,
    "FP": 2,
    "FN": 1,
-   "TN": 90,
-   "cekimser_referansi_guvenli": 28,
+   "TN": 87,
+   "cekimser_referansi_guvenli": 31,
    "referans_uzman_iken_kesin_karar": 8,
    "referans_uzman_iken_uzman": 28,
    "M1_FNR": 0.022727272727272728,
@@ -590,22 +590,22 @@
     0.9959767479844506
    ],
    "M4_F1": 0.9662921348314608,
-   "M8_kapsama": 0.72,
+   "M8_kapsama": 0.705,
    "M8_GA95": [
-    0.6540769535890598,
-    0.7776311026765965
+    0.638412854206739,
+    0.7638605618589861
    ],
-   "kesin_karar_dogrulugu": 0.9779411764705882
+   "kesin_karar_dogrulugu": 0.9774436090225563
   },
   "cekirdek_100": {
    "n_toplam": 100,
    "n_referansi_guvenli": 81,
-   "n_m1_m4_degerlendirilen": 58,
+   "n_m1_m4_degerlendirilen": 56,
    "TP": 16,
    "FP": 0,
    "FN": 1,
-   "TN": 41,
-   "cekimser_referansi_guvenli": 23,
+   "TN": 39,
+   "cekimser_referansi_guvenli": 25,
    "referans_uzman_iken_kesin_karar": 2,
    "referans_uzman_iken_uzman": 17,
    "M1_FNR": 0.058823529411764705,
@@ -624,12 +624,12 @@
     0.9895395991310502
    ],
    "M4_F1": 0.9696969696969697,
-   "M8_kapsama": 0.6,
+   "M8_kapsama": 0.58,
    "M8_GA95": [
-    0.5020025860174634,
-    0.6905987142287374
+    0.48206486626332634,
+    0.6720161739336342
    ],
-   "kesin_karar_dogrulugu": 0.9827586206896551
+   "kesin_karar_dogrulugu": 0.9821428571428571
   },
   "cekirdek_gelistirme_70": {
    "n_toplam": 70,
@@ -668,12 +668,12 @@
   "cekirdek_bagimsiz_test_30": {
    "n_toplam": 30,
    "n_referansi_guvenli": 27,
-   "n_m1_m4_degerlendirilen": 14,
+   "n_m1_m4_degerlendirilen": 12,
    "TP": 4,
    "FP": 0,
    "FN": 0,
-   "TN": 10,
-   "cekimser_referansi_guvenli": 13,
+   "TN": 8,
+   "cekimser_referansi_guvenli": 15,
    "referans_uzman_iken_kesin_karar": 1,
    "referans_uzman_iken_uzman": 2,
    "M1_FNR": 0.0,
@@ -692,22 +692,22 @@
     0.9999999999999999
    ],
    "M4_F1": 1.0,
-   "M8_kapsama": 0.5,
+   "M8_kapsama": 0.43333333333333335,
    "M8_GA95": [
-    0.33154125522739103,
-    0.6684587447726089
+    0.27377485469947366,
+    0.6080269312687199
    ],
    "kesin_karar_dogrulugu": 1.0
   },
   "ek_kume_100": {
    "n_toplam": 100,
    "n_referansi_guvenli": 83,
-   "n_m1_m4_degerlendirilen": 78,
+   "n_m1_m4_degerlendirilen": 77,
    "TP": 27,
    "FP": 2,
    "FN": 0,
-   "TN": 49,
-   "cekimser_referansi_guvenli": 5,
+   "TN": 48,
+   "cekimser_referansi_guvenli": 6,
    "referans_uzman_iken_kesin_karar": 6,
    "referans_uzman_iken_uzman": 11,
    "M1_FNR": 0.0,
@@ -726,22 +726,22 @@
     1.0
    ],
    "M4_F1": 0.9642857142857143,
-   "M8_kapsama": 0.84,
+   "M8_kapsama": 0.83,
    "M8_GA95": [
-    0.7557973053553682,
-    0.8990471154817143
+    0.7445199515664943,
+    0.8910643392459682
    ],
-   "kesin_karar_dogrulugu": 0.9743589743589743
+   "kesin_karar_dogrulugu": 0.974025974025974
   },
   "gercek": {
    "n_toplam": 57,
    "n_referansi_guvenli": 42,
-   "n_m1_m4_degerlendirilen": 25,
+   "n_m1_m4_degerlendirilen": 23,
    "TP": 0,
    "FP": 0,
    "FN": 0,
-   "TN": 25,
-   "cekimser_referansi_guvenli": 17,
+   "TN": 23,
+   "cekimser_referansi_guvenli": 19,
    "referans_uzman_iken_kesin_karar": 2,
    "referans_uzman_iken_uzman": 13,
    "M1_FNR": null,
@@ -751,22 +751,22 @@
    "M3_duyarlilik": null,
    "M3_GA95": null,
    "M4_F1": null,
-   "M8_kapsama": 0.47368421052631576,
+   "M8_kapsama": 0.43859649122807015,
    "M8_GA95": [
-    0.34987167890841386,
-    0.6008198387645415
+    0.3177269681324971,
+    0.567219906437732
    ],
    "kesin_karar_dogrulugu": 1.0
   },
   "sentetik": {
    "n_toplam": 143,
    "n_referansi_guvenli": 122,
-   "n_m1_m4_degerlendirilen": 111,
+   "n_m1_m4_degerlendirilen": 110,
    "TP": 43,
    "FP": 2,
    "FN": 1,
-   "TN": 65,
-   "cekimser_referansi_guvenli": 11,
+   "TN": 64,
+   "cekimser_referansi_guvenli": 12,
    "referans_uzman_iken_kesin_karar": 6,
    "referans_uzman_iken_uzman": 15,
    "M1_FNR": 0.022727272727272728,
@@ -785,23 +785,23 @@
     0.9959767479844506
    ],
    "M4_F1": 0.9662921348314608,
-   "M8_kapsama": 0.8181818181818182,
+   "M8_kapsama": 0.8111888111888111,
    "M8_GA95": [
-    0.7469219659219515,
-    0.8727940236444747
+    0.7392273252545012,
+    0.8668685326731023
    ],
-   "kesin_karar_dogrulugu": 0.972972972972973
+   "kesin_karar_dogrulugu": 0.9727272727272728
   },
   "kategori": {
    "A": {
     "n_toplam": 90,
     "n_referansi_guvenli": 86,
-    "n_m1_m4_degerlendirilen": 80,
+    "n_m1_m4_degerlendirilen": 78,
     "TP": 22,
     "FP": 2,
     "FN": 0,
-    "TN": 56,
-    "cekimser_referansi_guvenli": 6,
+    "TN": 54,
+    "cekimser_referansi_guvenli": 8,
     "referans_uzman_iken_kesin_karar": 0,
     "referans_uzman_iken_uzman": 4,
     "M1_FNR": 0.0,
@@ -820,12 +820,12 @@
      1.0
     ],
     "M4_F1": 0.9565217391304348,
-    "M8_kapsama": 0.8888888888888888,
+    "M8_kapsama": 0.8666666666666667,
     "M8_GA95": [
-     0.8074221490214168,
-     0.9385168083912756
+     0.7812606942091705,
+     0.9220531799227968
     ],
-    "kesin_karar_dogrulugu": 0.975
+    "kesin_karar_dogrulugu": 0.9743589743589743
    },
    "B": {
     "n_toplam": 15,
@@ -1081,12 +1081,12 @@
    "J": {
     "n_toplam": 23,
     "n_referansi_guvenli": 16,
-    "n_m1_m4_degerlendirilen": 16,
+    "n_m1_m4_degerlendirilen": 15,
     "TP": 6,
     "FP": 0,
     "FN": 0,
-    "TN": 10,
-    "cekimser_referansi_guvenli": 0,
+    "TN": 9,
+    "cekimser_referansi_guvenli": 1,
     "referans_uzman_iken_kesin_karar": 3,
     "referans_uzman_iken_uzman": 4,
     "M1_FNR": 0.0,
@@ -1105,10 +1105,10 @@
      1.0
     ],
     "M4_F1": 1.0,
-    "M8_kapsama": 0.8260869565217391,
+    "M8_kapsama": 0.782608695652174,
     "M8_GA95": [
-     0.6286235218500337,
-     0.9302134648553532
+     0.5809651681324879,
+     0.9033602203455142
     ],
     "kesin_karar_dogrulugu": 1.0
    }
@@ -1151,13 +1151,13 @@
    },
    "sira_bozma": {
     "n": 699,
-    "kabul": 3,
-    "red": 696
+    "kabul": 1,
+    "red": 698
    },
    "deger_bozma": {
     "n": 462,
-    "kabul": 1,
-    "red": 461
+    "kabul": 3,
+    "red": 459
    },
    "kural_degeri_bozma": {
     "n": 468,
@@ -1836,10 +1836,10 @@
    "bolum": "ek_kume"
   },
   "GF-068": {
-   "karar": "uygun",
+   "karar": "uzman_incelemesi_gerekli",
    "yetki": {
-    "TR": "uygun",
-    "AB": "uygun"
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
    },
    "beklenen": "uygun",
    "bolum": "bagimsiz_test"
@@ -2820,10 +2820,10 @@
    "bolum": "ek_kume"
   },
   "GF-178": {
-   "karar": "uygun",
+   "karar": "uzman_incelemesi_gerekli",
    "yetki": {
     "TR": "uygun",
-    "AB": "uygun"
+    "AB": "uzman_incelemesi_gerekli"
    },
    "beklenen": "uygun",
    "bolum": "bagimsiz_test"
@@ -2838,10 +2838,10 @@
    "bolum": "ek_kume"
   },
   "GF-180": {
-   "karar": "uygun",
+   "karar": "uzman_incelemesi_gerekli",
    "yetki": {
-    "TR": "uygun",
-    "AB": "uygun"
+    "TR": "uzman_incelemesi_gerekli",
+    "AB": "uzman_incelemesi_gerekli"
    },
    "beklenen": "uygun",
    "bolum": "ek_kume"
@@ -3086,19 +3086,19 @@
  ],
  "dogrulama_statusu": {
   "dagilim": {
-   "AB:otomatik_dogrulandi": 2265,
-   "AB:taslak": 84,
-   "TR:otomatik_dogrulandi": 2230,
-   "TR:taslak": 60
+   "AB:otomatik_dogrulandi": 2260,
+   "AB:taslak": 89,
+   "TR:otomatik_dogrulandi": 2225,
+   "TR:taslak": 65
   },
   "olcut": {
-   "kapsam": 134,
-   "ab_tr_tutarlilik": 10,
+   "kapsam": 140,
+   "ab_tr_tutarlilik": 18,
    "kisit_tipi": 1
   },
   "toplam": {
-   "otomatik_dogrulandi": 4495,
-   "taslak": 144,
+   "otomatik_dogrulandi": 4485,
+   "taslak": 154,
    "uzman_onayli": 0
   },
   "uzman_listesi_kural": 157

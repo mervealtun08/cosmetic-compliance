@@ -54,6 +54,11 @@ def verification_yaz(ham: bytes, v: dict) -> bytes:
     """verification her zaman SON üst düzey anahtardır; varsa yerine konur, yoksa eklenir."""
     kuyruk = _kuyruk(ham)
     i = ham.find(VBAS)
+    if i >= 0:
+        # kapanis turu: verification'dan SONRA baska anahtar varsa kesilip kaybolmasin (EU-V-56 footnotes[] olayi)
+        eski = json.loads(ham)
+        if list(eski)[-1] != "verification":
+            raise ValueError(f"verification son anahtar degil ({list(eski)[-1]} ondan sonra); metin duzeyinde yazilmaz")
     govde = ham[:i] if i >= 0 else ham[:-len(kuyruk)]
     return govde + VBAS + _blok(v) + kuyruk
 

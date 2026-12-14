@@ -33,7 +33,9 @@ SOURCE = Path("sources/raw/eu_1223-2009_konsolide_CELEX-02009R1223-20260518.pdf"
 OUT_DIR = Path("rules/eu")
 REPORT = Path("docs/import-reports/eu-annex-ii.md")
 IDENTIFIER = "CELEX 02009R1223-20260518"
-VERSION = "import_eu_annex_ii.py v0.2"
+SCRIPT = "import_eu_annex_ii.py"  # G4.1: notlarda yalniz betik adi; surum provenance.version'da
+from pipeline_version import PIPELINE_VERSION  # noqa: E402
+VERSION = f"{SCRIPT} (zincir {PIPELINE_VERSION})"  # yalniz raporlarda
 
 # Ek II'nin PDF'teki sayfa araligi (1'den baslayarak). docs/inventory.md'deki tabloya bakin.
 FIRST_PAGE, LAST_PAGE = 35, 139
@@ -212,7 +214,7 @@ def build_rule(e, amendments):
         "status": "draft",
         "verified_by": None,
         "verified_date": None,
-        "notes": f"Otomatik aktarım ({VERSION})."
+        "notes": f"Otomatik aktarım ({SCRIPT})."
                  + ("" if applies_from else " applies_from: değişiklik tüzüğünün uygulama tarihi kontrol edilecek.")
                  + (" ELLE KONTROL: " + "; ".join(flags) + "." if flags else ""),
     }

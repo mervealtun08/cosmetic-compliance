@@ -75,6 +75,7 @@
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
     "footnotes": "complete",
+    "scope": "not_applicable",
     "unparsed": [
       "h: Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: - olmalı ve 2,2′-metilen- bis- (6 (2H-benzotriazol-2-il) -4- (izooktil) fenol) izomer fraksiyonu % 1.5’u geçmemelidir; - 25 ° C'de suda çözünürlük <5 ng/ L olmalıdır; - 25 ° C'de dağılım katsayısı (Log Pow): 12,7 olmalıdır; - Kaplamasız olmalıdır; -Medyan partikül boyutu D50 (bu çapın altındaki sayının % 50'si) ≥ 120 nm kütle dağılımı ve / veya ≥ 60 nm sayı boyutu dağılımı olmalıdır"
     ]
@@ -94,7 +95,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
   "eu_counterpart": "EU-VI-23a",
   "footnotes": [
     {
@@ -109,6 +110,11 @@
       "effect": "applied"
     }
   ],
+  "provenance": {
+    "importer": "import_tr_annex_v_vi.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -120,7 +126,7 @@
     "failed_checks": [
       "kapsam: structuring.other_conditions=partial; structuring.unparsed (1 metin)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

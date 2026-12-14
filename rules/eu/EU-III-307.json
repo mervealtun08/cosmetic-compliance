@@ -62,6 +62,7 @@
     "other_conditions": "none",
     "label_warnings": "not_applicable",
     "footnotes": "complete",
+    "scope": "not_applicable",
     "unparsed": [
       "h: Maximum molecular weight average of the peptides in hydrolysates: 3,5 kDa ( 23 )"
     ]
@@ -81,7 +82,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M25; dipnot (23) (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul var (h).",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta. Tarihler: M25; dipnot (23) (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul var (h).",
   "footnotes": [
     {
       "no": "23",
@@ -91,6 +92,11 @@
       "effect": "dates"
     }
   ],
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -102,7 +108,7 @@
     "failed_checks": [
       "kapsam: structuring.other_conditions=none; structuring.unparsed (1 metin)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

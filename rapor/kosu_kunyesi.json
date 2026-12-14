@@ -1,8 +1,8 @@
 {
- "baslangic": "2026-12-14T10:30:47",
- "sure_sn": 34.7,
- "kural_surumu": "kural-5c19d2f9cd616754",
- "kod_surumu": "0.1.0+569840c5ac9f3c29.git-708962bc",
+ "baslangic": "2026-12-14T22:31:15",
+ "sure_sn": 19.5,
+ "kural_surumu": "kural-250ad6ae24b40654",
+ "kod_surumu": "0.1.0+24bc5a4990f83da0.git-4cb0a5ba",
  "test_kumesi": {
   "indeks": "00_INDEKS_v4.0.xlsx",
   "indeks_sha256": "b31cf6eb1e1c38c13deca10407facb4c764e7de3ea3874b86aa18bd9021d8f17",
@@ -15,6 +15,9 @@
    "2026-12-14 indeks gerekçe düzeltmesi: GF-072, GF-124, GF-142'nin referans gerekçesi formüldeki bileşenlerle örtüşmüyordu; kural kimlikleri ve gerekçeler kaynak kütüphaneden doğrulanarak düzeltildi. Beklenen kararlar (uygun) ve metrikler değişmedi (K-41)."
   ]
  },
+ "kural_kutuphanesi_turlari": [
+  "2026-12-14 kural kütüphanesi kapanış turu (şema v2.4, KARARLAR K-42, rapor/kapanis_turu.md): Ek II adındaki kullanım amacı/istisna koşulları, sayısal sınırı olmayan alt bentler (no_maximum), structuring.scope, korunan pilotlara mekanik structuring, safsızlık eşiği tabanı, provenance. Kural dosyaları değiştiği için metrikler değişti; bu turdan sonraki sonuçlar 'kapanış turu sonrası' olarak etiketlidir. Motor ayarı için bağımsız test (30) ve ek küme (100) kullanılmadı."
+ ],
  "ayar_kullanimi": "Motor ayarı yalnız çekirdek-geliştirme (70) vakalarındaki hatalara bakılarak yapıldı; bağımsız test (30) ve ek küme (100) ayarda kullanılmadı.",
  "degerlendirme_tarihleri": [
   "2026-12-07",
@@ -32,8 +35,8 @@
   "makine": "AMD64"
  },
  "dogrulama_statusu": {
-  "otomatik_dogrulandi": 4495,
-  "taslak": 144,
+  "otomatik_dogrulandi": 4485,
+  "taslak": 154,
   "uzman_onayli": 0
  },
  "dogrulama_tanimi": "Kapıdan geçen kural = verification.status ∈ {otomatik_dogrulandi, uzman_onayli}. otomatik_dogrulandi: beş otomatik alan/tutarlılık ölçütünün hepsi sağlandı (başvuru formu s.12; KARARLAR K-31). uzman_onayli: insan onayı (bu koşuda 0)."

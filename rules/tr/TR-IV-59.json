@@ -30,7 +30,11 @@
     "limits": "not_applicable",
     "other_conditions": "not_applicable",
     "label_warnings": "not_applicable",
-    "footnotes": "not_applicable"
+    "footnotes": "not_applicable",
+    "scope": "none",
+    "unparsed": [
+      "f: uygulanan ürünlerde kullanılmamalıdır."
+    ]
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -47,20 +51,25 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'uygulanan ürünlerde kullanılmamalıdır.'.",
+  "notes": "Otomatik aktarım (import_annex_iv.py). ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'uygulanan ürünlerde kullanılmamalıdır.'.",
   "eu_counterpart": "EU-IV-59",
+  "provenance": {
+    "importer": "import_annex_iv.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
       "sema",
       "kaynak",
-      "kisit_tipi",
-      "ab_tr_tutarlilik"
+      "kisit_tipi"
     ],
     "failed_checks": [
-      "kapsam: scope.product_types unmapped_scope"
+      "kapsam: scope.product_types unmapped_scope; structuring.scope=none; structuring.unparsed (1 metin)",
+      "ab_tr_tutarlilik: AB–TR yapılandırma asimetrisi (scope; tr_kaynak_kusuru: TR Word hucresi yalniz 'uygulanan ürünlerde kullanılmamalıdır.' (urun tipi sozcugu kaynakta yok); AB 'Not to be used in )"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

@@ -48,12 +48,21 @@
   ],
   "requirements": [
     {
+      "type": "min_purity",
+      "value": 97.0,
+      "operator": ">",
+      "operator_source": "condition_text",
+      "unit": "%",
+      "source_text": "Purity > 97 %"
+    },
+    {
       "type": "max_impurity_content",
       "text": "Ash",
       "value": 0.15,
       "operator": "<=",
       "operator_source": "condition_text",
       "unit": "%",
+      "concentration_in": "substance",
       "source_text": "Ash content ≤ 0,15 %"
     },
     {
@@ -63,6 +72,7 @@
       "operator": "<=",
       "operator_source": "condition_text",
       "unit": "%",
+      "concentration_in": "substance",
       "source_text": "total sulphur ≤ 0,65 %"
     },
     {
@@ -76,6 +86,7 @@
       "operator": "<=",
       "operator_source": "condition_text",
       "unit": "ppm",
+      "concentration_in": "substance",
       "subparts": [
         "h"
       ],
@@ -88,6 +99,7 @@
       "operator": "<=",
       "operator_source": "condition_text",
       "unit": "ppm",
+      "concentration_in": "substance",
       "subparts": [
         "h"
       ],
@@ -100,6 +112,7 @@
       "operator": "<=",
       "operator_source": "condition_text",
       "unit": "ppm",
+      "concentration_in": "substance",
       "subparts": [
         "h"
       ],
@@ -111,8 +124,9 @@
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
     "footnotes": "not_applicable",
+    "scope": "not_applicable",
     "unparsed": [
-      "h: Only nanomaterials having the following characteristics are allowed: — Purity > 97 %, with the following impurity profile: , , total PAH ≤ 500 ppb and benzo(a)pyrene ≤ 5 ppb, dibenz(a",
+      "h: Only nanomaterials having the following characteristics are allowed: — , with the following impurity profile: , , total PAH ≤ 500 ppb and benzo(a)pyrene ≤ 5 ppb, dibenz(a",
       "h: (h) anthracene ≤ , , ; — Primary particle size ≥ 20 nm"
     ]
   },
@@ -131,7 +145,12 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). Tarihler: M14 (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "notes": "Otomatik aktarım (import_annex_iv.py). Tarihler: M14 (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "provenance": {
+    "importer": "import_annex_iv.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -143,7 +162,7 @@
     "failed_checks": [
       "kapsam: structuring.other_conditions=partial; structuring.unparsed (2 metin)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

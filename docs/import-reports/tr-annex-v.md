@@ -1,6 +1,6 @@
 # TR Ek V otomatik aktarım raporu
 
-- Program: import_tr_annex_v_vi.py v0.2
+- Program: import_tr_annex_v_vi.py (zincir v2.4)
 - Kaynak: `tr_yonetmelik_konsolide_ekler_mevzuat-gov-tr.docx` (EK V, İzin Verilen Koruyucuların Listesi)
 - Okunan referans numarası: **54**
 - Atlanan (mülga/boş): **0** 

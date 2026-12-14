@@ -33,7 +33,8 @@
     "limits": "not_applicable",
     "other_conditions": "not_applicable",
     "label_warnings": "not_applicable",
-    "footnotes": "not_applicable"
+    "footnotes": "not_applicable",
+    "scope": "complete"
   },
   "dates": {
     "applies_from": "2013-07-11",
@@ -50,18 +51,24 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.2).",
+  "notes": "Otomatik aktarım (import_annex_iv.py).",
+  "provenance": {
+    "importer": "import_annex_iv.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
-    "status": "otomatik_dogrulandi",
+    "status": "taslak",
     "checks": [
       "sema",
       "kaynak",
       "kisit_tipi",
-      "kapsam",
-      "ab_tr_tutarlilik"
+      "kapsam"
     ],
-    "failed_checks": [],
-    "date": "2026-12-11",
+    "failed_checks": [
+      "ab_tr_tutarlilik: AB–TR yapılandırma asimetrisi (scope; tr_kaynak_kusuru: TR Word hucresi yalniz 'uygulanan ürünlerde kullanılmamalıdır.' (urun tipi sozcugu kaynakta yok); AB 'Not to be used in )"
+    ],
+    "date": "2026-12-14",
     "by": null
   }
 }
