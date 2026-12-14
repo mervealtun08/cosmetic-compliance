@@ -287,7 +287,10 @@ def kos(vaka_klasoru: Path = VAKALAR, rapor: Path = RAPOR, tekrar: int = TEKRAR,
                             "II-1727->II-1730, II-1730->II-1731, II-1595->II-1386). Dördü AB konsolide metninden "
                             "(CELEX 02009R1223-20260518) birebir doğrulandı; Quaternium-15 (II-1386) kural "
                             "kütüphanesinden alındı, kaynak metinden ayrıca doğrulanmadı. Beklenen kararlar ve "
-                            "metrikler değişmedi (K-40)."]},
+                            "metrikler değişmedi (K-40).",
+                            "2026-12-14 indeks gerekçe düzeltmesi: GF-072, GF-124, GF-142'nin referans gerekçesi "
+                            "formüldeki bileşenlerle örtüşmüyordu; kural kimlikleri ve gerekçeler kaynak kütüphaneden "
+                            "doğrulanarak düzeltildi. Beklenen kararlar (uygun) ve metrikler değişmedi (K-41)."]},
         "ayar_kullanimi": "Motor ayarı yalnız çekirdek-geliştirme (70) vakalarındaki hatalara bakılarak yapıldı; "
                           "bağımsız test (30) ve ek küme (100) ayarda kullanılmadı.",
         "degerlendirme_tarihleri": sorted({p["surumler"]["degerlendirme_tarihi"] for p in paketler.values()

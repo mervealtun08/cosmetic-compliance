@@ -584,7 +584,7 @@
  "guvenilirlik_kapisi": "tam",
  "surumler": {
   "kural_surumu": "kural-5c19d2f9cd616754",
-  "kod_surumu": "0.1.0+1a3bf00853dfac84.git-25e60afc",
+  "kod_surumu": "0.1.0+569840c5ac9f3c29.git-708962bc",
   "veri_surumu": "sha256-7520677a10008080",
   "degerlendirme_tarihi": "2026-12-10"
  }

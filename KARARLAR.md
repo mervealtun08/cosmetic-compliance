@@ -412,3 +412,29 @@ satırlar. Sonuç: 100 dosyada 292 satır, 425 hücre boşaltıldı. Satır sili
     - GF-124 (V-1 / V-4): formülde benzoat/sorbat yok; koruyucular benzil alkol ve chlorphenesin.
     - GF-142 (V-1 / V-4): formülde benzoat/sorbat yok; koruyucu phenoxyethanol.
   - Doğru numaralar kaynakla teyit edilmeden yazılmadı; karar İP2 ekibine bırakıldı.
+
+**K-41 Üç vakanın referans gerekçesi düzeltildi (2026-12-14, `scripts/indeks_gerekce_duzelt.py`).**
+K-40'taki atıf denetiminde kalan 7 eşleşmeyen atıf numara hatası değil, gerekçe hatasıydı:
+indeksteki açıklama, formüldeki üründen başka bir ürünü anlatıyordu.
+Değişiklik yalnız Cekirdek_100 sayfasında, T (Kural ID) ve U (gerekçe) sütunlarında 6 hücre.
+
+| Vaka | Kural ID (eski → yeni) | Formüldeki madde (H) | Sınır |
+|---|---|---|---|
+| GF-072 | V-32 / V-60 / III-54 → NO-RESTRICTED-SUBSTANCE | Caprylhydroxamic Acid, Caprylyl Glycol, Propanediol (Sensiva SC80 %1,00) | Ek II–VI'da yok |
+| GF-124 | V-1 / V-4 → V-34 / V-50 | Benzyl Alcohol %0,40; Chlorphenesin %0,30 | V-34 %1,0; V-50 %0,3 (tam sınır, dahil) |
+| GF-142 | V-1 / V-4 → V-29 | Phenoxyethanol %0,90 | V-29 %1,0 |
+
+- **Doğrulama:**
+  - Kural kimlikleri ve gerekçeler kaynak kütüphaneden doğrulandı. Sınırlar EU-/TR-V-29, V-34
+    ve V-50 kayıtlarında aynı. Yüzdeler vaka formüllerinden okundu (saf ham madde, tam bileşim).
+  - GF-072'nin üç maddesi kütüphanede CAS ve INCI ile aranınca hiçbir ekte bulunmadı.
+  - `NO-RESTRICTED-SUBSTANCE` notasyonu indekste zaten kullanılıyor (GF-103).
+- **Beklenen kararlar** değişmedi; üçü de `uygun`.
+- **Yöntem:** K-40'taki gibi. Yalnız sayfa XML'i değişti; hücre karşılaştırmasında yalnız bu
+  6 hücre farklı. Yedek: `veri/test_kumesi/indeks_yedek_2026-12-14/`.
+- **Sonrası:**
+  - `check_testset_kural_atiflari.py`: 170 atıf, eşleşmeyen 0.
+  - MANIFEST yeniden üretildi; yalnız indeksin özeti değişti.
+  - Metrikler ve kararlar birebir aynı.
+- **Kapsam dışı:** indeksin Kural_Envanteri sayfası bu düzeltmenin kapsamı dışında bırakıldı.
+  O sayfa hâlâ eski kimlikleri ve vaka listelerini gösteriyor.
