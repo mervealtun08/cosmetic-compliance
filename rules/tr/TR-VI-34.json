@@ -75,6 +75,7 @@
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
     "footnotes": "complete",
+    "scope": "not_applicable",
     "unparsed": [
       "h: Yalnızca aşağıdaki özelliklere sahip nanomalzemelere izin verilir: — — Medyan partikül boyutu D50 (Bu çapın altındaki sayının %50'si): ≥50nm boyut dağılımının sayısı -"
     ]
@@ -94,7 +95,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
   "eu_counterpart": "EU-VI-34",
   "footnotes": [
     {
@@ -109,6 +110,11 @@
       "effect": "applied"
     }
   ],
+  "provenance": {
+    "importer": "import_tr_annex_v_vi.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -120,7 +126,7 @@
     "failed_checks": [
       "kapsam: structuring.other_conditions=partial; structuring.unparsed (1 metin)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

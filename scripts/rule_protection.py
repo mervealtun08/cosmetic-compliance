@@ -48,6 +48,9 @@ SCHEMA_REQUIRED_ADDITIONS = {
     "raw_columns.other": "v1.4",
     "raw_columns.label_warnings": "v1.4",
     "structuring.footnotes": "v1.9",  # dipnotlarin yapilandirilma durumu (structuring icinde zorunlu)
+    "structuring": "v2.2",  # kapanis turu G2.3: Ek III-VI'da structuring zorunlu (korunan pilotlar dahil)
+    "structuring.scope": "v2.2",  # kapanis turu G2.2: urun tipi sutununun (f) kapsama cevrilme durumu
+    "provenance": "v2.4",  # kapanis turu G4.1: uretim kaydi (korunan elle kayitta {"elle", null, null})
 }
 
 LEDGER = Path("docs/import-reports/protected-additions.json")

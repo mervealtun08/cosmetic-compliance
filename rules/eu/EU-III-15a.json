@@ -61,7 +61,7 @@
       "equivalent_to": "sodium hydroxide"
     },
     {
-      "applies_to": "hair_products",
+      "applies_to": "hair_straightening_products",
       "max_percent": 2.0,
       "basis": "as_equivalent",
       "concentration_in": "ready_for_use_preparation",
@@ -71,7 +71,7 @@
       "equivalent_to": "sodium hydroxide"
     },
     {
-      "applies_to": "hair_products",
+      "applies_to": "hair_straightening_products",
       "max_percent": 4.5,
       "basis": "as_equivalent",
       "concentration_in": "ready_for_use_preparation",
@@ -79,16 +79,52 @@
       "product_text": "Hair straightener",
       "source_text": "4,5 % ( 4 )",
       "equivalent_to": "sodium hydroxide"
+    },
+    {
+      "applies_to": "depilatory_products",
+      "no_maximum": true,
+      "subpart": "c",
+      "product_text": "pH adjuster for depilatories",
+      "source_text": "pH adjuster for depilatories"
+    },
+    {
+      "applies_to": "other_products",
+      "no_maximum": true,
+      "subpart": "d",
+      "product_text": "Other uses as pH adjuster",
+      "source_text": "Other uses as pH adjuster"
     }
   ],
   "requirements": [
     {
-      "type": "professional_use_only",
-      "source_text": "Professional use"
+      "type": "permitted_use_purpose",
+      "subparts": [
+        "c"
+      ],
+      "text": "pH adjuster",
+      "source_text": "pH adjuster for depilatories"
+    },
+    {
+      "type": "permitted_use_purpose",
+      "subparts": [
+        "d"
+      ],
+      "text": "pH adjuster",
+      "source_text": "Other uses as pH adjuster"
     },
     {
       "type": "general_use",
+      "subparts": [
+        "b(i)"
+      ],
       "source_text": "General use"
+    },
+    {
+      "type": "professional_use_only",
+      "subparts": [
+        "b(ii)"
+      ],
+      "source_text": "Professional use"
     },
     {
       "type": "ph_max",
@@ -117,8 +153,24 @@
       "subparts": [
         "a"
       ],
-      "text": "Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children For professional use only Avoid contact with eyes Can cause blindness",
-      "source_text": "Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children For professional use only Avoid contact with eyes Can cause blindness"
+      "text": "Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children",
+      "source_text": "Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "b(i)"
+      ],
+      "text": "Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children",
+      "source_text": "Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "b(ii)"
+      ],
+      "text": "For professional use only Avoid contact with eyes Can cause blindness",
+      "source_text": "For professional use only Avoid contact with eyes Can cause blindness"
     },
     {
       "type": "label_warning",
@@ -127,16 +179,71 @@
       ],
       "text": "Keep out of reach of children Avoid contact with eyes",
       "source_text": "Keep out of reach of children Avoid contact with eyes"
+    },
+    {
+      "type": "group_total_max",
+      "subparts": [
+        "a"
+      ],
+      "footnote_ref": "4",
+      "value": 5.0,
+      "operator": "<=",
+      "operator_source": "condition_text",
+      "unit": "%",
+      "related_entries": [
+        "III-15a",
+        "III-15b",
+        "III-15d"
+      ],
+      "basis": "as_equivalent",
+      "equivalent_to": "sodium hydroxide",
+      "source_text": "The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g."
+    },
+    {
+      "type": "group_total_max",
+      "subparts": [
+        "b(i)"
+      ],
+      "footnote_ref": "4",
+      "value": 2.0,
+      "operator": "<=",
+      "operator_source": "condition_text",
+      "unit": "%",
+      "related_entries": [
+        "III-15a",
+        "III-15b",
+        "III-15d"
+      ],
+      "basis": "as_equivalent",
+      "equivalent_to": "sodium hydroxide",
+      "source_text": "The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g."
+    },
+    {
+      "type": "group_total_max",
+      "subparts": [
+        "b(ii)"
+      ],
+      "footnote_ref": "4",
+      "value": 4.5,
+      "operator": "<=",
+      "operator_source": "condition_text",
+      "unit": "%",
+      "related_entries": [
+        "III-15a",
+        "III-15b",
+        "III-15d"
+      ],
+      "basis": "as_equivalent",
+      "equivalent_to": "sodium hydroxide",
+      "source_text": "The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g."
     }
   ],
   "structuring": {
     "limits": "complete",
     "other_conditions": "complete",
     "label_warnings": "complete",
-    "footnotes": "partial",
-    "unparsed": [
-      "dipnot (4): The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g."
-    ]
+    "footnotes": "complete",
+    "scope": "complete"
   },
   "dates": {
     "applies_from": "2016-05-12",
@@ -153,7 +260,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M13 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta. Tarihler: M13 (sources/eu_amendment_dates.json).",
   "footnotes": [
     {
       "no": "4",
@@ -165,7 +272,7 @@
         "III-15b",
         "III-15d"
       ],
-      "effect": "unstructured"
+      "effect": "applied"
     },
     {
       "no": "20",
@@ -178,18 +285,22 @@
       "effect": "informative"
     }
   ],
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
-    "status": "taslak",
+    "status": "otomatik_dogrulandi",
     "checks": [
       "sema",
       "kaynak",
       "kisit_tipi",
+      "kapsam",
       "ab_tr_tutarlilik"
     ],
-    "failed_checks": [
-      "kapsam: structuring.footnotes=partial; structuring.unparsed (1 metin)"
-    ],
-    "date": "2026-12-11",
+    "failed_checks": [],
+    "date": "2026-12-14",
     "by": null
   }
 }

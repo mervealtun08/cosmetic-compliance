@@ -160,9 +160,13 @@
   ],
   "structuring": {
     "limits": "not_applicable",
-    "other_conditions": "complete",
+    "other_conditions": "partial",
     "label_warnings": "not_applicable",
-    "footnotes": "not_applicable"
+    "footnotes": "not_applicable",
+    "scope": "not_applicable",
+    "unparsed": [
+      "safsizlik esiginin olculdugu taban okunamadi (max_impurity_content): Yer fıstığı proteini konsantrasyonu maksimum 0,5 ppm"
+    ]
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -179,19 +183,25 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
   "eu_counterpart": "EU-III-306",
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
-    "status": "otomatik_dogrulandi",
+    "status": "taslak",
     "checks": [
       "sema",
       "kaynak",
       "kisit_tipi",
-      "kapsam",
       "ab_tr_tutarlilik"
     ],
-    "failed_checks": [],
-    "date": "2026-12-11",
+    "failed_checks": [
+      "kapsam: structuring.other_conditions=partial; structuring.unparsed (1 metin)"
+    ],
+    "date": "2026-12-14",
     "by": null
   }
 }

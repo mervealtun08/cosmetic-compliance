@@ -18,7 +18,7 @@
   },
   "scope": {
     "product_types": [
-      "hair_products"
+      "all"
     ],
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
@@ -31,7 +31,7 @@
   },
   "limits": [
     {
-      "applies_to": "hair_products",
+      "applies_to": "hair_straightening_products",
       "max_percent": 7.0,
       "basis": "as_equivalent",
       "equivalent_to": "calcium hydroxide",
@@ -39,9 +39,31 @@
       "subpart": "a",
       "product_text": "Hair straighteners containing two components: calcium hydroxide and a guanidine salt",
       "source_text": "7 % (as calcium hydroxide)"
+    },
+    {
+      "applies_to": "depilatory_products",
+      "no_maximum": true,
+      "subpart": "b",
+      "product_text": "pH adjuster for depilatories",
+      "source_text": "pH adjuster for depilatories"
+    },
+    {
+      "applies_to": "other_products",
+      "no_maximum": true,
+      "subpart": "c",
+      "product_text": "Other uses (e.g. pH adjuster, processing aid)",
+      "source_text": "Other uses (e.g. pH adjuster, processing aid)"
     }
   ],
   "requirements": [
+    {
+      "type": "permitted_use_purpose",
+      "subparts": [
+        "b"
+      ],
+      "text": "pH adjuster",
+      "source_text": "pH adjuster for depilatories"
+    },
     {
       "type": "ph_max",
       "value": 12.7,
@@ -85,7 +107,8 @@
     "limits": "complete",
     "other_conditions": "complete",
     "label_warnings": "complete",
-    "footnotes": "not_applicable"
+    "footnotes": "not_applicable",
+    "scope": "complete"
   },
   "dates": {
     "applies_from": "2013-07-11",
@@ -102,7 +125,12 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta.",
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "otomatik_dogrulandi",
     "checks": [
@@ -113,7 +141,7 @@
       "ab_tr_tutarlilik"
     ],
     "failed_checks": [],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

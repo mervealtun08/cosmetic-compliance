@@ -161,13 +161,14 @@
     }
   ],
   "structuring": {
-    "limits": "partial",
+    "limits": "complete",
     "other_conditions": "partial",
     "label_warnings": "complete",
     "footnotes": "complete",
+    "scope": "partial",
     "unparsed": [
       "h: (a,b,c) These levels are inclusive of any use of salicylic acid",
-      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
+      "f: (b) Other products except body lotion, eye shadow, mascara, eyeliner, lipstick, roll-on deodorant"
     ]
   },
   "dates": {
@@ -185,7 +186,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M40; maddeye özgü hüküm (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f); diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta. Tarihler: M40; maddeye özgü hüküm (sources/eu_amendment_dates.json). ELLE KONTROL: urun tipi kosulu var (f); diger kosul kismen yapilandirildi (structuring.unparsed).",
   "footnotes": [
     {
       "no": "9",
@@ -205,6 +206,11 @@
       "effect": "applied"
     }
   ],
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -214,9 +220,9 @@
       "ab_tr_tutarlilik"
     ],
     "failed_checks": [
-      "kapsam: limits[1].applies_to unmapped_scope; structuring.limits=partial; structuring.other_conditions=partial; structuring.unparsed (2 metin)"
+      "kapsam: limits[1].applies_to unmapped_scope; structuring.other_conditions=partial; structuring.scope=partial; structuring.unparsed (2 metin)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

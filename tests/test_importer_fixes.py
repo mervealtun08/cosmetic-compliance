@@ -42,8 +42,13 @@ class NestedSubparts(unittest.TestCase):
         # EU-III-2a g "(a) (i) 8 % (ii) 11 % (b) 5 % (c) 2 % (d) 11 %" -> 5 sinir; "g: (a) (i)..." unparsed'dan kalkar
         for rid in ("EU-III-2a", "TR-III-2a"):
             r = load(rid)
-            self.assertEqual([(l["subpart"], l["max_percent"]) for l in r["limits"]],
-                             [("a(i)", 8.0), ("a(ii)", 11.0), ("b", 5.0), ("c", 2.0), ("d", 11.0)], rid)
+            # kapanis turu G2.1: "(a) Hair waving or straightening products" iki tip (dalgalandirici + duzlestirici;
+            # birlesim -> her tipe ayri sinir, D4), "(b) Depilatories" tuy dokucu, "(d) eyelash waving" kirpik permasi
+            self.assertEqual([(l["subpart"], l["max_percent"], l.get("applies_to")) for l in r["limits"]],
+                             [("a(i)", 8.0, "hair_waving_products"), ("a(i)", 8.0, "hair_straightening_products"),
+                              ("a(ii)", 11.0, "hair_waving_products"), ("a(ii)", 11.0, "hair_straightening_products"),
+                              ("b", 5.0, "depilatory_products"), ("c", 2.0, None), ("d", 11.0, "eyelash_waving_products")],
+                             rid)
             self.assertFalse([u for u in r["structuring"].get("unparsed", []) if u.startswith(("g:", "h:"))], rid)
 
     def test_tr_iii_2a_use_types_follow_g_order(self):
@@ -59,8 +64,11 @@ class NestedSubparts(unittest.TestCase):
     def test_tr_iii_15a(self):
         # TR-III-15a h "(b) (i) Genel Kullanım (b) (ii) Profesyonel Kullanım" -> sinirlar ve kullanim turu b(i)/b(ii)
         r = load("TR-III-15a")
-        self.assertEqual([(l["subpart"], l["max_percent"]) for l in r["limits"]],
+        self.assertEqual([(l["subpart"], l["max_percent"]) for l in r["limits"] if "max_percent" in l],
                          [("a", 5.0), ("b(i)", 2.0), ("b(ii)", 4.5)])
+        # kapanis turu G1.2: g'de degeri olmayan (c) ve (d) bentleri kaybolmaz (no_maximum)
+        self.assertEqual([(l["subpart"], l.get("applies_to")) for l in r["limits"] if l.get("no_maximum")],
+                         [("c", "depilatory_products"), ("d", "other_products")])
         self.assertEqual([q["subparts"] for q in reqs(r, "professional_use_only")], [["b(ii)"]])
 
 

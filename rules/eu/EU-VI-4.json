@@ -99,6 +99,7 @@
     "other_conditions": "none",
     "label_warnings": "complete",
     "footnotes": "complete",
+    "scope": "complete",
     "unparsed": [
       "h: (a,b) Not more than 0,5 % to protect product formulation",
       "h: (a) If used at 0,5 % to protect product formulation, the levels used as UV filter must not exceed 5,5 %",
@@ -120,7 +121,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M44; dipnot (6) (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul var (h).",
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py). Tarihler: M44; dipnot (6) (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul var (h).",
   "footnotes": [
     {
       "no": "1",
@@ -137,6 +138,11 @@
       "effect": "dates"
     }
   ],
+  "provenance": {
+    "importer": "import_eu_annex_v_vi.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -148,7 +154,7 @@
     "failed_checks": [
       "kapsam: structuring.other_conditions=none; structuring.unparsed (3 metin)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

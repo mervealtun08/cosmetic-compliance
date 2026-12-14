@@ -4,43 +4,48 @@
 
 | Sütun | tam | kısmi | hiç | uygulanamaz |
 |---|---|---|---|---|
-| Maks. konsantrasyon (g) | 542 | 28 | 23 | 1274 |
-| Diğer koşullar (h) | 1291 | 41 | 26 | 509 |
-| Etiket uyarıları (i) | 314 | 0 | 0 | 1553 |
-| Satır dipnotları | 295 | 3 | 2 | 1567 |
+| Maks. konsantrasyon (g) | 579 | 4 | 17 | 1379 |
+| Diğer koşullar (h) | 1382 | 49 | 34 | 514 |
+| Etiket uyarıları (i) | 316 | 3 | 0 | 1660 |
+| Satır dipnotları | 298 | 2 | 5 | 1674 |
 
 ## Üretilen koşul tipleri
 
-- label_warning: 647
+- label_warning: 650
 - prohibited_if_content_above: 576
 - ingredient_list_declaration: 160
+- group_total_max: 94
 - exception_known_refining_history_non_carcinogen: 92
 - no_nitrosating_agents: 92
 - max_nitrosamine_content: 90
 - nitrite_free_container: 89
-- group_total_max: 83
 - purity_criteria_reference: 76
 - professional_use_only: 69
+- prohibited_only_for_purpose: 64
 - max_peroxide_value: 58
 - max_impurity_content: 57
 - max_free_allyl_alcohol_in_ester: 36
 - excluded_product_types: 26
+- exception_listed_in_annex: 24
 - no_inhalation_exposure: 23
 - not_for_children_under_age: 21
 - purpose_not_preservative: 20
 - purpose_apparent_from_presentation: 20
 - ph_max: 18
 - general_use: 16
-- min_purity: 13
+- min_purity: 15
+- permitted_use_purpose: 14
 - ph_range: 12
 - max_secondary_amine_content: 10
+- exception_natural_essence_content: 6
 - sum_of_ratios_max: 6
 - free_from: 6
-- permitted_use_purpose: 4
 - no_aerosol_spray: 4
 - atom_ratio_range: 4
 - avoid_nitrosamine_formation: 4
 - mutually_exclusive_with: 4
+- exception_as_impurity_in: 2
+- exception_substance: 2
 - subject_to_entry: 2
 - ph_min: 2
 
@@ -50,6 +55,12 @@ Yok.
 
 ## Ayrıştırılamayan parçalar (elle yapılandırılacak)
 
+- EU-II-1024: ad: 2-ethylhexanoic acid and its salts with the exception of those specified elsewhere in Annex VI to Regulation (EC) No 1272/2008
+- EU-II-1291: ad: …-Amino-2-nitrophenyl)azo]-7-hydroxy-2-naphthyl)trimethylammonium and its salts, except Basic Red 118 (CAS 71134-97-9) as impurity in Basic Brown 17, when used as a substance in hair dye products…
+- EU-II-358: ad: …tural essences used. In sun protection and in bronzing products, furocoumarines shall be below 1 mg/kg…
+- EU-II-360: ad: …Safrole except for normal content in the natural essences used and provided the concentration does not exceed: 100 ppm in the finished product, 50 ppm in products for dental and oral hygiene, and…
+- EU-II-360: ad: …pm in the finished product, 50 ppm in products for dental and oral hygiene, and provided that Safrole is not present in toothpastes intended specifically for children…
+- EU-II-450: ad: Verbena essential oils (Lippia citriodora Kunth.) and derivatives other than absolute when used as a fragrance ingredient
 - EU-III-12: g: (a) 12 % of H 2 O 2 (40 volumes), present or released
 - EU-III-12: g: (b) 4 % of H 2 O 2 , present or released
 - EU-III-12: g: (c) 2 % of H 2 O 2 , present or released
@@ -57,58 +68,62 @@ Yok.
 - EU-III-12: g: (e) > 0,1 % ≤ 6 % of H 2 O 2 , present or released
 - EU-III-12: g: (f) 2 % of H 2 O 2 , present or released
 - EU-III-12: h: (e) To be only sold to dental practitioners. For each cycle of use, first use by dental practitioners as defined under Directive 2005/36/EC of the European Parliament and of the Council ( 14 ) or under their direct supervision if an equivalent level of safety is ensured. Afterwards to be provided
+- EU-III-12: f: (b) Skin products
 - EU-III-152: h: This material shall not be used in combination with any other 2-alkynoic acid ester (e.g. methyl heptine carbonate)
 - EU-III-156: g: (a) 0,4 % of Cumin oil
-- EU-III-15a: g: (a) 5 % ( 4 ) 2 % ( 4 ) 4,5 % ( 4 )
-- EU-III-15a: dipnot (4): The quantity of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In cases of mixtures, the sum should not exceed the limits given in column g.
-- EU-III-15b: g: 2 % ( 5 ) 4,5 % ( 5 )
-- EU-III-15b: dipnot (5): The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g.
-- EU-III-15d: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
+- EU-III-15b: f: (c) Other uses as pH adjuster (for rinse-off products only)
 - EU-III-173: g: (b) 0,002 % when used alone. When present in combination with methyl heptine carbonate, the combined level in the finished product shall not exceed 0,01 % (of which methyl octine carbonate shall not be more than 0,002 %)
 - EU-III-182: g: (a) leave-on products: 0,1 % except: hydroalcoholic products: 1 % fine fragrance: 2,5 % fragrance cream: 0,5 %
 - EU-III-182: g: (b) rinse-off products: 0,2 %
-- EU-III-186: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
+- EU-III-186: f: As traces in ingredients
 - EU-III-212: h: (When both 2-Methyl-1-Naphthol and 1-Acetoxy-2-Methylnaphthalene are present in a hair dye formulation, the maximum concentration on the head of 2-Methyl-1-Naphthol should not exceed 2,0 %)
 - EU-III-213: h: (When both 2-Methyl-1-Naphthol and 1-Acetoxy-2-Methylnaphthalene are present in a hair dye formulation, the maximum concentration on the head of 2-Methyl-1-Naphthol should not exceed 2,0 %.)
-- EU-III-23: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
 - EU-III-287: g: (a) 5,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride 
 - EU-III-287: g: (b) 3,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride 
 - EU-III-287: g: (c) 3,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride 
-- EU-III-2a: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
+- EU-III-306: safsizlik esiginin olculdugu taban okunamadi (max_impurity_content): Maximum concentration of peanut proteins: 0,5 ppm
 - EU-III-307: h: Maximum molecular weight average of the peptides in hydrolysates: 3,5 kDa ( 23 )
 - EU-III-308: h: (a,b) In case of combined use with Tagetes patula (entry 309), the total combined content of Tagetes in ready for use preparation shall not exceed the maximum concentration limits set out in column
 - EU-III-309: h: (a,b) In case of combined use with Tagetes minuta (entry 308), the total combined content of Tagetes in ready for use preparation shall not exceed the maximum concentration limits set out in column
 - EU-III-317: h: Methanesulfonates impurities, in particular ethyl methanesulfonate shall not be present
 - EU-III-321: g: (b) 1,4 % for general consumers, and 1.1 % for professional use.
 - EU-III-321: h: (a,b) Only in the pigmentary form
-- EU-III-324: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
+- EU-III-324: f: (i) Hydroalcoholic-based fragrances
+- EU-III-324: f: (a) Leave-on skin products (except face makeup, spray/aerosol body lotion, spray/aerosol deodorant and hydroalcoholic-based fragrances) and leave on hair products (except spray/aerosol products)
+- EU-III-324: f: (b) Face makeup (except lip products, eye makeup and makeup remover)
+- EU-III-324: f: (g) Rinse-off skin products (except hand wash) and rinse-off hair products
 - EU-III-372: h: (a,b) Only nanomaterials having the following characteristics are allowed: — [composed of] rod-shaped particles of which at least 95,8 % (in particle number) have an aspect ratio less than 3, and the remaining 4,2 % have an aspect ratio not exceeding 4,9; — the particles are not coated or surface
+- EU-III-376: pilot label_warnings: elle modellenmis alanlarda bulunamadi: For any cosmetic product containing Retinol, Retinyl Acetate or Retinyl Palmitate the following, labelling is obligatory
 - EU-III-377: h: Hydroquinone levels shall remain as low as possible in formulations containing alpha-Arbutin and shall not be higher than the unavoidable trace level
 - EU-III-378: h: Hydroquinone levels shall remain as low as possible in formulations containing Arbutin and shall not be higher than the unavoidable trace level
 - EU-III-380: h: with the exception of (d) ‘Toothpaste’ and
-- EU-III-380: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
+- EU-III-380: f: (a) Hydroalcoholic-based fragrances (except hydroalcoholic-based fragrances intended for children below 3 years of age)
+- EU-III-380: f: (b) All rinse-off products (except shower gel/bath products, hand wash, hair conditioner and shampoo intended for children below 3 years of age)
+- EU-III-380: f: (c) All leave-on products (except hair conditioner, body lotion, face cream, hand cream, lipstick/lip balm and fragrance products intended for children below 3 years of age)
 - EU-III-381: g: (n) 3,13 % (As Al) (o) 10,59 % (as Al) (p) 0,86 % (as Al) (q) 3,81 % (as Al) (r) 2,0 % (as Al)
-- EU-III-381: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
+- EU-III-381: f: (j) Make-up products (except lip products, eye liner products, eye shadow, nail varnish and mascara)
+- EU-III-381: f: (e) Body and face rinse-off products
 - EU-III-382: h: (a,b,c,d,e) stabilised with 1 % alpha- tocopherol (applies to raw materials)
-- EU-III-382: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
-- EU-III-52: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
-- EU-III-53: g: 1,5 % (as etidronic acid) 0,2 % (as etidronic acid)
-- EU-III-57: g: etiketsiz birden cok deger, yapilandirilmadi: 3,5 % (as strontium). When mixed with other permitted strontium compounds the total strontium content must not exceed 3,5 % 2,1 % (as strontium). When mixed with other permitted strontium compounds the total strontium content must not exceed 2,1 %
-- EU-III-63: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
+- EU-III-382: f: (a) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray)
+- EU-III-382: f: (c) Make-up products
+- EU-III-382: f: (a) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray) )
+- EU-III-382: f: (c) Make-up products )
+- EU-III-52: f: Denaturant for ethanol and isopropyl alcohol
 - EU-III-64: h: All products must meet the hydrogen peroxide release requirements
 - EU-III-65: h: In the final products the concentrations of benzalkonium chloride, bromide and saccharinate with an alkyl chain of C 14 , or less must not exceed 0,1 % (as benzalkonium chloride)
 - EU-III-66: h: (a) Maximum residual acrylamide content 0,1 mg/kg
 - EU-III-66: h: (b) Maximum residual acrylamide content 0,5 mg/kg
-- EU-III-70: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
-- EU-III-75: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
+- EU-III-70: f: (d) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray)
+- EU-III-70: f: (e) Leave-on skin products (except lip products, deodorants and antiperspirants, fragrance products, eye products, face make-up and make-up remover) and nail products
+- EU-III-75: f: (a) Fragrance products (hydroalcoholic and non-hydroalcoholic, spray and non-spray)
+- EU-III-75: f: (d) Leave-on skin and hair products (non-spray/non-aerosol) (except body lotion)
 - EU-III-89: g: (b) 0,01 % when used alone When present in combination with methyl octine carbonate, the combined level in the finished product shall not exceed 0,01 % (of which methyl octine carbonate shall not be more than 0,002 %)
 - EU-III-98: h: (a,b,c) These levels are inclusive of any use of salicylic acid
-- EU-III-98: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
-- EU-III-99: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
+- EU-III-98: f: (b) Other products except body lotion, eye shadow, mascara, eyeliner, lipstick, roll-on deodorant
 - EU-III-9a: h: (a,b) or 3,6 % (calculated as sulfate salt)
-- EU-IV-126: h: Purity > 97 %, with the following impurity profile: , , total PAH ≤ 500 ppb and benzo(a)pyrene ≤ 5 ppb, dibenz(a
+- EU-IV-126: h: with the following impurity profile: , , total PAH ≤ 500 ppb and benzo(a)pyrene ≤ 5 ppb, dibenz(a
 - EU-IV-126: h: (h) anthracene ≤
-- EU-IV-126a: h: Only nanomaterials having the following characteristics are allowed: — Purity > 97 %, with the following impurity profile: , , total PAH ≤ 500 ppb and benzo(a)pyrene ≤ 5 ppb, dibenz(a
+- EU-IV-126a: h: Only nanomaterials having the following characteristics are allowed: — , with the following impurity profile: , , total PAH ≤ 500 ppb and benzo(a)pyrene ≤ 5 ppb, dibenz(a
 - EU-IV-126a: h: (h) anthracene ≤ , , ; — Primary particle size ≥ 20 nm
 - EU-IV-143: h: — — Titanium dioxide in powder form containing 1 % or more of particles with aerodynamic diameter ≤ 10 μm, to be used in compliance with Annex III, No 321
 - EU-IV-75: h: Not more than 1 % 2-(6-hydroxy-3-oxo-3H-xanthen-9-y1) benzoic acid and 2 % 2-(bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl) benzoic acid
@@ -117,23 +132,47 @@ Yok.
 - EU-IV-77: h: Only in free acid form, when used in lip products
 - EU-IV-78: h: Not more than 1 % 2-(6-hydroxy-3-oxo-3Η xanthen-9-yl) benzoic acid and 2 % 2-(bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl) benzoic acid
 - EU-IV-79: h: Not more than 1 % 2-(6-hydroxy-3-oxo-3Η xanthen-9-yl) benzoic acid and 2 % 2-(bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl) benzoic acid
+- EU-V-3: pilot: dipnot (2) kaynakta isaretli, kayitta islenmemis (footnotes[] yok)
+- EU-V-3: pilot: dipnot (12) kaynakta isaretli, kayitta islenmemis (footnotes[] yok)
 - EU-V-51: h: Not to be used unless it can be shown that the maximum theoretical concentration of rel w/w
+- EU-V-51: safsizlik esiginin olculdugu taban okunamadi (max_impurity_content): easable formaldehyde, irrespective of the source, in the mixture as placed on the market is < 0,1 %
 - EU-V-52: h: 20 % AgCl (w/w) on TiO 2
 - EU-V-59: g: 0,2 %, corresponding to 0,0024 % of silver
 - EU-V-61: h: (a,b) the silver content in Ammonium Silver Zinc Aluminium Silicate must not exceed 2,5 %
-- EU-V-61: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
+- EU-V-61: f: (b) Powder foundation
 - EU-VI-10: dipnot (7): Benzophenone as an impurity and/or degradation product of Octocrylene shall be kept at trace level.
 - EU-VI-23a: h: Only nanomaterials having the following characteristics are allowed: — , with 2,2′-methylene-bis-(6(2H-benzotriazol-2-yl)-4-(isooctyl)phenol) isomer fraction not exceeding 1,5 %; — Solubility < 5 ng/L in water at 25 °C; — Partition coefficient (Log Pow): 12,7 at 25 °C; — Uncoated; — Median partic
 - EU-VI-27: h: Titanium dioxide in powder form containing 1 % or more of particles with aerodynamic diameter ≤ 10 μm, to be used in compliance with Annex III, No 321. For the product types under letter
 - EU-VI-27: h: (c) of column
 - EU-VI-27: h: (f) in Annex III, No 321, the maximum concentration in ready for use preparation provided in column
 - EU-VI-27: h: (g) of this entry applies
+- EU-VI-27a: pilot other: elle modellenmis alanlarda bulunamadi: 99
+- EU-VI-27a: pilot other: elle modellenmis alanlarda bulunamadi: 5
+- EU-VI-27a: pilot other: elle modellenmis alanlarda bulunamadi: 16
+- EU-VI-27a: pilot other: elle modellenmis alanlarda bulunamadi: 6
+- EU-VI-27a: pilot other: elle modellenmis alanlarda bulunamadi: 7
+- EU-VI-27a: pilot other: elle modellenmis alanlarda bulunamadi: 0,7
+- EU-VI-27a: pilot other: elle modellenmis alanlarda bulunamadi: 3
+- EU-VI-27a: pilot other: elle modellenmis alanlarda bulunamadi: 9
+- EU-VI-27a: pilot other: elle modellenmis alanlarda bulunamadi: 10
+- EU-VI-27a: pilot other: elle modellenmis alanlarda bulunamadi: Only nanomaterials having the following characteristics are allowed: — purity ≥ 99 %, — rutile form, or rutile with up t
+- EU-VI-27a: pilot other: elle modellenmis alanlarda bulunamadi: unrepresentable_conditions dolu
+- EU-VI-27a: pilot label_warnings: elle modellenmis alanlarda bulunamadi: For face products containing Titanium Dioxide (nano) coated with the combination Alumina and Manganese Dioxide: Not to b
+- EU-VI-27a: pilot: dipnot (4) kaynakta isaretli, kayitta islenmemis (footnotes[] yok)
 - EU-VI-29: h: Only nanomaterials having the following characteristics are allowed: — median primary particle size > 80 nm; — ; — Uncoated
 - EU-VI-30a: h: Only nanomaterials having the following characteristics are allowed: — , with wurtzite crystalline structure and physical appearance as clusters that are rod-like, star-like and/or isometric shapes, with impurities consisting only of carbon dioxide and water, whilst any other impurities are less 
 - EU-VI-34: h: Only nanomaterials having the following characteristics are allowed: — — Median particle size D50 (50 % of the number below this diameter): ≥ 50 nm of number size distribution
 - EU-VI-4: h: (a,b) Not more than 0,5 % to protect product formulation
 - EU-VI-4: h: (a) If used at 0,5 % to protect product formulation, the levels used as UV filter must not exceed 5,5 %
 - EU-VI-4: h: (b) If used at 0,5 % to protect product formulation, the levels used as UV filter must not exceed 1,7 %
+- TR-II-1024: ad: …Etiketlenmesi ve Ambalajlanması Hakkında Yönetmeliğin Ek VI’sında belirtilenler hariç olmak üzere 2-etilhekzanoik asit ve tuzları…
+- TR-II-1291: ad: …onyum ve tuzları, Basic Brown 17’deki Basic Red 118 (CAS 71134-97-9) safsızlığı hariç olmak üzere, saç boyalarında kullanıldığında…
+- TR-II-1368: ad: …onato(4-)- N29,N30,N31,N32]kuprat(2-) (Direct Blue 86; CI 74180) N29,N30,N31,N32kullanıldığında…
+- TR-II-1369: ad: Polikloro bakır fitalosiyanin (Pigment Green 7; CI 74260) N29,N30,N31,N32kullanıldığında
+- TR-II-358: ad: …). Güneşten korunma ve bronzlaşma ürünlerinde furokumarinler 1 mg/kg’ın altında olmalıdır.…
+- TR-II-360: ad: … normal içerik hariç olmak üzere ve konsantrasyonu aşağıdaki değerleri geçmemek koşuluyla: Bitmiş üründe 100 ppm, diş ve ağız hijyeni için olan ürünlerde 50 ppm ve özellikle çocuklar için hazırlanmış diş macun…
+- TR-II-360: ad: …0 ppm ve özellikle çocuklar için hazırlanmış diş macunlarında safrol bulunmamak koşuluyla…
+- TR-II-450: ad: Verbena essential oils (Lippia citriodora Kunth.) ve absolü haricindeki diğer türevleri, koku bileşeni olarak kullanıldığında
 - TR-III-12: g: (a) % 12 H2O2 (40 volüm), mevcut veya açığa çıkan
 - TR-III-12: g: (b) % 4 H2O2, mevcut veya açığa çıkan
 - TR-III-12: g: (c) % 2 H2O2, mevcut veya açığa çıkan
@@ -141,26 +180,24 @@ Yok.
 - TR-III-12: g: (e) > % 0,1 ≤ % 6 H2O2, mevcut veya açığa çıkan
 - TR-III-12: g: (f) % 2 H2O2, mevcut veya açığa çıkan
 - TR-III-12: h: (e) Sadece diş hekimlerine satılabilir. Her kullanım periyodunun ilk kullanımında diş hekimleri tarafından uygulanır veya diş hekimlerinin uygun görmesi durumunda ilk kullanım ve daha sonra gerekli kullanım süresini tamamlamak için tüketicinin kullanımına sunulabilir. 18 yaşın altındaki kişilerin
+- TR-III-12: f: (b) Cilt bakım ürünleri
 - TR-III-152: h: Bu materyal, herhangi bir başka 2-alkinoik asit ester (örn, metil heptin karbonat) ile kombine halde kullanılmamalıdır
 - TR-III-156: g: (a) % 0,4 kimyon yağı
-- TR-III-15b: g: % 2 ( 5) % 4,5 ( 5)
-- TR-III-15b: dipnot (5): Sodyum, potasyum veya lityum hidroksit konsantrasyonları sodyum hidroksit ağırlığı cinsinden ifade edilmiştir. Karışım halinde, toplamları g sütununda verilen sınırı geçmemelidir.
-- TR-III-15d: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
+- TR-III-15b: f: (c) Diğer pH ayarlayıcısı olarak kullanımlar (sadece durulanabilen ürünler için)
 - TR-III-173: g: (b) Tek başına kullanıldığında % 0,002. Metil heptin karbonat ile kombine halde bulunduğunda bitmiş üründeki toplam düzeyi %0,01’i aşmamalıdır (bahsedilen metil oktin karbonat düzeyi % 0,002’den fazla olmamalıdır.)
 - TR-III-182: g: (a) Durulanmayan ürünler: % 0,1 Aşağıdakiler hariç olmak üzere; hidroalkolik ürünler: % 1 saf koku: % 2,5 kokulu krem: % 0,5
 - TR-III-182: g: (b) durulanan ürünler: % 0,2
-- TR-III-186: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
+- TR-III-186: f: Ürün bileşeninde iz (eser) olarak
 - TR-III-1a: h: (a) Serbest çözünebilir borat konsantrasyonu % 1,5 (borik asit olarak) ‘i aşması durumunda soyucu olarak ya da tahriş olmuş ciltte kullanılmamalıdır
 - TR-III-1a: h: (c) Serbest çözünebilir borat konsantrasyonu % 1,5 (borik asit olarak) ‘i aşması durumunda soyucu olarak ya da tahriş olmuş ciltte kullanılmamalıdır
-- TR-III-1a: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
+- TR-III-1a: f: (a) Talk
 - TR-III-21: g: (b) %0,2 (kinin
 - TR-III-212: h: (2-Metil-1- Naftol ve 1-Asetoksi-2- Metilnaftalen bir saç boyası formülasyonunda beraber bulunduğunda, 2- Metil-1-Naftol’ün kafadaki maksimum konsantrasyonu % 2,0’ı geçmemelidir.)
 - TR-III-213: h: (2-Metil-1- Naftol ve 1-Asetoksi-2- Metilnaftalen bir saç boyası formülasyonunda beraber bulunduğunda, 2- Metil-1-Naftol’ün kafadaki maksimum konsantrasyonu % 2,0’ı geçmemelidir.)
-- TR-III-23: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
 - TR-III-287: g: (a) Tek başına behentrimonyum klorür konsantrasyonu veya setrimonyum klorür, steartrimonyum klorür ve klorürün tek başına konsantrasyonları nın toplamı için % 5,0. Aynı zamanda 286 numaralı satırda düzenlenen setrimonyum klorürün toplamı için belirlenen maksimum konsantrasyona uyulmalıdır.
 - TR-III-287: g: (b) Tek başına başına konsantrasyonları nın toplamı için % 3,0. Aynı zamanda 286 numaralı satırda düzenlenen setrimonyum klorür ve steartrimonyum klorürün toplamı için belirtilen maksimum konsantrasyona uyulmalıdır.
 - TR-III-287: g: (c) Tek başına behentrimonyum klorür konsantrasyonu veya setrimonyum klorür ve steartrimonium klorür ve behentrimonium klorürün tek başına konsantrasyonları nın toplamı için % 3.0. Aynı zamanda 286 numaralı satırda düzenlenen setrimonyum klorür ve steartrimonyum klorürün toplamı için belirtilen m
-- TR-III-2a: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
+- TR-III-306: safsizlik esiginin olculdugu taban okunamadi (max_impurity_content): Yer fıstığı proteini konsantrasyonu maksimum 0,5 ppm
 - TR-III-307: h: Hidrolizatların içindeki peptitlerin maksimum moleküler kütle ağırlık ortalaması: 3,5 kDa
 - TR-III-308: h: (a,b) 309 numaralı satırda yer alan Tagetes patula ile kombine olarak kullanılması halinde, Tagetes’in kullanıma hazır üründeki toplam miktarı
 - TR-III-308: h: (g) sütununda belirtilen maksimum konsantrasyon düzeylerini geçmemelidir
@@ -169,32 +206,37 @@ Yok.
 - TR-III-317: h: Metansülfonat safsızlıkları, özellikle etilmetansülfonat bulunmamalıdır
 - TR-III-321: g: (b) Genel tüketiciler için %1,4 ve profesyonel kullanım için % 1,1
 - TR-III-321: h: (a,b) Sadece pigment formunda
-- TR-III-324: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
-- TR-III-52: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
-- TR-III-53: g: %1,5 (etidronik asit olarak) %0,2 (etidronik asit olarak)
+- TR-III-324: f: (i) Hidroalkolik bazlı parfümler
+- TR-III-324: f: (a) Durulanmayan cilt ürünleri ( yüz makyaj ürünleri, sprey/aerosol formundaki vücut losyonları, sprey, sprey/aerosol formundaki deodorant ve hidroalkolik parfümler hariç) ve durulanmayan saç ürünleri (sprey/ aerosol formdakiler hariç)
+- TR-III-324: f: (b) Yüz makyaj ürünleri ( dudak ürünleri, göz makyaj ürünleri ve makyaj çıkartıcılar hariç )
+- TR-III-324: f: (g) Durulanan cilt ürünleri (el yıkama hariç) ve durulanan saç ürünleri
+- TR-III-328: pilot: dipnot (1) kaynakta isaretli, kayitta islenmemis (footnotes[] yok)
+- TR-III-52: f: Etanol ve izopropil alkolü denatüre etmek için
 - TR-III-57: g: etiketsiz birden cok deger, yapilandirilmadi: % 3,5 (stronsiyum olarak). İzin verilen diğer stronsiyum ürünleri ile karıştırıldığında toplam stronsiyum içeriği % 3,5’i aşmamalıdır. % 2,1 (stronsiyum olarak). İzin verilen diğer stronsiyum ürünleri ile karıştırıldığında toplam stronsiyum içeriği % 
-- TR-III-63: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
 - TR-III-64: h: Tüm ürünler hidrojen peroksit açığa çıkarma gerekliliklerini karşılamalıdır
 - TR-III-65: h: Bitmiş üründe C14 veya daha az uzunlukta alkil zinciri olan benzalkonyum klorür, bromür ve sakkarinat konsantrasyonları % 0,1’i geçmemelidir (benzalkonyum klorür olarak)
 - TR-III-66: h: (a) Maksimum akrilamid kalıntı içeriği 0,1 mg/kg
 - TR-III-66: h: (b) Maksimum akrilamid kalıntı içeriği 0,5 mg/kg
 - TR-III-89: g: (b) Tek başına kullanıldığında % 0,01. Metil oktin karbonat ile kombine halde bulunduğunda, bitmiş üründeki toplam düzeyleri % 0,01’i aşmamalıdır. (bileşimde metil oktin karbonat düzeyi % 0,002’den fazla olmamalıdır.)
 - TR-III-98: h: (a,b,c) Nihai kullanıcının solunum yolu ile akciğerlerinin maruziyetine neden olabilecek uygulamalarda kullanılmamalıdır. . . . Bu seviyeler her çeşit salisilik asit kullanımı için geçerlidir
-- TR-III-98: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
-- TR-III-99: limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)
+- TR-III-98: f: (b) Vücut losyonu, göz farı, rimel, göz kalemi, ruj ve roll-on deodorant hariç Diğer ürünler
 - TR-III-9a: h: (a,b) ’yi veya sülfat tuzu olarak hesplanan maksimum konsantrasyon % 3,6’yı aşmamalıdır
 - TR-IV-126: h: safsızlık profili: , , toplam PAH (Polisiklik aromatik hidrokarbon) ≤ 500 ppb ve benzo(a)piren ≤ 5 ppb, dibenz(a
 - TR-IV-126: h: (h) antrasen ≤
 - TR-IV-126a: h: Yalnızca aşağıdaki nitelikleri taşıyan nanomateryallere izin verilir: — , safsızlık profili: , , toplam PAH (polisiklik aromatik hidrokarbon) ≤ 500 ppb ve benzo(a)piren ≤ 5 ppb, dibenz(a
 - TR-IV-126a: h: (h) antrasen ≤ , , ; — Primer partikül boyutu ≥ 20 nm
 - TR-IV-143: h: -Ek III, No 321'e uygun olarak kullanılacak, aerodinamik çapı ≤ 10 µm olan partiküllerin %1 veya daha fazlasını içeren toz halinde titanyum dioksit
+- TR-IV-59: f: uygulanan ürünlerde kullanılmamalıdır.
 - TR-IV-75: h: %1’den fazla 2-(6- hidroksi-3-okso-3H- ksanten- 9-y1) benzoik asit ve %2 2-(bromo-6- hidroksi-3-okso- 3H-ksanten-9-il) benzoik asit olmamalıdır
 - TR-IV-76: h: %1’den fazla 2- (6- hidroksi-3- okso-3H-ksanten- 9-y1) benzoik asit ve %2 2-(bromo- 6-hidroksi-3- okso- 3H- ksanten-9-il) benzoik asit olmamalıdır
 - TR-IV-77: g: Dudak ürünlerinde kullanıldığında %1
 - TR-IV-77: h: Dudak ürünlerinde kullanıldığında yalnızca serbest asit formunda
 - TR-IV-78: h: %1’den fazla 2- (6- hidroksi-3- okso-3Η ksanten- 9-il) benzoik asit ve %2 2-(bromo- 6-hidroksi-3- okso- 3H- ksanten-9-il) benzoik asit olmamalıdır
 - TR-IV-79: h: %1’den fazla 2- (6- hidroksi-3- okso-3Η ksanten- 9-il) benzoik asit ve %2 2-(bromo- 6-hidroksi-3- okso- 3H- ksanten-9-il) benzoik asit olmamalıdır
+- TR-V-3: pilot: dipnot (2) kaynakta isaretli, kayitta islenmemis (footnotes[] yok)
+- TR-V-3: pilot: dipnot (12) kaynakta isaretli, kayitta islenmemis (footnotes[] yok)
 - TR-V-51: h: Kaynağına bakılmaksızın, piyasay a/a olduğu kanıtlanmadan kullanılmamalıdır
+- TR-V-51: safsizlik esiginin olculdugu taban okunamadi (max_impurity_content): a arz edilen karışımlarda açığa çıkabilecek formaldehitin maksimum teorik konsantrasyonunun <% 0,1
 - TR-V-52: h: TiO2 üzerinde % 20 (a/a) AgCl
 - TR-V-59: g: % 0,2 (% 0,0024 gümüşe denk gelen)
 - TR-VI-10: dipnot (7): Oktokrilen’in bir safsızlık ve/veya bozunma ürünü olarak benzofenon eser düzeyde olmalıdır.
@@ -203,6 +245,19 @@ Yok.
 - TR-VI-27: h: (f) sütununun
 - TR-VI-27: h: (c) harfi altındaki ürün türleri için, bu girdinin
 - TR-VI-27: h: (g) sütununda verilen kullanıma hazır müstahzardaki maksimum konsantrasyon geçerlidir
+- TR-VI-27a: pilot other: elle modellenmis alanlarda bulunamadi: 99
+- TR-VI-27a: pilot other: elle modellenmis alanlarda bulunamadi: 5
+- TR-VI-27a: pilot other: elle modellenmis alanlarda bulunamadi: 16
+- TR-VI-27a: pilot other: elle modellenmis alanlarda bulunamadi: 6
+- TR-VI-27a: pilot other: elle modellenmis alanlarda bulunamadi: 7
+- TR-VI-27a: pilot other: elle modellenmis alanlarda bulunamadi: 0,7
+- TR-VI-27a: pilot other: elle modellenmis alanlarda bulunamadi: 3
+- TR-VI-27a: pilot other: elle modellenmis alanlarda bulunamadi: 9
+- TR-VI-27a: pilot other: elle modellenmis alanlarda bulunamadi: 10
+- TR-VI-27a: pilot other: elle modellenmis alanlarda bulunamadi: Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: — saflık ≥ % 99 — rutil form veya küresel, iğne veya m
+- TR-VI-27a: pilot other: elle modellenmis alanlarda bulunamadi: unrepresentable_conditions dolu
+- TR-VI-27a: pilot label_warnings: elle modellenmis alanlarda bulunamadi: Alümina ve Manganez Dioksit kombinasyo- nu ile kaplanmış Titanyum Dioksit (nano) içeren yüz ürünleri için: Dudaklarda ku
+- TR-VI-27a: pilot: dipnot (4) kaynakta isaretli, kayitta islenmemis (footnotes[] yok)
 - TR-VI-29: h: Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: — Ortalama (medyan) primer partikül büyüklüğü > 80 nm; — ; — Kaplanmamış
 - TR-VI-30a: h: Sadece aşağıdaki özelliklere sahip nanomateryallere izin verilir: — Saflığı ≥% 96 olmalı, vurtzit kristal yapılı ve çubuk benzeri, yıldız benzeri ve / veya izometrik şekillerde kümeler halinde fiziksel görünümü olmalı, sadece karbondioksit ve sudan oluşan safsızlıklar ile diğer safsızlıklar topla
 - TR-VI-34: h: Yalnızca aşağıdaki özelliklere sahip nanomalzemelere izin verilir: — — Medyan partikül boyutu D50 (Bu çapın altındaki sayının %50'si): ≥50nm boyut dağılımının sayısı -

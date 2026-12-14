@@ -89,6 +89,7 @@
     "other_conditions": "none",
     "label_warnings": "not_applicable",
     "footnotes": "complete",
+    "scope": "not_applicable",
     "unparsed": [
       "h: Ek III, No 321'e uygun olarak kullanılacak, aerodinamik çapı ≤ 10 µm olan, %1 veya daha fazla partikül içeren toz halinde titanyum dioksit. Ek III, No 321'deki",
       "h: (f) sütununun",
@@ -111,7 +112,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2). ELLE KONTROL: diger kosul var (h).",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py). ELLE KONTROL: diger kosul var (h).",
   "eu_counterpart": "EU-VI-27",
   "footnotes": [
     {
@@ -136,6 +137,11 @@
       "effect": "applied"
     }
   ],
+  "provenance": {
+    "importer": "import_tr_annex_v_vi.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -147,7 +153,7 @@
     "failed_checks": [
       "kapsam: structuring.other_conditions=none; structuring.unparsed (4 metin)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

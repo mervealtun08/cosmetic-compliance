@@ -32,6 +32,11 @@
   "verified_date": null,
   "eu_counterpart": "EU-II-1695",
   "notes": "applies_from: 32480 sayılı değişikliğin yayımı tarihinde yürürlüğe girdiği ikincil kaynaklarda belirtiliyor; Resmî Gazete yürürlük maddesinden teyit edilecek.",
+  "provenance": {
+    "importer": "elle",
+    "version": null,
+    "generated": null
+  },
   "verification": {
     "status": "otomatik_dogrulandi",
     "checks": [

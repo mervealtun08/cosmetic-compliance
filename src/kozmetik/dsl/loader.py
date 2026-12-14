@@ -83,21 +83,24 @@ KULLANILAN_YOLLAR = {
     "scope.nanomaterial_covered", "scope.nanomaterial_basis",
     "limits", "limits.applies_to", "limits.applies_to_all_of", "limits.except_product_types",
     "limits.max_percent", "limits.basis", "limits.equivalent_to", "limits.product_form", "limits.subpart",
-    "limits.product_text", "limits.source_text", "limits.concentration_in",
+    "limits.product_text", "limits.source_text", "limits.concentration_in", "limits.no_maximum",
     "requirements", "requirements.type", "requirements.source_text", "requirements.subparts",
     "requirements.value", "requirements.unit", "requirements.operator", "requirements.text",
     "requirements.product_types", "requirements.except_product_types", "requirements.related_entries",
     "requirements.declared_as", "requirements.leave_on_above_percent", "requirements.rinse_off_above_percent",
-    "requirements.above_percent", "requirements.body_area",
+    "requirements.above_percent", "requirements.body_area", "requirements.purpose", "requirements.annexes",
+    "requirements.concentration_in",
     "conditions", "conditions.applies_to_substances", "conditions.excluded_user_groups",
     "conditions.excluded_product_types", "conditions.exception_product_types",
     "dates", "dates.applies_from", "dates.placing_prohibited_from", "dates.availability_prohibited_from",
     "source", "source.file", "source.identifier", "source.location", "source.verbatim", "source.introduced_by",
     "eu_counterpart", "tr_counterpart", "related_rules", "structuring", "structuring.limits",
     "structuring.other_conditions", "structuring.label_warnings", "structuring.footnotes", "structuring.unparsed",
+    "structuring.scope",
     "unrepresentable_conditions", "warnings", "footnotes", "footnotes.related_entries",
     "verification", "verification.status", "verification.checks", "verification.failed_checks",
     "verification.date", "verification.by", "scope.covers_salts",
+    "provenance", "provenance.importer", "provenance.version", "provenance.generated",
 }
 
 
@@ -212,9 +215,10 @@ def kayit_esle(ham: dict[str, Any], dosya: str = "", klasor: str | None = None) 
             if ayr is not None and ayr.birim == "yuzde":
                 deger = ayr.deger
                 baz = baz or ayr.hesaplama_bazi
-        if deger is None:
+        sinirsiz = bool(lim.get("no_maximum"))
+        if deger is None and not sinirsiz:
             nedenler.append(f"sınır değeri ayrıştırılamadı: {lim.get('source_text')!r}")
-        if baz is None:
+        if baz is None and not sinirsiz:
             nedenler.append(f"hesaplama bazı yok (limits.basis): {lim.get('source_text')!r}")
         uyg = _liste(lim.get("applies_to_all_of")) or _liste(lim.get("applies_to"))
         if "unmapped_scope" in uyg:
@@ -232,6 +236,7 @@ def kayit_esle(ham: dict[str, Any], dosya: str = "", klasor: str | None = None) 
                 alt_bent=lim.get("subpart"),
                 urun_metni=lim.get("product_text"),
                 kaynak_metin=lim.get("source_text"),
+                sinirsiz=sinirsiz,
             )
         )
 
@@ -307,7 +312,7 @@ def kayit_esle(ham: dict[str, Any], dosya: str = "", klasor: str | None = None) 
             yasaklar.append(YasakKosulu("aerosol", True, r.get("source_text"), alt_bentler=r.get("subparts")))
 
     struct = ham.get("structuring") or {}
-    for k in ("limits", "other_conditions", "label_warnings", "footnotes"):
+    for k in ("limits", "other_conditions", "label_warnings", "footnotes", "scope"):
         if struct.get(k) in ("partial", "none"):
             nedenler.append(f"koşul serbest metin olarak kaldı (structuring.{k}={struct.get(k)})")
     if struct.get("unparsed"):
@@ -317,7 +322,7 @@ def kayit_esle(ham: dict[str, Any], dosya: str = "", klasor: str | None = None) 
 
     limit_degeri = limitler[0].limit_degeri if len(limitler) == 1 else None
     kisit = _kisit_tipi(ham, limitler, etiket_var, saflik_var)
-    if kisit == "azami_konsantrasyon" and any(l.limit_degeri is None for l in limitler):
+    if kisit == "azami_konsantrasyon" and any(l.limit_degeri is None and not l.sinirsiz for l in limitler):
         kisit = "kosullu_izin"
         nedenler.append("azami konsantrasyon kuralı ama sınır değeri yok")
 

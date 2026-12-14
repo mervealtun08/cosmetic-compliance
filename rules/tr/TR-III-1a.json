@@ -73,7 +73,11 @@
       "source_text": "% 0,1 (borik asit olarak)"
     },
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "other_products",
+      "except_product_types": [
+        "bath_shower_products",
+        "hair_waving_products"
+      ],
       "max_percent": 3.0,
       "basis": "as_equivalent",
       "equivalent_to": "borik asit",
@@ -143,14 +147,15 @@
     }
   ],
   "structuring": {
-    "limits": "partial",
+    "limits": "complete",
     "other_conditions": "partial",
     "label_warnings": "complete",
     "footnotes": "not_applicable",
+    "scope": "partial",
     "unparsed": [
       "h: (a) Serbest çözünebilir borat konsantrasyonu % 1,5 (borik asit olarak) ‘i aşması durumunda soyucu olarak ya da tahriş olmuş ciltte kullanılmamalıdır",
       "h: (c) Serbest çözünebilir borat konsantrasyonu % 1,5 (borik asit olarak) ‘i aşması durumunda soyucu olarak ya da tahriş olmuş ciltte kullanılmamalıdır",
-      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
+      "f: (a) Talk"
     ]
   },
   "dates": {
@@ -168,7 +173,12 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f); diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi kosulu var (f); diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -178,9 +188,9 @@
       "ab_tr_tutarlilik"
     ],
     "failed_checks": [
-      "kapsam: limits[0].applies_to unmapped_scope; limits[2].applies_to unmapped_scope; structuring.limits=partial; structuring.other_conditions=partial; structuring.unparsed (3 metin)"
+      "kapsam: limits[0].applies_to unmapped_scope; structuring.other_conditions=partial; structuring.scope=partial; structuring.unparsed (3 metin)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

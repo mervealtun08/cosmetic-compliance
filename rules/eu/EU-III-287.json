@@ -47,6 +47,7 @@
     "other_conditions": "complete",
     "label_warnings": "not_applicable",
     "footnotes": "complete",
+    "scope": "complete",
     "unparsed": [
       "g: (a) 5,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride and steartrimonium chloride set out in entry 286.",
       "g: (b) 3,0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride and steartrimonium chloride set out in entry 286.",
@@ -68,7 +69,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M6 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta. Tarihler: M6 (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri yapilandirilmadi (g).",
   "footnotes": [
     {
       "no": "19",
@@ -81,6 +82,11 @@
       "effect": "informative"
     }
   ],
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -92,7 +98,7 @@
     "failed_checks": [
       "kapsam: structuring.limits=none; structuring.unparsed (3 metin)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

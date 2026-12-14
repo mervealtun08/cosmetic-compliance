@@ -68,8 +68,8 @@ def compare_annex(annex):
         if e_cas != t_cas:
             cas_diff.append((entry, sorted(e_cas - t_cas), sorted(t_cas - e_cas), e["substance"]["name"]))
             problem = True
-        e_lim = sorted((limit_target(l), l["max_percent"]) for l in e.get("limits", []))
-        t_lim = sorted((limit_target(l), l["max_percent"]) for l in t.get("limits", []))
+        e_lim = sorted((limit_target(l), l.get("max_percent", -1)) for l in e.get("limits", []))
+        t_lim = sorted((limit_target(l), l.get("max_percent", -1)) for l in t.get("limits", []))
         if e_lim and t_lim and e_lim != t_lim:
             lim_diff.append((entry, e_lim, t_lim, e["substance"]["name"]))
             problem = True

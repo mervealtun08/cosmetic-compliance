@@ -21,6 +21,16 @@
     "nanomaterial_covered": true,
     "nanomaterial_basis": "annex_ii_not_exempted"
   },
+  "structuring": {
+    "limits": "not_applicable",
+    "label_warnings": "not_applicable",
+    "other_conditions": "none",
+    "footnotes": "not_applicable",
+    "scope": "not_applicable",
+    "unparsed": [
+      "ad: Polikloro bakır fitalosiyanin (Pigment Green 7; CI 74260) N29,N30,N31,N32kullanıldığında"
+    ]
+  },
   "dates": {
     "applies_from": "2023-11-08",
     "placing_prohibited_from": null,
@@ -36,19 +46,25 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_ii.py v0.2). ELLE KONTROL: kullanim baglami.",
+  "notes": "Otomatik aktarım (import_tr_annex_ii.py). ELLE KONTROL: kullanim baglami.",
   "eu_counterpart": "EU-II-1369",
+  "provenance": {
+    "importer": "import_tr_annex_ii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
-    "status": "otomatik_dogrulandi",
+    "status": "taslak",
     "checks": [
       "sema",
       "kaynak",
-      "kisit_tipi",
-      "kapsam",
-      "ab_tr_tutarlilik"
+      "kisit_tipi"
     ],
-    "failed_checks": [],
-    "date": "2026-12-11",
+    "failed_checks": [
+      "kapsam: structuring.other_conditions=none; structuring.unparsed (1 metin)",
+      "ab_tr_tutarlilik: AB–TR yapılandırma asimetrisi (other_conditions; tr_kaynak_kusuru: TR Word hucresi '... (Pigment Green 7; CI 74260) N29,N30,N31,N32kullanildiginda': 'sac boyasinda madde olarak' ifadesi k)"
+    ],
+    "date": "2026-12-14",
     "by": null
   }
 }

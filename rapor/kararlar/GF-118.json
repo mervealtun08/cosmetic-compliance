@@ -123,9 +123,9 @@
    "hesaplama_bazi": null,
    "sonuc": "uzman_incelemesi_gerekli",
    "ham_sonuc": "uygun",
-   "kategori": "kosullu_izin",
+   "kategori": "azami_konsantrasyon",
    "rol": "birincil",
-   "gerekce": "kapsam ve koşullar sağlandı; sayısal üst sınır yok",
+   "gerekce": "ürünün girdiği bentte sayısal üst sınır yok: (c) Diğer ürünler",
    "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.limits=partial; structuring.other_conditions=partial; structuring.unparsed (2 metin)); koşul serbest metin olarak kaldı (structuring.limits=partial); koşul serbest metin olarak kaldı (structuring.other_conditions=partial)",
    "hesap_adimlari": [
     "HM-04: 2 × 100/100 = 2"
@@ -251,7 +251,6 @@
   "[TR] TR-III-311 (TRIMETHYLBENZOYL DIPHENYLPHOSPHINE OXIDE): yalnız profesyonel kullanım — Profesyonel kullanım",
   "[TR] TR-III-313 (HEMA): yalnız profesyonel kullanım — Yalnızca profesyonel kullanım",
   "[TR] TR-III-314 (DI-HEMA TRIMETHYLHEXYL DICARBAMATE): yalnız profesyonel kullanım — Yalnızca profesyonel kullanım",
-  "[TR] TR-III-321 (TITANIUM DIOXIDE): ürün sayısal sınırı olmayan bent(ler)e (c) girebilir; o bentlerin koşulları uygulandı",
   "[TR] TR-IV-143 (TITANIUM DIOXIDE): ham madde belgesiyle doğrulanmalı — E 171(*)"
  ],
  "cakismalar": [
@@ -406,8 +405,8 @@
  ],
  "guvenilirlik_kapisi": "tam",
  "surumler": {
-  "kural_surumu": "kural-5c19d2f9cd616754",
-  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "kural_surumu": "kural-250ad6ae24b40654",
+  "kod_surumu": "0.1.0+24bc5a4990f83da0.git-4cb0a5ba",
   "veri_surumu": "sha256-03648b090a3820ba",
   "degerlendirme_tarihi": "2026-12-08"
  }

@@ -68,6 +68,13 @@
       "subpart": "a",
       "product_text": "gevşek toz formunda yüz ürünleri",
       "source_text": "%25"
+    },
+    {
+      "applies_to": "other_products",
+      "no_maximum": true,
+      "subpart": "c",
+      "product_text": "Diğer ürünler",
+      "source_text": "Diğer ürünler"
     }
   ],
   "requirements": [
@@ -84,6 +91,7 @@
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
     "footnotes": "not_applicable",
+    "scope": "complete",
     "unparsed": [
       "g: (b) Genel tüketiciler için %1,4 ve profesyonel kullanım için % 1,1",
       "h: (a,b) Sadece pigment formunda"
@@ -104,8 +112,13 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f); diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); diger kosul kismen yapilandirildi (structuring.unparsed).",
   "eu_counterpart": "EU-III-321",
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -117,7 +130,7 @@
     "failed_checks": [
       "kapsam: structuring.limits=partial; structuring.other_conditions=partial; structuring.unparsed (2 metin)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

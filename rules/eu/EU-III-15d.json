@@ -18,7 +18,7 @@
   },
   "scope": {
     "product_types": [
-      "unmapped_scope"
+      "callus_softener_products"
     ],
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
@@ -31,12 +31,10 @@
   },
   "limits": [
     {
-      "applies_to": "unmapped_scope",
+      "applies_to": "callus_softener_products",
       "max_percent": 1.5,
       "basis": "as_equivalent",
       "concentration_in": "ready_for_use_preparation",
-      "product_text": "Callosity softener/remover",
-      "source_text": "1,5 % ( 4 )",
       "equivalent_to": "sodium hydroxide"
     }
   ],
@@ -64,13 +62,11 @@
     }
   ],
   "structuring": {
-    "limits": "partial",
+    "limits": "complete",
     "other_conditions": "not_applicable",
     "label_warnings": "complete",
     "footnotes": "complete",
-    "unparsed": [
-      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
-    ]
+    "scope": "complete"
   },
   "dates": {
     "applies_from": "2016-05-12",
@@ -87,7 +83,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M13 (sources/eu_amendment_dates.json). ELLE KONTROL: urun tipi eslestirilemedi ('all' atanmadi): 'Callosity softener/remover'; sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta. Tarihler: M13 (sources/eu_amendment_dates.json).",
   "footnotes": [
     {
       "no": "4",
@@ -112,18 +108,22 @@
       "effect": "informative"
     }
   ],
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
-    "status": "taslak",
+    "status": "otomatik_dogrulandi",
     "checks": [
       "sema",
       "kaynak",
       "kisit_tipi",
+      "kapsam",
       "ab_tr_tutarlilik"
     ],
-    "failed_checks": [
-      "kapsam: scope.product_types unmapped_scope; limits[0].applies_to unmapped_scope; structuring.limits=partial; structuring.unparsed (1 metin)"
-    ],
-    "date": "2026-12-11",
+    "failed_checks": [],
+    "date": "2026-12-14",
     "by": null
   }
 }

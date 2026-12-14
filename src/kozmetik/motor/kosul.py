@@ -38,7 +38,7 @@ KATEGORI_TIPLERI: dict[str, list[str]] = {
     "tirnak urunu": ["nail_products"],
     "deodorant": ["deodorants_antiperspirants", "leave_on_products"],
     "parfum": ["fine_fragrance", "leave_on_products"],
-    "tuy dokucu": [],
+    "tuy dokucu": ["depilatory_products"],  # v2.1 (G2.1)
 }
 BOLGE_TIPLERI: dict[str, list[str]] = {
     "yuz": ["face_products"],
@@ -176,6 +176,13 @@ def urun_profili(u: UrunBilgisi, kutuphane) -> UrunProfili:
             olasi.update({"body_lotion", "body_cream"})
     if kat == "vucut losyonu":
         olasi.add("body_cream")
+    # v2.1 (G2.1): kaynakta kendi adiyla sayilan ama girdi kategorisinde olmayan urunler: kesin degil -> uzman
+    if kat == "sac kremi" or (kat is None and bolge == "sac"):
+        olasi.update({"hair_straightening_products", "hair_waving_products"})
+    if bolge == "kirpik":
+        olasi.add("eyelash_waving_products")
+    if bolge == "ayak":
+        olasi.add("callus_softener_products")
     olasi -= tipler
 
     # hiyerarşi: üst tipler eklenir
@@ -202,11 +209,26 @@ def tip_uyar(tip: str, profil: UrunProfili) -> bool:
     return tip == "all" or tip in profil.tipler
 
 
+def _kapsam_kopya(k: KuralKaydi, tipler: list[str]) -> KuralKaydi:
+    """Kapsam tipleri değiştirilmiş sığ kopya (yalnız kapsam_kontrol için)."""
+    import dataclasses
+    return dataclasses.replace(k, kapsam=dataclasses.replace(k.kapsam, urun_kategorisi=tipler))
+
+
 def kapsam_kontrol(k: KuralKaydi, profil: UrunProfili) -> tuple[bool | None, str]:
     """Ürün kuralın kapsamında mı? (True / False / None=belirlenemedi)."""
     tipler = k.kapsam.urun_kategorisi or ["all"]
-    if "unmapped_scope" in tipler:
+    eslenmemis = "unmapped_scope" in tipler
+    tipler = [t for t in tipler if t != "unmapped_scope"]
+    if eslenmemis and not tipler:
         return None, "kuralın ürün kapsamı kütüphanede eşlenmemiş"
+    if eslenmemis:
+        # v2.1 (kapanış turu G1.2): kapsamın bir bölümü eşlenmiş. Ürün eşlenen tipe giriyorsa değerlendirilir;
+        # girmiyorsa "kapsam dışı" DENMEZ (eşlenmemiş bent onu kapsayabilir) -> belirlenemedi.
+        r, neden = kapsam_kontrol(_kapsam_kopya(k, tipler), profil)
+        if r is False:
+            return None, f"ürün eşlenen kapsam tiplerine ({', '.join(tipler)}) girmiyor; kuralın eşlenmemiş bendi kapsıyor olabilir"
+        return r, neden
     kip_ok = kip_uyar(k.kapsam.urun_formu, profil)
     tip_formlari = k.kapsam.tip_formlari or {}
     tip_sonuc = False

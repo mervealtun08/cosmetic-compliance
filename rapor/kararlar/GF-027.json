@@ -7,12 +7,12 @@
  },
  "karar_gerekcesi": {
   "TR": [
-   "TR-III-2a (THIOGLYCOLIC ACID): alt sınır seçilemedi: alt bent (b) kapsamı eşlenmemiş: Tüy dökücüler (depilatuvarlar); ürün verisinden doğrulanamayan koşul: kullanıma hazır üründe pH 7 – 9,5; ürün verisinden doğrulanamayan koşul: kullanıma hazır üründe pH 7 – 9,5; ürün verisinden doğrulanamayan koşul: kullanıma hazır üründe pH 7 – 9,5",
+   "TR-III-2a (THIOGLYCOLIC ACID): alt sınır seçilemedi: alt bent (a(i)) 'hair_waving_products' tipine ürünün girip girmediği kesin değil; alt bent (a(i)) 'hair_straightening_products' tipine ürünün girip girmediği kesin değil; alt bent (a(ii)) 'hair_waving_products' tipine ürünün girip girmediği kesin değil; alt bent (a(ii)) 'hair_straightening_products' tipine ürünün girip girmediği kesin değil; ürün verisinden doğrulanamayan koşul: kullanıma hazır üründe pH 7 – 9,5",
    "TR-III-4 (AMMONIA): hesaplama bazı 'element_esdegeri' için dönüşüm yapılamadı: 'AMMONIA' için 'NH3' eşdeğeri katsayısı tabloda yok",
    "INPUT-KIMYASAL-REAKSIYON: Üretimde kimyasal reaksiyon beyan edilmiş; bitmiş ürün bileşimi girdiden farklıdır"
   ],
   "AB": [
-   "EU-III-2a (THIOGLYCOLIC ACID): alt sınır seçilemedi: alt bent (b) kapsamı eşlenmemiş: Depilatories; ürün verisinden doğrulanamayan koşul: ready for use pH 7 to 9,5; ürün verisinden doğrulanamayan koşul: ready for use pH 7 to 9,5; ürün verisinden doğrulanamayan koşul: ready for use pH 7 to 9,5",
+   "EU-III-2a (THIOGLYCOLIC ACID): alt sınır seçilemedi: alt bent (a(i)) 'hair_waving_products' tipine ürünün girip girmediği kesin değil; alt bent (a(i)) 'hair_straightening_products' tipine ürünün girip girmediği kesin değil; alt bent (a(ii)) 'hair_waving_products' tipine ürünün girip girmediği kesin değil; alt bent (a(ii)) 'hair_straightening_products' tipine ürünün girip girmediği kesin değil; ürün verisinden doğrulanamayan koşul: ready for use pH 7 to 9,5",
    "EU-III-4 (AMMONIA): hesaplama bazı 'element_esdegeri' için dönüşüm yapılamadı: 'AMMONIA' için 'NH 3' eşdeğeri katsayısı tabloda yok",
    "INPUT-KIMYASAL-REAKSIYON: Üretimde kimyasal reaksiyon beyan edilmiş; bitmiş ürün bileşimi girdiden farklıdır"
   ]
@@ -31,7 +31,7 @@
    "ham_sonuc": "uzman_incelemesi_gerekli",
    "kategori": "belirsizlik",
    "rol": "birincil",
-   "gerekce": "alt sınır seçilemedi: alt bent (b) kapsamı eşlenmemiş: Depilatories; ürün verisinden doğrulanamayan koşul: ready for use pH 7 to 9,5; ürün verisinden doğrulanamayan koşul: ready for use pH 7 to 9,5; ürün verisinden doğrulanamayan koşul: ready for use pH 7 to 9,5",
+   "gerekce": "alt sınır seçilemedi: alt bent (a(i)) 'hair_waving_products' tipine ürünün girip girmediği kesin değil; alt bent (a(i)) 'hair_straightening_products' tipine ürünün girip girmediği kesin değil; alt bent (a(ii)) 'hair_waving_products' tipine ürünün girip girmediği kesin değil; alt bent (a(ii)) 'hair_straightening_products' tipine ürünün girip girmediği kesin değil; ürün verisinden doğrulanamayan koşul: ready for use pH 7 to 9,5",
    "kapi_notu": null,
    "hesap_adimlari": [
     "HM-02: 12.5 × 80/100 = 10"
@@ -47,8 +47,8 @@
    },
    "yururluk_tarihi": "2015-08-10",
    "yururluk_durumu": "yururlukte",
-   "dogrulama_durumu": "taslak",
-   "guvenilir": false
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
   },
   {
    "yetki_alani": "AB",
@@ -95,7 +95,7 @@
    "ham_sonuc": "uzman_incelemesi_gerekli",
    "kategori": "belirsizlik",
    "rol": "birincil",
-   "gerekce": "alt sınır seçilemedi: alt bent (b) kapsamı eşlenmemiş: Tüy dökücüler (depilatuvarlar); ürün verisinden doğrulanamayan koşul: kullanıma hazır üründe pH 7 – 9,5; ürün verisinden doğrulanamayan koşul: kullanıma hazır üründe pH 7 – 9,5; ürün verisinden doğrulanamayan koşul: kullanıma hazır üründe pH 7 – 9,5",
+   "gerekce": "alt sınır seçilemedi: alt bent (a(i)) 'hair_waving_products' tipine ürünün girip girmediği kesin değil; alt bent (a(i)) 'hair_straightening_products' tipine ürünün girip girmediği kesin değil; alt bent (a(ii)) 'hair_waving_products' tipine ürünün girip girmediği kesin değil; alt bent (a(ii)) 'hair_straightening_products' tipine ürünün girip girmediği kesin değil; ürün verisinden doğrulanamayan koşul: kullanıma hazır üründe pH 7 – 9,5",
    "kapi_notu": null,
    "hesap_adimlari": [
     "HM-02: 12.5 × 80/100 = 10"
@@ -111,8 +111,8 @@
    },
    "yururluk_tarihi": "2023-11-08",
    "yururluk_durumu": "yururlukte",
-   "dogrulama_durumu": "taslak",
-   "guvenilir": false
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
   },
   {
    "yetki_alani": "TR",
@@ -170,7 +170,7 @@
    "gerekce": "AB Ek III s.2a",
    "kural_id": "EU-III-2a",
    "grup_adi": null,
-   "dogrulama_durumu": "taslak"
+   "dogrulama_durumu": "otomatik_dogrulandi"
   },
   {
    "yetki_alani": "AB",
@@ -182,7 +182,7 @@
    "gerekce": "AB Ek III s.2a",
    "kural_id": "EU-III-2a",
    "grup_adi": null,
-   "dogrulama_durumu": "taslak"
+   "dogrulama_durumu": "otomatik_dogrulandi"
   },
   {
    "yetki_alani": "AB",
@@ -194,19 +194,7 @@
    "gerekce": "AB Ek III s.2a",
    "kural_id": "EU-III-2a",
    "grup_adi": null,
-   "dogrulama_durumu": "taslak"
-  },
-  {
-   "yetki_alani": "AB",
-   "inci": "THIOGLYCOLIC ACID",
-   "C": 10.0,
-   "esik": null,
-   "tur": "uyari_metni",
-   "metin": "For professional use only Contains thioglycolate Follow the instructions",
-   "gerekce": "AB Ek III s.2a",
-   "kural_id": "EU-III-2a",
-   "grup_adi": null,
-   "dogrulama_durumu": "taslak"
+   "dogrulama_durumu": "otomatik_dogrulandi"
   },
   {
    "yetki_alani": "TR",
@@ -230,7 +218,7 @@
    "gerekce": "TR Ek III s.2a",
    "kural_id": "TR-III-2a",
    "grup_adi": null,
-   "dogrulama_durumu": "taslak"
+   "dogrulama_durumu": "otomatik_dogrulandi"
   },
   {
    "yetki_alani": "TR",
@@ -242,7 +230,7 @@
    "gerekce": "TR Ek III s.2a",
    "kural_id": "TR-III-2a",
    "grup_adi": null,
-   "dogrulama_durumu": "taslak"
+   "dogrulama_durumu": "otomatik_dogrulandi"
   },
   {
    "yetki_alani": "TR",
@@ -254,25 +242,10 @@
    "gerekce": "TR Ek III s.2a",
    "kural_id": "TR-III-2a",
    "grup_adi": null,
-   "dogrulama_durumu": "taslak"
-  },
-  {
-   "yetki_alani": "TR",
-   "inci": "THIOGLYCOLIC ACID",
-   "C": 10.0,
-   "esik": null,
-   "tur": "uyari_metni",
-   "metin": "Sadece profesyonel kullanım içindir. Tiyoglikolat içerir. Kullanım talimatlarına uyunuz.",
-   "gerekce": "TR Ek III s.2a",
-   "kural_id": "TR-III-2a",
-   "grup_adi": null,
-   "dogrulama_durumu": "taslak"
+   "dogrulama_durumu": "otomatik_dogrulandi"
   }
  ],
- "uyarilar": [
-  "[AB] EU-III-2a (THIOGLYCOLIC ACID): yalnız profesyonel kullanım — Professional use",
-  "[TR] TR-III-2a (THIOGLYCOLIC ACID): yalnız profesyonel kullanım — Profesyonel kullanım"
- ],
+ "uyarilar": [],
  "cakismalar": [],
  "eksik_veriler": [
   "INPUT-KIMYASAL-REAKSIYON: Üretimde kimyasal reaksiyon beyan edilmiş; bitmiş ürün bileşimi girdiden farklıdır",
@@ -424,8 +397,8 @@
  ],
  "guvenilirlik_kapisi": "tam",
  "surumler": {
-  "kural_surumu": "kural-5c19d2f9cd616754",
-  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "kural_surumu": "kural-250ad6ae24b40654",
+  "kod_surumu": "0.1.0+24bc5a4990f83da0.git-4cb0a5ba",
   "veri_surumu": "sha256-d484110ce8b5a580",
   "degerlendirme_tarihi": "2026-12-08"
  }

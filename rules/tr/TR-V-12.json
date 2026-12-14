@@ -70,6 +70,18 @@
   "verified_date": null,
   "eu_counterpart": "EU-V-12",
   "notes": "applies_from: Yönetmelik Madde 39 gereği yayımdan 6 ay sonra (8.11.2023). Eski 2005 yönetmeliğinde aynı sınırın daha önce de bulunup bulunmadığı bu projede kapsam dışı.",
+  "structuring": {
+    "limits": "complete",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable",
+    "footnotes": "not_applicable",
+    "scope": "not_applicable"
+  },
+  "provenance": {
+    "importer": "elle",
+    "version": null,
+    "generated": null
+  },
   "verification": {
     "status": "otomatik_dogrulandi",
     "checks": [
@@ -80,7 +92,7 @@
       "ab_tr_tutarlilik"
     ],
     "failed_checks": [],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

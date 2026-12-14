@@ -1,6 +1,6 @@
 # EU Ek IV otomatik aktarım raporu
 
-- Program: import_annex_iv.py v0.2
+- Program: import_annex_iv.py (zincir v2.4)
 - Okunan referans numarası: **154**
 - Kaldırılmış/boş: **0** 
 - Yazılan dosya: **153**  |  Korunan (elle yazılmış): **1**

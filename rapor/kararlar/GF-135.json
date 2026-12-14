@@ -7,15 +7,15 @@
  },
  "karar_gerekcesi": {
   "TR": [
-   "TR-III-15a (POTASSIUM HYDROXIDE): alt sınır seçilemedi: ürün tipi belirsiz: 'Tuy dokucu' kütüphanede karşılığı olan bir ürün tipi değil; ürün verisinden doğrulanamayan koşul: pH < 12,7; ürün verisinden doğrulanamayan koşul: pH < 11",
-   "TR-III-15d (POTASSIUM HYDROXIDE): kapsam belirlenemedi: kuralın ürün kapsamı kütüphanede eşlenmemiş",
-   "TR-III-2a (CALCIUM THIOGLYCOLATE): alt sınır seçilemedi: alt bent (b) kapsamı eşlenmemiş: Tüy dökücüler (depilatuvarlar); ürün verisinden doğrulanamayan koşul: kullanıma hazır üründe pH 7 – 9,5; ürün verisinden doğrulanamayan koşul: kullanıma hazır üründe pH 7 – 9,5; ürün verisinden doğrulanamayan koşul: kullanıma hazır üründe pH 7 – 12,7; ürün verisinden doğrulanamayan koşul: kullanıma hazır üründe pH 7 – 9,5; ürün verisinden doğrulanamayan koşul: kullanıma hazır üründe pH 7 – 9,5",
+   "TR-III-15a (POTASSIUM HYDROXIDE): ürün verisinden doğrulanamayan koşul: pH < 12,7",
+   "TR-III-15d (POTASSIUM HYDROXIDE): kapsam belirlenemedi: ürün tipi belirsiz: 'Tuy dokucu' kütüphanede karşılığı olan bir ürün tipi değil",
+   "TR-III-2a (CALCIUM THIOGLYCOLATE): hesaplama bazı 'element_esdegeri' için dönüşüm yapılamadı: 'CALCIUM THIOGLYCOLATE' için 'tiyoglikolik asit' eşdeğeri katsayısı tabloda yok; ürün verisinden doğrulanamayan koşul: kullanıma hazır üründe pH 7 – 12,7",
    "INPUT-KIMYASAL-REAKSIYON: Üretimde kimyasal reaksiyon beyan edilmiş; bitmiş ürün bileşimi girdiden farklıdır"
   ],
   "AB": [
-   "EU-III-15a (POTASSIUM HYDROXIDE): alt sınır seçilemedi: ürün tipi belirsiz: 'Tuy dokucu' kütüphanede karşılığı olan bir ürün tipi değil; ürün verisinden doğrulanamayan koşul: pH < 12,7; ürün verisinden doğrulanamayan koşul: pH < 11",
-   "EU-III-15d (POTASSIUM HYDROXIDE): kapsam belirlenemedi: kuralın ürün kapsamı kütüphanede eşlenmemiş",
-   "EU-III-2a (CALCIUM THIOGLYCOLATE): alt sınır seçilemedi: alt bent (b) kapsamı eşlenmemiş: Depilatories; ürün verisinden doğrulanamayan koşul: ready for use pH 7 to 9,5; ürün verisinden doğrulanamayan koşul: ready for use pH 7 to 9,5; ürün verisinden doğrulanamayan koşul: ready for use pH 7 to 12,7; ürün verisinden doğrulanamayan koşul: ready for use pH 7 to 9,5; ürün verisinden doğrulanamayan koşul: ready for use pH 7 to 9,5",
+   "EU-III-15a (POTASSIUM HYDROXIDE): ürün verisinden doğrulanamayan koşul: pH < 12,7",
+   "EU-III-15d (POTASSIUM HYDROXIDE): kapsam belirlenemedi: ürün tipi belirsiz: 'Tuy dokucu' kütüphanede karşılığı olan bir ürün tipi değil",
+   "EU-III-2a (CALCIUM THIOGLYCOLATE): hesaplama bazı 'element_esdegeri' için dönüşüm yapılamadı: 'CALCIUM THIOGLYCOLATE' için 'thioglycolic acid' eşdeğeri katsayısı tabloda yok; ürün verisinden doğrulanamayan koşul: ready for use pH 7 to 12,7",
    "INPUT-KIMYASAL-REAKSIYON: Üretimde kimyasal reaksiyon beyan edilmiş; bitmiş ürün bileşimi girdiden farklıdır"
   ]
  },
@@ -33,7 +33,7 @@
    "ham_sonuc": "uzman_incelemesi_gerekli",
    "kategori": "belirsizlik",
    "rol": "birincil",
-   "gerekce": "alt sınır seçilemedi: ürün tipi belirsiz: 'Tuy dokucu' kütüphanede karşılığı olan bir ürün tipi değil; ürün verisinden doğrulanamayan koşul: pH < 12,7; ürün verisinden doğrulanamayan koşul: pH < 11",
+   "gerekce": "ürün verisinden doğrulanamayan koşul: pH < 12,7",
    "kapi_notu": null,
    "hesap_adimlari": [
     "HM-10: 5 × 50/100 = 2.5"
@@ -49,8 +49,8 @@
    },
    "yururluk_tarihi": "2016-05-12",
    "yururluk_durumu": "yururlukte",
-   "dogrulama_durumu": "taslak",
-   "guvenilir": false
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
   },
   {
    "yetki_alani": "AB",
@@ -65,7 +65,7 @@
    "ham_sonuc": "uzman_incelemesi_gerekli",
    "kategori": "belirsizlik",
    "rol": "birincil",
-   "gerekce": "kapsam belirlenemedi: kuralın ürün kapsamı kütüphanede eşlenmemiş",
+   "gerekce": "kapsam belirlenemedi: ürün tipi belirsiz: 'Tuy dokucu' kütüphanede karşılığı olan bir ürün tipi değil",
    "kapi_notu": null,
    "hesap_adimlari": [
     "HM-10: 5 × 50/100 = 2.5"
@@ -81,8 +81,8 @@
    },
    "yururluk_tarihi": "2016-05-12",
    "yururluk_durumu": "yururlukte",
-   "dogrulama_durumu": "taslak",
-   "guvenilir": false
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
   },
   {
    "yetki_alani": "AB",
@@ -90,14 +90,14 @@
    "inci": "CALCIUM THIOGLYCOLATE",
    "C_min": 5.5,
    "C_max": 5.5,
-   "sinir": null,
-   "karsilastirma": null,
-   "hesaplama_bazi": null,
+   "sinir": 5.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "'CALCIUM THIOGLYCOLATE' için 'thioglycolic acid' eşdeğeri katsayısı tabloda yok",
    "sonuc": "uzman_incelemesi_gerekli",
    "ham_sonuc": "uzman_incelemesi_gerekli",
-   "kategori": "belirsizlik",
+   "kategori": "azami_konsantrasyon",
    "rol": "birincil",
-   "gerekce": "alt sınır seçilemedi: alt bent (b) kapsamı eşlenmemiş: Depilatories; ürün verisinden doğrulanamayan koşul: ready for use pH 7 to 9,5; ürün verisinden doğrulanamayan koşul: ready for use pH 7 to 9,5; ürün verisinden doğrulanamayan koşul: ready for use pH 7 to 12,7; ürün verisinden doğrulanamayan koşul: ready for use pH 7 to 9,5; ürün verisinden doğrulanamayan koşul: ready for use pH 7 to 9,5",
+   "gerekce": "hesaplama bazı 'element_esdegeri' için dönüşüm yapılamadı: 'CALCIUM THIOGLYCOLATE' için 'thioglycolic acid' eşdeğeri katsayısı tabloda yok; ürün verisinden doğrulanamayan koşul: ready for use pH 7 to 12,7",
    "kapi_notu": null,
    "hesap_adimlari": [
     "HM-11: 5.5 × 100/100 = 5.5"
@@ -113,8 +113,8 @@
    },
    "yururluk_tarihi": "2015-08-10",
    "yururluk_durumu": "yururlukte",
-   "dogrulama_durumu": "taslak",
-   "guvenilir": false
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
   },
   {
    "yetki_alani": "TR",
@@ -129,7 +129,7 @@
    "ham_sonuc": "uzman_incelemesi_gerekli",
    "kategori": "belirsizlik",
    "rol": "birincil",
-   "gerekce": "alt sınır seçilemedi: ürün tipi belirsiz: 'Tuy dokucu' kütüphanede karşılığı olan bir ürün tipi değil; ürün verisinden doğrulanamayan koşul: pH < 12,7; ürün verisinden doğrulanamayan koşul: pH < 11",
+   "gerekce": "ürün verisinden doğrulanamayan koşul: pH < 12,7",
    "kapi_notu": null,
    "hesap_adimlari": [
     "HM-10: 5 × 50/100 = 2.5"
@@ -161,7 +161,7 @@
    "ham_sonuc": "uzman_incelemesi_gerekli",
    "kategori": "belirsizlik",
    "rol": "birincil",
-   "gerekce": "kapsam belirlenemedi: kuralın ürün kapsamı kütüphanede eşlenmemiş",
+   "gerekce": "kapsam belirlenemedi: ürün tipi belirsiz: 'Tuy dokucu' kütüphanede karşılığı olan bir ürün tipi değil",
    "kapi_notu": null,
    "hesap_adimlari": [
     "HM-10: 5 × 50/100 = 2.5"
@@ -177,8 +177,8 @@
    },
    "yururluk_tarihi": "2023-11-08",
    "yururluk_durumu": "yururlukte",
-   "dogrulama_durumu": "taslak",
-   "guvenilir": false
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
   },
   {
    "yetki_alani": "TR",
@@ -186,14 +186,14 @@
    "inci": "CALCIUM THIOGLYCOLATE",
    "C_min": 5.5,
    "C_max": 5.5,
-   "sinir": null,
-   "karsilastirma": null,
-   "hesaplama_bazi": null,
+   "sinir": 5.0,
+   "karsilastirma": "<=",
+   "hesaplama_bazi": "'CALCIUM THIOGLYCOLATE' için 'tiyoglikolik asit' eşdeğeri katsayısı tabloda yok",
    "sonuc": "uzman_incelemesi_gerekli",
    "ham_sonuc": "uzman_incelemesi_gerekli",
-   "kategori": "belirsizlik",
+   "kategori": "azami_konsantrasyon",
    "rol": "birincil",
-   "gerekce": "alt sınır seçilemedi: alt bent (b) kapsamı eşlenmemiş: Tüy dökücüler (depilatuvarlar); ürün verisinden doğrulanamayan koşul: kullanıma hazır üründe pH 7 – 9,5; ürün verisinden doğrulanamayan koşul: kullanıma hazır üründe pH 7 – 9,5; ürün verisinden doğrulanamayan koşul: kullanıma hazır üründe pH 7 – 12,7; ürün verisinden doğrulanamayan koşul: kullanıma hazır üründe pH 7 – 9,5; ürün verisinden doğrulanamayan koşul: kullanıma hazır üründe pH 7 – 9,5",
+   "gerekce": "hesaplama bazı 'element_esdegeri' için dönüşüm yapılamadı: 'CALCIUM THIOGLYCOLATE' için 'tiyoglikolik asit' eşdeğeri katsayısı tabloda yok; ürün verisinden doğrulanamayan koşul: kullanıma hazır üründe pH 7 – 12,7",
    "kapi_notu": null,
    "hesap_adimlari": [
     "HM-11: 5.5 × 100/100 = 5.5"
@@ -209,8 +209,8 @@
    },
    "yururluk_tarihi": "2023-11-08",
    "yururluk_durumu": "yururlukte",
-   "dogrulama_durumu": "taslak",
-   "guvenilir": false
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
   }
  ],
  "etiket_yukumlulukleri": [
@@ -224,19 +224,7 @@
    "gerekce": "AB Ek III s.2a",
    "kural_id": "EU-III-2a",
    "grup_adi": null,
-   "dogrulama_durumu": "taslak"
-  },
-  {
-   "yetki_alani": "AB",
-   "inci": "CALCIUM THIOGLYCOLATE",
-   "C": 5.5,
-   "esik": null,
-   "tur": "uyari_metni",
-   "metin": "Wear suitable gloves",
-   "gerekce": "AB Ek III s.2a",
-   "kural_id": "EU-III-2a",
-   "grup_adi": null,
-   "dogrulama_durumu": "taslak"
+   "dogrulama_durumu": "otomatik_dogrulandi"
   },
   {
    "yetki_alani": "AB",
@@ -248,31 +236,7 @@
    "gerekce": "AB Ek III s.2a",
    "kural_id": "EU-III-2a",
    "grup_adi": null,
-   "dogrulama_durumu": "taslak"
-  },
-  {
-   "yetki_alani": "AB",
-   "inci": "CALCIUM THIOGLYCOLATE",
-   "C": 5.5,
-   "esik": null,
-   "tur": "uyari_metni",
-   "metin": "For professional use only Contains thioglycolate Follow the instructions",
-   "gerekce": "AB Ek III s.2a",
-   "kural_id": "EU-III-2a",
-   "grup_adi": null,
-   "dogrulama_durumu": "taslak"
-  },
-  {
-   "yetki_alani": "AB",
-   "inci": "POTASSIUM HYDROXIDE",
-   "C": 2.5,
-   "esik": null,
-   "tur": "uyari_metni",
-   "metin": "Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children For professional use only Avoid contact with eyes Can cause blindness",
-   "gerekce": "AB Ek III s.15a",
-   "kural_id": "EU-III-15a",
-   "grup_adi": null,
-   "dogrulama_durumu": "taslak"
+   "dogrulama_durumu": "otomatik_dogrulandi"
   },
   {
    "yetki_alani": "AB",
@@ -284,7 +248,7 @@
    "gerekce": "AB Ek III s.15a",
    "kural_id": "EU-III-15a",
    "grup_adi": null,
-   "dogrulama_durumu": "taslak"
+   "dogrulama_durumu": "otomatik_dogrulandi"
   },
   {
    "yetki_alani": "TR",
@@ -296,19 +260,7 @@
    "gerekce": "TR Ek III s.2a",
    "kural_id": "TR-III-2a",
    "grup_adi": null,
-   "dogrulama_durumu": "taslak"
-  },
-  {
-   "yetki_alani": "TR",
-   "inci": "CALCIUM THIOGLYCOLATE",
-   "C": 5.5,
-   "esik": null,
-   "tur": "uyari_metni",
-   "metin": "Uygun eldiven kullanınız.",
-   "gerekce": "TR Ek III s.2a",
-   "kural_id": "TR-III-2a",
-   "grup_adi": null,
-   "dogrulama_durumu": "taslak"
+   "dogrulama_durumu": "otomatik_dogrulandi"
   },
   {
    "yetki_alani": "TR",
@@ -319,42 +271,6 @@
    "metin": "Tiyoglikolat içerir. Kullanım talimatlarına uyunuz. Çocukların erişebileceği yerlerden uzak tutunuz.",
    "gerekce": "TR Ek III s.2a",
    "kural_id": "TR-III-2a",
-   "grup_adi": null,
-   "dogrulama_durumu": "taslak"
-  },
-  {
-   "yetki_alani": "TR",
-   "inci": "CALCIUM THIOGLYCOLATE",
-   "C": 5.5,
-   "esik": null,
-   "tur": "uyari_metni",
-   "metin": "Sadece profesyonel kullanım içindir. Tiyoglikolat içerir. Kullanım talimatlarına uyunuz.",
-   "gerekce": "TR Ek III s.2a",
-   "kural_id": "TR-III-2a",
-   "grup_adi": null,
-   "dogrulama_durumu": "taslak"
-  },
-  {
-   "yetki_alani": "TR",
-   "inci": "POTASSIUM HYDROXIDE",
-   "C": 2.5,
-   "esik": null,
-   "tur": "uyari_metni",
-   "metin": "Alkali içerir. Göz ile temasından kaçınınız. Körlüğe neden olabilir. Çocukların erişebileceği yerlerden uzak tutunuz.",
-   "gerekce": "TR Ek III s.15a",
-   "kural_id": "TR-III-15a",
-   "grup_adi": null,
-   "dogrulama_durumu": "otomatik_dogrulandi"
-  },
-  {
-   "yetki_alani": "TR",
-   "inci": "POTASSIUM HYDROXIDE",
-   "C": 2.5,
-   "esik": null,
-   "tur": "uyari_metni",
-   "metin": "Sadece profesyonel kullanım içindir. Göz ile temasından kaçınınız. Körlüğe neden olabilir.",
-   "gerekce": "TR Ek III s.15a",
-   "kural_id": "TR-III-15a",
    "grup_adi": null,
    "dogrulama_durumu": "otomatik_dogrulandi"
   },
@@ -371,13 +287,7 @@
    "dogrulama_durumu": "otomatik_dogrulandi"
   }
  ],
- "uyarilar": [
-  "[AB] EU-III-15a (POTASSIUM HYDROXIDE): yalnız profesyonel kullanım — Professional use",
-  "[AB] EU-III-2a (CALCIUM THIOGLYCOLATE): yalnız profesyonel kullanım — For professional use",
-  "[AB] EU-III-2a (CALCIUM THIOGLYCOLATE): yalnız profesyonel kullanım — Professional use",
-  "[TR] TR-III-15a (POTASSIUM HYDROXIDE): yalnız profesyonel kullanım — Profesyonel Kullanım",
-  "[TR] TR-III-2a (CALCIUM THIOGLYCOLATE): yalnız profesyonel kullanım — Profesyonel kullanım"
- ],
+ "uyarilar": [],
  "cakismalar": [
   {
    "yetki_alani": "TR",
@@ -399,18 +309,15 @@
   "HM-12 (POLYFIX ZRC 50 TB): bileşim durumu 'beyan_edilmemis'; 'ZINC RICINOLEATE' payı için TDS/bileşim belgesi gerekli",
   "INPUT-KIMYASAL-REAKSIYON: Üretimde kimyasal reaksiyon beyan edilmiş; bitmiş ürün bileşimi girdiden farklıdır",
   "[AB] CALCIUM THIOGLYCOLATE: EU-III-2a — ready for use pH 7 to 12,7",
-  "[AB] CALCIUM THIOGLYCOLATE: EU-III-2a — ready for use pH 7 to 9,5",
-  "[AB] POTASSIUM HYDROXIDE: EU-III-15a — pH < 11",
   "[AB] POTASSIUM HYDROXIDE: EU-III-15a — pH < 12,7",
   "[TR] CALCIUM THIOGLYCOLATE: TR-III-2a — kullanıma hazır üründe pH 7 – 12,7",
-  "[TR] CALCIUM THIOGLYCOLATE: TR-III-2a — kullanıma hazır üründe pH 7 – 9,5",
-  "[TR] POTASSIUM HYDROXIDE: TR-III-15a — pH < 11",
   "[TR] POTASSIUM HYDROXIDE: TR-III-15a — pH < 12,7"
  ],
  "kapsam_disi": false,
  "urun_profili": {
   "tipler": [
    "body_products",
+   "depilatory_products",
    "rinse_off_products"
   ],
   "kip": "not_sprayed",
@@ -851,8 +758,8 @@
  ],
  "guvenilirlik_kapisi": "tam",
  "surumler": {
-  "kural_surumu": "kural-5c19d2f9cd616754",
-  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "kural_surumu": "kural-250ad6ae24b40654",
+  "kod_surumu": "0.1.0+24bc5a4990f83da0.git-4cb0a5ba",
   "veri_surumu": "sha256-c2a81c4c0068cd9b",
   "degerlendirme_tarihi": "2026-12-08"
  }

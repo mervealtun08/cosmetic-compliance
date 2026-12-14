@@ -14,7 +14,7 @@ import sys
 from pathlib import Path
 
 REPORT = Path("docs/import-reports/eu-tr-structuring-symmetry.md")
-FIELDS = ("limits", "other_conditions", "label_warnings")
+FIELDS = ("limits", "other_conditions", "label_warnings", "scope")  # v2.2: scope (urun tipi sutunu) eklendi
 STRUCTURED = {"complete", "partial", "none"}
 
 # entry -> (tur, gerekce). tur: gercek_fark | tr_kaynak_kusuru | elle (iki dilde de elle yapilandirilacak)
@@ -28,8 +28,22 @@ KNOWN = {
                             "TR (a) bendinde urunler noktalamasiz siralandigi icin sinir urun tipine baglanamadi."),
     "VI-28": ("gercek_fark", "AB DnHexP safsizlik siniri (10 ppm) ekledi; TR'de h bos (docs/eu-tr-differences.md)."),
     "III-21": ("tr_kaynak_kusuru", "TR Word hucresi '(b) %0,2 (kinin' ile bitiyor; esas ifadesi eksik."),
-    "III-2a": ("elle", "Ic ice (a)(i)/(ii) bentleri; AB h metninde (i)/(ii) etiketli, TR'de etiketsiz. Iki dilde de elle yapilandirilmali."),
-    "III-15a": ("elle", "Ic ice (b)(i)/(ii) bentleri; AB g metninde (b)(i)/(ii) etiketleri kayip. Iki dilde de elle yapilandirilmali."),
+    # Kapanis turu G1.2 (2026-12-14): III-15a ve III-2a artik iki dilde de kaynak satir yapisindan yapilandiriliyor (KNOWN'dan cikti)
+    "III-57": ("tr_kaynak_kusuru", "TR Word hucresinde (a)/(b) degerleri ayri satirda degil ve etiketsiz ('% 3,5 (stronsiyum "
+                                   "olarak) ... % 2,1 ...'); AB HTML'de her deger kendi bent satirinda. Etiketsiz coklu deger "
+                                   "bende baglanmaz (DECISIONS 52)."),
+    # Kapanis turu G2.2 (2026-12-14): structuring.scope (urun tipi sutunu) simetriye eklendi
+    "III-24": ("gercek_fark", "AB f sutununda dort bent (yas gruplarina gore dis macunu, agiz gargarasi, diger urunler); "
+                              "TR satirinda f bos, tek sinir tum urunlere."),
+    "IV-59": ("tr_kaynak_kusuru", "TR Word hucresi yalniz 'uygulanan ürünlerde kullanılmamalıdır.' (urun tipi sozcugu "
+                                  "kaynakta yok); AB 'Not to be used in products applied on mucous membranes'."),
+    # Kapanis turu G1.1 (2026-12-14): Ek II adindaki kosullar
+    "II-1597": ("gercek_fark", "AB adi 'with the exception of silver zinc zeolite under ... entry 61 in Annex V'; TR adi yalniz "
+                               "'Gumus cinko zeolit' ve TR Ek V'te 61. sira yok (TR'de istisna yok)."),
+    "II-1368": ("tr_kaynak_kusuru", "TR Word hucresi '... (Direct Blue 86; CI 74180) N29,N30,N31,N32kullanildiginda': "
+                                    "'sac boyasinda madde olarak' ifadesi kaynakta yok; AB'de kapsam hair_dye_products."),
+    "II-1369": ("tr_kaynak_kusuru", "TR Word hucresi '... (Pigment Green 7; CI 74260) N29,N30,N31,N32kullanildiginda': "
+                                    "'sac boyasinda madde olarak' ifadesi kaynakta yok; AB'de kapsam hair_dye_products."),
 }
 
 

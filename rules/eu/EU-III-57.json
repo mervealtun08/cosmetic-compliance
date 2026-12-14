@@ -31,7 +31,79 @@
     "other": "",
     "label_warnings": "Contains strontium chloride Frequent use by children is not advisable"
   },
+  "limits": [
+    {
+      "applies_to": "oral_products",
+      "max_percent": 3.5,
+      "basis": "as_equivalent",
+      "equivalent_to": "strontium",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Oral products",
+      "source_text": "3,5 % (as strontium). When mixed with other permitted strontium compounds the total strontium content must not exceed 3,5 %"
+    },
+    {
+      "applies_to": "shampoo",
+      "max_percent": 2.1,
+      "basis": "as_equivalent",
+      "equivalent_to": "strontium",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Shampoo and face products",
+      "source_text": "2,1 % (as strontium). When mixed with other permitted strontium compounds the total strontium content must not exceed 2,1 %"
+    },
+    {
+      "applies_to": "face_products",
+      "max_percent": 2.1,
+      "basis": "as_equivalent",
+      "equivalent_to": "strontium",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Shampoo and face products",
+      "source_text": "2,1 % (as strontium). When mixed with other permitted strontium compounds the total strontium content must not exceed 2,1 %"
+    }
+  ],
   "requirements": [
+    {
+      "type": "group_total_max",
+      "subparts": [
+        "a"
+      ],
+      "text": "strontium compounds",
+      "value": 3.5,
+      "operator": "<=",
+      "operator_source": "condition_text",
+      "unit": "%",
+      "source_text": "When mixed with other permitted strontium compounds the total strontium content must not exceed 3,5 %",
+      "related_entries": [
+        "III-57",
+        "III-58",
+        "III-63",
+        "III-64"
+      ],
+      "basis": "as_equivalent",
+      "equivalent_to": "strontium"
+    },
+    {
+      "type": "group_total_max",
+      "subparts": [
+        "b"
+      ],
+      "text": "strontium compounds",
+      "value": 2.1,
+      "operator": "<=",
+      "operator_source": "condition_text",
+      "unit": "%",
+      "source_text": "When mixed with other permitted strontium compounds the total strontium content must not exceed 2,1 %",
+      "related_entries": [
+        "III-57",
+        "III-58",
+        "III-63",
+        "III-64"
+      ],
+      "basis": "as_equivalent",
+      "equivalent_to": "strontium"
+    },
     {
       "type": "label_warning",
       "text": "Contains strontium chloride Frequent use by children is not advisable",
@@ -39,13 +111,11 @@
     }
   ],
   "structuring": {
-    "limits": "none",
+    "limits": "complete",
     "other_conditions": "not_applicable",
     "label_warnings": "complete",
     "footnotes": "not_applicable",
-    "unparsed": [
-      "g: etiketsiz birden cok deger, yapilandirilmadi: 3,5 % (as strontium). When mixed with other permitted strontium compounds the total strontium content must not exceed 3,5 % 2,1 % (as strontium). When mixed with other permitted strontium compounds the total strontium content must not exceed 2,1 %"
-    ]
+    "scope": "complete"
   },
   "dates": {
     "applies_from": "2013-07-11",
@@ -62,19 +132,24 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta.",
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
       "sema",
       "kaynak",
       "kisit_tipi",
-      "ab_tr_tutarlilik"
+      "kapsam"
     ],
     "failed_checks": [
-      "kapsam: structuring.limits=none; structuring.unparsed (1 metin)"
+      "ab_tr_tutarlilik: AB–TR yapılandırma asimetrisi (limits; tr_kaynak_kusuru: TR Word hucresinde (a)/(b) degerleri ayri satirda degil ve etiketsiz ('% 3,5 (stronsiyum olarak) ... % 2,1 ...'); AB HTM)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

@@ -22,6 +22,23 @@
     "nanomaterial_covered": true,
     "nanomaterial_basis": "annex_ii_not_exempted"
   },
+  "requirements": [
+    {
+      "type": "prohibited_only_for_purpose",
+      "purpose": "fragrance_ingredient",
+      "source_text": "when used as a fragrance ingredient"
+    }
+  ],
+  "structuring": {
+    "limits": "not_applicable",
+    "label_warnings": "not_applicable",
+    "other_conditions": "partial",
+    "footnotes": "not_applicable",
+    "scope": "not_applicable",
+    "unparsed": [
+      "ad: Verbena essential oils (Lippia citriodora Kunth.) and derivatives other than absolute when used as a fragrance ingredient"
+    ]
+  },
   "dates": {
     "applies_from": "2013-07-11",
     "placing_prohibited_from": null,
@@ -37,18 +54,24 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M1 (sources/eu_amendment_dates.json). ELLE KONTROL: istisna/kosul; kullanim baglami.",
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py). Tarihler: M1 (sources/eu_amendment_dates.json). ELLE KONTROL: istisna/kosul; kullanim baglami.",
+  "provenance": {
+    "importer": "import_eu_annex_ii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
-    "status": "otomatik_dogrulandi",
+    "status": "taslak",
     "checks": [
       "sema",
       "kaynak",
       "kisit_tipi",
-      "kapsam",
       "ab_tr_tutarlilik"
     ],
-    "failed_checks": [],
-    "date": "2026-12-11",
+    "failed_checks": [
+      "kapsam: structuring.other_conditions=partial; structuring.unparsed (1 metin)"
+    ],
+    "date": "2026-12-14",
     "by": null
   }
 }

@@ -41,7 +41,12 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M1 (sources/eu_amendment_dates.json).",
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py). Tarihler: M1 (sources/eu_amendment_dates.json).",
+  "provenance": {
+    "importer": "import_eu_annex_ii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "otomatik_dogrulandi",
     "checks": [
@@ -52,7 +57,7 @@
       "ab_tr_tutarlilik"
     ],
     "failed_checks": [],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

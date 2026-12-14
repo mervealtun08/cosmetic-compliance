@@ -32,14 +32,34 @@
     "other": "",
     "label_warnings": ""
   },
+  "limits": [
+    {
+      "applies_to": "hair_products",
+      "max_percent": 1.5,
+      "basis": "as_equivalent",
+      "equivalent_to": "etidronic acid",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Hair- product",
+      "source_text": "1,5 % (as etidronic acid)"
+    },
+    {
+      "applies_to": "soap",
+      "max_percent": 0.2,
+      "basis": "as_equivalent",
+      "equivalent_to": "etidronic acid",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Soap",
+      "source_text": "0,2 % (as etidronic acid)"
+    }
+  ],
   "structuring": {
-    "limits": "none",
+    "limits": "complete",
     "other_conditions": "not_applicable",
     "label_warnings": "not_applicable",
     "footnotes": "not_applicable",
-    "unparsed": [
-      "g: 1,5 % (as etidronic acid) 0,2 % (as etidronic acid)"
-    ]
+    "scope": "complete"
   },
   "dates": {
     "applies_from": "2013-07-11",
@@ -56,19 +76,23 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta.",
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
-    "status": "taslak",
+    "status": "otomatik_dogrulandi",
     "checks": [
       "sema",
       "kaynak",
       "kisit_tipi",
+      "kapsam",
       "ab_tr_tutarlilik"
     ],
-    "failed_checks": [
-      "kapsam: structuring.limits=none; structuring.unparsed (1 metin)"
-    ],
-    "date": "2026-12-11",
+    "failed_checks": [],
+    "date": "2026-12-14",
     "by": null
   }
 }

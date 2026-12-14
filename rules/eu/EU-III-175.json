@@ -38,6 +38,13 @@
       "subpart": "b",
       "product_text": "Other products",
       "source_text": "0,01 %"
+    },
+    {
+      "applies_to": "oral_products",
+      "no_maximum": true,
+      "subpart": "a",
+      "product_text": "Oral products",
+      "source_text": "Oral products"
     }
   ],
   "requirements": [
@@ -55,7 +62,8 @@
     "limits": "complete",
     "other_conditions": "complete",
     "label_warnings": "not_applicable",
-    "footnotes": "complete"
+    "footnotes": "complete",
+    "scope": "complete"
   },
   "dates": {
     "applies_from": "2023-08-16",
@@ -72,7 +80,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M49; dipnot (38) (sources/eu_amendment_dates.json).",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta. Tarihler: M49; dipnot (38) (sources/eu_amendment_dates.json).",
   "footnotes": [
     {
       "no": "38",
@@ -82,6 +90,11 @@
       "effect": "dates"
     }
   ],
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "otomatik_dogrulandi",
     "checks": [
@@ -92,7 +105,7 @@
       "ab_tr_tutarlilik"
     ],
     "failed_checks": [],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

@@ -36,18 +36,24 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_ii.py v0.2). Tarihler: M1 (sources/eu_amendment_dates.json).",
+  "notes": "Otomatik aktarım (import_eu_annex_ii.py). Tarihler: M1 (sources/eu_amendment_dates.json).",
+  "provenance": {
+    "importer": "import_eu_annex_ii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
-    "status": "otomatik_dogrulandi",
+    "status": "taslak",
     "checks": [
       "sema",
       "kaynak",
       "kisit_tipi",
-      "kapsam",
-      "ab_tr_tutarlilik"
+      "kapsam"
     ],
-    "failed_checks": [],
-    "date": "2026-12-11",
+    "failed_checks": [
+      "ab_tr_tutarlilik: AB–TR yapılandırma asimetrisi (other_conditions; tr_kaynak_kusuru: TR Word hucresi '... (Direct Blue 86; CI 74180) N29,N30,N31,N32kullanildiginda': 'sac boyasinda madde olarak' ifadesi ka)"
+    ],
+    "date": "2026-12-14",
     "by": null
   }
 }

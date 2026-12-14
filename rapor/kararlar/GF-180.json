@@ -1,16 +1,18 @@
 {
  "vaka_kodu": "GF-180",
- "karar": "uygun",
+ "karar": "uzman_incelemesi_gerekli",
  "yetki_alani_sonuclari": {
-  "TR": "uygun",
-  "AB": "uygun"
+  "TR": "uzman_incelemesi_gerekli",
+  "AB": "uzman_incelemesi_gerekli"
  },
  "karar_gerekcesi": {
   "TR": [
-   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+   "TR-V-3 (SALICYLIC ACID): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.footnotes=none; structuring.unparsed (2 metin)); koşul serbest metin olarak kaldı (structuring.footnotes=none)",
+   "kural_dogrulanmamis: TR-V-3: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)"
   ],
   "AB": [
-   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+   "EU-V-3 (SALICYLIC ACID): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.footnotes=none; structuring.unparsed (2 metin)); koşul serbest metin olarak kaldı (structuring.footnotes=none)",
+   "kural_dogrulanmamis: EU-V-3: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)"
   ]
  },
  "tetiklenen_kurallar": [
@@ -23,12 +25,12 @@
    "sinir": 0.5,
    "karsilastirma": "<=",
    "hesaplama_bazi": "doğrudan",
-   "sonuc": "uygun",
+   "sonuc": "uzman_incelemesi_gerekli",
    "ham_sonuc": "uygun",
    "kategori": "azami_konsantrasyon",
    "rol": "birincil",
    "gerekce": "C %0.4 <= sınır %0.5",
-   "kapi_notu": null,
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.footnotes=none; structuring.unparsed (2 metin)); koşul serbest metin olarak kaldı (structuring.footnotes=none)",
    "hesap_adimlari": [
     "HM-20: 0.4 × 100/100 = 0.4"
    ],
@@ -43,8 +45,8 @@
    },
    "yururluk_tarihi": "2020-05-01",
    "yururluk_durumu": "yururlukte",
-   "dogrulama_durumu": "otomatik_dogrulandi",
-   "guvenilir": true
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
   },
   {
    "yetki_alani": "TR",
@@ -55,12 +57,12 @@
    "sinir": 0.5,
    "karsilastirma": "<=",
    "hesaplama_bazi": "doğrudan",
-   "sonuc": "uygun",
+   "sonuc": "uzman_incelemesi_gerekli",
    "ham_sonuc": "uygun",
    "kategori": "azami_konsantrasyon",
    "rol": "birincil",
    "gerekce": "C %0.4 <= sınır %0.5",
-   "kapi_notu": null,
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.footnotes=none; structuring.unparsed (2 metin)); koşul serbest metin olarak kaldı (structuring.footnotes=none)",
    "hesap_adimlari": [
     "HM-20: 0.4 × 100/100 = 0.4"
    ],
@@ -75,8 +77,8 @@
    },
    "yururluk_tarihi": "2023-11-08",
    "yururluk_durumu": "yururlukte",
-   "dogrulama_durumu": "otomatik_dogrulandi",
-   "guvenilir": true
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
   }
  ],
  "etiket_yukumlulukleri": [
@@ -109,7 +111,22 @@
   "[AB] EU-III-98 (SALICYLIC ACID) uygulanmadı: koruyucu amaçla kullanıldığından Ek V hükmü uygulanır",
   "[TR] TR-III-98 (SALICYLIC ACID) uygulanmadı: koruyucu amaçla kullanıldığından Ek V hükmü uygulanır"
  ],
- "cakismalar": [],
+ "cakismalar": [
+  {
+   "yetki_alani": "TR",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "TR-V-3: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "SALICYLIC ACID"
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "EU-V-3: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "SALICYLIC ACID"
+  }
+ ],
  "eksik_veriler": [],
  "kapsam_disi": false,
  "urun_profili": {
@@ -393,8 +410,8 @@
  ],
  "guvenilirlik_kapisi": "tam",
  "surumler": {
-  "kural_surumu": "kural-5c19d2f9cd616754",
-  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "kural_surumu": "kural-250ad6ae24b40654",
+  "kod_surumu": "0.1.0+24bc5a4990f83da0.git-4cb0a5ba",
   "veri_surumu": "sha256-692235cf63dfc814",
   "degerlendirme_tarihi": "2026-12-10"
  }

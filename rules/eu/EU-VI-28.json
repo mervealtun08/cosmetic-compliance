@@ -47,6 +47,7 @@
       "operator": "<=",
       "operator_source": "condition_text",
       "unit": "ppm",
+      "concentration_in": "substance",
       "source_text": "Di-n-hexyl phthalate (DnHexP) as an unavoidable trace impurity in DHHB must not exceed 10 ppm"
     }
   ],
@@ -54,7 +55,8 @@
     "limits": "complete",
     "other_conditions": "complete",
     "label_warnings": "not_applicable",
-    "footnotes": "complete"
+    "footnotes": "complete",
+    "scope": "not_applicable"
   },
   "dates": {
     "applies_from": "2026-05-18",
@@ -71,7 +73,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py v0.2). Tarihler: M54; dipnot (10) (sources/eu_amendment_dates.json).",
+  "notes": "Otomatik aktarım (import_eu_annex_v_vi.py). Tarihler: M54; dipnot (10) (sources/eu_amendment_dates.json).",
   "footnotes": [
     {
       "no": "10",
@@ -81,6 +83,11 @@
       "effect": "dates"
     }
   ],
+  "provenance": {
+    "importer": "import_eu_annex_v_vi.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "otomatik_dogrulandi",
     "checks": [
@@ -91,7 +98,7 @@
       "ab_tr_tutarlilik"
     ],
     "failed_checks": [],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

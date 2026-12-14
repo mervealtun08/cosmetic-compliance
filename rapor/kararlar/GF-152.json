@@ -7,7 +7,7 @@
  },
  "karar_gerekcesi": {
   "TR": [
-   "TR-III-1a (BORIC ACID): alt sınır seçilemedi: alt bent (a) kapsamı eşlenmemiş: Talk; alt bent (c) kapsamı eşlenmemiş: Diğer ürünler (banyo ürünleri ve saç dalgalandırıcı ürünler hariç)"
+   "TR-III-1a (BORIC ACID): alt sınır seçilemedi: alt bent (a) kapsamı eşlenmemiş: Talk"
   ],
   "AB": [
    "EU-II-1395 (BORIC ACID): Ek II yasaklı madde formülde bulunuyor (C = %0.5–%0.5)"
@@ -55,12 +55,12 @@
    "sinir": 0.3,
    "karsilastirma": "<=",
    "hesaplama_bazi": "retinol eşdeğeri × 0.545765",
-   "sonuc": "uygun",
+   "sonuc": "uzman_incelemesi_gerekli",
    "ham_sonuc": "uygun",
    "kategori": "azami_konsantrasyon",
    "rol": "birincil",
    "gerekce": "C %0.109153 <= sınır %0.3 (retinol eşdeğeri × 0.545765)",
-   "kapi_notu": null,
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.label_warnings=partial; structuring.unparsed (1 metin)); koşul serbest metin olarak kaldı (structuring.label_warnings=partial)",
    "hesap_adimlari": [
     "HM-03: 0.2 × [0–100]/100 = [0–0.2] (en kötü durum)"
    ],
@@ -75,8 +75,8 @@
    },
    "yururluk_tarihi": "2024-04-24",
    "yururluk_durumu": "yururlukte",
-   "dogrulama_durumu": "otomatik_dogrulandi",
-   "guvenilir": true
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
   },
   {
    "yetki_alani": "TR",
@@ -91,7 +91,7 @@
    "ham_sonuc": "uzman_incelemesi_gerekli",
    "kategori": "belirsizlik",
    "rol": "birincil",
-   "gerekce": "alt sınır seçilemedi: alt bent (a) kapsamı eşlenmemiş: Talk; alt bent (c) kapsamı eşlenmemiş: Diğer ürünler (banyo ürünleri ve saç dalgalandırıcı ürünler hariç)",
+   "gerekce": "alt sınır seçilemedi: alt bent (a) kapsamı eşlenmemiş: Talk",
    "kapi_notu": null,
    "hesap_adimlari": [
     "HM-11: 0.5 × 100/100 = 0.5"
@@ -192,6 +192,13 @@
    "tur": "veri_eksik",
    "aciklama": "HM-10 (Cremogen Hamamelis Dest.): HAMAMELIS VIRGINIANA WATER için alerjen bileşimi (IFRA/alerjen beyanı) verilmemiş; alerjen etiket yükümlülüğü belirlenemiyor",
    "engelleyici": false
+  },
+  {
+   "yetki_alani": "AB",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "EU-III-376: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "RETINYL PALMITATE"
   },
   {
    "yetki_alani": "AB",
@@ -654,8 +661,8 @@
  ],
  "guvenilirlik_kapisi": "tam",
  "surumler": {
-  "kural_surumu": "kural-5c19d2f9cd616754",
-  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "kural_surumu": "kural-250ad6ae24b40654",
+  "kod_surumu": "0.1.0+24bc5a4990f83da0.git-4cb0a5ba",
   "veri_surumu": "sha256-96fb8896ca02a31d",
   "degerlendirme_tarihi": "2026-12-08"
  }

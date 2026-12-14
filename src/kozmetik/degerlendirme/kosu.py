@@ -278,7 +278,25 @@ def kos(vaka_klasoru: Path = VAKALAR, rapor: Path = RAPOR, tekrar: int = TEKRAR,
         "test_kumesi": {"indeks": INDEKS_DOSYASI.name,
                         "indeks_sha256": hashlib.sha256(INDEKS_DOSYASI.read_bytes()).hexdigest(),
                         "vaka_sayisi": len(vakalar), "butunluk": "MANIFEST_SHA256.csv ile doğrulandı (0 hata)",
-                        "bolme": "çekirdek 100 = 70 geliştirme + 30 bağımsız test (kural bazlı, indeksten); ek küme 100 bölme dışı"},
+                        "bolme": "çekirdek 100 = 70 geliştirme + 30 bağımsız test (kural bazlı, indeksten); ek küme 100 bölme dışı",
+                        "duzeltmeler": [
+                            "2026-12-12 sızıntı temizliği: vaka dosyalarındaki KAYNAK:/NOT:/TEST KATEGORISI:/"
+                            "BEKLENEN KARAR: satırları boşaltıldı (100 dosya, 292 satır); metrikler değişmedi (K-39).",
+                            "2026-12-12 indeks belge düzeltmesi: Cekirdek_100 'Ilgili Mevzuat / Kural ID' sütununda beş "
+                            "kural numarası kaynak metinle karşılaştırılarak düzeltildi (VI-8->VI-21, III-378->III-375, "
+                            "II-1727->II-1730, II-1730->II-1731, II-1595->II-1386). Dördü AB konsolide metninden "
+                            "(CELEX 02009R1223-20260518) birebir doğrulandı; Quaternium-15 (II-1386) kural "
+                            "kütüphanesinden alındı, kaynak metinden ayrıca doğrulanmadı. Beklenen kararlar ve "
+                            "metrikler değişmedi (K-40).",
+                            "2026-12-14 indeks gerekçe düzeltmesi: GF-072, GF-124, GF-142'nin referans gerekçesi "
+                            "formüldeki bileşenlerle örtüşmüyordu; kural kimlikleri ve gerekçeler kaynak kütüphaneden "
+                            "doğrulanarak düzeltildi. Beklenen kararlar (uygun) ve metrikler değişmedi (K-41)."]},
+        "kural_kutuphanesi_turlari": [
+            "2026-12-14 kural kütüphanesi kapanış turu (şema v2.4, KARARLAR K-42, rapor/kapanis_turu.md): Ek II adındaki "
+            "kullanım amacı/istisna koşulları, sayısal sınırı olmayan alt bentler (no_maximum), structuring.scope, "
+            "korunan pilotlara mekanik structuring, safsızlık eşiği tabanı, provenance. Kural dosyaları değiştiği için "
+            "metrikler değişti; bu turdan sonraki sonuçlar 'kapanış turu sonrası' olarak etiketlidir. Motor ayarı "
+            "için bağımsız test (30) ve ek küme (100) kullanılmadı."],
         "ayar_kullanimi": "Motor ayarı yalnız çekirdek-geliştirme (70) vakalarındaki hatalara bakılarak yapıldı; "
                           "bağımsız test (30) ve ek küme (100) ayarda kullanılmadı.",
         "degerlendirme_tarihleri": sorted({p["surumler"]["degerlendirme_tarihi"] for p in paketler.values()

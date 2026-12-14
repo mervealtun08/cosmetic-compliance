@@ -53,7 +53,7 @@ NEDEN_KALIPLARI = [
     ("geçiş dönemi: önceki hüküm kütüphanede yok", r"tarih_gecisi|geçiş dönemi"),
     ("kapsam / alt bent belirlenemedi", r"kapsam belirlenemedi|alt sınır seçilemedi|form bilgisi girdide yok"),
     ("işlev / ek çakışması (Madde 17)", r"ek_capismasi|islev_belirsiz"),
-    ("eşleşme çelişkisi / jenerik ad / nano / sahte carry-over / dönüşüm katsayısı", r"veri_eksik|eslesme_celiskisi|dönüşüm yapılamadı|Madde 20|koşula bağlı"),
+    ("eşleşme çelişkisi / jenerik ad / nano / sahte carry-over / dönüşüm katsayısı", r"veri_eksik|eslesme_celiskisi|dönüşüm yapılamadı|Madde 20|Article 17|koşula bağlı"),
 ]
 
 

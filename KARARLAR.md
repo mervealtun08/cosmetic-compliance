@@ -377,3 +377,76 @@ satırlar. Sonuç: 100 dosyada 292 satır, 425 hücre boşaltıldı. Satır sili
   yazmıyor; `yeni_vakalar.py` yalnız veri içeriyor. Bu yüzden üretim kodu değiştirilmedi.
   Bunun yerine `test_sizinti.py`'ye bir test eklendi: herhangi bir vaka dosyasının zip
   içeriğinde bu dizeler yeniden belirirse test kırılır.
+
+**K-40 İndeksteki beş kural numarası düzeltildi (yalnız belge hatası, `scripts/indeks_kural_atfi_duzelt.py`).**
+`00_INDEKS_v4.0.xlsx` → Cekirdek_100 → "Ilgili Mevzuat / Kural ID" sütunu, 6 hücre:
+
+| Eski | Yeni | Madde | Vaka |
+|---|---|---|---|
+| ANNEX-VI-8 | ANNEX-VI-21 | Ethylhexyl Dimethyl PABA | GF-031 |
+| ANNEX-III-378 | ANNEX-III-375 | Kojic Acid | GF-039, GF-170 |
+| ANNEX-II-1727 | ANNEX-II-1730 | 4-Methylbenzylidene Camphor | GF-062 |
+| ANNEX-II-1730 | ANNEX-II-1731 | Trimethylbenzoyl Diphenylphosphine Oxide | GF-035 |
+| ANNEX-II-1595 | ANNEX-II-1386 | Quaternium-15 | GF-007 |
+
+- **Kaynak doğrulaması:** beş numara kaynak metinle karşılaştırılarak düzeltildi. Dördü AB
+  konsolide metninden (CELEX 02009R1223-20260518) birebir doğrulandı. Quaternium-15 (II-1386)
+  kural kütüphanesinden alındı; kaynak metinden ayrıca doğrulanmadı.
+- **Yöntem:** değiştirme tek geçişte ve eşzamanlı yapıldı (1727→1730 ile 1730→1731 zincirlenmedi).
+  Dosya yeniden kaydedilmedi; yalnız ilgili sayfa XML'i değişti. Hücre karşılaştırmasında
+  yalnız bu 6 hücre farklı. Yedek: `veri/test_kumesi/indeks_yedek_2026-12-12/`.
+- **Değiştirilmeyenler:**
+  - Ek_Kume_100'deki üç `ANNEX-VI-8` atfı (GF-085, GF-114, GF-138) Butyl Methoxydibenzoylmethane
+    vakalarıdır. AB Ek VI sıra 8 avobenzon olduğu için bu atıflar doğrudur.
+  - Gerekçe metinlerindeki eski numaralar ("Ek VI sira 8", "Ek II sira 1730") ve Kural_Envanteri
+    sayfası bu düzeltmenin kapsamı dışında bırakıldı.
+- **Sonrası:** MANIFEST yeniden üretildi (yalnız indeksin özeti değişti). Metrikler ve kararlar
+  birebir aynı; motor bu sütunu okumuyor.
+- **Atıf denetimi (`scripts/check_testset_kural_atiflari.py`):**
+  - Ölçütler sırasıyla: parantezdeki madde adı; kuralın CAS/INCI/adının vakanın formülünde
+    geçmesi; kuralın koşul metni; vaka metni.
+  - Düzeltme öncesi 13 eşleşmeyen atıf vardı. Düzeltme sonrası 7 kaldı.
+  - Kalan 7 atıf, bu düzeltmenin dışında, üç vakada:
+    - GF-072 (V-32 / V-60 / III-54): formülde climbazole, hydroxyethoxyphenyl butanone ya da
+      phenoxyisopropanol yok. Gerekçe, Sensiva SC80 bileşenlerini anlatıyor.
+    - GF-124 (V-1 / V-4): formülde benzoat/sorbat yok; koruyucular benzil alkol ve chlorphenesin.
+    - GF-142 (V-1 / V-4): formülde benzoat/sorbat yok; koruyucu phenoxyethanol.
+  - Doğru numaralar kaynakla teyit edilmeden yazılmadı; karar İP2 ekibine bırakıldı.
+
+**K-41 Üç vakanın referans gerekçesi düzeltildi (2026-12-14, `scripts/indeks_gerekce_duzelt.py`).**
+K-40'taki atıf denetiminde kalan 7 eşleşmeyen atıf numara hatası değil, gerekçe hatasıydı:
+indeksteki açıklama, formüldeki üründen başka bir ürünü anlatıyordu.
+Değişiklik yalnız Cekirdek_100 sayfasında, T (Kural ID) ve U (gerekçe) sütunlarında 6 hücre.
+
+| Vaka | Kural ID (eski → yeni) | Formüldeki madde (H) | Sınır |
+|---|---|---|---|
+| GF-072 | V-32 / V-60 / III-54 → NO-RESTRICTED-SUBSTANCE | Caprylhydroxamic Acid, Caprylyl Glycol, Propanediol (Sensiva SC80 %1,00) | Ek II–VI'da yok |
+| GF-124 | V-1 / V-4 → V-34 / V-50 | Benzyl Alcohol %0,40; Chlorphenesin %0,30 | V-34 %1,0; V-50 %0,3 (tam sınır, dahil) |
+| GF-142 | V-1 / V-4 → V-29 | Phenoxyethanol %0,90 | V-29 %1,0 |
+
+- **Doğrulama:**
+  - Kural kimlikleri ve gerekçeler kaynak kütüphaneden doğrulandı. Sınırlar EU-/TR-V-29, V-34
+    ve V-50 kayıtlarında aynı. Yüzdeler vaka formüllerinden okundu (saf ham madde, tam bileşim).
+  - GF-072'nin üç maddesi kütüphanede CAS ve INCI ile aranınca hiçbir ekte bulunmadı.
+  - `NO-RESTRICTED-SUBSTANCE` notasyonu indekste zaten kullanılıyor (GF-103).
+- **Beklenen kararlar** değişmedi; üçü de `uygun`.
+- **Yöntem:** K-40'taki gibi. Yalnız sayfa XML'i değişti; hücre karşılaştırmasında yalnız bu
+  6 hücre farklı. Yedek: `veri/test_kumesi/indeks_yedek_2026-12-14/`.
+- **Sonrası:**
+  - `check_testset_kural_atiflari.py`: 170 atıf, eşleşmeyen 0.
+  - MANIFEST yeniden üretildi; yalnız indeksin özeti değişti.
+  - Metrikler ve kararlar birebir aynı.
+- **Kapsam dışı:** indeksin Kural_Envanteri sayfası bu düzeltmenin kapsamı dışında bırakıldı.
+  O sayfa hâlâ eski kimlikleri ve vaka listelerini gösteriyor.
+
+## Kural kütüphanesi kapanış turu (2026-12-14)
+
+**K-42 Kütüphane kapanış turu (şema v2.4).** Ayrıntı `rapor/kapanis_turu.md`, kütüphane kararları `docs/DECISIONS.md`
+(2026-12-14 satırları).
+- Kural dosyaları değiştiği için metrikler değişti: M1 0,0227 (aynı), M2 0,956 (aynı), M8 0,690 → 0,675.
+- M8 düşüşünün tamamı korunan pilotlara (EU/TR-V-3, EU-III-376) mekanik `structuring` eklenmesinden: bu kayıtlar
+  eskiden yalnız alan yokluğu yüzünden otomatik doğrulanmış görünüyordu.
+- Motor değişiklikleri: Ek II istisna/amaç değerlendirmesi, `no_maximum` bent, kısmen eşlenmiş kapsam, yetki alanına
+  göre madde atıfları (AB Article 17 / 14(1)(b), TR Madde 20 / 17(1)(b)).
+- Bağımsız test kümesi sonuçları "kapanış turu sonrası" etiketiyle ayrı raporlandı (M8 0,500 → 0,433).
+

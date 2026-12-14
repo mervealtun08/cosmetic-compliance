@@ -273,7 +273,7 @@ def manifest() -> None:
         eski = list(csv.DictReader(f))
     adlar = [r["dosya"] for r in eski]
     disk = sorted(str(p.relative_to(TK)).replace("\\", "/") for p in TK.rglob("*")
-                  if p.is_file() and p.name != MANIFEST.name and YEDEK not in p.parents
+                  if p.is_file() and p.name != MANIFEST.name and not any("_yedek_" in q.name for q in p.parents)
                   and "__pycache__" not in p.parts)
     if sorted(adlar) != disk:
         raise SystemExit(f"manifest dosya listesi diskle uyuşmuyor: fazla {set(disk) - set(adlar)}, "

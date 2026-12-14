@@ -38,6 +38,7 @@
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
     "footnotes": "complete",
+    "scope": "not_applicable",
     "unparsed": [
       "h: — — Titanium dioxide in powder form containing 1 % or more of particles with aerodynamic diameter ≤ 10 μm, to be used in compliance with Annex III, No 321"
     ]
@@ -57,7 +58,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). Tarihler: M40 (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "notes": "Otomatik aktarım (import_annex_iv.py). Tarihler: M40 (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
   "footnotes": [
     {
       "no": "1",
@@ -70,6 +71,11 @@
       "effect": "informative"
     }
   ],
+  "provenance": {
+    "importer": "import_annex_iv.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -81,7 +87,7 @@
     "failed_checks": [
       "kapsam: structuring.other_conditions=partial; structuring.unparsed (1 metin)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

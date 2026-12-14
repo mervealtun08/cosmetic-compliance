@@ -45,6 +45,18 @@
   "verified_by": null,
   "verified_date": null,
   "notes": "Tarihler: metin 'until 31 July 2026' diyor; yasağın ilk günü 2026-08-01 olarak yorumlandı. Uzman teyidi gerekli.",
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "complete",
+    "label_warnings": "not_applicable",
+    "footnotes": "not_applicable",
+    "scope": "not_applicable"
+  },
+  "provenance": {
+    "importer": "elle",
+    "version": null,
+    "generated": null
+  },
   "verification": {
     "status": "otomatik_dogrulandi",
     "checks": [
@@ -55,7 +67,7 @@
       "ab_tr_tutarlilik"
     ],
     "failed_checks": [],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

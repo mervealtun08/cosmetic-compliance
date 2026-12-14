@@ -79,6 +79,7 @@
       "operator": "<=",
       "operator_source": "condition_text",
       "unit": "%",
+      "concentration_in": "raw_material",
       "subparts": [
         "a",
         "b"
@@ -101,6 +102,7 @@
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
     "footnotes": "complete",
+    "scope": "complete",
     "unparsed": [
       "h: (a,b) In case of combined use with Tagetes patula (entry 309), the total combined content of Tagetes in ready for use preparation shall not exceed the maximum concentration limits set out in column"
     ]
@@ -120,7 +122,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M27; dipnot (24), (25) (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta. Tarihler: M27; dipnot (24), (25) (sources/eu_amendment_dates.json). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
   "footnotes": [
     {
       "no": "24",
@@ -137,6 +139,11 @@
       "effect": "dates"
     }
   ],
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -148,7 +155,7 @@
     "failed_checks": [
       "kapsam: structuring.other_conditions=partial; structuring.unparsed (1 metin)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

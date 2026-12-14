@@ -65,7 +65,8 @@
     "limits": "complete",
     "other_conditions": "complete",
     "label_warnings": "not_applicable",
-    "footnotes": "complete"
+    "footnotes": "complete",
+    "scope": "not_applicable"
   },
   "dates": {
     "applies_from": "2023-11-08",
@@ -82,7 +83,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py v0.2).",
+  "notes": "Otomatik aktarım (import_tr_annex_v_vi.py).",
   "eu_counterpart": "EU-VI-30",
   "footnotes": [
     {
@@ -97,6 +98,11 @@
       "effect": "applied"
     }
   ],
+  "provenance": {
+    "importer": "import_tr_annex_v_vi.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "otomatik_dogrulandi",
     "checks": [
@@ -107,7 +113,7 @@
       "ab_tr_tutarlilik"
     ],
     "failed_checks": [],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

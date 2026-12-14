@@ -18,8 +18,7 @@
   },
   "scope": {
     "product_types": [
-      "rinse_off_products",
-      "hair_products"
+      "all"
     ],
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
@@ -30,13 +29,82 @@
     "other": "General use Professional use pH < 12,7 pH < 11",
     "label_warnings": "(a) Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children Avoid contact with eyes Can cause blindness (b) Contains alkali Keep out of reach of children Avoid contact with eyes"
   },
+  "limits": [
+    {
+      "applies_to": "hair_straightening_products",
+      "max_percent": 2.0,
+      "basis": "as_equivalent",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a(i)",
+      "product_text": "Hair straighteners",
+      "source_text": "2 % ( 5 )",
+      "equivalent_to": "sodium hydroxide"
+    },
+    {
+      "applies_to": "hair_straightening_products",
+      "max_percent": 4.5,
+      "basis": "as_equivalent",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a(ii)",
+      "product_text": "Hair straighteners",
+      "source_text": "4,5 % ( 5 )",
+      "equivalent_to": "sodium hydroxide"
+    },
+    {
+      "applies_to": "depilatory_products",
+      "no_maximum": true,
+      "subpart": "b",
+      "product_text": "pH adjuster for depilatories",
+      "source_text": "pH adjuster for depilatories"
+    },
+    {
+      "applies_to": "unmapped_scope",
+      "no_maximum": true,
+      "subpart": "c",
+      "product_text": "Other uses as pH adjuster (for rinse-off products only)",
+      "source_text": "Other uses as pH adjuster (for rinse-off products only)"
+    }
+  ],
   "requirements": [
+    {
+      "type": "permitted_use_purpose",
+      "subparts": [
+        "b"
+      ],
+      "text": "pH adjuster",
+      "source_text": "pH adjuster for depilatories"
+    },
+    {
+      "type": "permitted_use_purpose",
+      "subparts": [
+        "c"
+      ],
+      "text": "pH adjuster",
+      "source_text": "Other uses as pH adjuster (for rinse-off products only)"
+    },
+    {
+      "type": "general_use",
+      "subparts": [
+        "a(i)"
+      ],
+      "source_text": "General use"
+    },
+    {
+      "type": "professional_use_only",
+      "subparts": [
+        "a(ii)"
+      ],
+      "source_text": "Professional use"
+    },
     {
       "type": "ph_max",
       "value": 12.7,
       "operator": "<",
       "operator_source": "condition_text",
       "inclusive": false,
+      "subparts": [
+        "b"
+      ],
       "source_text": "pH < 12,7"
     },
     {
@@ -45,23 +113,26 @@
       "operator": "<",
       "operator_source": "condition_text",
       "inclusive": false,
+      "subparts": [
+        "c"
+      ],
       "source_text": "pH < 11"
-    },
-    {
-      "type": "professional_use_only",
-      "source_text": "Professional use"
-    },
-    {
-      "type": "general_use",
-      "source_text": "General use"
     },
     {
       "type": "label_warning",
       "subparts": [
         "a"
       ],
-      "text": "Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children Avoid contact with eyes Can cause blindness",
-      "source_text": "Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children Avoid contact with eyes Can cause blindness"
+      "text": "Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children",
+      "source_text": "Contains alkali Avoid contact with eyes Can cause blindness Keep out of reach of children"
+    },
+    {
+      "type": "label_warning",
+      "subparts": [
+        "a"
+      ],
+      "text": "Avoid contact with eyes Can cause blindness",
+      "source_text": "Avoid contact with eyes Can cause blindness"
     },
     {
       "type": "label_warning",
@@ -70,16 +141,54 @@
       ],
       "text": "Contains alkali Keep out of reach of children Avoid contact with eyes",
       "source_text": "Contains alkali Keep out of reach of children Avoid contact with eyes"
+    },
+    {
+      "type": "group_total_max",
+      "subparts": [
+        "a(i)"
+      ],
+      "footnote_ref": "5",
+      "value": 2.0,
+      "operator": "<=",
+      "operator_source": "condition_text",
+      "unit": "%",
+      "related_entries": [
+        "III-15a",
+        "III-15b",
+        "III-15d"
+      ],
+      "basis": "as_equivalent",
+      "equivalent_to": "sodium hydroxide",
+      "source_text": "The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g."
+    },
+    {
+      "type": "group_total_max",
+      "subparts": [
+        "a(ii)"
+      ],
+      "footnote_ref": "5",
+      "value": 4.5,
+      "operator": "<=",
+      "operator_source": "condition_text",
+      "unit": "%",
+      "related_entries": [
+        "III-15a",
+        "III-15b",
+        "III-15d"
+      ],
+      "basis": "as_equivalent",
+      "equivalent_to": "sodium hydroxide",
+      "source_text": "The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g."
     }
   ],
   "structuring": {
-    "limits": "none",
+    "limits": "complete",
     "other_conditions": "complete",
     "label_warnings": "complete",
-    "footnotes": "none",
+    "footnotes": "complete",
+    "scope": "partial",
     "unparsed": [
-      "g: 2 % ( 5 ) 4,5 % ( 5 )",
-      "dipnot (5): The concentration of sodium, potassium or lithium hydroxide is expressed as weight of sodium hydroxide. In case of mixtures, the sum should not exceed the limits given in column g."
+      "f: (c) Other uses as pH adjuster (for rinse-off products only)"
     ]
   },
   "dates": {
@@ -97,7 +206,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: sinir degeri yapilandirilmadi (g); urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta. ELLE KONTROL: urun tipi kosulu var (f).",
   "footnotes": [
     {
       "no": "5",
@@ -109,9 +218,14 @@
         "III-15b",
         "III-15d"
       ],
-      "effect": "unstructured"
+      "effect": "applied"
     }
   ],
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -121,9 +235,9 @@
       "ab_tr_tutarlilik"
     ],
     "failed_checks": [
-      "kapsam: structuring.limits=none; structuring.footnotes=none; structuring.unparsed (2 metin)"
+      "kapsam: limits[3].applies_to unmapped_scope; structuring.scope=partial; structuring.unparsed (1 metin)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

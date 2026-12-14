@@ -1,16 +1,17 @@
 {
  "vaka_kodu": "GF-178",
- "karar": "uygun",
+ "karar": "uzman_incelemesi_gerekli",
  "yetki_alani_sonuclari": {
   "TR": "uygun",
-  "AB": "uygun"
+  "AB": "uzman_incelemesi_gerekli"
  },
  "karar_gerekcesi": {
   "TR": [
    "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
   ],
   "AB": [
-   "Tetiklenen hiçbir kural ihlal ya da belirsizlik üretmedi"
+   "EU-III-376 (RETINYL PALMITATE): güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.label_warnings=partial; structuring.unparsed (1 metin)); koşul serbest metin olarak kaldı (structuring.label_warnings=partial)",
+   "kural_dogrulanmamis: EU-III-376: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)"
   ]
  },
  "tetiklenen_kurallar": [
@@ -23,12 +24,12 @@
    "sinir": 0.3,
    "karsilastirma": "<=",
    "hesaplama_bazi": "retinol eşdeğeri × 0.545765",
-   "sonuc": "uygun",
+   "sonuc": "uzman_incelemesi_gerekli",
    "ham_sonuc": "uygun",
    "kategori": "azami_konsantrasyon",
    "rol": "birincil",
    "gerekce": "C %0.005458 <= sınır %0.3 (retinol eşdeğeri × 0.545765)",
-   "kapi_notu": null,
+   "kapi_notu": "güvenilirlik kapısı: ayrıştırılamamış koşul metni var (structuring.unparsed); doğrulama durumu: taslak (kapsam: structuring.label_warnings=partial; structuring.unparsed (1 metin)); koşul serbest metin olarak kaldı (structuring.label_warnings=partial)",
    "hesap_adimlari": [
     "HM-19: 0.01 × 100/100 = 0.01"
    ],
@@ -43,8 +44,8 @@
    },
    "yururluk_tarihi": "2024-04-24",
    "yururluk_durumu": "gecis_donemi",
-   "dogrulama_durumu": "otomatik_dogrulandi",
-   "guvenilir": true
+   "dogrulama_durumu": "taslak",
+   "guvenilir": false
   },
   {
    "yetki_alani": "AB",
@@ -117,7 +118,20 @@
   "INPUT-QS: Birden çok q.s. ham maddesi: HM-01 (Deionized water), HM-21 (Citric Acid 10% solution); her biri [0, %75.94] aralığında (en kötü durum) hesaplandı",
   "[AB] EU-III-376 (RETINYL PALMITATE): piyasada bulundurma hükmü 2027-05-01 tarihinde başlıyor (değerlendirme 2026-12-07); ürün güncel hükme de uygun"
  ],
- "cakismalar": [],
+ "cakismalar": [
+  {
+   "yetki_alani": "AB",
+   "tur": "kural_dogrulanmamis",
+   "aciklama": "EU-III-376: doğrulanmamış kural kesin 'uygun' kararı üretemez (taslak)",
+   "engelleyici": true,
+   "inci": "RETINYL PALMITATE"
+  },
+  {
+   "tur": "yetki_alani_ayrismasi",
+   "engelleyici": false,
+   "aciklama": "AB ve TR sonuçları farklı: TR=uygun, AB=uzman_incelemesi_gerekli"
+  }
+ ],
  "eksik_veriler": [
   "HM-01 (Deionized water): bileşim durumu 'tam'; 'AQUA' payı için TDS/bileşim belgesi gerekli",
   "HM-10 (L22): bileşim durumu 'beyan_edilmemis'; 'JOJOBA OIL/MACADAMIA SEED OIL ESTERS' payı için TDS/bileşim belgesi gerekli",
@@ -858,8 +872,8 @@
  ],
  "guvenilirlik_kapisi": "tam",
  "surumler": {
-  "kural_surumu": "kural-5c19d2f9cd616754",
-  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "kural_surumu": "kural-250ad6ae24b40654",
+  "kod_surumu": "0.1.0+24bc5a4990f83da0.git-4cb0a5ba",
   "veri_surumu": "sha256-a62e8e0519419d72",
   "degerlendirme_tarihi": "2026-12-07"
  }

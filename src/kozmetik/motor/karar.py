@@ -71,6 +71,13 @@ ELEMENT_SEMBOLLERI = {"f", "al", "hg", "zn", "zinc", "sr", "strontium", "ag", "s
 
 KAPI_MODLARI = ("tam", "dogrulama_haric", "kapali")
 
+# Madde atıfları yetki alanına göre (definitions/article_mapping.json, kapanış turu G4.3; Madde 14(1)(b) <-> 17(1)(b)
+# AB-TR numaralandırma farkının devamıdır: TR = AB + 3)
+ATIF = {
+    "AB": {"kalinti": "Article 17", "kapsam": "Article 14(1)(b)", "guvenlik": "Article 3"},
+    "TR": {"kalinti": "Madde 20", "kapsam": "Madde 17(1)(b)", "guvenlik": "Madde 5"},
+}
+
 
 def kapi_modu(kapi) -> str:
     if kapi is True:
@@ -331,7 +338,7 @@ class _YetkiDegerlendirme:
                                             "fiziksel formuna ilişkin; form bilgisi girdide yok", "belirsizlik"))
                 else:
                     sonuclar.append(("uygun_degil", "kuralın hiçbir alt bendi bu ürün tipine/kipine uymuyor; "
-                                                    "madde bu üründe izinli değil (kural 7, Madde 14(1)(b))",
+                                                    f"madde bu üründe izinli değil (kural 7, {ATIF[self.yetki]['kapsam']})",
                                      "mutlak_yasak"))
             elif ldurum and ldurum.startswith("belirsiz:"):
                 sonuclar.append(self._tum_bentler_siniri(k, m, c_min, c_max, ldurum[9:]))
@@ -382,6 +389,8 @@ class _YetkiDegerlendirme:
         ihlal hangi bent olursa olsun kesindir; aksi halde uzman incelemesi."""
         degerler = []
         for lim in k.limitler:
+            if lim.sinirsiz:
+                return (UZMAN, "alt sınır seçilemedi: " + neden, "belirsizlik")  # sınırsız bent aday: aşım kesin değil
             if lim.limit_degeri is None:
                 return (UZMAN, "alt sınır seçilemedi: " + neden, "belirsizlik")
             kat, _ = molar.katsayi(m.inci, lim.hesaplama_bazi, lim.esdeger_hedef)
@@ -409,10 +418,40 @@ class _YetkiDegerlendirme:
         kosullu = [g for g in k.gereklilikler if g.tip in KOSULLU_YASAK]
         safsizlik = m.kaynak_tipleri and all(t == "safsizlik_kalinti" for t in m.kaynak_tipleri)
         if safsizlik:
+            a = ATIF[self.yetki]
             self._kayit(k, m, UZMAN, "Ek II maddesi yalnız safsızlık/kalıntı olarak bulunuyor; teknik olarak "
-                                     "kaçınılmazsa ve ürün Madde 5'e uygunsa izinlidir (Madde 20) — uzman kararı",
+                                     f"kaçınılmazsa ve ürün {a['guvenlik']}'e uygunsa izinlidir ({a['kalinti']}) — "
+                                     "uzman kararı",
                         "madde_20", rol="birincil", yur=yur.durum)
-            self._cakisma("veri_eksik", f"{m.inci}: Madde 20 safsızlık değerlendirmesi gerekli", True, m.inci)
+            self._cakisma("veri_eksik", f"{m.inci}: {a['kalinti']} safsızlık değerlendirmesi gerekli", True, m.inci)
+            return
+        # v2.1 (kapanış turu G1.1): Ek II adındaki istisna ve kullanım amacı koşulları
+        istisna = self._ek_ii_istisna(k, m)
+        if istisna:
+            self.uyarilar.append(f"{k.kural_id} ({m.inci}) Ek II yasağı uygulanmadı: {istisna}")
+            return
+        amac = self._ek_ii_amac(k, m)
+        if amac is not None:
+            sonuc, neden = amac
+            if sonuc == "uygulanmaz":
+                self.uyarilar.append(f"{k.kural_id} ({m.inci}) Ek II yasağı uygulanmadı: {neden}")
+                return
+            if sonuc == UZMAN:
+                self._kayit(k, m, UZMAN, neden, "belirsizlik", rol="birincil", yur=yur.durum)
+                self.eksik.append(f"{m.inci}: {k.kural_id} — kullanım amacı (koku bileşeni mi?)")
+                return
+        dogal = [g for g in k.gereklilikler if g.tip == "exception_natural_essence_content"]
+        if dogal and not any(t == "kasitli_bilesen" for t in m.kaynak_tipleri):
+            self._kayit(k, m, UZMAN, f"Ek II yasağının doğal esans istisnası olabilir "
+                                     f"({dogal[0].ham.get('source_text')}); maddenin kaynağı doğal esanstaki normal "
+                                     f"içerik mi, doğrulanamıyor", "belirsizlik", rol="birincil", yur=yur.durum)
+            return
+        st = (k.ham_kayit.get("structuring") or {}).get("other_conditions")
+        if st in ("partial", "none"):
+            # adda yapılandırılamayan koşul var (structuring.unparsed): yasağı kaldıran bir istisna olabilir
+            self._kayit(k, m, UZMAN, "Ek II yasağının adında yapılandırılamamış koşul var (structuring.unparsed: "
+                                     + "; ".join((k.ham_kayit.get("structuring") or {}).get("unparsed", []))[:300]
+                                     + ")", "belirsizlik", rol="birincil", yur=yur.durum)
             return
         if kosullu:
             metin = "; ".join(g.ham.get("source_text", g.tip) for g in kosullu)
@@ -424,9 +463,60 @@ class _YetkiDegerlendirme:
                                          f"(C = %{fmt(c_min)}–%{fmt(c_max)})", "yasak", rol="birincil",
                     yur=yur.durum)
 
+    def _ek_ii_istisna(self, k: KuralKaydi, m: Maruziyet) -> str | None:
+        """Ek II istisnası bu maddeye KESİN uygulanıyorsa açıklama döner (yasak uygulanmaz), aksi halde None.
+        exception_listed_in_annex: madde aynı yetki alanında atıf yapılan ek girişinin (ya da ekin) bir kuralıyla da
+        eşleşiyorsa yasak o maddeyi kapsamaz; o kural değerlendirilir. exception_substance: maddenin INCI'si istisna
+        edilen adla aynıysa (TR kaydında AB karşılığının adı da denenir; INCI adları İngilizcedir)."""
+        es = self.eslesmeler.get(m.anahtar)
+        diger = [self.yk.kurallar[i] for i in (es.kural_idleri if es else []) if i != k.kural_id]
+        for g in k.gereklilikler:
+            if g.tip == "exception_listed_in_annex":
+                girisler = set(g.ham.get("related_entries") or [])
+                ekler = set(g.ham.get("annexes") or [])
+                hit = [k2.kural_id for k2 in diger if f"{k2.ek}-{k2.sira}" in girisler or k2.ek in ekler]
+                if hit:
+                    return f"istisna ({g.ham.get('source_text')}); madde {', '.join(hit)} kapsamında değerlendirildi"
+            elif g.tip == "exception_substance":
+                adlar = {inci_anahtari(g.ham.get("text"))}
+                ab = self.kutuphane.kural(k.ham_kayit.get("eu_counterpart") or "")
+                if ab is not None:
+                    adlar |= {inci_anahtari(g2.ham.get("text")) for g2 in ab.gereklilikler
+                              if g2.tip == "exception_substance"}
+                if inci_anahtari(m.inci) in adlar:
+                    return f"istisna edilen madde ({g.ham.get('source_text')})"
+        return None
+
+    def _ek_ii_amac(self, k: KuralKaydi, m: Maruziyet) -> tuple[str, str] | None:
+        """prohibited_only_for_purpose: yasak yalnız bu amaçla kullanımda geçerli. (sonuç, neden) ya da None (koşul yok).
+        Koku amacı açık (parfüm/aroma karışımından geliyor ya da hammadde işlevi parfüm/aroma) -> yasak uygulanır (None
+        döner, akış devam eder). Bütün katkılar kasıtlı bileşen, işlevleri beyan edilmiş ve hiçbiri koku değil ->
+        'uygulanmaz'. Aksi halde (işlev belirsiz, doğal kompleks madde) -> uzman."""
+        amac = [g for g in k.gereklilikler if g.tip == "prohibited_only_for_purpose"]
+        if not amac:
+            return None
+        metin = amac[0].ham.get("source_text") or amac[0].ham.get("purpose")
+        katkilar = m.katkilar + m.alerjen_katkilari
+        islevler = [metin_anahtari(kt.islev) for kt in katkilar]
+        koku = any(kt.kaynak_tipi == "parfum_aroma_karisimi" for kt in katkilar) or any(
+            re.search(r"parfum|aroma|fragrance|koku|perfum", i or "") for i in islevler)
+        if koku:
+            return None
+        if katkilar and all(kt.kaynak_tipi == "kasitli_bilesen" for kt in katkilar) and all(
+                i and i not in ("diger", "bilinmiyor") for i in islevler):
+            return "uygulanmaz", (f"yasak yalnız koku bileşeni olarak kullanımda geçerli ({metin}); madde "
+                                  f"'{', '.join(sorted({kt.islev for kt in katkilar}))}' işleviyle kasıtlı bileşen")
+        return UZMAN, (f"Ek II yasağı yalnız koku bileşeni olarak kullanımda geçerli ({metin}); maddenin kullanım "
+                       f"amacı girdiden belirlenemedi")
+
     def _limit_degerlendir(self, k: KuralKaydi, m: Maruziyet, limitler: list[AltLimit], c_min, c_max):
         """En kısıtlayıcı uygulanabilir alt sınırla karşılaştırır (dönüşüm sonrası)."""
         en_iyi = None
+        sayisal = [lim for lim in limitler if not lim.sinirsiz]
+        if not sayisal:
+            bentler = ", ".join(f"({l.alt_bent}) {l.urun_metni}" for l in limitler)
+            return "uygun", f"ürünün girdiği bentte sayısal üst sınır yok: {bentler}", None, None, (c_min, c_max)
+        limitler = sayisal
         for lim in limitler:
             if lim.limit_degeri is None:
                 return UZMAN, "sınır değeri ayrıştırılamadı", None, None, (c_min, c_max)
@@ -477,7 +567,10 @@ class _YetkiDegerlendirme:
                 sonuclar.append((UZMAN, f"ürün verisinden doğrulanamayan koşul: {metin}", "belirsizlik"))
                 self.eksik.append(f"{m.inci}: {k.kural_id} — {metin}")
             elif g.tip in BELGE_GEREKEN:
-                self.uyarilar.append(f"{k.kural_id} ({m.inci}): ham madde belgesiyle doğrulanmalı — {metin}")
+                taban = {"substance": "maddenin kendisinde", "raw_material": "hammaddede",
+                         "ready_for_use_preparation": "kullanıma hazır üründe"}.get(g.ham.get("concentration_in"))
+                self.uyarilar.append(f"{k.kural_id} ({m.inci}): ham madde belgesiyle doğrulanmalı — {metin}"
+                                     + (f" (eşik {taban} ölçülür)" if taban else ""))
             elif g.tip == "professional_use_only":
                 self.uyarilar.append(f"{k.kural_id} ({m.inci}): yalnız profesyonel kullanım — {metin}")
             elif g.tip in BILGI_TIPLERI:

@@ -9,12 +9,12 @@
   "TR": [
    "TR-III-98 (SALICYLIC ACID): alt sınır seçilemedi: alt bent (b) kapsamı eşlenmemiş: Vücut losyonu, göz farı, rimel, göz kalemi, ruj ve roll-on deodorant hariç Diğer ürünler",
    "TR-V-33 (DMDM HYDANTOIN): belirsizlik aralığı sınırı kesiyor: C %0–%48, sınır %0.6; TDS/bileşim belgesi gerekli",
-   "TR-III-15a (SODIUM HYDROXIDE): hesaplama bazı 'element_esdegeri' için dönüşüm yapılamadı: 'SODIUM HYDROXIDE' için 'sodyum hidroksit' eşdeğeri katsayısı tabloda yok"
+   "TR-III-15a (SODIUM HYDROXIDE): ürün verisinden doğrulanamayan koşul: pH < 11"
   ],
   "AB": [
    "EU-III-98 (SALICYLIC ACID): alt sınır seçilemedi: alt bent (b) kapsamı eşlenmemiş: Other products except body lotion, eye shadow, mascara, eyeliner, lipstick, roll-on deodorant",
    "EU-V-33 (DMDM HYDANTOIN): belirsizlik aralığı sınırı kesiyor: C %0–%48, sınır %0.6; TDS/bileşim belgesi gerekli",
-   "EU-III-15a (SODIUM HYDROXIDE): hesaplama bazı 'element_esdegeri' için dönüşüm yapılamadı: 'SODIUM HYDROXIDE' için 'sodium hydroxide' eşdeğeri katsayısı tabloda yok"
+   "EU-III-15a (SODIUM HYDROXIDE): ürün verisinden doğrulanamayan koşul: pH < 11"
   ]
  },
  "tetiklenen_kurallar": [
@@ -24,14 +24,14 @@
    "inci": "SODIUM HYDROXIDE",
    "C_min": 0.0,
    "C_max": 48.0,
-   "sinir": 2.0,
-   "karsilastirma": "<=",
-   "hesaplama_bazi": "'SODIUM HYDROXIDE' için 'sodium hydroxide' eşdeğeri katsayısı tabloda yok",
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
    "sonuc": "uzman_incelemesi_gerekli",
    "ham_sonuc": "uzman_incelemesi_gerekli",
-   "kategori": "azami_konsantrasyon",
+   "kategori": "belirsizlik",
    "rol": "birincil",
-   "gerekce": "hesaplama bazı 'element_esdegeri' için dönüşüm yapılamadı: 'SODIUM HYDROXIDE' için 'sodium hydroxide' eşdeğeri katsayısı tabloda yok",
+   "gerekce": "ürün verisinden doğrulanamayan koşul: pH < 11",
    "kapi_notu": null,
    "hesap_adimlari": [
     "HM-04: [0–48] (q.s.) × [100–100]/100 = [0–48] (en kötü durum)"
@@ -47,8 +47,8 @@
    },
    "yururluk_tarihi": "2016-05-12",
    "yururluk_durumu": "yururlukte",
-   "dogrulama_durumu": "taslak",
-   "guvenilir": false
+   "dogrulama_durumu": "otomatik_dogrulandi",
+   "guvenilir": true
   },
   {
    "yetki_alani": "AB",
@@ -120,14 +120,14 @@
    "inci": "SODIUM HYDROXIDE",
    "C_min": 0.0,
    "C_max": 48.0,
-   "sinir": 2.0,
-   "karsilastirma": "<=",
-   "hesaplama_bazi": "'SODIUM HYDROXIDE' için 'sodyum hidroksit' eşdeğeri katsayısı tabloda yok",
+   "sinir": null,
+   "karsilastirma": null,
+   "hesaplama_bazi": null,
    "sonuc": "uzman_incelemesi_gerekli",
    "ham_sonuc": "uzman_incelemesi_gerekli",
-   "kategori": "azami_konsantrasyon",
+   "kategori": "belirsizlik",
    "rol": "birincil",
-   "gerekce": "hesaplama bazı 'element_esdegeri' için dönüşüm yapılamadı: 'SODIUM HYDROXIDE' için 'sodyum hidroksit' eşdeğeri katsayısı tabloda yok",
+   "gerekce": "ürün verisinden doğrulanamayan koşul: pH < 11",
    "kapi_notu": null,
    "hesap_adimlari": [
     "HM-04: [0–48] (q.s.) × [100–100]/100 = [0–48] (en kötü durum)"
@@ -235,40 +235,12 @@
    "kural_id": "TR-III-98",
    "grup_adi": null,
    "dogrulama_durumu": "taslak"
-  },
-  {
-   "yetki_alani": "TR",
-   "inci": "SODIUM HYDROXIDE",
-   "C": 48.0,
-   "esik": null,
-   "tur": "uyari_metni",
-   "metin": "Alkali içerir. Göz ile temasından kaçınınız. Körlüğe neden olabilir. Çocukların erişebileceği yerlerden uzak tutunuz.",
-   "gerekce": "TR Ek III s.15a",
-   "kural_id": "TR-III-15a",
-   "grup_adi": null,
-   "dogrulama_durumu": "otomatik_dogrulandi"
-  },
-  {
-   "yetki_alani": "TR",
-   "inci": "SODIUM HYDROXIDE",
-   "C": 48.0,
-   "esik": null,
-   "tur": "uyari_metni",
-   "metin": "Sadece profesyonel kullanım içindir. Göz ile temasından kaçınınız. Körlüğe neden olabilir.",
-   "gerekce": "TR Ek III s.15a",
-   "kural_id": "TR-III-15a",
-   "grup_adi": null,
-   "dogrulama_durumu": "otomatik_dogrulandi"
   }
  ],
  "uyarilar": [
   "INPUT-QS: Birden çok q.s. ham maddesi: HM-03 (MACKSTAT DM), HM-04 (Sodium Hydroxide), HM-05 (Water, Fragrance, Dye); her biri [0, %48] aralığında (en kötü durum) hesaplandı",
-  "[AB] EU-III-15a (SODIUM HYDROXIDE): birden çok alt bent uygulanabilir; en kısıtlayıcı sonuç esas alındı",
-  "[AB] EU-III-15a (SODIUM HYDROXIDE): yalnız profesyonel kullanım — Professional use",
   "[AB] EU-III-98 (SALICYLIC ACID): amaç ürün sunumundan anlaşılmalı — This purpose has to be apparent from the presentation of the product",
   "[AB] EU-V-3 (SALICYLIC ACID) uygulanmadı: koruyucu dışı amaçla beyan edildi (Aktif bilesen); EU-III-98 uygulanır",
-  "[TR] TR-III-15a (SODIUM HYDROXIDE): birden çok alt bent uygulanabilir; en kısıtlayıcı sonuç esas alındı",
-  "[TR] TR-III-15a (SODIUM HYDROXIDE): yalnız profesyonel kullanım — Profesyonel Kullanım",
   "[TR] TR-III-98 (SALICYLIC ACID): amaç ürün sunumundan anlaşılmalı — Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır",
   "[TR] TR-V-3 (SALICYLIC ACID) uygulanmadı: koruyucu dışı amaçla beyan edildi (Aktif bilesen); TR-III-98 uygulanır"
  ],
@@ -279,7 +251,9 @@
   "HM-01 (MACKADET SBC-8): bileşim durumu 'beyan_edilmemis'; 'SODIUM LAURETH SULFATE' payı için TDS/bileşim belgesi gerekli",
   "HM-03 (MACKSTAT DM): bileşim durumu 'tam'; 'DMDM HYDANTOIN' payı için TDS/bileşim belgesi gerekli",
   "HM-04 (Sodium Hydroxide): bileşim durumu 'tam'; 'SODIUM HYDROXIDE' payı için TDS/bileşim belgesi gerekli",
-  "HM-05 (Water, Fragrance, Dye): bileşim durumu 'beyan_edilmemis'; 'AQUA' payı için TDS/bileşim belgesi gerekli"
+  "HM-05 (Water, Fragrance, Dye): bileşim durumu 'beyan_edilmemis'; 'AQUA' payı için TDS/bileşim belgesi gerekli",
+  "[AB] SODIUM HYDROXIDE: EU-III-15a — pH < 11",
+  "[TR] SODIUM HYDROXIDE: TR-III-15a — pH < 11"
  ],
  "kapsam_disi": false,
  "urun_profili": {
@@ -515,8 +489,8 @@
  ],
  "guvenilirlik_kapisi": "tam",
  "surumler": {
-  "kural_surumu": "kural-5c19d2f9cd616754",
-  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "kural_surumu": "kural-250ad6ae24b40654",
+  "kod_surumu": "0.1.0+24bc5a4990f83da0.git-4cb0a5ba",
   "veri_surumu": "sha256-ba1215e7ccb04a08",
   "degerlendirme_tarihi": "2026-12-08"
  }

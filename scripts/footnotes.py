@@ -230,7 +230,8 @@ def apply_footnotes(rule, index, split_subparts, except_types, footnote_dates):
     if not notes:
         return []
     reqs = rule.setdefault("requirements", [])
-    limits = rule.get("limits", [])
+    # G1.2: no_maximum girdileri (sayisal siniri olmayan bent) esas / toplam hesabina girmez
+    limits = [lim for lim in rule.get("limits", []) if "max_percent" in lim]
     records, unparsed = [], []
 
     def cls(text, annex):

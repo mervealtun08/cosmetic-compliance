@@ -62,6 +62,7 @@
       "operator": "<=",
       "operator_source": "condition_text",
       "unit": "%",
+      "concentration_in": "substance",
       "source_text": "kül miktarı ≤ % 0,15"
     },
     {
@@ -71,6 +72,7 @@
       "operator": "<=",
       "operator_source": "condition_text",
       "unit": "%",
+      "concentration_in": "substance",
       "source_text": "toplam sülfür ≤ % 0,65"
     },
     {
@@ -84,6 +86,7 @@
       "operator": "<=",
       "operator_source": "condition_text",
       "unit": "ppm",
+      "concentration_in": "substance",
       "subparts": [
         "h"
       ],
@@ -96,6 +99,7 @@
       "operator": "<=",
       "operator_source": "condition_text",
       "unit": "ppm",
+      "concentration_in": "substance",
       "subparts": [
         "h"
       ],
@@ -108,6 +112,7 @@
       "operator": "<=",
       "operator_source": "condition_text",
       "unit": "ppm",
+      "concentration_in": "substance",
       "subparts": [
         "h"
       ],
@@ -119,6 +124,7 @@
     "other_conditions": "partial",
     "label_warnings": "not_applicable",
     "footnotes": "not_applicable",
+    "scope": "not_applicable",
     "unparsed": [
       "h: Yalnızca aşağıdaki nitelikleri taşıyan nanomateryallere izin verilir: — , safsızlık profili: , , toplam PAH (polisiklik aromatik hidrokarbon) ≤ 500 ppb ve benzo(a)piren ≤ 5 ppb, dibenz(a",
       "h: (h) antrasen ≤ , , ; — Primer partikül boyutu ≥ 20 nm"
@@ -139,8 +145,13 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iv.py v0.2). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
+  "notes": "Otomatik aktarım (import_annex_iv.py). ELLE KONTROL: diger kosul kismen yapilandirildi (structuring.unparsed).",
   "eu_counterpart": "EU-IV-126a",
+  "provenance": {
+    "importer": "import_annex_iv.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -152,7 +163,7 @@
     "failed_checks": [
       "kapsam: structuring.other_conditions=partial; structuring.unparsed (2 metin)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

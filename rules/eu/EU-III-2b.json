@@ -15,7 +15,8 @@
   "scope": {
     "covers_salts": false,
     "product_types": [
-      "hair_products"
+      "hair_waving_products",
+      "hair_straightening_products"
     ],
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
@@ -28,7 +29,7 @@
   },
   "limits": [
     {
-      "applies_to": "hair_products",
+      "applies_to": "hair_waving_products",
       "max_percent": 8.0,
       "basis": "as_equivalent",
       "equivalent_to": "thioglycolic acid",
@@ -38,7 +39,27 @@
       "source_text": "8 %"
     },
     {
-      "applies_to": "hair_products",
+      "applies_to": "hair_straightening_products",
+      "max_percent": 8.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "thioglycolic acid",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "a",
+      "product_text": "Hair waving or straightening products",
+      "source_text": "8 %"
+    },
+    {
+      "applies_to": "hair_waving_products",
+      "max_percent": 11.0,
+      "basis": "as_equivalent",
+      "equivalent_to": "thioglycolic acid",
+      "concentration_in": "ready_for_use_preparation",
+      "subpart": "b",
+      "product_text": "Hair waving or straightening products",
+      "source_text": "11 %"
+    },
+    {
+      "applies_to": "hair_straightening_products",
       "max_percent": 11.0,
       "basis": "as_equivalent",
       "equivalent_to": "thioglycolic acid",
@@ -92,7 +113,8 @@
     "limits": "complete",
     "other_conditions": "complete",
     "label_warnings": "complete",
-    "footnotes": "not_applicable"
+    "footnotes": "not_applicable",
+    "scope": "complete"
   },
   "dates": {
     "applies_from": "2013-07-11",
@@ -109,7 +131,12 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta.",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta.",
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "otomatik_dogrulandi",
     "checks": [
@@ -120,7 +147,7 @@
       "ab_tr_tutarlilik"
     ],
     "failed_checks": [],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

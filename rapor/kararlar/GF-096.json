@@ -82,12 +82,12 @@
  "etiket_yukumlulukleri": [],
  "uyarilar": [
   "[AB] EU-III-100 (TRICLOCARBAN): amaç ürün sunumundan anlaşılmalı — This purpose has to be apparent from the presentation of the product",
-  "[AB] EU-III-100 (TRICLOCARBAN): ham madde belgesiyle doğrulanmalı — 3,3',4,4'-Tetrachloroazobenzene ≤ 1 ppm",
-  "[AB] EU-III-100 (TRICLOCARBAN): ham madde belgesiyle doğrulanmalı — 3,3',4,4'-Tetrachloroazoxybenzene ≤ 1 ppm",
+  "[AB] EU-III-100 (TRICLOCARBAN): ham madde belgesiyle doğrulanmalı — 3,3',4,4'-Tetrachloroazobenzene ≤ 1 ppm (eşik maddenin kendisinde ölçülür)",
+  "[AB] EU-III-100 (TRICLOCARBAN): ham madde belgesiyle doğrulanmalı — 3,3',4,4'-Tetrachloroazoxybenzene ≤ 1 ppm (eşik maddenin kendisinde ölçülür)",
   "[AB] EU-V-23 (TRICLOCARBAN) uygulanmadı: koruyucu dışı amaçla beyan edildi (Aktif bilesen); EU-III-100 uygulanır",
   "[TR] TR-III-100 (TRICLOCARBAN): amaç ürün sunumundan anlaşılmalı — Bu amaç, ürünün sunumundan açıkça anlaşılmalıdır",
-  "[TR] TR-III-100 (TRICLOCARBAN): ham madde belgesiyle doğrulanmalı — 3,3',4,4'- Tetrakloroazobenzen ≤ 1 ppm",
-  "[TR] TR-III-100 (TRICLOCARBAN): ham madde belgesiyle doğrulanmalı — 3,3',4,4'- Tetrakloroazoksi benzen ≤ 1 ppm",
+  "[TR] TR-III-100 (TRICLOCARBAN): ham madde belgesiyle doğrulanmalı — 3,3',4,4'- Tetrakloroazobenzen ≤ 1 ppm (eşik maddenin kendisinde ölçülür)",
+  "[TR] TR-III-100 (TRICLOCARBAN): ham madde belgesiyle doğrulanmalı — 3,3',4,4'- Tetrakloroazoksi benzen ≤ 1 ppm (eşik maddenin kendisinde ölçülür)",
   "[TR] TR-V-23 (TRICLOCARBAN) uygulanmadı: koruyucu dışı amaçla beyan edildi (Aktif bilesen); TR-III-100 uygulanır"
  ],
  "cakismalar": [],
@@ -374,8 +374,8 @@
  ],
  "guvenilirlik_kapisi": "tam",
  "surumler": {
-  "kural_surumu": "kural-5c19d2f9cd616754",
-  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "kural_surumu": "kural-250ad6ae24b40654",
+  "kod_surumu": "0.1.0+24bc5a4990f83da0.git-4cb0a5ba",
   "veri_surumu": "sha256-8ab59599cde295c1",
   "degerlendirme_tarihi": "2026-12-10"
  }

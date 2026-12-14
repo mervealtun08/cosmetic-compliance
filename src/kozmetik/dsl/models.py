@@ -54,6 +54,7 @@ class AltLimit:
     urun_metni: str | None
     kaynak_metin: str | None
     karsilastirma: str = "kucuk_esit"
+    sinirsiz: bool = False        # v2.1 no_maximum: bent izinli, sayısal üst sınır yok
 
 
 @dataclass

@@ -169,13 +169,28 @@ def structuring_value_problems(rule: dict) -> list[str]:
     """
     st = rule.get("structuring")
     if not st:
-        # Tekduzelik (2026-12-07): her Ek III-VI kaydinda structuring bulunur; yalniz korunan pilotlar geri kalir
-        # (koruma kapisi istege bagli yeni alani engeller; liste docs/import-reports/protected-pilots-lag.md)
-        if rule.get("annex") in ("III", "IV", "V", "VI") and "status" in rule and not protection_reason(rule):
-            return ["structuring yok: Ek III-VI'da her kayitta zorunlu (korunan pilotlar haric)"]
+        # v2.2 (kapanis turu G2.3): her Ek III-VI kaydinda structuring zorunlu; korunan pilotlar da (defterli eklendi)
+        if rule.get("annex") in ("III", "IV", "V", "VI") and "status" in rule:
+            return ["structuring yok: Ek III-VI'da her kayitta zorunlu (v2.2; korunan pilotlar dahil)"]
         return []
     out = []
     raw = rule.get("raw_columns")
+    # v2.2 structuring.scope: urun tipi sutunu ile iki yonlu; Ek II'de daima not_applicable; complete iken
+    # hicbir yerde unmapped_scope olamaz, partial/none iken unparsed'da "f: " parcasi olmali
+    if rule.get("annex") == "II" and st.get("scope") != "not_applicable":
+        out.append("structuring.scope Ek II'de not_applicable olmali (urun tipi sutunu yok)")
+    unm = "unmapped_scope" in ((rule.get("scope") or {}).get("product_types") or []) or any(
+        l.get("applies_to") == "unmapped_scope" for l in rule.get("limits") or [])
+    if unm and st.get("scope") in ("complete", "not_applicable"):
+        out.append(f"structuring.scope={st.get('scope')} ama kapsamda/sinir hedefinde unmapped_scope var")
+    if st.get("scope") in ("partial", "none") and not any(u.startswith("f: ") for u in st.get("unparsed") or []):
+        out.append(f"structuring.scope={st.get('scope')} ama eslenemeyen f parcasi structuring.unparsed'da yok")
+    if raw is not None:
+        f_empty = not (raw.get("product_type_body_parts") or "").strip()
+        if f_empty and st.get("scope") not in ("not_applicable",):
+            out.append(f"structuring.scope={st.get('scope')} ama urun tipi sutunu bos: not_applicable olmali")
+        if not f_empty and st.get("scope") == "not_applicable":
+            out.append("structuring.scope=not_applicable ama urun tipi sutunu dolu")
     if raw is not None:
         for dim, col in STRUCTURING_COLUMNS.items():
             empty = not (raw.get(col) or "").strip()
@@ -186,8 +201,41 @@ def structuring_value_problems(rule: dict) -> list[str]:
     fns = rule.get("footnotes") or []
     un = sum(f.get("effect") == "unstructured" for f in fns)
     want = "not_applicable" if not fns else "none" if un == len(fns) else "partial" if un else "complete"
-    if st.get("footnotes") != want:
+    # G2.3: elle modellenmis pilotta footnotes[] yok ama kaynak hucrede dipnot isareti var -> none (unparsed'da)
+    pilot_none = not fns and st.get("footnotes") == "none" and protection_reason(rule) and any(
+        u.startswith("pilot: dipnot (") for u in st.get("unparsed") or [])
+    if st.get("footnotes") != want and not pilot_none:
         out.append(f"structuring.footnotes={st.get('footnotes')} ama footnotes[].effect'e gore {want} olmali")
+    return out
+
+
+_X_VERSION = None
+
+
+def provenance_problems(rule: dict) -> list[str]:
+    """v2.4 (kapanis turu G4.1): notes'ta ice aktarici surum ibaresi olmamali; provenance.importer notes'taki betikle,
+    provenance.version schema x-version ile ayni; elle kayitta version/generated null."""
+    global _X_VERSION
+    if _X_VERSION is None:
+        _X_VERSION = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))["x-version"]
+    out = []
+    notes = rule.get("notes") or ""
+    if re.match(r"Otomatik aktarım \([\w]+\.py v\d", notes):
+        out.append("notes'ta ice aktarici surum ibaresi var (surum yalniz provenance.version'da)")
+    prov = rule.get("provenance")
+    if not prov:
+        return out
+    m = re.match(r"Otomatik aktarım \(([\w]+\.py)", notes)
+    if prov.get("importer") == "elle":
+        if prov.get("version") is not None or prov.get("generated") is not None:
+            out.append("provenance: elle kayitta version/generated null olmali")
+    else:
+        if not m or m.group(1) != prov.get("importer"):
+            out.append(f"provenance.importer ({prov.get('importer')}) notes'taki betikle ayni degil")
+        if prov.get("version") != _X_VERSION:
+            out.append(f"provenance.version ({prov.get('version')}) schema x-version ({_X_VERSION}) degil")
+        if not prov.get("generated"):
+            out.append("provenance.generated bos")
     return out
 
 
@@ -274,6 +322,39 @@ def check_precedence(path: Path) -> list[str]:
     return bad
 
 
+def check_article_mapping(path: Path, precedence: Path = Path("definitions/precedence.json")) -> list[str]:
+    """v2.4 (kapanis turu G4.3) definitions/article_mapping.json: AB madde <-> TR madde eslemesi; her satirda iki kaynak
+    metni (scripts/build_article_mapping.py). Varlik ve sekil; Ek II onceligi satirinin metni precedence.json ile ayni."""
+    if not path.exists():
+        return ["dosya yok (scripts/build_article_mapping.py ile uretilir)"]
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as e:
+        return [f"JSON bozuk: {e}"]
+    rows = data.get("mappings")
+    if not isinstance(rows, list) or not rows:
+        return ["mappings listesi yok ya da bos"]
+    bad = []
+    if set((data.get("sources") or {})) != {"EU", "TR"}:
+        bad.append("sources EU ve TR anahtarlarini tasimali")
+    for i, r in enumerate(rows):
+        if not (isinstance(r.get("topic"), str) and r["topic"].strip()):
+            bad.append(f"mappings[{i}].topic bos")
+        for side, rx in (("eu", r"^Article \d+(\(\d+\))?(\([a-z]\))?$"), ("tr", r"^Madde \d+(\(\d+\))?(\([a-zçğıöşü]\))?$")):
+            o = r.get(side) or {}
+            if not re.match(rx, str(o.get("article", ""))):
+                bad.append(f"mappings[{i}].{side}.article bicimi: {o.get('article')!r}")
+            if not (isinstance(o.get("text"), str) and len(o["text"].strip()) > 20):
+                bad.append(f"mappings[{i}].{side}.text bos ya da cok kisa")
+    pre = json.loads(precedence.read_text(encoding="utf-8")).get("annex_ii_overrides", {}) if precedence.exists() else {}
+    row = next((r for r in rows if (r.get("eu") or {}).get("article") == "Article 14(1)(a)"), None)
+    if row is None or (row.get("tr") or {}).get("article") != "Madde 17(1)(a)":
+        bad.append("Article 14(1)(a) <-> Madde 17(1)(a) satiri yok")
+    elif pre and (row["eu"]["text"].strip() != pre.get("EU", "").strip() or row["tr"]["text"].strip() != pre.get("TR", "").strip()):
+        bad.append("Ek II onceligi metni precedence.json ile ayni degil")
+    return bad
+
+
 def _hint_categories(text):
     low = text.lower()
     return {cat for cat, kws in SCOPE_HINTS.items()
@@ -344,7 +425,9 @@ def check_semantic_consistency(rule: dict) -> tuple[list[str], list[str]]:
     subparted_all = bool(
         re.search(r"other (?:cosmetic |non-spray cosmetic |leave-on and rinse-off )?products|diğer (?:kozmetik )?ürünler"
                   # v2.0 (2026-12-11, ADIMLAR 3): III-15a "(d) Other uses as pH adjuster" her ürün tipinde kullanım
-                  r"|other uses as ph adjuster|diğer ph ayarlayıcısı olarak kullanımlar",
+                  r"|other uses as ph adjuster|diğer ph ayarlayıcısı olarak kullanımlar"
+                  # v2.1 (kapanis turu G1.2): scope_parser.OTHER_RE ile ayni "diger kullanimlar" bendi (III-15c)
+                  r"|other uses\b|diğer (?:[\wçğıöşü]+ ){0,3}?kullanımlar",
                   raw_pt, re.I))  # v1.6: EU-III-376 "(b) other leave-on and rinse-off products" = other_products
     function_only = bool(re.fullmatch(r"\s*(?:rust inhibitor|anti-?corrosive agent|korozyon önleyici|pas önleyici|pas giderici)\s*",
                                       raw_pt, re.I))
@@ -582,6 +665,9 @@ def main():
         if bad or missing:
             sys.exit(f"HATA: definitions/preamble.json tutarsiz: sozlukte olmayan urun tipi {bad}, metni eksik {missing}")
     exempt_annexes()  # v1.2: nano hukmunun ek listesi metindeki "Annexes III to VI" ile tutarli mi (degilse durur)
+    bad = check_article_mapping(Path("definitions/article_mapping.json"))  # v2.4 (G4.3): AB <-> TR madde eslemesi
+    if bad:
+        sys.exit("HATA: definitions/article_mapping.json: " + "; ".join(bad))
     bad = check_precedence(Path("definitions/precedence.json"))  # v1.3: Ek II onceligi genel kural olarak tanimli mi
     if bad:
         sys.exit("HATA: definitions/precedence.json: " + "; ".join(bad))
@@ -746,6 +832,7 @@ def main():
                     f"dipnot ({n['no']})" in u for u in rule.get("structuring", {}).get("unparsed", [])):
                 problems.append(f"footnotes[{i}]: islenemeyen dipnot ({n['no']}) structuring.unparsed'da yok")
         problems.extend(structuring_value_problems(rule))
+        problems.extend(provenance_problems(rule))
 
         # 3) Anlamsal kapsam / limit / INCI tutarlilik kontrolleri
         sem_problems, sem_notes = check_semantic_consistency(rule)

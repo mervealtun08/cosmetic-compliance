@@ -82,11 +82,11 @@
  "etiket_yukumlulukleri": [],
  "uyarilar": [
   "[AB] EU-III-100 (TRICLOCARBAN) uygulanmadı: koruyucu amaçla kullanıldığından Ek V hükmü uygulanır",
-  "[AB] EU-V-23 (TRICLOCARBAN): ham madde belgesiyle doğrulanmalı — 3,3',4,4'-Tetrachloroazobenzene ≤ 1 ppm",
-  "[AB] EU-V-23 (TRICLOCARBAN): ham madde belgesiyle doğrulanmalı — 3,3',4,4'-Tetrachloroazoxybenzene ≤ 1 ppm",
+  "[AB] EU-V-23 (TRICLOCARBAN): ham madde belgesiyle doğrulanmalı — 3,3',4,4'-Tetrachloroazobenzene ≤ 1 ppm (eşik maddenin kendisinde ölçülür)",
+  "[AB] EU-V-23 (TRICLOCARBAN): ham madde belgesiyle doğrulanmalı — 3,3',4,4'-Tetrachloroazoxybenzene ≤ 1 ppm (eşik maddenin kendisinde ölçülür)",
   "[TR] TR-III-100 (TRICLOCARBAN) uygulanmadı: koruyucu amaçla kullanıldığından Ek V hükmü uygulanır",
-  "[TR] TR-V-23 (TRICLOCARBAN): ham madde belgesiyle doğrulanmalı — 3,3',4,4'- Tetrakloroazobenzen <1 ppm",
-  "[TR] TR-V-23 (TRICLOCARBAN): ham madde belgesiyle doğrulanmalı — 3,3',4,4'-Tetrak loroazoksibenzen <1 ppm"
+  "[TR] TR-V-23 (TRICLOCARBAN): ham madde belgesiyle doğrulanmalı — 3,3',4,4'- Tetrakloroazobenzen <1 ppm (eşik maddenin kendisinde ölçülür)",
+  "[TR] TR-V-23 (TRICLOCARBAN): ham madde belgesiyle doğrulanmalı — 3,3',4,4'-Tetrak loroazoksibenzen <1 ppm (eşik maddenin kendisinde ölçülür)"
  ],
  "cakismalar": [],
  "eksik_veriler": [],
@@ -372,8 +372,8 @@
  ],
  "guvenilirlik_kapisi": "tam",
  "surumler": {
-  "kural_surumu": "kural-5c19d2f9cd616754",
-  "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+  "kural_surumu": "kural-250ad6ae24b40654",
+  "kod_surumu": "0.1.0+24bc5a4990f83da0.git-4cb0a5ba",
   "veri_surumu": "sha256-990f1223b7784d57",
   "degerlendirme_tarihi": "2026-12-10"
  }

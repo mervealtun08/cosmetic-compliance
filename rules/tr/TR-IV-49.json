@@ -44,6 +44,18 @@
   "verified_date": null,
   "eu_counterpart": "EU-IV-49",
   "notes": "Aynı madde TR Ek II 1352'de saç boyasında yasak.",
+  "structuring": {
+    "limits": "not_applicable",
+    "other_conditions": "not_applicable",
+    "label_warnings": "not_applicable",
+    "footnotes": "not_applicable",
+    "scope": "complete"
+  },
+  "provenance": {
+    "importer": "elle",
+    "version": null,
+    "generated": null
+  },
   "verification": {
     "status": "otomatik_dogrulandi",
     "checks": [
@@ -54,7 +66,7 @@
       "ab_tr_tutarlilik"
     ],
     "failed_checks": [],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }

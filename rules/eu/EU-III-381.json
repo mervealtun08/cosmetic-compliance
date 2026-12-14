@@ -25,7 +25,8 @@
       "face_products",
       "hand_products",
       "body_products",
-      "hair_products"
+      "hair_products",
+      "unmapped_scope"
     ],
     "nanomaterial_covered": false,
     "nanomaterial_basis": "preamble_exemption"
@@ -205,9 +206,11 @@
     "other_conditions": "complete",
     "label_warnings": "complete",
     "footnotes": "complete",
+    "scope": "partial",
     "unparsed": [
       "g: (n) 3,13 % (As Al) (o) 10,59 % (as Al) (p) 0,86 % (as Al) (q) 3,81 % (as Al) (r) 2,0 % (as Al)",
-      "limits: alt bent urun tipi eslestirilemedi (applies_to=unmapped_scope)"
+      "f: (j) Make-up products (except lip products, eye liner products, eye shadow, nail varnish and mascara)",
+      "f: (e) Body and face rinse-off products"
     ]
   },
   "dates": {
@@ -225,7 +228,7 @@
   "status": "draft",
   "verified_by": null,
   "verified_date": null,
-  "notes": "Otomatik aktarım (import_annex_iii.py v0.2, Katman 1). Koşullar raw_columns'ta. Tarihler: M54; dipnot (46) (sources/eu_amendment_dates.json). ELLE KONTROL: sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f).",
+  "notes": "Otomatik aktarım (import_annex_iii.py, Katman 1). Koşullar raw_columns'ta. Tarihler: M54; dipnot (46) (sources/eu_amendment_dates.json). ELLE KONTROL: alt bent urun tipine eslestirilemedi: (j) Make-up products (except lip products, eye liner products, eye shadow, nail varnish and mascara); sinir degeri kismen yapilandirildi (structuring.unparsed); urun tipi kosulu var (f).",
   "footnotes": [
     {
       "no": "46",
@@ -235,6 +238,11 @@
       "effect": "dates"
     }
   ],
+  "provenance": {
+    "importer": "import_annex_iii.py",
+    "version": "v2.4",
+    "generated": "2026-12-14"
+  },
   "verification": {
     "status": "taslak",
     "checks": [
@@ -244,9 +252,9 @@
       "ab_tr_tutarlilik"
     ],
     "failed_checks": [
-      "kapsam: limits[4].applies_to unmapped_scope; limits[9].applies_to unmapped_scope; structuring.limits=partial; structuring.unparsed (2 metin)"
+      "kapsam: scope.product_types unmapped_scope; limits[4].applies_to unmapped_scope; limits[9].applies_to unmapped_scope; structuring.limits=partial; structuring.scope=partial; structuring.unparsed (3 metin)"
     ],
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "by": null
   }
 }
