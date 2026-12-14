@@ -21,3 +21,13 @@ Korunan (elle yazılmış / doğrulanmış) pilot dosyalar `scripts/rule_protect
 | TR-VI-27a | notes otomatik aktarım kalıbında değil | Titanyum dioksit | 2026-12-07 (ilk liste) |
 
 Toplam: 11 kayıt. EU/TR-IV-49 bu turda eklendi: Ek IV'ün diğer 306 kaydına structuring yazıldı, bu ikisine yazılmadı (koruma kapısı; kullanıcı kararı).
+
+## Kapanış turu (2026-12-14): structuring eklendi
+
+Şema v2.2 Ek III–VI'da structuring'i zorunlu kıldı; 11 pilotun hepsine `SCHEMA_REQUIRED_ADDITIONS` yoluyla,
+defterli (`protected-additions.json`) eklendi. Değer elle yazılmadı: pilotun kendi alanları kaynak sütunlarıyla
+mekanik karşılaştırıldı (`enrich_conditions.pilot_structuring`). Tam: EU-III-328, EU/TR-IV-49, EU/TR-V-12.
+Eksikliğini ilan eden (taslak): EU/TR-V-3 ve TR-III-328 (dipnot işaretli, `footnotes[]` yok), EU-III-376 (etiket
+başlığı), EU/TR-VI-27a (nano koşulları `unrepresentable_conditions`'ta). Bu listede structuring gecikmesi kalmadı;
+kalan pilot işleri (dipnotlar, elle) ayrıdır.
+

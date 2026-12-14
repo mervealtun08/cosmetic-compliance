@@ -438,3 +438,15 @@ Değişiklik yalnız Cekirdek_100 sayfasında, T (Kural ID) ve U (gerekçe) süt
   - Metrikler ve kararlar birebir aynı.
 - **Kapsam dışı:** indeksin Kural_Envanteri sayfası bu düzeltmenin kapsamı dışında bırakıldı.
   O sayfa hâlâ eski kimlikleri ve vaka listelerini gösteriyor.
+
+## Kural kütüphanesi kapanış turu (2026-12-14)
+
+**K-42 Kütüphane kapanış turu (şema v2.4).** Ayrıntı `rapor/kapanis_turu.md`, kütüphane kararları `docs/DECISIONS.md`
+(2026-12-14 satırları).
+- Kural dosyaları değiştiği için metrikler değişti: M1 0,0227 (aynı), M2 0,956 (aynı), M8 0,690 → 0,675.
+- M8 düşüşünün tamamı korunan pilotlara (EU/TR-V-3, EU-III-376) mekanik `structuring` eklenmesinden: bu kayıtlar
+  eskiden yalnız alan yokluğu yüzünden otomatik doğrulanmış görünüyordu.
+- Motor değişiklikleri: Ek II istisna/amaç değerlendirmesi, `no_maximum` bent, kısmen eşlenmiş kapsam, yetki alanına
+  göre madde atıfları (AB Article 17 / 14(1)(b), TR Madde 20 / 17(1)(b)).
+- Bağımsız test kümesi sonuçları "kapanış turu sonrası" etiketiyle ayrı raporlandı (M8 0,500 → 0,433).
+

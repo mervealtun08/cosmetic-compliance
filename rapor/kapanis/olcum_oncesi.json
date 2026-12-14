@@ -115,7 +115,7 @@
   "_isaretlenen": []
  },
  "G1.2": {
-  "f_bent_limits_yok": 51,
+  "f_bent_limits_yok": 50,
   "complete_ama_eksik": 26,
   "_eksik": [
    "EU-III-12",
@@ -134,7 +134,6 @@
    "EU-III-178",
    "EU-III-287",
    "EU-III-321",
-   "EU-III-376",
    "EU-III-381",
    "EU-III-53",
    "EU-III-57",

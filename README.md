@@ -131,7 +131,8 @@ formülasyon / test kümesi verileri (`veri/`) **yeniden lisanslanmaz**.
 ## Kural kütüphanesini üretme
 
 Kaynak dosyalar `sources/raw/` altında durur (repoya girmez; liste ve sha256 değerleri `sources/manifest.json`'da).
-Betikler proje kökünden, sırasıyla çalıştırılır (`PYTHONIOENCODING=utf-8` önerilir):
+Tek komut: `py scripts/zincir.py` (aşağıdaki sırayı çalıştırır, sonuna `scripts/kutuphane_son.py` ekler; ikinci
+çalıştırma hiçbir dosyayı değiştirmez). Tek tek çalıştırmak için betikler proje kökünden, sırasıyla (`PYTHONIOENCODING=utf-8` önerilir):
 
 ```
 # 1. İçe aktarma (elle düzeltilmiş dosyalar scripts/rule_protection.py ile korunur)

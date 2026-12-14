@@ -26,15 +26,14 @@
   ]
  },
  "G1.2": {
-  "f_bent_limits_yok": 20,
-  "complete_ama_eksik": 1,
+  "f_bent_limits_yok": 19,
+  "complete_ama_eksik": 0,
   "_eksik": [
    "EU-III-12",
    "EU-III-156",
    "EU-III-173",
    "EU-III-287",
    "EU-III-321",
-   "EU-III-376",
    "EU-III-381",
    "EU-III-59",
    "EU-III-66",
@@ -50,9 +49,7 @@
    "TR-III-66",
    "TR-III-89"
   ],
-  "_complete_ama_eksik": [
-   "EU-III-376"
-  ]
+  "_complete_ama_eksik": []
  },
  "G2.1": {
   "unmapped_scope": 20,

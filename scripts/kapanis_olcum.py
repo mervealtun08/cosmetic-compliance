@@ -76,11 +76,10 @@ def g12(kayitlar: dict) -> dict:
         L = {base_label(l["subpart"]) for l in d.get("limits") or [] if l.get("subpart")}
         if not L and d.get("limits"):
             # elle modellenmis (etiketsiz) sinirlar (korunan pilot EU-III-376): bendin g degeri sinirlarda varsa karsilik var
-            import enrich_conditions as EC
             vals = {l.get("max_percent") for l in d["limits"]}
             for labels, seg in split_subparts((d.get("raw_columns") or {}).get("max_concentration", "")):
-                pv = EC.parse_value(seg)
-                if labels and pv and pv[0] in vals:
+                m = re.search(r"(\d+(?:[.,]\d+)?)\s*%|%\s*(\d+(?:[.,]\d+)?)", seg)
+                if labels and m and float((m.group(1) or m.group(2)).replace(",", ".")) in vals:
                     L |= {base_label(x) for x in labels}
         if F - L:
             eksik.append(rid)
