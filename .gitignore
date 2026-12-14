@@ -13,3 +13,4 @@ __pycache__/
 rules_yedek_*/
 # Test kümesi sızıntı temizliği öncesi yedek (cevap satırlarını içerir)
 vakalar_yedek_*/
+indeks_yedek_*/

@@ -377,3 +377,38 @@ satırlar. Sonuç: 100 dosyada 292 satır, 425 hücre boşaltıldı. Satır sili
   yazmıyor; `yeni_vakalar.py` yalnız veri içeriyor. Bu yüzden üretim kodu değiştirilmedi.
   Bunun yerine `test_sizinti.py`'ye bir test eklendi: herhangi bir vaka dosyasının zip
   içeriğinde bu dizeler yeniden belirirse test kırılır.
+
+**K-40 İndeksteki beş kural numarası düzeltildi (yalnız belge hatası, `scripts/indeks_kural_atfi_duzelt.py`).**
+`00_INDEKS_v4.0.xlsx` → Cekirdek_100 → "Ilgili Mevzuat / Kural ID" sütunu, 6 hücre:
+
+| Eski | Yeni | Madde | Vaka |
+|---|---|---|---|
+| ANNEX-VI-8 | ANNEX-VI-21 | Ethylhexyl Dimethyl PABA | GF-031 |
+| ANNEX-III-378 | ANNEX-III-375 | Kojic Acid | GF-039, GF-170 |
+| ANNEX-II-1727 | ANNEX-II-1730 | 4-Methylbenzylidene Camphor | GF-062 |
+| ANNEX-II-1730 | ANNEX-II-1731 | Trimethylbenzoyl Diphenylphosphine Oxide | GF-035 |
+| ANNEX-II-1595 | ANNEX-II-1386 | Quaternium-15 | GF-007 |
+
+- **Kaynak doğrulaması:** beş numara kaynak metinle karşılaştırılarak düzeltildi. Dördü AB
+  konsolide metninden (CELEX 02009R1223-20260518) birebir doğrulandı. Quaternium-15 (II-1386)
+  kural kütüphanesinden alındı; kaynak metinden ayrıca doğrulanmadı.
+- **Yöntem:** değiştirme tek geçişte ve eşzamanlı yapıldı (1727→1730 ile 1730→1731 zincirlenmedi).
+  Dosya yeniden kaydedilmedi; yalnız ilgili sayfa XML'i değişti. Hücre karşılaştırmasında
+  yalnız bu 6 hücre farklı. Yedek: `veri/test_kumesi/indeks_yedek_2026-12-12/`.
+- **Değiştirilmeyenler:**
+  - Ek_Kume_100'deki üç `ANNEX-VI-8` atfı (GF-085, GF-114, GF-138) Butyl Methoxydibenzoylmethane
+    vakalarıdır. AB Ek VI sıra 8 avobenzon olduğu için bu atıflar doğrudur.
+  - Gerekçe metinlerindeki eski numaralar ("Ek VI sira 8", "Ek II sira 1730") ve Kural_Envanteri
+    sayfası bu düzeltmenin kapsamı dışında bırakıldı.
+- **Sonrası:** MANIFEST yeniden üretildi (yalnız indeksin özeti değişti). Metrikler ve kararlar
+  birebir aynı; motor bu sütunu okumuyor.
+- **Atıf denetimi (`scripts/check_testset_kural_atiflari.py`):**
+  - Ölçütler sırasıyla: parantezdeki madde adı; kuralın CAS/INCI/adının vakanın formülünde
+    geçmesi; kuralın koşul metni; vaka metni.
+  - Düzeltme öncesi 13 eşleşmeyen atıf vardı. Düzeltme sonrası 7 kaldı.
+  - Kalan 7 atıf, bu düzeltmenin dışında, üç vakada:
+    - GF-072 (V-32 / V-60 / III-54): formülde climbazole, hydroxyethoxyphenyl butanone ya da
+      phenoxyisopropanol yok. Gerekçe, Sensiva SC80 bileşenlerini anlatıyor.
+    - GF-124 (V-1 / V-4): formülde benzoat/sorbat yok; koruyucular benzil alkol ve chlorphenesin.
+    - GF-142 (V-1 / V-4): formülde benzoat/sorbat yok; koruyucu phenoxyethanol.
+  - Doğru numaralar kaynakla teyit edilmeden yazılmadı; karar İP2 ekibine bırakıldı.

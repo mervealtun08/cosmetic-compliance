@@ -1,14 +1,18 @@
 {
- "baslangic": "2026-12-12T14:18:49",
- "sure_sn": 28.2,
+ "baslangic": "2026-12-14T10:07:09",
+ "sure_sn": 270.5,
  "kural_surumu": "kural-5c19d2f9cd616754",
- "kod_surumu": "0.1.0+78844ec58c0ff8f1.git-6e6c1e98",
+ "kod_surumu": "0.1.0+1a3bf00853dfac84.git-25e60afc",
  "test_kumesi": {
   "indeks": "00_INDEKS_v4.0.xlsx",
-  "indeks_sha256": "b8e6e7b0fa305424049ed68da0e526415dddb0f38df8e8bb9ef3c6801482c34c",
+  "indeks_sha256": "0855e49dfe3f9b9a4dc4cfc19f360ff4e9652f505479043a2e96302bc3d2a430",
   "vaka_sayisi": 200,
   "butunluk": "MANIFEST_SHA256.csv ile doğrulandı (0 hata)",
-  "bolme": "çekirdek 100 = 70 geliştirme + 30 bağımsız test (kural bazlı, indeksten); ek küme 100 bölme dışı"
+  "bolme": "çekirdek 100 = 70 geliştirme + 30 bağımsız test (kural bazlı, indeksten); ek küme 100 bölme dışı",
+  "duzeltmeler": [
+   "2026-12-12 sızıntı temizliği: vaka dosyalarındaki KAYNAK:/NOT:/TEST KATEGORISI:/BEKLENEN KARAR: satırları boşaltıldı (100 dosya, 292 satır); metrikler değişmedi (K-39).",
+   "2026-12-12 indeks belge düzeltmesi: Cekirdek_100 'Ilgili Mevzuat / Kural ID' sütununda beş kural numarası kaynak metinle karşılaştırılarak düzeltildi (VI-8->VI-21, III-378->III-375, II-1727->II-1730, II-1730->II-1731, II-1595->II-1386). Dördü AB konsolide metninden (CELEX 02009R1223-20260518) birebir doğrulandı; Quaternium-15 (II-1386) kural kütüphanesinden alındı, kaynak metinden ayrıca doğrulanmadı. Beklenen kararlar ve metrikler değişmedi (K-40)."
+  ]
  },
  "ayar_kullanimi": "Motor ayarı yalnız çekirdek-geliştirme (70) vakalarındaki hatalara bakılarak yapıldı; bağımsız test (30) ve ek küme (100) ayarda kullanılmadı.",
  "degerlendirme_tarihleri": [

@@ -1,6 +1,6 @@
 # Değerlendirme raporu (İP5)
 
-Koşu: 2026-12-12T14:18:49 · kural sürümü `kural-5c19d2f9cd616754` · kod `0.1.0+78844ec58c0ff8f1.git-6e6c1e98`
+Koşu: 2026-12-14T10:07:09 · kural sürümü `kural-5c19d2f9cd616754` · kod `0.1.0+1a3bf00853dfac84.git-25e60afc`
 
 > **Doğrulama tanımı.** Ana sonuçlar güvenilirlik kapısıyla (`tam`) üretilmiştir. Kapıdan geçen kural: `verification.status` ∈ {`otomatik_dogrulandi`, `uzman_onayli`}. `otomatik_dogrulandi`, beş otomatik alan/tutarlılık ölçütünün (şema, kaynak, kısıt tipi, kapsam, AB–TR tutarlılığı) hepsini geçmiş kuraldır; başvuru formu s.12 otomatik kontrolleri doğrulama sürecinin parçası saydığı için kesin kararda kullanılır (KARARLAR K-31). Bu koşuda statü dağılımı: {'otomatik_dogrulandi': 4495, 'taslak': 144, 'uzman_onayli': 0}. **Hiçbir kural uzman onaylı değildir**; sonuçlar 'otomatik doğrulanmış kütüphane' ile elde edilmiştir. Hipotezi desteklemeyen sonuçlar olduğu gibi raporlanmıştır; eşik oynatılmamıştır.
 
